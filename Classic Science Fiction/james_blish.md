@@ -3804,7 +3804,7 @@ He was reasonably certain that he looked the part of a middle-aged, steadily emp
 
 As a matter of fact, the newspaper, which he was supposed to be using only as a blind, interested him a good deal more than his job did. He had only barely begun to suspect the obvious ten years ago when the Service had snapped him up; now, after a decade as an agent, he was still fascinated to see how smoothly the really important situations came off. The dangerous situations—not boy-meets-girl.
 
-This affair of the Black Horse Nebula, for instance. Some days ago the papers and the commentators had begun to mention reports of disturbances in that area, and Jo’s practiced eye had picked up the mention. Something big was cooking. 1 ■
+This affair of the Black Horse Nebula, for instance. Some days ago the papers and the commentators had begun to mention reports of disturbances in that area, and Jo’s practiced eye had picked up the mention. Something big was cooking.
 
 Today it had boiled over. . ..,.,. . .the Black Horse Nebula had suddenly spewed ships by the hundreds, a massed armada that must have taken more than a century of effort on the part of a whole star cluster, a production drive conducted in the strictest and most fanatical kind of secrecy. . ..
 
@@ -4520,7 +4520,7 @@ Well, he thought, I’ll be able to conduct The Love of Danae after all. It isn�
 
 “Explain all this,” he said, lifting himself to one elbow. The bed was different, too, and not nearly as comfortable as the one in which he had died. As for the room, it looked more like a dynamo shed than a sickroom. Had modem medicine taken to reviving its corpses on the floor of the Siemanns-Schukert plant?
 
-“In a moment,” Dr. Kris said. He finished rolljng 1 some machine back into what Strauss impatiently supposed to be its place, and crossed to the pallet. “Now. There are many things you’ll have to take for granted without attempting to understand them, Dr. Strauss. Not everything in the world today is explicable in terms of your assumptions. Please bear that in mind.”
+“In a moment,” Dr. Kris said. He finished rolling some machine back into what Strauss impatiently supposed to be its place, and crossed to the pallet. “Now. There are many things you’ll have to take for granted without attempting to understand them, Dr. Strauss. Not everything in the world today is explicable in terms of your assumptions. Please bear that in mind.”
 
 “Very well. Proceed.”
 
@@ -6162,7 +6162,7 @@ The Traitor-in-Chief's lips whitened slightly. Aha, then he hadn’t known that!
 
 _ “He had them not, nor could he be persuaded to remember any such transaction.”
 
-“Of course not,” Simon said with a smile. “I sold them for twenty riyals; do you think the Rood-Prince would recall any such piddling exchange? I appeared as a book-seller, and sold them to his librarian. 1 suppose you burned the library—barbarians always do.”
+“Of course not,” Simon said with a smile. “I sold them for twenty riyals; do you think the Rood-Prince would recall any such piddling exchange? I appeared as a book-seller, and sold them to his librarian. I suppose you burned the library—barbarians always do.”
 
 Valkol looked at the vombis. “The price agrees with, the, uh, testimony of Da-Ud tam Altair. Do you think	?”
 

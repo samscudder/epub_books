@@ -1907,7 +1907,7 @@ He continued to keep watch as the car pulled in by the opposite sidewalk. Two me
 
 A voice reached him strongly, “Are we dragging anything?”
 
-“Not that 1 can see.”
+“Not that I can see.”
 
 "Good!”
 

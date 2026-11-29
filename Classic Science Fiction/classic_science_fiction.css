@@ -23,7 +23,7 @@ body { font-family: Serif; font-size: 1em; widows: 1; orphans: 1; }
 
 .dinkus { text-align: center; text-indent: 0; margin-top: 1em; letter-spacing: 2em;}
 
-.contents p { text-indent: 0; }
+.contents p { text-indent: -1em; margin-left: 1em; }
 
 .author { text-indent: 0; text-align: center; font-weight: normal; font-size: 1.2rem; padding-top: 1rem; padding-bottom: 1rem; }
 
@@ -35,7 +35,7 @@ p { border: 0px; padding: 0px; margin: 0 0 0 0; text-indent: 2em; text-align: ju
 h4 { border: 0px; padding: 0px; margin: 0 0 0 0; font-weight: normal; text-align: center; }
 h3 { text-align: center; font-size: 1em; margin: .75em; font-weight: normal; }
 .h2 { text-align: center; text-indent: 0; font-weight: normal; font-size: 1.2em; padding: 1rem 0; }
-h2 { margin: 0.5em; text-align: center; font-size: 1.5em; font-weight: bold; text-transform: uppercase; font-family: sans-serif; text-indent: 0; }
+h2 { margin: 0.5em; text-align: center; font-size: 1rem; font-weight: bold; text-transform: uppercase; font-family: sans-serif; text-indent: 0; }
 h1, .h1 { margin: 0; text-align: left; padding-top: 1rem; padding-bottom: 1rem;  font-size: 1.2rem; font-weight: bold; font-family: sans-serif; text-indent: 0; }
 a { color: blue; }
 

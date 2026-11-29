@@ -2514,7 +2514,7 @@ When he reached the street he stood in indecision. A freezing wind had begun to 
 
 He tried to think what he must do. Neither Helen nor Jack must know that he was living, and that meant that no one in the city must know. He must get out of the town to some other place, take up life under some other name.
 
-But he would need help, money, to do that. Where was he to get them? Barred as he was from calling on 1 his wife or son, to whom could he turn for help without ] letting his return become generally known?	;
+But he would need help, money, to do that. Where was he to get them? Barred as he was from calling on his wife or son, to whom could he turn for help without letting his return become generally known?
 
 Howard Norse! The name came at once to Woodford’s lips. Norse had been his employer, head of the firm where Woodford had held a position for many years. Woodford had been one of his oldest employees. Howard Norse would help him to get a position somewhere else, and would keep his reappearance secret.
 
@@ -3249,13 +3249,13 @@ These stresses and strains produced immense pressures ; and heats within the roc
 
 Galos Gann in his deep-buried chamber watched through his instruments and saw the changes taking place upon the surface of the earth. He saw the upthrust masses of molten magma give off their imprisoned gases, and observed those gases combining to form a new hydrosphere of water-vapor clouds around the planet.
 
-The earth was passing through the same changes it J had passed through long ago. As its molten surface be- f gan to cool, rain began to fall from the clouds and gath- 1 ered upon the tom surface of the world in new seas.	j
+The earth was passing through the same changes it had passed through long ago. As its molten surface began to cool, rain began to fall from the clouds and gathered upon the tom surface of the world in new seas.
 
-Galos Gann watched tensely with his far-seeing, mar- jl velous instruments, and saw complex compounds being built up along the shores of the warm seas, from carbon and hydrogen and oxygen and other elements. And be- . neath the photosynthetic action of the sunlight these organic compounds combined into the first beginnings of primal protoplasmic life.
+Galos Gann watched tensely with his far-seeing, marvelous instruments, and saw complex compounds being built up along the shores of the warm seas, from carbon and hydrogen and oxygen and other elements. And beneath the photosynthetic action of the sunlight these organic compounds combined into the first beginnings of primal protoplasmic life.
 
 Galos Gann said then to himself, “The new cycle of earth’s life is started. The sun’s radiation calls forth life from the inorganic elements as it did ages ago in the past. That life must evolve upward under the same conditions in the same way, and in time men will evolve from it and will again people the earth.”
 
-He calculated the ages that it would take for a new human race to evolve upon the face of earth. Then he took a carefully measured quantity of a subtle drag 1 which he had prepared, one which suspended indefinitely every vital function of the human body and yet permitted it to remain living in a deathless sleep. He lay down upon his couch in the buried chamber inside the earth.
+He calculated the ages that it would take for a new human race to evolve upon the face of earth. Then he took a carefully measured quantity of a subtle drag which he had prepared, one which suspended indefinitely every vital function of the human body and yet permitted it to remain living in a deathless sleep. He lay down upon his couch in the buried chamber inside the earth.
 
 “I will sleep now in suspended animation until the new race of man has evolved,” said Galos Gann. “When I awake, earth will again be crowded with the victorious and undying race of men, and I can go forth and look upon them and then die in peace, knowing that man lives.”
 
@@ -3879,7 +3879,7 @@ fessendens_worlds
 # Fessenden's Worlds
 
 .fl
-<span class="smallcaps">I wish now</span> that I’d never seen Fessenden’s damnable-experiment! I wish my cursed curiosity had never taken i me into his laboratory that night, to witness the thing j that destroyed my peace of mind for ever and made me 1 for the rest of my life a somber and soul-sick man.
+<span class="smallcaps">I wish now</span> that I’d never seen Fessenden’s damnable-experiment! I wish my cursed curiosity had never taken i me into his laboratory that night, to witness the thing that destroyed my peace of mind for ever and made me for the rest of my life a somber and soul-sick man.
 
 Arnold Fessenden was the greatest scientist this planet ever produced—and the evilest. I know! I’d have told about it before, but I knew that I wouldn’t be believed. He assured me of that himself, grinning with sardonic mirth at me, that night he showed me what I’d like to forget.
 

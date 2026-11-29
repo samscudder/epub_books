@@ -1,203 +1,285 @@
 ---
-identifier: 
+identifier: best_of_lester_del_rey_b000
 
-title: 
+title: The Best of Lester del Rey
 
-creator: 
+creator: Lester del Rey
 
-cover: 
+cover: lester_del_rey.jpg
 
-css: 
+css: classic_science_fiction.css
 
 language: en-US
 
-publisher: 
+publisher: Ballantine Books
 
-subject: 
+subject: Science Fiction / Anthology
 
 description: 
 ---
 
 rearcover
 
-Sam saw to his buna!, reciting scraps of the funeral service his robot brain had stored.
+.center
+THE PYROTECHNICS OF LESTER DEL REY
 
-He sat down then where Smifhers had died, staring at the world where no man lived or would ever live again. The knot in his brain complex grew stronger and colder. Somewhere, out among the stars, was the enemy that had destroyed Man—and a debt of justice to be paid.
+.fl
+**SF’S MOST PROTEAN PERSONALITY—WRITER, EDITOR, CRITIC, PUBLISHER—SETS OFF AN INCOMPARABLE FIREWORKS DISPLAY IN THESE TALES OF ROBOTS AND HUMANS, ANIMALS AND ALIENS, GHOSTS AND GODS, SCIENCE AND THE SUPERNATURAL.**
 
-The computer could be programmed to build a thousand more robots. And Sam would be there to tell them the story of Man, the glory of the race, and the savage treachery that had robbed the universe of that race.
+.subtitle
+• [HELEN O’LOY](helen_o_loy)
 
-They would comb the entire galaxy for the enemy if they had to. And, some day, Man would be avenged . . .
+.smaller
+If you want an ideal mate, build her!
+
+.subtitle
+• [HEREAFTER, INC.](hereafter_inc)
+
+.smaller
+This is Heaven? The hell it is!
+
+.subtitle
+• [LITTLE JIMMY](little_jimmy)
+
+.smaller
+The invisible kid was a ghost, for sure. But whose?
+
+.subtitle
+• [INSTINCT](instinct)
+
+.smaller
+The robots labored to recreate the extinct human species—but there was one element they somehow left out.
+
+.subtitle
+• [FOR I AM A JEALOUS PEOPLE](for_i_am_a_jealous_people)
+
+.smaller
+“In God We Trust’ is a great motto—until you find you can’t.
+
+.noindent
+—AND LOTS MORE!
+
+---
+
+blurb
+
+.heading
+<a id="pagei"></a>**The last man on Earth was dead . . .**
+
+.space.thin
+**Sam saw to his burial, reciting scraps of the funeral service his robot brain had stored.**
+
+.space.thin
+**He sat down then where Smithers had died, staring at the world where no man lived or would ever live again. The knot in his brain complex grew stronger and colder. Somewhere, out among the stars, was the enemy that had destroyed Man—and a debt of justice to be paid.**
+
+.space.thin
+**The computer could be programmed to build a thousand more robots. And Sam would be there to tell them the story of Man, the glory of the race, and the savage treachery that had robbed the universe of that race.**
+
+.space.thin
+**They would comb the entire galaxy for the enemy if they had to. And, some day, Man would be avenged . . .**
+
+---
+
+other_books
 
 The Critically Acclaimed Series of Classic Science Fiction
 
-Available from Ballantine Books: The Best of Leigh Brackett
+Available from Ballantine Books:
 
-Introduction by Edmond Hamilton The Best of L. Sprague de Camp Introduction by Poul Anderson The Best of Fritz Leiber Introduction by Poul Anderson The Best of Cordwainer Smith Introduction by J. J. Pierce The Best of Jack Williamson Introduction by Frederik Pohl
+The Best of Leigh Brackett
+Introduction by Edmond Hamilton
+The Best of L. Sprague de Camp
+Introduction by Poul Anderson
+The Best of Fritz Leiber
+Introduction by Poul Anderson
+The Best of Cordwainer Smith
+Introduction by J. J. Pierce
+The Best of Jack Williamson
+Introduction by Frederik Pohl
 
-THE BEST OF
+---
 
+titlepage
 
+# THE BEST OF<br />*Lester del Rey*
 
-BALLANTINE BOOKS • NEW YORK
-
+.editor
 Introduction by
-
 FREDERIK POHL
 
+.big_space.center
+![DEL REY](delrey.jpg)
+
+.space.center
 A Del Rey Book
 
-A Del Rey Book Published by Ballantine Books
+.center
+BALLANTINE BOOKS • NEW YORK
+
+---
+
+copyright
+
+<a id="pageiv"></a>A Del Rey Book
+Published by Ballantine Books
 
 Copyright © 1978 by Lester del Rey
 
-Introduction: The Magnificent Copyright © 1978 by Frederik Pc
+Introduction: *The Magnificent* Copyright © 1978 by Frederik Pohl
 
-All rights reserved under International and Pan-American Cop right Conventions. Published in the United States by Ballantr Books, a division of Random House, Inc., New York and sim: taneously in Canada by Ballantine Books of Canada, Ltd., Toronr Canada.
+All rights reserved under International and Pan-American Copyright Conventions. Published in the United States by Ballantine Books, a division of Random House, Inc., New York and simultaneously in Canada by Ballantine Books of Canada, Ltd., Toronto, Canada.
 
-Library of Congress Catalog Card Number: 78-62267 ISBN 0-345-32933-3
+Library of Congress Catalog Card Number: 78-62267
+
+ISBN 0-345-32933-3
 
 Manufactured in the United States of America
 
-First Ballantine Books Edition: September 1978 Third Printing: March 1986
+First Ballantine Books Edition: September 1978
+
+Third Printing: March 1986
 
 Cover art by H. R. Van Dongen
 
-ACKNOWLEDGMENTS
+---
 
-(“Helen O’Loy,” copyright © 1938 by Street & Smith Publications, Inc., for Astounding Science Fiction, December 1938.
+acknowledgments
 
-“The Day Is Done,” copyright © 1939 by Street & Smith Publications, Inc., for Astounding Science Fiction, May 1939.
+.center
+<a id="pagev"></a>ACKNOWLEDGMENTS
 
-“The Coppersmith,” copyright © 1939 by Street & Smith Publications, Inc., for Unknown, September 1939.
+“Helen O’Loy,” copyright © 1938 by Street & Smith Publications, Inc., for *Astounding Science Fiction*, December 1938.
 
-(“Hereafter, Inc.,” copyright © 1941 by Street & Smith Publications, Inc., for Unknown Worlds, December 1941.
+“The Day Is Done,” copyright © 1939 by Street & Smith Publications, Inc., for *Astounding Science Fiction*, May 1939.
 
-‘The Wings of Night,” copyright © 1942 by Street & Smith Publications, Inc., for Astounding Science Fiction, March 1942.
+“The Coppersmith,” copyright © 1939 by Street & Smith Publications, Inc., for *Unknown*, September 1939.
 
-“Into Thy Hands,” copyright © 1945 by Street & Smith Publications, Inc., for Astounding Science Fiction, August 1945.
+“Hereafter, Inc.,” copyright © 1941 by Street & Smith Publications, Inc., for *Unknown Worlds*, December 1941.
 
-“And It Comes Out Here,” copyright © 1951 by World Editions, Inc., for Galaxy Science Fiction, February 1951.
+“The Wings of Night,” copyright © 1942 by Street & Smith Publications, Inc., for *Astounding Science Fiction*, March 1942.
 
-“The Monster,” copyright © 1951 by Popular Publications, Inc., for Argosy magazine.
+“Into Thy Hands,” copyright © 1945 by Street & Smith Publications, Inc., for *Astounding Science Fiction*, August 1945.
 
-' “The Years Draw Nigh,” copyright © 1951 by Street & Smith Publications, Inc., for Astounding Science Fiction, October 1951.
+“And It Comes Out Here,” copyright © 1951 by World Editions, Inc., for *Galaxy Science Fiction*, February 1951.
 
-“Instinct,” copyright © 1952 by Street & Smith Publications, Inc., for Astounding Science Fiction, January 1952.
+“The Monster,” copyright © 1951 by Popular Publications, Inc., for *Argosy* magazine.
 
-“Superstition,” copyright © 1954 by Street & Smith Publications, Inc., for Astounding Science Fiction, August 1954.
+“The Years Draw Nigh,” copyright © 1951 by Street & Smith Publications, Inc., for *Astounding Science Fiction*, October 1951.
 
-“For I Am a Jealous People,” copyright © 1954 by Ballantine Books, Inc., for Star Short Novels.
+“Instinct,” copyright © 1952 by Street & Smith Publications, Inc., for *Astounding Science Fiction*, January 1952.
 
-“The Keepers of the House,” copyright © 1955 by King-Size Publications, Inc., for Fantastic Universe, January 1956.
+“Superstition,” copyright © 1954 by Street & Smith Publications, Inc., for *Astounding Science Fiction*, August 1954.
 
-“Little Jimmy,” copyright © 1957 by Fantasy House, Inc., for Fantasy and Science Fiction, April 1957.
+“For I Am a Jealous People,” copyright © 1954 by Ballantine Books, Inc., for *Star Short Novels*.
 
-“The Seat of Judgment,” copyright © 1957 by Fantasy House, Inc., for Venture Science Fiction, July 1957.
+“The Keepers of the House,” copyright © 1955 by King-Size Publications, Inc., for *Fantastic Universe*, January 1956.
 
-“Vengeance Is Mine,” copyright © 1964 by Galaxy Publishing Corporation for Galaxy Science Fiction, December 1964.
+“Little Jimmy,” copyright © 1957 by Fantasy House, Inc., for *Fantasy and Science Fiction*, April 1957.
 
-TO BETTY BALLANTINE, my long-time editor, with my deepest affection.
+“The Seat of Judgment,” copyright © 1957 by Fantasy House, Inc., for *Venture Science Fiction*, July 1957.
 
+“Vengeance Is Mine,” copyright © 1964 by Galaxy Publishing Corporation for *Galaxy Science Fiction*, December 1964.
 
+---
 
+dedication
 
+.big_space.center
+<a id="pagevii"></a>TO BETTY BALLANTINE,
+my long-time editor,
+with my deepest affection.
 
-Contents
+---
 
-Frederik Pohl	ix
+contents
 
-Helen O’Loy	1
+# <a id="pageix"></a>Contents
 
-The Day Is Done	14
+.revindent
+[*Introduction*: The Magnificent]()
+*Frederik Pohl*
 
-The Coppersmith	31
+[Helen O’Loy](helen_o_loy)
 
-Hereafter, Inc.	48
+[The Day Is Done](the_day_is_done)
 
-The Wings of Night	64
+[The Coppersmith](the_coppersmith)
 
-Into Thy Hands	85
+[Hereafter, Inc.](hereafter_inc)
 
-And It Comes Out Here	108
+[The Wings of Night](the_wings_of_night)
 
-The Monster	122
+[Into Thy Hands](into_thy_hands)
 
-The Years Draw Nigh	137
+[And It Comes Out Here](and_it_comes_out_here)
 
-Instinct	152
+[The Monster](the_monster)
 
-Superstition	168
+[The Years Draw Nigh](the_years_draw_nigh)
 
-For I Am a Jealous People	216
+[Instinct](instinct)
 
-The Keepers of the House	266
+[Superstition](superstition)
 
-Little Jimmy	281
+[For I Am a Jealous People](for_i_am_a_jealous_people)
 
-The Seat of Judgment	297
+[The Keepers of the House](the_keepers_of_the_house)
 
-Vengeance Is Mine	321
+[Little Jimmy](little_jimmy)
 
-Author’s Afterword	359
+[The Seat of Judgment](the_seat_of_judgment)
 
-Introduction’. The Magnificent
+[Vengeance Is Mine](vengeance_is_mine)
 
+[*Author’s Afterword*](afterword)
 
+---
 
+introduction
 
+# <a id="pagexi"></a>The Magnificent
 
-.
+.fl
+<span class="smallcaps">The unquestioned king</span> of the nighttime air in New York radio is a skinny and sardonic fellow named Long John Nebel. Long John’s marathon talk show runs from midnight till dawn every night of the week, and what it covers is everything. I don’t just mean “everything.” I mean *everything*. Politics. Religion. Sex. Flying saucers. Bermuda triangles. War. Science fiction. Science. Art. Music. You name it, it has been the subject of a Long John talkfest. And over the years, among his chosen nuclear guest family who join him after midnight to chew over the topic of the day, one voice has stood out. Whatever the subject, he has an opinion, and insights and facts to back it up. He has done the show 400 times at least, not counting reruns on taoe, and he is so well known to the insomniacs of New York (and most other states) that he is usually introduced only as The Magnificent. He doesn’t need to be given a name, because the listeners know him so well. But he has one. It is Lester del Rey.
 
+Of course, there are countless thousands of people who have known Lester del Rey very well for a long time who have never heard him on Long John’s show. They are people like you and me: science-fiction readers. We’ve known Lester for forty years, or even longer <a id="pagexii"></a>if we remember those polemical letters in *Astounding*’s “Brass Tacks” department in the ’30s.
 
+Like most sf writers, Lester came to the field as a reader. He liked what he read. After some thought, he concluded that he would like writing it, too. He had never written a science-fiction story at the time. That didn’t seem to matter. He reasoned that if he thought of an idea no one else had thought of before, and told it concisely and literately, with some attention to interesting characters and colorful backgrounds, John Campbell would buy it. So he did. And so John did; it was called “The Faithful.” That was the first story Lester sold John Campbell. It certainly wasn’t the last. The Golden Age of *Astounding* was all the more lustrous for “Nerves,” “Helen O’Loy,” and all those others from his hard-driven typewriter.
 
+Once he had formed the habit, Lester did not stop with *Astounding*. He wrote for all the other magazines, too, and when a few years later a couple of publishers took all their courage in their hands and began to experiment with science-fiction *books*, Lester was one of the first to get his sf nicely packaged in hard covers. He wrote a couple, then a flood, of novels especially for the book publishers. There are grown men (and grown women, too) all over the country who cut their literary wisdom teeth on sf juveniles by Philip St. John, Erik Van Lhin, and Kenneth Wright—all of whom were, in fact, Lester del Rey. Scott Meredith, then a young (but obviously canny) literary agent, grabbed Lester as a client, and shortly thereafter as an employee, and as Meredith’s Number One assistant, Lester guided the careers of scores of other writers. When the science-fiction magazine market mushroomed in the early 1950s Lester became the editor of one of the most interesting—strike that; of *four* of the most interesting—magazines around. He did most of that pseudonymously, too. On Tuesdays and Thursdays, he was Philip St. John, editor of *Science Fiction Adventures*. On Mondays, Wednesdays, and Fridays he was Wade Kaempfert, editing *Rocket Stories*; and then he had the whole<a id="pagexiii"></a> weekend to himself, under his own name, to edit *Space Science Fiction* and *Fantasy Fiction Magazine*.
 
-
-
-
-
-
-
-
-
-
-The Magnificent
-
-The unquestioned king of the nighttime air in New York radio is a skinny and sardonic fellow named Long John Nebel. Long John’s marathon talk show runs from midnight till dawn every night of the week, and what it covers is everything. I don’t just mean “everything.” I mean everything. Politics. Religion. Sex. Flying saucers. Bermuda triangles. War. Science fiction. Science. Art. Music. You name it, it has been the subject of a Long John talkfest. And over the years, among his chosen nuclear guest family who join him after midnight to chew over the topic of the day, one voice has stood out. Whatever the subject, he has an opinion, and insights and facts to back it up. He has done the show 400 times at least, not counting reruns on taoe, and he is so well known to the insomniacs of New York (and most other states) that he is usually introduced only as The Magnificent. He doesn’t need to be given a name, because the listeners know him so well. But he has one. It is Lester del Rey.
-
-Of course, there are countless thousands of people who have known Lester del Rey very well for a long time who have never heard him on Long John’s show. They are people like you and me: science-fiction readers. We’ve known Lester for forty years, or even longer if we remember those polemical letters in Astounding's “Brass Tacks” department in the ’30s.
-
-Like most sf writers, Lester came to the field as a reader. He liked what he read. After some thought, he concluded that he would like writing it, too. He had never written a science-fiction story at the time. That didn’t seem to matter. He reasoned that if he thought of an idea no one else had thought of before, and told it concisely and literately, with some attention to interesting characters and colorful backgrounds, John Campbell would buy it. So he did. And so John did; it was called “The Faithful.” That was the first story Lester sold John Campbell. It certainly wasn’t the last. The Golden Age of Astounding was all the more lustrous for “Nerves,” “Helen O’Loy,” and all those others from his hard-driven typewriter.
-
-Once he had formed the habit, Lester did not stop with Astounding. He wrote for all the other magazines, too, and when a few years later a couple of publishers took all their courage in their hands and began to experiment with science-fiction books, Lester was one of the first to get his sf nicely packaged in hard covers. He wrote a couple, then a flood, of novels especially for the book publishers. There are grown men (and grown women, too) all over the country who cut their literary wisdom teeth on sf juveniles by Philip St. John, Erik Van Lhin, and Kenneth Wright—all of whom were, in fact, Lester del Rey. Scott Meredith, then a young (but obviously canny) literary agent, grabbed Lester as a client, and shortly thereafter as an employee, and as Meredith’s Number One assistant, Lester guided the careers of scores of other writers. When the science-fiction magazine market mushroomed in the early 1950s Lester became the editor of one of the most interesting—strike that; of four of the most interesting—magazines around. He did most of that pseudony-mously, too. On Tuesdays and Thursdays, he was Philip St. John, editor of Science Fiction Adventures. On Mondays, Wednesdays, and Fridays he was Wade Kaempfert, editing Rocket Stories; and then he had the whole weekend to himself, under his own name, to edit Space Science Fiction and Fantasy Fiction Magazine.
-
+.space
 I first met Lester del Rey when both of us were impossibly apple-cheeked youngsters. I was editing two cut-rate science-fiction magazines for Popular Publications, and Lester, on one of his rare visits to New York, brought to my office a couple of stories that John Campbell had had the unwisdom to turn down. In my youthful foolishness, I did the same. Well, you can excuse Campbell, because he had everybody in the field clamoring to get into his magazines. Maybe you can forgive me, too, because I was inexperienced. But how can you excuse Lester for what he did then? Since two editors had declined the stories, he figured there was something wrong with them. He put them aside—and now, four decades later, they’re still aside, in fact lost irretrievably.
 
 A war came along, scattering us all for a while. And then, in 1947, there was a world science-fiction convention in Philadelphia. We all saw each other again, met new friends, had a fine time. All in all it was a fine weekend; and Lester and I liked it so well that we conceived the idea of making it permanent.
 
-Lester was living in New York City by then, and so was I, and we got ourselves and a coterie of friends together and created The Hydra Club, New York’s longest-lived sf writers’ chowder-and-marching society. Long after both Lester and I had left the city and stopped attending, the club carried on of its own momentum. One of the leading lights of Hydra was the late Fletcher Pratt, a marvelous, lovable, feisty man who had once been a bantamweight prize fighter and converted himself into the writer who produced the best one-volume history of the Civil War ever in print (among very much else that is noteworthy). Fletcher and Inga Pratt owned a great old monster of a house on the New Jersey shore. Lester and I (and our wives) were frequent weekend guests, and grew fond of the Monmouth County area. In 1951 I moved to Red
-
-Bank. In 1954 the del Reys came out to visit the Pohls for a weekend. They stayed seventeen years.
+Lester was living in New York City by then, and so was I, and we got ourselves and a coterie of friends together and created The Hydra Club, New York’s longest-lived sf writers’ chowder-and-marching society. Long after both Lester and I had left the city and stopped attending, the club carried on of its own momentum. One of the leading lights of Hydra was the late Fletcher Pratt, a marvelous, lovable, feisty man who had once been a bantamweight prize fighter and converted himself into the writer who produced the best one-volume history of the Civil War ever in print (among very much else that is noteworthy). Fletcher and Inga Pratt owned a great old monster of a house on the New Jersey shore. Lester and I (and our wives) were frequent weekend guests, and grew fond of the Monmouth County area. In 1951 I moved to Red <a id="pagexiv"></a>Bank. In 1954 the del Reys came out to visit the Pohls for a weekend. They stayed seventeen years.
 
 Oh, it wasn’t roses, roses all the way! Science-fiction writers are thorny people, given to obstinacy and adrenalin, and Lester is an archetypal science-fiction writer. He has sometimes been described as fulminate of mercury with a beard. I am not at all like that, of course, but nevertheless we had some rousers. We fought like wombats over astrophysics, horticulture, and whether the Bruch violin concerto deserves to be mentioned in the same breath with the Mendelssohn. (Lester was wrong about that, though I must admit the Bruch is still very good.) In the days before baseball teams treacherously deserted their God-given home turfs to dally in California, Lester was misguidedly a partisan of the New York Giants, while I, of course, loyally supported the best team in the history of baseball, the Brooklyn Dodgers. That caused a lot of trouble. Perhaps you remember hearing about Bobby Thomson’s home run that cost Brooklyn a pennant? That was the closest I ever came to punching Lester out. He chortled.
 
 But when the chips were down, when there was trouble—and there was grave trouble now and then for both of us—what Lester was was a friend. In 1970 Evelyn del Rey was killed in a car crash. After that, Lester did not want to live in their house any more. He moved to New York, and so in a short time Carol and I had lost not only Ewie, but Lester as well. It was a somber time.
 
-But time passed; and then, when we now and then saw Lester on a visit, it was clear that somehow he was finding joy again. By and by it became clear that the joy had a name, and her name was Judy-Lynn Benjamin. I wholly approved. For one thing, I would not have dared not to; I had introduced them, when Lester was editing one of the magazines at the Galaxy complex and Judy-Lynn was the brand-new, fresh-out-of-college junior editor who saw that everything got done for us. They were married a few months later; and that, my children, is the story of how Del Rey Books got its name.
+But time passed; and then, when we now and then saw Lester on a visit, it was clear that somehow he was finding joy again. By and by it became clear that the joy had a name, and her name was Judy-Lynn Benjamin. I wholly approved. For one thing, I would not have dared not to; I had introduced them, when Lester was editing one of the magazines at the *Galaxy* complex and Judy-Lynn was the brand-new, fresh-out-of-college junior editor who saw that everything got done for us. They were married a few months later; and that, my children, is the story of how Del Rey Books got its name.
 
-So I am not very objective about Lester del Rey, either as a writer or as a Mend. As a writer, his awards speak for his standing in his field, but they don’t have to. The stories speak for themselves, and what I can tell you in this short note cannot say as much for his writing as any of the works that follow. So let me talk about him in other ways. As the person who dyed his beard green in silent protest when his wife changed the color of her hair. As the tinkerer who redesigned the keyboard of his typewriter to economize on finger movements. As the man who taught me so wickedly addictive a form of solitaire that I have never since been able to play any other. As the coach, mentor, and advocate of a hundred newer writers, some of them now in the top rank of science fiction.
+<a id="pagexv"></a>So I am not very objective about Lester del Rey, either as a writer or as a Mend. As a writer, his awards speak for his standing in his field, but they don’t have to. The stories speak for themselves, and what I can tell you in this short note cannot say as much for his writing as any of the works that follow. So let me talk about him in other ways. As the person who dyed his beard green in silent protest when his wife changed the color of her hair. As the tinkerer who redesigned the keyboard of his typewriter to economize on finger movements. As the man who taught me so wickedly addictive a form of solitaire that I have never since been able to play any other. As the coach, mentor, and advocate of a hundred newer writers, some of them now in the top rank of science fiction.
 
 Lester has spent a great deal of his time in passing on the writers’ tribal lore to newcomers. One of them was a brash young Ohio fan named Harlan Ellison. When Harlan heard I was writing these notes, he demanded equal time.
 
 This is what he said:
 
+.quote
 I arrived in New York in late 1955; I was notable for two qualities: a relentless determination to be a professional writer, and squeaky-clean poverty. I had no place to live. Lester and his wonderful wife, the late Evelyn del Rey, took me in for a couple of weeks till I could find digs in the city. Sitting at the del Reys’ dining room table, using the battered Royal portable that had been virtually the only thing I’d salvaged when I’d been kicked out of Ohio State University a few months previous, I wrote my first story.
 
-Lester was unfailingly helpful. He would walk up behind me, read what I’d typed, see it was syntactically crippled, and bat me across the back of the head. “Not who, dummy! Whoml” He provided auctorial tips, he showed me how to cobble up the extrapolative science that would make my specious concepts work, he edited the manuscript. Ewie fed me.
+.quote
+Lester was unfailingly helpful. He would walk up behind me, read what I’d typed, see it was syntactically crippled, and bat me across the back of the head. “Not *who*, dummy! *Whom*!” He provided auctorial tips, he showed me how to cobble up the extrapolative science that would make my specious concepts work, he edited the manuscript. Ewie fed me.
 
-After Algis Budrys and Andre Norton, who were the first writers to take an interest in me, Lester was the one who got me started thinking and writing as a professional. He wasn’t kind, he was murderous; and that is a brutal treasure more valuable than all the strokes given by well-intentioned and inept amateurs who do not perceive one one-millionth as clearly as Lester did that writing is a killing craft, and only the tough survive and prevail.
+.quote
+<a id="pagexvi"></a>After Algis Budrys and Andre Norton, who were the first writers to take an interest in me, Lester was the one who got me started thinking and writing as a professional. He wasn’t kind, he was murderous; and that is a brutal treasure more valuable than all the strokes given by well-intentioned and inept amateurs who do not perceive one one-millionth as clearly as Lester did that writing is a killing craft, and only the tough survive and prevail.
 
+.quote
 For that savaging, I will always love and honor Lester.
 
+.space
 A decade or so ago, Lester and I were comparing notes in the ril-show-you-mine-if-you-show-me-yours way writers have when they suspect they may be up for the same prize.
 
 Each year the World Science Fiction Convention selects some figure from the field to be its official Guest of Honor. Neither Lester nor I had ever been. The convention that would vote on it was coming up. The committee for the city that gets the convention picks its GoH, and they keep it secret until, and unless, they win the bid.
@@ -208,15 +290,15 @@ Of course, I confess, I felt pretty easy at being generous about it. The odds we
 
 The trouble with betting with the odds is that the odds don’t always pay off. Lester’s people won. He got the honor, and I had to skulk in darkness for several more years before emerging into glory in Los Angeles. But that’s Lester for you. He makes a liar of the odds-layers every time.
 
-He beat the odds for his own life some years back, against all the wisdom of medical science. The name of what happened to him is thrombocytopenia purpura. It is a disease, and an uncommon one. When it happens at all, it happens to tiny babies. When babies do develop it, the victims are usually female. I will attempt to describe this for you, if you will pardon the use of technical medical terms: For some reason or other, all the platelets in the blood say, “Ah, screw it,” at once. They stop clotting. The victim bleeds to death.
+He beat the odds for his own life some years back, against all the wisdom of medical science. The name of what happened to him is thrombocytopenia purpura. It <a id="pagexvii"></a>is a disease, and an uncommon one. When it happens at all, it happens to tiny babies. When babies do develop it, the victims are usually female. I will attempt to describe this for you, if you will pardon the use of technical medical terms: For some reason or other, all the platelets in the blood say, “Ah, screw it,” at once. They stop clotting. The victim bleeds to death.
 
-When grown male Lester del Rey’s platelets did this he was in his forties, and the local doctors competed Vigorously for the chance to attend this medical marvel—right away, because they didn’t think a lot of his chances of surviving. They said, “Don’t cut yourself, don’t bump yourself, and, above all, for God’s sake, don’t sneeze.” Lester humored them to that extent. He didn’t sneeze. But he didn’t die, either. He was one of the vanishingly small number of male adults who contract the disease in the first place, and the even tinier number who survive it to make a full recovery. Doctors don’t know how he managed this, but I do. It was his stubbornness. He just didn’t feel like dying then.
+When grown male Lester del Rey’s platelets did this he was in his forties, and the local doctors competed vigorously for the chance to attend this medical marvel—right away, because they didn’t think a lot of his chances of surviving. They said, “Don’t cut yourself, don’t bump yourself, and, above all, for God’s sake, *don’t sneeze*.” Lester humored them to that extent. He didn’t sneeze. But he didn’t die, either. He was one of the vanishingly small number of male adults who contract the disease in the first place, and the even tinier number who survive it to make a full recovery. Doctors don’t know how he managed this, but I do. It was his stubbornness. He just didn’t feel like dying then.
 
 Let me give you an example of what a person like -Lester can do against the odds when he sets his mind to it. I swear every word of this is true.
 
 You know that the Apollo Project, which put the first man on the Moon, began shortly after the inauguration of President John Kennedy in 1961.
 
-Well, there is a novel by Lester del Rey (under his penname Philip St. John) called Rocket Jockey. It was published in 1951.
+Well, there is a novel by Lester del Rey (under his penname Philip St. John) called *Rocket Jockey*. It was published in 1951.
 
 The space program had hardly begun when he was : writing it, and Commander Neil Armstrong, who was to i take that first great step for mankind a few years later,
 
@@ -224,22 +306,24 @@ I was still just another Navy pilot with the hope of some-iiday sailing space. M
 
 Nevertheless—
 
-Nevertheless the first sentence of that novel is fasci-|nating. Many science-fiction stories have predicted fu-
-
-ture events. Few have been as uncannily exact, <1> even names, as this opening sentence:
-
-	<1>See Author’s Afterword.
-
-
-
+Nevertheless the first sentence of that novel is fasci-|nating. Many science-fiction stories have predicted <a id="pagexviii"></a>future events. Few have been as uncannily exact,[^1] even names, as this opening sentence:
 “The first spaceship landed on the Moon, and Coi mander Armstrong stepped out.”
 
-Now do you understand why they call him The Ma nificent?
+Now do you understand why they call him The Magnificent?
 
-Frederik Pohl Red Bank, N.3 Christmas, 19?
+Frederik Pohl
+Red Bank, N.J.
+Christmas, 197
 
-Helen O'Loy
+[^1]: See Author’s Afterword.
 
+---
+
+helen_o_loy
+
+# <a id="page1"></a>Helen O’Loy
+
+.fl
 I am an old man now, but I can still see Helen as Dave unpacked her, and still hear him gasp as he looked her over.
 
 “Man, isn’t she a beauty?”
@@ -310,7 +394,7 @@ Rich Mrs. van Styler! I couldn’t afford to let tl. account down, now that Hele
 
 “And you want to watch Helen.” Dave was grinnir but he was serious, too. “I told her it’d cost her fi: thousand!”
 
-"Huh?"
+“Huh?”
 
 “And she said okay, if you hurried.”
 
@@ -494,8 +578,13 @@ It had to come sooner or later, I suppose, and the first shock has worn off now.
 
 Dave was a lucky man, and the best friend I ever had. And Helen—well, as I said, I’m an old man now, and can view things more sanely; I should have married and raised a family, I suppose. But . . . there was only one Helen O’Loy.
 
-The Day Is Done
+---
 
+the_day_is_done
+
+# <a id="page14"></a>The Day Is Done
+
+.fl
 Hwoogh scratched the hair on his stomach and watched the sun climb up over the hill. He beat listlessly on his chest and yelled at it timidly, then grumbled and stopped. In his youth, he had roared and stumped around to help the god up, but now it wasn’t worth the effort. Nothing was. He found a fine flake of sweaty salt under his hair, licked it off his fingers, and twisted over to sleep again.
 
 But sleep wouldn’t come. On the other side of the hill there was a hue and cry, and somebody was beating a drum in a throbbing chant. The old Neanderthaler grunted and held his hands over his ears, but the Sun-Warmer’s chant couldn’t be silenced. More ideas of the Talkers.
@@ -668,7 +757,7 @@ He, who had been a mighty warrior, bested by a snarling pack of Cro-Magnon brats
 
 Keyoda returned late, cursing when she found the fire gone, but her voice softened as she spied him huddled in his bed, staring dully at the wall of the cave. Her old eyes spotted the few footprints the boys had missed, and she swore with a vigor that was almost youthful before she turned back to Hwoogh.
 
-“Come, Hairy One, get out of that cold, wet fur!” Her hands were gentle on the straps, but Hwoogh shook her aside. "You’ll be sick, lying there on them few leaves, all wet like that. Get off that fur, and TO go back to the village for fire. Them kids! Wait’ll I tell Legoda!”
+“Come, Hairy One, get out of that cold, wet fur!” Her hands were gentle on the straps, but Hwoogh shook her aside. “You’ll be sick, lying there on them few leaves, all wet like that. Get off that fur, and TO go back to the village for fire. Them kids! Wait’ll I tell Legoda!”
 
 Seeing there was nothing he would let her do for him, she turned away down the trail. Hwoogh sat up to change his furs, then lay back. What was the use? He grumbled a little, when Keyoda returned with the fire, but refused the delicacies she had wheedled at the village, and tumbled over into a fitful sleep.
 
@@ -700,13 +789,18 @@ The sun sank low, and the clouds were painted a harsh red. Keyoda was wailing so
 
 The sun dropped from sight, and Hwoogh sighed again, sending his last breath out to join the ghosts of his people.
 
-The Coppersmith
+---
 
+the_coppersmith
+
+# <a id="page31"></a>The Coppersmith
+
+.fl
 In the slanting rays of the morning sun, the figure trudging along the path seemed out of place so near the foothills of the Adirondacks. His scant three feet of stocky height was covered by a tattered jerkin of brown leather that fell to his knees, and above was a russet cap i with turned-back brim and high, pointed crown. Below,
 
 : the dusty sandals were tipped up at the toes and tied | back to the ankles, and on each a little copper bell tin-kled lightly as he walked.
 
-Ellowan Coppersmith moved slowly under the weight \ of the bag he lx>re on his shoulders, combing out his i beard with a stubby brown hand and humming in time 1 with the jingling bells. It was early still and a whole day i lay before him in which to work. After the long sleep, i back in the hills where his people lay dormant, work ' would be good again.
+Ellowan Coppersmith moved slowly under the weight \ of the bag he lx>re on his shoulders, combing out his i beard with a stubby brown hand and humming in time 1 with the jingling bells. It was early still and a whole day i lay before him in which to work. After the long sleep, i back in the hills where his people lay dormant, work ‘ would be good again.
 
 The path came to an end where it joined a well-kept I highway, and the elf eased the bag from his shoulder j while he studied the signpost. There was little meaning I for him in the cryptic marker that bore the cabalistic 130, but the arrow below indicated that Wells lay half a mile beyond. That must be the village he had spied 3 from the path; a very nice little village, Ellowan judged, 5 and not unprosperous. Work should be found in plenty k there.
 
@@ -718,7 +812,7 @@ When they were finished, he reached into his bag again and brought forth a handf
 
 He tossed the runes back into the bag and turned toward a growing noise that had been creeping up on him t from behind. The source of the sound seemed to be ai long, low vehicle that came sweeping up the road andl flashed by him so rapidly that there was only time to> catch a glimpse of the men inside.
 
-“These men!” Ellowan picked up his bag and': headed toward the village, shaking his head doubtfully.. “Now they have engines inside their carriages, and: strange engines at that, from the odor. Even the air of! the highway must be polluted with the foul smell of machines. Next it’s flying they’ll be. Methinks ’twere best! to go through the fields to the village.”
+“These men!” Ellowan picked up his bag and’: headed toward the village, shaking his head doubtfully.. “Now they have engines inside their carriages, and: strange engines at that, from the odor. Even the air of! the highway must be polluted with the foul smell of machines. Next it’s flying they’ll be. Methinks ’twere best! to go through the fields to the village.”
 
 He pulled out his clay pipe and sucked on it, but the: flavor had dried out while he had lain sleeping, and the: tobacco in his pouch had molded away. Well, there’d be: tobacco in the village, and coppers to buy it with. He: was humming again as he neared the town and studied: its group of houses, among which the people were just beginning to stir. It would be best to go from house to: house rather than disturb them by crying his services: from the street. With an expectant smile on his weathered old face, Ellowan rapped lightly and waited for a: response.
 
@@ -728,7 +822,7 @@ From the kitchen came the nauseating odor of scorching eggs, and the door was sl
 
 A young woman came to the next door, eyeing him ; curiously, but answering his smile. “Good morning,” ; she said doubtfully, and the elf’s hopes rose.
 
-■ “A good morning to you, mistress. And have you pots to mend, pans or odds that you wish repaired?” It 1 was good to speak the words again. “I’m a wonderful J tinker, none better, mistress. Like new they’ll be, and '• the better for the knack that I have and that which I 3 bring in my bag.”
+■ “A good morning to you, mistress. And have you pots to mend, pans or odds that you wish repaired?” It 1 was good to speak the words again. “I’m a wonderful J tinker, none better, mistress. Like new they’ll be, and ‘• the better for the knack that I have and that which I 3 bring in my bag.”
 
 J “I’m sorry, but I haven’t anything; I’ve just been married a few weeks.” She smiled again, hesitantly. “If J you’re hungry, though . . . well, we don’t usually feed 1 men who come to the door, but I guess it’d be all right 1 this time.”
 
@@ -948,8 +1042,13 @@ I Ellowan picked up the radiator cap and polished it again. Eh, so. One day they
 
 Somehow, he was sure, when his people came forth j| again, there’d be work for all.
 
-Hereafter, Inc.
+---
 
+hereafter_inc
+
+# <a id="page48"></a>Hereafter, Inc.
+
+.fl
 Phineas Theophilus Potts, who would have been the last to admit and the first to believe he was a godly man, creaked over in bed and stuck out one scrawny arm wrathfully. The raucous jangling of the alarm was an unusually painful cancer in his soul that morning. Then his waking mind took over and he checked his hand, bringing it down on the alarm button with precise, but gentle, firmness. Would he never learn to control these little angers? In this world one should bear all troubles with uncomplaining meekness, not rebel against them; otherwise—But it was too early in the morning to think of that.
 
 He wriggled out of bed and gave his thoughts over to the ritual of remembering yesterday’s sins, checking to make sure all had been covered and wiped out the night before. That’s when he got his first shock; he couldn’t remember anything about the day before—bad, very bad. Well, no doubt it was another trap of the forces; conspiring to secure Potts’ soul. Tch, tch. Terrible, but he could circumvent even that snare.
@@ -1188,7 +1287,14 @@ Let them try him, they would find him humble in his sufferings as always, not co
 
 Back in his head a small shred of doubt sniggered gleefully.
 
-The Wings of Night “Damn all Martians!” Fats Welch’s thin mouth bit out the words with all the malice of an offended member of a superior race. “Here we are, loaded down with as sweet a high-rate cargo of iridium as ever came out of the asteroids, just barely over the moon, and that injector starts mismetering again. If I ever see that bulbous Marshy—”
+---
+
+the_wings_of_night
+
+# <a id="page64"></a>The Wings of Night
+
+.fl
+<span class="smallcaps">“Damn all Martians!”</span> Fats Welch’s thin mouth bit out the words with all the malice of an offended member of a superior race. “Here we are, loaded down with as sweet a high-rate cargo of iridium as ever came out of the asteroids, just barely over the moon, and that injector starts mismetering again. If I ever see that bulbous Marshy—”
 
 “Yeah.” Slim Lane groped back with his right hand for the flexible-shaft wrench, found it, and began wriggling and grunting forward into the mess of machinery again. “Yeah. I know. You’ll make mince meat out of him. Did you ever figure that maybe you were making your own trouble? That maybe Martians are people after all? Lyro Bmachis told you it would take two days to make the overhaul of the injector control hookup, so you knocked him across the field, called his ancestors dirty dogs, and gave him just eight hours to finish repairs. Now you expect his rush job to be a labor of love for you—Oh, skip it, Fats, and give me the screwdriver.”
 
@@ -1436,7 +1542,7 @@ As he watched, the rocket spiraled directly above him, cutting the light off and
 
 He carried the copper wire back to the nursery.
 
-And on the ship, Slim watched Fats wiggle and try to think, and there was amusement on his face. "Well, was he good? As good as any human, perhaps?”
+And on the ship, Slim watched Fats wiggle and try to think, and there was amusement on his face. “Well, was he good? As good as any human, perhaps?”
 
 “Yeah. All right, better. Fll admit anything you want. He’s as good as I am—maybe he’s better. That satisfy you?”
 
@@ -1450,8 +1556,13 @@ Fats threw more power into the tubes, and gasped as the new force behind the roc
 
 “Well satisfied, Fats,” he said. “And you don’t need to worry about losing too much. We’ll make all the money we can ever spend from the new principles of Lhin’s hookup; I’ve thought of a dozen applications already. What do you figure on doing with your share?” Fats grinned. “Be a damned fool. Help you start your propaganda again and go around kissing Marshies and monkeys. Wonder what our little monkey’s thinking?” Lhin wasn’t thinking, then; he’d solved the riddle of the factors in Fats’ mind, and he knew what the decision would be. Now he was making copper sulphate, and seeing dawn come up where night had been too long. There’s something beautiful about any dawn, and this was very lovely to him.
 
-Into Thy Hands
+---
 
+into_thy_hands
+
+# <a id="page85"></a>Into Thy Hands
+
+.fl
 Simon Ames was old, and his face was bitter as only that of a confirmed idealist can be. Now a queer mixture of emotions crossed it momentarily, as he watched the workmen begin pouring cement to fill the small opening of the domelike structure, but his eyes relumed again to the barely visible robot within.
 
 “The last Ames’ Model Ten,” he said ruefully to his son. “And even then I couldn’t put in full memory coils! Only the physical sciences here; biologicals in the other male form, humanities in the female. I had to fall back on books and equipment to cover the rest. We’re already totally converted to soldier robots, and no more humanoid experiments. . . . Dan, is there no conceivable way war can be avoided?”
@@ -1704,7 +1815,7 @@ Her fingers had slipped over his eyes, but he did not I need them as he ripped t
 
 “Eve. Or at least, Adam, those names will do for us.” * And the fingers withdrew, though she remained out of I sight behind him.
 
-But there was enough for him to see. In spite of the i tiers of bookcases and film magazines, the machines, ! r and the size of the laboratory, this was plainly the dou-ble of his own cave, circled with the same concrete i' walls! That could only mean the Tree! i With a savage lurch, he was facing his rescuer, seeing li- another robot, smaller, more graceful, and female in
+But there was enough for him to see. In spite of the i tiers of bookcases and film magazines, the machines, ! r and the size of the laboratory, this was plainly the dou-ble of his own cave, circled with the same concrete i’ walls! That could only mean the Tree! i With a savage lurch, he was facing his rescuer, seeing li- another robot, smaller, more graceful, and female in
 
 form, calling to all the hunger and loneliness he had known! But those emotions had betrayed him before, and he forced them back bitterly. There could be no doubt while the damning letters spelled out her name. Satan was male and female, and Evil had gone forth to rescue its kind!
 
@@ -1800,8 +1911,13 @@ For a moment there was only the sound of his hands sliding against metal, and th
 
 Then there was a click as his hands found the switch to his generator, and final silence.
 
-And It Comes Out Here
+---
 
+and_it_comes_out_here
+
+# <a id="page108"></a>And It Comes Out Here
+
+.fl
 No, you’re wrong. I’m not your father’s ghost, even if I do look a bit like him. But it’s a longish story, and you might as well let me in. You will, you know, so why quibble about it? At least, you always have . . . or do . . . or will. I don’t know, words get all mixed up. We don’t have the right attitude toward tense for a situation like this.
 
 Anyhow, you’ll let me in. I did.
@@ -2004,8 +2120,13 @@ Well, the drinks are finished, you’re woozy enough to go along with me without
 
 Come on, let’s go.
 
-The Monster
+---
 
+the_monster
+
+# <a id="page122"></a>The Monster
+
+.fl
 His feet were moving with an automatic monotony along the sound-deadening material of the flooring. He looked at them, seeing them in motion, and listened for the little taps they made. Then his eyes moved up along the rough tweed of his trousers to the shorter motion of his thighs. There was something good about the movement, almost a purpose.
 
 He tried making his arms move, and found that they accepted the rhythm, the right arm moving forward with the left leg, giving a feeling of balance. It was nice to feel the movement, and nice to know that he could walk so smoothly.
@@ -2244,8 +2365,13 @@ And there’d be no more of his kind to be used and despised, and persecuted. Pe
 
 But it faded. Everything faded. And he sank through vague content into growing blackness. His thoughts were almost happy as death claimed him.
 
-The Years Draw Nigh
+---
 
+the_years_draw_nigh
+
+# <a id="page137"></a>The Years Draw Nigh
+
+.fl
 Mars was harsh and old, worn with the footsteps of two races that had come and gone, leaving only scant traces behind. Even the wind was tired, and its thin wailing was a monotonous mutter of memories from its eroded past.
 
 Zeke Lerner stared out from the dust-covered observation port of the hastily-reconditioned little rocket, across the scarred runways and sand-filled pits for the ! star ships, toward the ruins of what had once been the great Star Station. His face was gray and dull as he watched a figure coming across the pitted sand of the field toward his ship.
@@ -2370,7 +2496,7 @@ Slowly Zeke’s shoulders straightened and his figure; came erect. They’d expl
 
 For a moment, he clutched at the hope. It had to be. One world was not enough for a race that had set its; heart on the stars, had always found frontiers, and had: geared its soul to an eternal drive toward something beyond. It could not be cooped up and fenced in without sickening in its own futility, as it was sickening even; now—as he was sick within himself after four centuries i of following blind alleys.
 
-With only a little spark to fan the flames, men might' be driven on. And perhaps only a few light-years away from the end of their explorations—the arbitrary limits s imposed by time and energy for the ships—there might : be fellow races to stir the spark that was dying in mankind.
+With only a little spark to fan the flames, men might’ be driven on. And perhaps only a few light-years away from the end of their explorations—the arbitrary limits s imposed by time and energy for the ships—there might : be fellow races to stir the spark that was dying in mankind.
 
 Then he grinned bitterly and looked out through the: window, turning the single workable searchlight on the: Martian ruins. Man had found evidence of other life in his own backyard, and it had carried him for centuries.
 
@@ -2442,7 +2568,7 @@ the pylon again—all that was left of a race that had searched the stars in its
 
 The speaker was sputtering with Stendal’s impatient questions, as Zeke and the men studied each other, but they gave no attention to it. Preacher Hook sighed, breaking the silence.
 
-“Man goeth to his long home,” he quoted softly. "And, the mourners go about the streets; or ever the silver cord be loosed, or the golden bowl be broken, or the pitcher be broken at the fountain, or the wheel broken at the cistern; and the dust return to the earth as it was, and the spirit return unto God who gave it”
+“Man goeth to his long home,” he quoted softly. “And, the mourners go about the streets; or ever the silver cord be loosed, or the golden bowl be broken, or the pitcher be broken at the fountain, or the wheel broken at the cistern; and the dust return to the earth as it was, and the spirit return unto God who gave it”
 
 Zeke nodded and picked up the microphone.
 
@@ -2452,8 +2578,13 @@ He put the microphone back on its hook carefully and headed toward the handrails
 
 Then the rockets blasted, and the last five men beyond the Earth were heading home.
 
-Instinct
+---
 
+instinct
+
+# <a id="page152"></a>Instinct
+
+.fl
 Senthree waved aside the slowing scooter and lengthened his stride down the sidewalk; he had walked all the way from the rocket port, and there was no point to a taxi now that he was only a few blocks from the biolabs. Besides, it was too fine a morning to waste in riding. He sniffed at the crisp, clean fumes of gasoline appreciatively and listened to the music of his hard heels slapping against the concrete.
 
 It was good to have a new body again. He hadn’t appreciated what life was like for the last hundred years or so. He let his eyes rove across the street toward the blue flame of a welding torch and realized how long it had been since his eyes had really appreciated the delicate beauty of such a flame. The wise old brain in his chest even seemed to think better now.
@@ -2558,7 +2689,7 @@ Senthree turned back, his new body no longer moving easily. It could already fee
 
 Four hundred years—and a ship to Arcturus had ended it in three months. Instinct, he thought again—
 
-given life with intelligence and instinct together for one' year, and he could settle half the problems of his race, perhaps. But robots could not have instincts. Fifty years of study had proven that.
+given life with intelligence and instinct together for one’ year, and he could settle half the problems of his race, perhaps. But robots could not have instincts. Fifty years of study had proven that.
 
 Beswun threw up a hand in greeting as he returned, and he saw that the dissection was nearly complete, while the antique robot was activated. A hinge on its ludicrous jaw was moving, and rough, grating words were coming out. Senthree turned to the dissecting bench, and then swung back as he heard them.
 
@@ -2666,8 +2797,13 @@ Then Senthree no longer wondered how to address the Man. He bowed low as he appr
 
 “Nothing, Master. Only to serve you.”
 
-Superstition
+---
 
+superstition
+
+# <a id="page168"></a>Superstition
+
+.fl
 The sepelora crawled along at her maximum eighty light-years an hour, as she had done for the four months since she’d left the university planet of Terra. The space-denial generators hummed on monotonously, maintaining the field around the ship where space almost ceased to exist. The big viewing panel and ports were blanked out by the effect, forming perfect mirrors. There was a steady wash of slightly stale air through the control cabin, and the pseudo-gravity on the decks was unvarying. With less than a day of superspeed left, Captain Derek should have been content.
 
 Instead, he sat slumped loosely over the control board, staring with unfocused eyes at his image in the panel, while his fingers doodled black aces, hangman’s knots, and all the other symbols of doom for which his culture had no real referents. His deep-set eyes and the hollows in his cheeks gave him an almost cadaverous look, borne out by the general angularity of his body. At forty-five he looked fifty, with gray speckles around his temples and lines of worry etched deeply into his face.
@@ -2946,7 +3082,7 @@ She went out and through the fields, carefully avoid4 ing the sight of the depre
 
 By all standard methods, it was hopeless. Yet Kaye; began sketching and checking among the small power tools. He seemed to gather momentum, now passing orders to Derek with a certainty that he showed onlj when working in his own field. “It won’t be good,” he admitted. “I’m having to compromise. But I think we may be able to combine enough of some of the new theories with the first methods ever used. We won’t make better than fifteen light-years an hour, but it should get us to one of the border planets.”
 
-It was meaningless to Derek. But if they could leave, he was willing to try it. They worked on, grinding and shaping by methods that had been lost from practice for over a century. Some of the work would be trial and ' error, with no chance to estimate the time it would take. But it helped to take their minds off the primitives who could handle forces that civilized science couldn’t touch.
+It was meaningless to Derek. But if they could leave, he was willing to try it. They worked on, grinding and shaping by methods that had been lost from practice for over a century. Some of the work would be trial and ‘ error, with no chance to estimate the time it would take. But it helped to take their minds off the primitives who could handle forces that civilized science couldn’t touch.
 
 Ferad came out finally to call them in to dinner. It was already growing dark, and there was a fine rain falling. Derek stared up through it. He had looked out fifteen minutes before and had seen no clouds in the sky. There still were none he could see, but the water dropped at an increasing rate as they moved out of the l wasteland onto the cultivated fields. In the village, the covers of the water tanks were off. Derek wasn’t sur-1 prised to see that the rain poured down more heavily ( over the tanks.
 
@@ -2960,7 +3096,7 @@ time a small one with only a few simple marks on it. He pointed. “What’s tha
 
 “A lifting tool. God showed ns how to make all kindd of tools. There’s one that eats away the rock, and one that plows the ground—you saw that, didn’t you? Skorr bakes them. They make god work for us. Come on, dim ner’s ready.”
 
-Derek picked up the little piece and turned'it over. Ilj was a twisted lump of clay, baked hard, with a series o marks on the top. It looked as if no design existed, ye there was a certain flow to the lines. He reached out fo: the kettle, fingering the amulet. If the kettle weighec less because of it, he couldn’t feel the difference. No: could he find any sign of a switch buried on the surface of the gadget.
+Derek picked up the little piece and turned’it over. Ilj was a twisted lump of clay, baked hard, with a series o marks on the top. It looked as if no design existed, ye there was a certain flow to the lines. He reached out fo: the kettle, fingering the amulet. If the kettle weighec less because of it, he couldn’t feel the difference. No: could he find any sign of a switch buried on the surface of the gadget.
 
 If there were some kind of broadcast power here, anc these things were receivers timed to convert it into spee cial functions . . .
 
@@ -3158,7 +3294,7 @@ He sighed, and his eyes ran across the landscape and | the growing fields. “Wh
 
 The priest motioned to one of them, and Wolm j moved ahead. He had what seemed to be a huge um-: brella without covering. He pointed the ribs toward the [fallen rocks, twisting it slowly and feeling the swiveled I handle of clay. He came to the stones and continued j walking. The rock seemed to flow away from the de-:jj, vice, compacting itself against the walls of the older ljJ passage that was there.
 
-“This is the way he taught Moskez, the only one of 'us who could learn the power,” Skora explained. “God came across space from Terra to study us with other scientists. When the enemy began exploding suns, he stole us to help him, taking all the supplies he could [carry. We built this cave for him, and the one beyond for ourselves. Fortunately, the sun’s explosion was a weak one.”
+“This is the way he taught Moskez, the only one of ‘us who could learn the power,” Skora explained. “God came across space from Terra to study us with other scientists. When the enemy began exploding suns, he stole us to help him, taking all the supplies he could [carry. We built this cave for him, and the one beyond for ourselves. Fortunately, the sun’s explosion was a weak one.”
 
 !He was worried, but oddly determined. They were moving downward and forward. Then they hit a clear passage that wound down and down. It must have taken a great depth to protect them from the solar blowup. Other people had tried it, without this digging device, and had failed.
 
@@ -3166,7 +3302,7 @@ They reached a long section where the passage was clear, and foul air rushed out
 
 Finally it flattened out and another five minutes ofi walking brought them into a partially clear chamber. There was a great radium motor on one side, whirring softly. In the center stood a huge glass case, covered! with thick layers of ice from the ages of slow atmospheric seepage. Oxygen tanks were beside it and stores of food and equipment lay about, all rotted and useless now. Wolm scraped off the ice at a gesture from thee priest, and Derek stared into the tank.
 
-Doubled up on the floor of the case was an old man,, his face hidden by one arm, his neck bent at an impossible angle. He was naked and fat, with the waxy color off frozen flesh. One hand lay near a heavy notebook and the other clutched an archaic type of heat-projecting rifle. A rock lay near the wound on the back of his neck,, and another had wedged itself into the hole at the top off the case, sealing it with the layer of ice around it. From' the breakage inside the case, it was obvious that he had! gone mad, to wind up shooting at the ceiling above him.. The cooling system must have been cut off before he: revived, but it had somehow gotten turned on again) during his insane frenzy.
+Doubled up on the floor of the case was an old man,, his face hidden by one arm, his neck bent at an impossible angle. He was naked and fat, with the waxy color off frozen flesh. One hand lay near a heavy notebook and the other clutched an archaic type of heat-projecting rifle. A rock lay near the wound on the back of his neck,, and another had wedged itself into the hole at the top off the case, sealing it with the layer of ice around it. From’ the breakage inside the case, it was obvious that he had! gone mad, to wind up shooting at the ceiling above him.. The cooling system must have been cut off before he: revived, but it had somehow gotten turned on again) during his insane frenzy.
 
 “Suspended animation!” Kayel said. “There were accounts that it had been developed. But no details on the: cooling, chemicals in the blood, the irradiation frequencies. Skora, was he a biologist or biophysicist?”
 
@@ -3182,11 +3318,11 @@ fSkora stood beside the boy, indecision working on him.
 
 The old man sighed. “I don’t know. The enzymes of i his body are bringing a slow decay, despite the cold, j And things go wrong with the teaching of the young. . .
 
-! but without him, god is gone and Vanir may have no '■power. If I could only be sure—”
+! but without him, god is gone and Vanir may have no ‘■power. If I could only be sure—”
 
 He waited, while Derek stared at the case and its machinery. At first, he had wondered if it might not conceal the great machine that could perform the miracles he had seen. But Kayel had looked it over at once ;and had shaken his head. It seemed to be no more than it was supposed to be. And that left only their god—a |fat, dead god who had gone insane because of his weak-l ness and his fear.
 
-|	“Nol" Wolm broke. The boy’s shoulders heaved. He
+|	“Nol” Wolm broke. The boy’s shoulders heaved. He
 
 i buried his face against the case, shouting and clawing at ithe ice. “No! Skora, you can’t. He is all we have. He’s tbholy! Don’t touch him! God will come again! I saw it. It is his thought! You can’t—”
 
@@ -3230,7 +3366,7 @@ Celess. Only Vanir could have infinite power.
 
 There the children had been forced to use it to sur-.jjiyive. The single advanced one had somehow taught the others, and they had stolen their ideas for survival from the mind of Aevan. In suspended animation, his thoughts were nearly still, but his memories remained, , and they could be tapped. Even dead, the memory cells were preserved for a time, though now they were deteriorating at last.
 
-, The amulets were only traditions to help them—they lad used them as children, probably, to remember and ' ,!eel the complex mathematical formulae, and the use of
+, The amulets were only traditions to help them—they lad used them as children, probably, to remember and ‘ ,!eel the complex mathematical formulae, and the use of
 
 the tools had become so closely associated with the power that nobody questioned it now.
 
@@ -3258,7 +3394,7 @@ Skora sighed at last. “Sanity, new morals, many other things, Kayel. We only d
 
 Derek stared up at the sky where the Sepelora lay out of reach but ready to carry them home. He let his • eyes fall again to the planet that was to be their prison. He had come to like the people and to feel more at ease among them in many ways than among his own race. But there had been hope, until now.
 
-“All right,” he said at last. “Keep your world, Skora. j Live on it comfortably while the rest of the human race ? nearly kill themselves in another war. You’ll be safe, f Dredge up a few more tricks from Aevan’s notes. You ' like being alone—most provincials do. And it won’t r matter in your time. But when the children of my people find mechanical ways of doing what you do with f your minds—when they sweep in here with ten battle-f ships for each that your people can handle—remember | that you could have joined us and saved us from the ;r enemy that burned this planet once already. When that
+“All right,” he said at last. “Keep your world, Skora. j Live on it comfortably while the rest of the human race ? nearly kill themselves in another war. You’ll be safe, f Dredge up a few more tricks from Aevan’s notes. You ‘ like being alone—most provincials do. And it won’t r matter in your time. But when the children of my people find mechanical ways of doing what you do with f your minds—when they sweep in here with ten battle-f ships for each that your people can handle—remember | that you could have joined us and saved us from the ;r enemy that burned this planet once already. When that
 
 i	happens, cry for the brotherhood of men. See what they | think of a single planet that kept its secrets to itself. Oh,
 
@@ -3304,7 +3440,7 @@ Derek found himself in the control room of the Sepe-| lor a, beside a new bank o
 
 ! nothing he could do to help. And he was still captain of I the ship, in the service of the Federation, with a job to i do.
 
-The Sepelora came to life. There was no blanking '| out of the ports, but the stars began rushing by at an
+The Sepelora came to life. There was no blanking ‘| out of the ports, but the stars began rushing by at an
 
 incredible rate, while the radar checked them and threw the ship about to avoid a direct hit. They were making better than a thousand light-years an hour!
 
@@ -3388,17 +3524,22 @@ that rushed by the Sepelora, while the ship carried the two men into their futur
 
 There was no jinx reflected in the port glass. There were only the images of two faces, smiling back at him.
 
-For 1 Am a Jealous People!
+---
 
-1
+for_i_am_a_jealous_people
 
-. . . the keepers of the house shall tremble, and the strong men shall bow themselves . . . and the doors shall be shut in the streets, when the sound of the grinding is low . . . they shall be afraid of that which is high, and fears shall be in the way, and the almond tree shall flourish . . . because man goeth to his long home, and the mourners go about the streets. . . .
+# For I Am a Jealous People!
 
+## I
+
+*. . . the keepers of the house shall tremble, and the strong men shall bow themselves . . . and the doors shall be shut in the streets, when the sound of the grinding is low . . . they shall be afraid of that which is high, and fears shall be in the way, and the almond tree shall flourish . . . because man goeth to his long home, and the mourners go about the streets. . . .*
+
+.right
 Ecclesiastes, 12:3-5
+<span class="smallcaps">the book of the jews</span>
 
-THE BOOK OF THE JEWS
-
-There was the continuous shrieking thunder of an alien rocket overhead as the Reverend Amos Strong stepped back into the pulpit. He straightened his square, thin shoulders slightly, and the gaunt hollows in his cheeks deepened. For a moment he hesitated, while his dark eyes turned upward under bushy, grizzled brows. Then he moved forward, placing the tom envelope and telegram on the lectern with his notes. The blue-veined hand and knobby wrist that projected from the shiny black serge of his sleeve hardly trembled.
+.fl
+<span class="smallcaps">There was the</span> continuous shrieking thunder of an alien rocket overhead as the Reverend Amos Strong stepped back into the pulpit. He straightened his square, thin shoulders slightly, and the gaunt hollows in his cheeks deepened. For a moment he hesitated, while his dark eyes turned upward under bushy, grizzled brows. Then he moved forward, placing the tom envelope and telegram on the lectern with his notes. The blue-veined hand and knobby wrist that projected from the shiny black serge of his sleeve hardly trembled.
 
 Unconsciously, his eyes tinned toward the pew where his wife should be, before he remembered that Ruth would not be there this time. She had been delayed by
 
@@ -3838,7 +3979,7 @@ The alien studied them with what might have been surprise, lifting his ears. “
 
 The priest shrugged. “Food, of course. The grethi eat any kind of meat—even our people—but we have to examine the laws to find whether you’re permitted. If you are, we’ll need freshly killed specimens to sample, so we’re waiting with you.”
 
-“You mean you’re attacking us for food?"
+“You mean you’re attacking us for food?”
 
 The priest grunted harshly. “No! We’re on a holy mission to exterminate you. The Lord Almighty commanded us to go down to Earth where abominations existed and to leave no living creature under your sun.”
 
@@ -4166,8 +4307,13 @@ He accepted it, as he had once accepted God. The name no longer mattered, when t
 
 “God has ended the ancient covenants and declared Himself an enemy of all mankind,” Amos said, and the chapel seemed to roll with his voice. “I say to you: He has found a worthy opponent.”
 
-The Keepers of the House
+---
 
+the_keepers_of_the_house
+
+# <a id="page266"></a>The Keepers of the House
+
+.fl
 Outwardly, there was nothing about the morning to set it apart from thousands of other such mornings the dog had smelled. Yet his great, gaunt body shifted nervously on the rocky shelf over the river, and his short hackles lifted slightly as the skin on his neck tautened. He raised his head, sniffing the wind that blew from the land, and his ears searched for wrongness in the sounds that reached him. Once he whined.
 
 The feeling left from the dream was still troubling him. He had bedded down in a dry shelter back from the water. After he had scraped away the ancient, dried bones of rabbits, it had seemed like a good place. But sleep had been too busy, full of running and of tantalizing smells. And finally, just when he was tearing at something with an almost forgotten flavor, the warm scent in his nostrils had changed to another, and a voice had pierced his ears. He had snapped awake, shivering, with the name still ringing in his head.
@@ -4348,9 +4494,14 @@ He slipped down the crumbled bank to the thin edge of sand near the stream and t
 
 Somewhere, there would be a place to fish for his breakfast.
 
+---
 
+little_jimmy
 
-I’ve always thought that meeting a ghost would be a pretty comforting thing. By the time a man is past fifty and old enough to realize death, anything that will prove he doesn’t come to a final, meaningless end should be a help. Even being doomed to haunt some place in solitude through all eternity doesn’t have the creeping horror of just not being!
+# <a id="page281"></a>Little Jimmy
+
+.fl
+<span class="smallcaps">I’ve always thought</span> that meeting a ghost would be a pretty comforting thing. By the time a man is past fifty and old enough to realize death, anything that will prove he doesn’t come to a final, meaningless end should be a help. Even being doomed to haunt some place in solitude through all eternity doesn’t have the creeping horror of just not being!
 
 Of course, religion offers hope to some—but most of us don’t have the faith of our forefathers. A ghost should be proof against the unimaginable finality of death.
 
@@ -4382,7 +4533,7 @@ He overdid it, and he couldn’t quite conceal the worry in his voice. I suppose
 
 Matthews was still at the same address, but his white : hair gave me a shock. He frowned at me, lifting his eyes j from my waistline to what hair I had left, then back to L my face. Then he stuck out his hand slowly, stealing a | quick glance at the Cadillac.
 
-"I suppose they all call you A. J. now,” he said. “Come on in, since you’re here!”
+“I suppose they all call you A. J. now,” he said. “Come on in, since you’re here!”
 
 He took me back through the reception room and
 
@@ -4434,7 +4585,7 @@ I tried to figure things out, cursing Matthews for not warning me of this. Of co
 
 I caught her eyes on me, and pulled myself together. “I’ll be leaving in a couple of hours, Mother. I just. . .”
 
-"It was real nice of you to drop over,” she interrupted me, as she had always cut into our answers. "I’ve been meaning to see you and Liza soon, but fixing the house kept me kind of busy. Two men carried the furniture down, but I did the rest myself. Makes me feel younger somehow, having the old furniture here.”
+“It was real nice of you to drop over,” she interrupted me, as she had always cut into our answers. “I’ve been meaning to see you and Liza soon, but fixing the house kept me kind of busy. Two men carried the furniture down, but I did the rest myself. Makes me feel younger somehow, having the old furniture here.”
 
 She dished out a quarter of a peach cobbler and put it in front of me, with a cup of steaming coffee. She took another quarter for herself and filled her big cup. I had a mental picture of Liza with her vitamins and diets. Who was senile?
 
@@ -4448,7 +4599,7 @@ The house was clean, and no rooms were closed off. I wondered about that as we c
 
 The bedroom was something to see. It reminded me of what I’d seen of the nineties in. pictures and movies, complete with frills and fripperies. The years had faded the upholstery and wallpaper in the rest of the house. But here everything seemed bright and new.
 
-“Had a young decorator fellow from Chicago fix it,” she explained proudly. “Like what I always wanted when I was a young girl. Cost a fortune, but Jimmy told me I had to do it, because I wanted it” She chuckled fondly. "Sit down, Andrew. How are you and Liza making out? Still fighting over that young hussy she caught you with, or did she take my advice? Silly, letting you know she knew. Nothing makes a man more loving than a little guilt, I always found—especially if the woman gets real sweet about then.”
+“Had a young decorator fellow from Chicago fix it,” she explained proudly. “Like what I always wanted when I was a young girl. Cost a fortune, but Jimmy told me I had to do it, because I wanted it” She chuckled fondly. “Sit down, Andrew. How are you and Liza making out? Still fighting over that young hussy she caught you with, or did she take my advice? Silly, letting you know she knew. Nothing makes a man more loving than a little guilt, I always found—especially if the woman gets real sweet about then.”
 
 We spent a solid hour discussing things, and it felt good. I told her how they were finally shipping my youngest back to us. I let her bawl me out for the way the oldest boy was using me and for what she called my snootiness about my son-in-law. But her idea of making him only junior partner in the trucking line at first wasn’t bad. I should have thought of it myself. She also told me all the gossip about the family. Somehow, she’d kept track of things. I hadn’t even known that Pete had died, though I had heard of the other two deaths. Fd meant to go to the funerals, but there’d been that big deal with Midcity Asphalt and then that trouble getting our man into Congress. Things like that had a habit of coming up at the wrong times.
 
@@ -4588,9 +4739,14 @@ But it didn’t make sense, no matter how I figured it out by myself. I tried to
 
 I used to think meeting a ghost would offer reassurance to a man. Now I don’t know. If I could only explain little Jimmy . . .
 
-The Seat of Judgment
+---
 
-Night had fallen, but the city gleamed with the angry red of dying fires, and the crowds still fought back and forth across the streets, howling in sorrow and rage. But in front of the barracks beyond the Earth palace, the fighting seemed spent, and the mob had thinned to a scattering of huddled, dazed figures.
+the_seat_of_judgment
+
+# <a id="page297"></a>The Seat of Judgment
+
+.fl
+<span class="smallcaps">Night had fallen,</span> but the city gleamed with the angry red of dying fires, and the crowds still fought back and forth across the streets, howling in sorrow and rage. But in front of the barracks beyond the Earth palace, the fighting seemed spent, and the mob had thinned to a scattering of huddled, dazed figures.
 
 Lorg, one of the Ludh mercenaries, broke from a side street in an exhausted attempt to run. Two of his arms hung useless, his clothing was ripped to shreds, his bow was gone, and his body was covered with wounds; he no longer felt them—his mind was filled only with the need for a weapon.
 
@@ -4604,7 +4760,7 @@ Pars’ voice was sick as he stared at his fellow Ludh, nodding to the others. �
 
 Pots’ head shook more firmly. “Earthl” He spat the
 
-word out harshly. “The men of Earth are dead a hundred years, Lorg. Only the weaklings are left. They’ll never act until they have to—and then too late. Pray to your own false gods, Lorg, not to Earth!"
+word out harshly. “The men of Earth are dead a hundred years, Lorg. Only the weaklings are left. They’ll never act until they have to—and then too late. Pray to your own false gods, Lorg, not to Earth!”
 
 Lorg leaped, but the arrow was already in flight. It was a sliver, a wand, a lance—then a stake driving toward him.
 
@@ -4854,7 +5010,7 @@ He started toward her. Her face paled, then firmed again, and something seemed t
 
 This time he waited, knowing he could do nothing to force a creature with the powers of a goddess. The pres-I sures in him rose and fought for expression, but he : could only lie and wait. And in the end, it was she who : came to him, slowly pulling the halter off as she moved i! toward him. He lay immobile until she was almost >: touching him before he groped for her. She pulled : closer, straining against him with heaving breasts.
 
-"Show me in your mind again. Show me everything,” !: she whispered. “I have to be sure.”
+“Show me in your mind again. Show me everything,” !: she whispered. “I have to be sure.”
 
 His hands had found the slit in her skirt by then and l the buckle, but he tried to follow her wishes with his 3 unclear, churning thoughts. And suddenly she was com-pletely against him, with nothing between, panting in his i: ear. “I’m sure. Eli, I’m sure!”
 
@@ -4982,7 +5138,11 @@ Night was falling and the city began to gleam with the angry red of growing fire
 
 Behind, the book lay open on the table. Wind came in from the windows, turning the pages slowly to the last chapter of Isaiah. Then a sudden gust blew the book closed.
 
-Vengeance Is Mine
+---
+
+vengeance_is_mine
+
+# <a id="page321"></a>Vengeance Is Mine
 
 Hate spewed across the galaxy in a high crusade. Metal ships leaped from world to world and hurtled across space to farther and farther stars. Planets surrendered their ores to sky-reaching cities, built around fortress-temples and supported by vast networks of technology. Then more ships were spawned, armed with incredible weapons, and sent forth in the eternal search for an enemy.
 
@@ -5444,7 +5604,7 @@ Then they were in a little hollow beside a brook, and there was a small tent pit
 
 It took long study to find familiar features. At first nothing seemed right. Then Sam traced out the jawline under the long beard and gasped in recognition. “Dr. Smithers!”
 
-“Hello, Sam.” The eyes opened slowly, and a pain-racked smile stretched the lips briefly. "I was just dreaming about you. Thought you and Hal got lost in a crater. Better go shine up now. We’ll want you to sing for us tonight. You’re a good man, Sam, even if you are a robot. But you stay away too long out on those field trips.”
+“Hello, Sam.” The eyes opened slowly, and a pain-racked smile stretched the lips briefly. “I was just dreaming about you. Thought you and Hal got lost in a crater. Better go shine up now. We’ll want you to sing for us tonight. You’re a good man, Sam, even if you are a robot. But you stay away too long out on those field trips.”
 
 Sam sighed softly. This was another reality he could recognize only from fiction. But he nodded. “Yes, Chief. It’s all right now.”
 
@@ -5542,15 +5702,18 @@ Sam shook his head faintly. “No, Robert. False or not, vengeance is our herita
 
 Most of the material was tinder dry, and it caught fire at the first spark. For a few seconds, it was a seething pillar of flame. Then there was only a dark scar on the wood to show the true death of Man.
 
-Author's Afterword
+---
 
-Memory is an artist, not a historian. Old scenes are never seen with the unchanging eye of the camera. Rather they are painted over, refurbished, given style and composition, sometimes highlighted, often obscured. Many become palimpsests. And perhaps it is better so.
+afterword
+
+# <a id="page359"></a>Author’s Afterword
+
+.fl
+<span class="smallcaps">Memory is an</span> artist, not a historian. Old scenes are never seen with the unchanging eye of the camera. Rather they are painted over, refurbished, given style and composition, sometimes highlighted, often obscured. Many become palimpsests. And perhaps it is better so.
 
 Thus Harlan Ellison remembers a kindness far greater than I could ever have done him with my rough red-penciling of his manuscript. My old friend Fredenk Pohl paints my being called the Magnificent as a tribute, rather than the jeering sarcasm meant when first applied. And he quotes a prophecy by adding depth to a few words—not quite what was really written. His artist memory has made a far better tale than truth would offer.
 
-!My memory plays similar tricks, of course. In 1969, when Sam Moskowitz mentioned that I’d named Armstrong as first on the Moon, I had to look through my books to realize it was—more or less—true. But then as time passed, I added my own color, until I began to believe that Fd indeed written the opening lines of Rocket Jockey about as Pohl quoted. But alas, when I [ checked his quotation, the printed page remained un-p swayed by memory: “When Major Armstrong landed on j the moon in 1964 . . Only that, and nothing more. The year was wrong—though if Wemher von Braun
-
-had been given the chance, it might not have been. Armstrong was not a major, though my belief when writing the novel (1952) that the missions would be backed by the military proved correct. And while I meant this as the first trip to the Moon, I failed to say so. All that remains is the name—and I can’t remember why I chose that.
+!My memory plays similar tricks, of course. In 1969, when Sam Moskowitz mentioned that I’d named Armstrong as first on the Moon, I had to look through my books to realize it was—more or less—true. But then as time passed, I added my own color, until I began to believe that I’d indeed written the opening lines of *Rocket Jockey* about as Pohl quoted. But alas, when I checked his quotation, the printed page remained unswayed by memory: “When Major Armstrong landed on the moon in 1964 . . .” Only that, and nothing more. The year was wrong—though if Wernher von Braun # <a id="page360"></a>had been given the chance, it might not have been. Armstrong was not a major, though my belief when writing the novel (1952) that the missions would be backed by the military proved correct. And while I meant this as the first trip to the Moon, I failed to say so. All that remains is the name—and I can’t remember why I chose that.
 
 So much for prophecy—which has never been the business of science fiction, anyhow. We tell of all possible futures, not of what will be.
 
@@ -5560,29 +5723,25 @@ Best beloved of all—since I do have favorites—is “Helen O’Loy.” This w
 
 In those days of long ago, any sale to John W. Campbell was something of a triumph. His magazines were considered tops in the field, and he was gathering a stable of writers who have remained leaders down to the present. In my opinion then and now, he was one of the three greatest magazine editors of all time. I wrote as much for his approval as for payment; and I rarely thought of submitting my work to anyone else. To be considered one of his regulars was the ultimate achievement.
 
-Thus when he chose me to receive two of the ideas he thought might be turned into stories, it was something like being knighted by the king. (Campbell was
-
-responsible for many more stories, by me and by other writers. And he taught us all much of what we eventually learned of writing. With or without suggestions, his letters were as real a reward for writing as were his checks.)
+Thus when he chose me to receive two of the ideas he thought might be turned into stories, it was something like being knighted by the king. (Campbell was # <a id="page361"></a>responsible for many more stories, by me and by other writers. And he taught us all much of what we eventually learned of writing. With or without suggestions, his letters were as real a reward for writing as were his checks.)
 
 Those two first ideas from him appear here as “The Day Is Done” and “The Coppersmith.” Both developed easily from the sentence-or-two description of the idea Campbell sent, but I worked far harder over these two than I would have done over stories derived from my own ideas. Perhaps the care spent on them is responsible for the fact that I still place them high on my list of favorites.
 
 Years after “The Day Is Done” was published, Isaac Asimov told me of first reading the story on a subway and breaking into tears, greatly to his embarrassment. Of course, Isaac was very young then, and his reaction was only what I had probably desired. But Isaac and I had by then developed friendly verbal byplay into a quest for one-upmanship over one another. So I used his story against him to further his embarrassment, disregarding his usual feeble retorts.
 
-Finally, he saw a chance to get even. He included the story in an anthology, Where Do We Go from Here?—then followed it with a discussion, pointing out that the story was scientifically invalid, since I’d used the hoary i idea that Neanderthaler man couldn’t speak, whereas real science no longer believed that. (Actually, I never indicated Hwoogh couldn’t speak; I straddled the issue by not having him speak to Cro-Magnon man.)
+Finally, he saw a chance to get even. He included the story in an anthology, `*Where Do We Go from Here?*`—then followed it with a discussion, pointing out that the story was scientifically invalid, since I’d used the hoary i idea that Neanderthaler man couldn’t speak, whereas *real* science no longer believed that. (Actually, I never indicated Hwoogh couldn’t speak; I straddled the issue by not having him speak to Cro-Magnon man.)
 
-One week after Isaac’s book was published, The New York Times printed an article in which a real scientist ! explained that new evidence indicated Neanderthaler could not speak! Naturally, I immediately called Isaac on the phone to ask whether he’d seen the Times that day. Sadly, he answered: “I saw it. I was just hoping you hadn’t seen it”
+One week after Isaac’s book was published, *The New York Times* printed an article in which a *real* scientist explained that new evidence indicated Neanderthaler could not speak! Naturally, I immediately called Isaac on the phone to ask whether he’d seen the *Times* that day. Sadly, he answered: “I saw it. I was just hoping you hadn’t seen it”
 
 I suspect he cried a little while reading the article. If so, he’s never admitted it.
 
-“Hereafter, Inc.” comes from another idea suggested : by Campbell. As a matter of fact, he suggested the same
-
-basic idea to several writers, all of whom wrote quite different stories. In my case, it took a couple of years before the story came into focus. When I delivered it, he approved, but obviously didn’t notice that the idea was really his. I pointed that out, and he smiled. “That’s probably why I bought it,” he told me. “You made it your own.”
+“Hereafter, Inc.” comes from another idea suggested : by Campbell. As a matter of fact, he suggested the same <a id="page362"></a>basic idea to several writers, all of whom wrote quite different stories. In my case, it took a couple of years before the story came into focus. When I delivered it, he approved, but obviously didn’t notice that the idea was really his. I pointed that out, and he smiled. “That’s probably why I bought it,” he told me. “You made it your own.”
 
 “The Wings of Night” was my own idea, but it stemmed from something that occurred to me when creating the old Neanderthaler in “The Day Is Done.” Somehow, there is an automatic element of drama and strong feeling attached to the last of a kind, or sometimes the first. I had played with the idea of the last man in the Moon for a couple of years. Then one day, the plot came to mind and began to nag at me. I was busy with other rush work, but I had to sit down and write the story. Strange—I can’t remember now what really important work I abandoned to write this story for which I didn’t need money at the time. But the tale remains, far more important to me now than when I wrote it.
 
 “Into Thy Hands” was hardly a joy to write. The idea was one I liked—that machines, no doubt including thinking machines, are very literal “minded.” (Computer men can assure you of that from much experience.) But the story was meant to be a long novelette, and Campbell was short of space. With great effort, I replotted it from twenty to eleven thousand words—and Campbell told me it had to be no longer than seven thousand! I learned a great deal about writing and story-telling as I sweated it down to length. And today, I’m delighted that market necessities forced me to sharpen its point, to turn a so-so novelette into a much better short story. Ever so often, the ill luck of early days becomes the memory of bright fortune later.
 
-The second story I ever wrote, after selling the first one, was “And It Comes Out Here.” It amuses me now to see science fiction discovering “experimentation” and trying to write in present tense—necessarily badly most of the time, when there is no reason for the breaking of custom. Forty years ago, flushed with the success of a single sale, I sat down brashly to construct a story that had to be told in second person and in future tense—altered to present tense to simplify, with the future understood.
+The second story I ever wrote, after selling the first one, was “And It Comes Out Here.” It amuses me now to see science fiction discovering “experimentation” and trying to write in present tense—necessarily badly most of the time, when there is no reason for the breaking of custom. Forty years ago, flushed with the success of a # <a id="page363"></a>single sale, I sat down brashly to construct a story that had to be told in second person and in future tense—altered to present tense to simplify, with the future understood.
 
 Campbell rejected the story—not for the method of telling, which he didn’t mind back in those “pulp writing” days, but because it went round and round and never came out of its circle. So it languished for a dozen years, with the original manuscript lost in the meantime. Then a discovery of notes and samples from my preliminary work enabled me to write it again, certainly almost exactly as it had been written at first. I’m glad the story eventually found a market in one of the magazines that had finally appeared to rival Campbell’s in prestige. By then, the endless circle story had been done a number of times, so the idea no longer had the same novelty; but I hope and believe the story can stand on its own without the need of such novelty, which is never a substitute for story-telling.
 
@@ -5590,23 +5749,23 @@ Campbell rejected the story—not for the method of telling, which he didn’t m
 
 Back in 1950, there was a big flap in science fiction over something called Dianetics, which I rather vigorously opposed as being handiman psychotherapy without a trained therapist, but with all kinds of wild claims. John Campbell was one of the advocates of the so-called “science of the mind,” and word soon reached me that he resented my stand and would never buy another story of mine.
 
-I knew him better than that, but I wanted proof. I had written a short story called “The Years Draw Nigh” rather hastily. So I dug it out, thought about it as I could then only think when aiming a story at Campbell, and rewrote it as it should have been in the first place. I also had an idea about some robots (and in case no one has noticed, I love robots and have written a great many stories about them) which I wrote up as “Instinct.”
+I knew him better than that, but I wanted proof. I had written a short story called “The Years Draw Nigh” rather hastily. So I dug it out, thought about it as I could then only think when aiming a story at Campbell, and rewrote it as it should have been in the first place. I # <a id="page364"></a>also had an idea about some robots (and in case no one has noticed, I love robots and have written a great many stories about them) which I wrote up as “Instinct.”
 
 I took both stories in to Campbell. We barely mentioned Dianetics, had a pleasant lunch together, and talked. It had been a couple of years since we’d gotten together, but nothing had changed. Campbell bought both stories at his maximum rate. But for a year after that, I was still being told he was through with me.
 
-“Superstition” and “For I Am a Jealous People” are also connected, in a way. Frederik Pohl was putting together an original anthology for Ball an tine Books called Star Short Novels and felt he had to have one outstanding novel with which to end the book. He came to me, and I wrote “Superstition” for him, figuring that the idea of total superstition being absolute fact was a good one. But the story wasn’t strong enough for him. (Campbell bought it almost instantly.) He wanted a controversial story.
+“Superstition” and “For I Am a Jealous People” are also connected, in a way. Frederik Pohl was putting together an original anthology for Ball an tine Books called *Star Short Novels* and felt he had to have one outstanding novel with which to end the book. He came to me, and I wrote “Superstition” for him, figuring that the idea of total superstition being absolute fact was a good one. But the story wasn’t strong enough for him. (Campbell bought it almost instantly.) He wanted a controversial story.
 
 Well, I’d had an idea for a long time that couldn’t have been sold to any magazine at the time. And I was pretty sure Pohl wouldn’t take it, either, since it involved setting the God of the Bible—at least the Old Testament—against man. I made the idea sound as controversial as I could in outlining it—and he simply said, “Write it.” So the story that I never expected to write got on paper.
 
 Actually, “Jealous People” is one of the few stories that grew from some of my own philosophy, instead of being pure story. I’d speculated on the responsibility of a man who served both God and Mankind, and who found them in violent opposition. To me, the answer was obvious. So was the result. But for that, I had to put my real ending in a “quotation” from a spurious book of the Bible as a heading for the last chapter.
 
-“Superstition,” incidentally, is one of the few far-future, far-space stories I’ve written. To me, the real drama of a story lies within the characters, and the reality must lie within some reasonable distance of what we know. Beyond that distance, chaos rises to remove the order from drama.
+“Superstition,” incidentally, is one of the few far-future, far-space stories I’ve written. To me, the real drama of a story lies within the characters, and the reality must lie within some reasonable distance of what we # <a id="page365"></a>know. Beyond that distance, chaos rises to remove the order from drama.
 
 “The Keepers of the House” was a trick story—one without any real surface plot or truly sentient character. I wrote it on a wager to prove that Campbell couldn’t be fooled by writing skill—and he rightly rejected it as having no plot. But so much went into making the trick work that I’ve always felt the final story conveyed far more than if I’d given all the plot and background behind it—which I do know in great detail, incidentally.
 
 “Little Jimmy” was the result of a different kind of challenge. Tony Boucher was a fine editor, who had a stronger requirement for literary flavor than other magazine editors. I’d never sold him anything—nor, in fact, written anything for him. But finally I decided I would and could write something he couldn’t resist. So I took a simple idea and wrote it up in the style I’d previously used under a pen-name to sell a few slick stories. I wound up very pleased with the result, as was Boucher. I probably should have written others for him, but I never did.
 
-As to “The Seat of Judgment,” it came about as a result of spending too much time at the bar with Robert Mills, while he was an editor of Venture, a short-lived but excellent magazine. He kept demanding a story when I didn’t really want to do one. Finally, I picked a verse from the Bible and told him I’d only write a story around it, which I knew wasn’t what he wanted. But he bought the story on the spot, and I had to write it—much to my pleasure, as it turned out. There’s a bitter and rather blasphemous ending to the story—beyond the words I’ve written—which is clearly possible and perhaps can be guessed by anyone who cares to think about it.
+As to “The Seat of Judgment,” it came about as a result of spending too much time at the bar with Robert Mills, while he was an editor of *Venture*, a short-lived but excellent magazine. He kept demanding a story when I didn’t really want to do one. Finally, I picked a verse from the Bible and told him I’d only write a story around it, which I knew wasn’t what he wanted. But he bought the story on the spot, and I had to write it—much to my pleasure, as it turned out. There’s a bitter and rather blasphemous ending to the story—beyond the words I’ve written—which is clearly possible and perhaps can be guessed by anyone who cares to think about it.
 
 And finally, there’s “Vengeance is Mine.” It came to be written as many stories were—I needed some money. I wanted to go to a Science Fiction Convention, but didn’t have the cash on hand; and for such things, I always insisted on having money I could safely spare. So Fred Pohl agreed to get me quick payment, and I wrote the story pretty much overnight. As happens with most of the stories I like best in retrospect, this one came very easily.
 
@@ -5616,32 +5775,8 @@ Judgment, like memory, is prone to color personal things in ways which may not a
 
 But though there are many others I like (and many I wish I had never written), I am willing to be judged by the ones I have selected for this collection. Look on my works—and I hope you don’t despair!
 
-Lester del Rey New York City March, 1978
+.right
+Lester del Rey
+New York City
+March, 1978
 
-SF’s most protean personality—writer,
-
-S editor, critic, publisher—sets off an incomparable fireworks display in these tales of robots and humans, animals and aliens, ghosts and gods, science and the supernatural.
-
-HELEN O’LOY
-
-If you want an ideal mate, build her!
-
-HEREAFTER, INC.
-
-This is Heaven? The hell it is!
-
-LITTLE JIMMY
-
-The invisible kid was a ghost, for sure. But whose?
-
-INSTINCT
-
-The robots labored to recreate the extinct human species—but there was one element they somehow left out.
-
-FOR I AM A JEALOUS PEOPLE
-
-“In God We Trust” is a great motto—until you find you can’t.
-
-
-
-Cover printed in USA

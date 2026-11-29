@@ -120,7 +120,7 @@ other_books
 *Introduction by Alan Dean Foster*
 
 .space.center
-*Coming from Ballantine Books*
+***Coming from Ballantine Books***
 
 ---
 
@@ -3873,7 +3873,7 @@ Second day: Attempt to bribe Ess Pu with Immortality Elixir. Ess Pu outraged. Fo
 Third day: Tried to focus infrared on *sphyghi*, to pick up secondary radiations with acoustical interferometer. Failed. Experimented in long-distance color staining of *sphyghi* cells with light waves. Failed.
 
 .quote
-Fourth day: Attempts to introduce chloroform into Ess Pu’s quarters failed also. Impossible to get near enough fruit to try analysis through positive ion emissions. Am beginning to suspect Ess Pu was responsible for Captain Masterson’s hospitalization back on Aldebaran Tau. Probably crept up from behind in dark alley. All bullies are cowards. Note: try to turn Xerians against Ess Pu on arrival. How?
+Fourth day: Attempts to introduce chloroform into Ess Pu’s quarters failed also. Impossible to get near enough fruit to try analysis through positive ion emissions. Am beginning to suspect Ess Pu was responsible <a id="page143"></a>for Captain Masterson’s hospitalization back on Aldebaran Tau. Probably crept up from behind in dark alley. All bullies are cowards. Note: try to turn Xerians against Ess Pu on arrival. How?
 
 .space
 There the quasi-diary ended. Mr. French looked up quizzically.
@@ -3890,11 +3890,11 @@ Four minutes later, the *Sutter* landed on Xeria.
 
 Yanked protesting from his cabin, Macduff was dragged to the grand lounge, where everyone else had already assembled. A group of Xerian officials, repressing their joy with some difficulty, was also in evidence, making a rather perfunctory search of the passengers, while other Xerians went through the ship rapidly, testing for contraband.
 
-But it was obvious that the contraband that excited them was the sphyghi. A table had been set up in the middle of the big room and upon it, each plant in its own little earthenware pot, the sphyghi stood. Plump golden fruit dangled from the branches, the pink glow of ripeness flushing their downy surfaces. An odor of pure delight exhaled from the plants. Ess Pu stood guardian, occasionally exchanging words with a Xerian official, who had already affixed a medal[^4] on the Algolian’s carapace.
+But it was obvious that the contraband that excited them was the *sphyghi*. A table had been set up in the middle of the big room and upon it, each plant in its own little earthenware pot, the *sphyghi* stood. Plump golden fruit dangled from the branches, the pink glow of ripeness flushing their downy surfaces. An odor of pure delight exhaled from the plants. Ess Pu stood guardian, occasionally exchanging words with a Xerian official, who had already affixed a medal[^4] on the Algolian’s carapace.
 
 <a id="page144"></a>“Outrageous!” Macduff cried, struggling. “I merely needed another few minutes’ work with a vitally important experiment I was—”
 
-“Close your blabber-mouth,” Captain Ramsay told him. “I shall take great pleasure in kicking you off the Sutter myself.”
+“Close your blabber-mouth,” Captain Ramsay told him. “I shall take great pleasure in kicking you off the *Sutter* myself.”
 
 “Leaving me to the tender mercies of that lobster? He’ll kill me! I appeal to our common humanoid—”
 
@@ -3922,7 +3922,7 @@ Captain Ramsay conferred briefly with the Xerian leader, who nodded.
 
 “If he has harmed you, Ess Pu, he will make reparations,” the leader of the Xerians said. “Law is law. Are you injured?”
 
-Despite Ess Pu’s inarticulate gobbles, it was obvious that he was not. And the Xerian jurisprudence takes no notice of injured pride. Termites are humble by nature.
+<a id="page145"></a>Despite Ess Pu’s inarticulate gobbles, it was obvious that he was not. And the Xerian jurisprudence takes no notice of injured pride. Termites are humble by nature.
 
 “Let’s get this settled,” Captain Ramsay said, annoyed at having his grand lounge turned into a shambles. “There are only three passengers disembarking here. Ao, Ess Pu and Macduff.”
 
@@ -3932,7 +3932,7 @@ Macduff looked around for Ao, found her and, scuttling over, tried to hide behin
 
 “That wull be satisfactory,” Ramsay said, picking up the sealed ballot box and retreating. “If ye’ll cut open the ripest of the fruit and count the seeds I’ll then open this box and announce the winner.”
 
-“Wait!” Macduff cried out but his voice was ignored. The leading Xerian had picked up a silver knife from the table, plucked the largest, ripest sphyghi fruit and cut it neatly in two. The halves rolled apart on the table—to reveal a perfectly empty hollow within the fruit.
+“Wait!” Macduff cried out but his voice was ignored. The leading Xerian had picked up a silver knife from the table, plucked the largest, ripest *sphyghi* fruit and cut it neatly in two. The halves rolled apart on the table—to reveal a perfectly empty hollow within the fruit.
 
 The Xerian’s shout of dismay echoed through the lounge. The silver knife flashed, chopping the fruit to fragments. But not a single seed glittered in the creamy pulp. “What’s happened?” Macduff demanded. “No seeds? Obviously a swindle. I never trusted Ess Pu. He’s been gloating—”
 
@@ -3940,13 +3940,13 @@ The Xerian’s shout of dismay echoed through the lounge. The silver knife flash
 
 “No seeds?” Captain Ramsay asked blankly as the last fruit fell open emptily. The Xerian made no reply. He was toying with the silver knife and regarding Ess Pu.
 
-The Algolian seemed as astounded as anyone else but Macduff audibly remarked, it was hard to tell, with an Algolian. Captain Ramsay, courageously broke the ominous silence by stepping forward to remind the Xerians that he was a representative of the GBI.
+The Algolian seemed as astounded as anyone else but Macduff audibly remarked, it was hard to tell, with an Algolian. Captain Ramsay courageously broke the ominous silence by stepping forward to remind the Xerians that he was a representative of the GBI.
 
 “Have no fear,” the Xerian said coldly. “We have no jurisdiction in your ship, Captain.”
 
-Macduff’s voice rose in triumph.
+<a id="page146"></a>Macduff’s voice rose in triumph.
 
-“I never trusted that lobster from the start,” he announced, strutting forward. “He merely took your money and made a deal for seedless sphyghi. He is obviously a criminal. His hasty exit from Aldebaran Tau, plus his known addiction to Lethean dust—”
+“I never trusted that lobster from the start,” he announced, strutting forward. “He merely took your money and made a deal for seedless *sphyghi*. He is obviously a criminal. His hasty exit from Aldebaran Tau, plus his known addiction to Lethean dust—”
 
 At that point Ess Pu charged down upon Macduff, raging uncontrollably. At the last moment Macduff’s rotund figure shot towards the open port and the thin Xerian sunlight outside. Ess Pu clattered after him, shrieking with fury, mouth membranes flaring crimson in his rage.
 
@@ -3960,7 +3960,7 @@ At the Xerian leader’s quick command, the other Xerians hurried after Macduff.
 
 “Noo wait a minute,” Captain Ramsay said to the Xerians. “Ye have na—”
 
-“We are not barbarians,” the Xerian said with dignity. “We gave Ess Pu fifteen million Universal Credits to do a job for us and he has failed. Unless he can return the fifteen million, plus costs, he must work it out. The manhour”—here Macduff was seen to wince—“the man-hour on Xeria is the equivalent of one sixty-fifth of a credit.”
+“We are not barbarians,” the Xerian said with dignity. “We gave Ess Pu fifteen million Universal Credits to do a job for us and he has failed. Unless he can return the fifteen million, plus costs, he must work it out. The man-hour”—here Macduff was seen to wince—“the man-hour on Xeria is the equivalent of one sixty-fifth of a credit.”
 
 “This is highly irregular,” the Captain said. “However, it’s out of my jurisdiction now. You, Macduff—stop looking so smug. You get off at Xeria too, remember. I advise ye to stay out of Ess Pu’s way.”
 
@@ -3970,11 +3970,11 @@ At the Xerian leader’s quick command, the other Xerians hurried after Macduff.
 
 “Nonsense,” Macduff interrupted. “Let’s have no evasions. One might suspect you of trying to avoid a payoff.”
 
-“Mon, ye’re daft. How can there be a payoff? The lottery was based on guessing the seed count in a sphyghi fruit and it’s perfectly obvious the sphyghi has no seeds. Vurra weel. If no one has any objections—”
+<a id="page147"></a>“Mon, ye’re daft. How can there be a payoff? The lottery was based on guessing the seed count in a *sphyghi* fruit and it’s perfectly obvious the *sphyghi* has no seeds. Vurra weel. If no one has any objections—”
 
 “I object!” Macduff cried. “On behalf of my ward, I demand that every single guess be counted and tabulated.”
 
-“Be reasonable,” Ramsay urged. “If ye’re merely delaying the evil moment when I kick ye off the Sutter—”
+“Be reasonable,” Ramsay urged. “If ye’re merely delaying the evil moment when I kick ye off the *Sutter*—”
 
 “You’ve got to wind up the pool legally,” Macduff insisted.
 
@@ -3982,13 +3982,13 @@ At the Xerian leader’s quick command, the other Xerians hurried after Macduff.
 
 He closed his eyes and his lips moved in a soundless mumble. The box flew open, disgorging a clutter of folded papers. At Ramsay’s gesture a passenger stepped forward and began to open the slips, reading off names and guesses.
 
-“So ye gain pairhaps five minutes’ reprieve,” Ramsay said under his breath to Macduff. “Then oot ye go after Ess Pu and let me say it is pairfectly obvious ye lured the Algolian out of the Sutter on purpose.”
+“So ye gain pairhaps five minutes’ reprieve,” Ramsay said under his breath to Macduff. “Then oot ye go after Ess Pu and let me say it is pairfectly obvious ye lured the Algolian out of the *Sutter* on purpose.”
 
 “Nonsense,” Macduff said briskly. “Am I to blame if Ess Pu focused his ridiculous antisocial emotions on me?”
 
 “Aye,” Ramsay said. “Ye ken dom well ye are.”
 
-“Male Kor-ze-Kabloom, seven hundred fifty,” called the passenger unfolding another slip. “Lorma Secundus, two thousand ninety-nine. Ao, per—”
+“Male Kor-ze-Kabloom, seven hundred fifty,” called the passenger unfolding another slip. “Lorma Secundus, two thousand ninety-nine. Ao, *per*—”
 
 There was a pause.
 
@@ -3996,39 +3996,40 @@ There was a pause.
 
 “Terence Lao-T’se Macduff—” the passenger continued and again halted.
 
-“What is it? What number did he guess?” Ramsay demanded, pausing at the open port with one foot lifted ready to boot the surprisingly philosophical Macduff down the gangplank. “I asked ye a question! What number’s on the slip?”
+“What is it? What number did he guess?” Ramsay demanded, pausing at the open port with one foot lifted ready to boot the surprisingly philosophical Macduff down the gangplank. “*I asked ye a question!* What number’s on the slip?”
 
 “Zero,” the passenger said faintly.
 
-“Exactly!” Macduff declared, wriggling free. “And now, Captain Ramsay, I’ll thank you to hand over half the ship’s pool to me, as Ao’s guardian—less, of course, the price of our passage to Lesser Vega. As for Ess Pu’s half of the take, send it to him with my compliments.
+“Exactly!” Macduff declared, wriggling free. “And now, Captain Ramsay, I’ll thank you to hand over half the <a id="page148"></a>ship’s pool to me, as Ao’s guardian—less, of course, the price of our passage to Lesser Vega. As for Ess Pu’s half of the take, send it to him with my compliments.
 
 “Perhaps it will knock a few months off his sentence, which, if my figures are correct, come to nine hundred and forty-six Xerian years. A Macduff forgives even his enemies. Come, Ao, my dear. I must choose a suitable cabin.”
 
 So saying, Macduff lit a fresh cigar and sauntered slowly away, leaving Captain Ramsay staring straight ahead and moving his lips as though in slow prayer. The prayer became audible.
 
-“Macduff,” Ramsay called. “Macduff! How did ye do it?”
+“Macduff,” Ramsay called. “*Macduff!* How did ye do it?”
 
 “I,” said Macduff over his shoulder, “am a scientist.”
 
+.space
 The Lesser Vegan cabaret hummed with festivity. A pair of comedians exchanged quips and banter among the tables. At one table Ao sat between Macduff and Captain Ramsay.
 
 “I am still waiting to hear how ye did it, Macduff,” Ramsay said. “A bargain’s a bargain, ye know. I put my name on yon application, didn’t I?”
 
 “I cannot but admit,” Macduff said, “that your signature facilitated my getting Ao’s guardianship, bless her heart. Some champagne, Ao?” But Ao made no response. She was exchanging glances, less blank than usual, with a young Lesser Vegan male at a nearby table.
 
-“Come, noo,” Ramsay insisted. “Remember I wull have to turn over my log at the end of the voyage. I must know what happened concerning yon sphyghi. Otherwise, d’ye think I’d hae gone oot on a limb and guaranteed yer tortuous character, even though I carefully added, ‘to the best of my knowledge’? No. Ye wrote thot zero when I saw ye do it, long before the fruit ripened.”
+“Come, noo,” Ramsay insisted. “Remember I wull have to turn over my log at the end of the voyage. I must know what happened concerning yon *sphyghi*. Otherwise, d’ye think I’d hae gone oot on a limb and guaranteed yer tortuous character, even though I carefully added, ‘to the best of my knowledge’? No. Ye wrote thot zero when I saw ye do it, long before the fruit ripened.”
 
-“Right,” Macduff said blandly, sipping champagne. “It was a simple problem in misdirection. I suppose there’s no harm in telling you how I did it. Consider the circumstances. You are going to maroon me on Xeria, side by side with that lobster.
+“Right,” Macduff said blandly, sipping champagne. “It was a simple problem in misdirection. I suppose there’s no harm in telling you how I did it. Consider the circumstances. You were going to maroon me on Xeria, side by side with that lobster.
 
-“Obviously I had to cut him down to my size by discrediting him with the Xerians. Winning the pool was an unexpected secondary development. Merely a stroke of well-deserved good luck, aided by applied scientific technique.”
+“Obviously I had to cut him down to my size by discrediting him with the Xerians. Winning the pool was an unexpected secondary development. Merely a stroke of <a id="page149"></a>well-deserved good luck, aided by applied scientific technique.”
 
 “Ye mean that stuff ye wrote down on the paper Ess Pu found—the gibble-gabble aboot interferometers and ion-analyzers? So ye did find some way to count the seeds—och, I’m wrong there, am I?”
 
-“Naturally.” Macduff twirled his glass and preened himself slightly. “I wrote that paper for Ess Pu’s eyes. I had to keep him so busy protecting his sphyghi and chasing me that he never had a spare moment to think.”
+“Naturally.” Macduff twirled his glass and preened himself slightly. “I wrote that paper for Ess Pu’s eyes. I had to keep him so busy protecting his *sphyghi* and chasing me that he never had a spare moment to think.”
 
-“I still dinna ken,” Ramsay confessed. “Even if ye’d known the richt answer in advance, how could ye foresee the pool would be based on sphyghi?”
+“I still dinna ken,” Ramsay confessed. “Even if ye’d known the richt answer in advance, how could ye foresee the pool would be based on *sphyghi?*”
 
-“Oh, that was the simplest thing of all. Consider the odds! What else could it be, with the Aldebaran Lottery fresh in every mind and the whole ship reeking of contraband sphyghi? If no one else had suggested it I was prepared to bring it up myself and—what’s this? Go away! Get out!”
+“Oh, that was the simplest thing of all. Consider the odds! What else could it be, with the Aldebaran Lottery fresh in every mind and the whole ship reeking of contraband *sphyghi?* If no one else had suggested it I was prepared to bring it up myself and—what’s this? Go away! Get out!”
 
 He was addressing himself to the two comedians, who had worked their way around to Macduff’s table. Captain Ramsay glanced up in time to see them commence a new act.
 
@@ -4038,17 +4039,17 @@ The comedians, chattering insanely, began a fairly deft imitation of two apes se
 
 “Tush!” Ramsay said irately, pushing back his chair. “Ye dom impudent—”
 
-Macduff lifted a placating palm. “Tut, tut, Captain. Strive for the objective viewpoint. Merely a matter of semantics, after all.” He chuckled tolerantly. “Rise above such insularity, as I do, and enjoy the skill of these mummers in the abstract art of impersonation. I was about to explain why I had to keep Ess Pu distracted. I feared he might notice how fast the sphyghi were ripening.”
+Macduff lifted a placating palm. “Tut, tut, Captain. Strive for the objective viewpoint. Merely a matter of semantics, after all.” He chuckled tolerantly. “Rise above such insularity, as I do, and enjoy the skill of these mummers in the abstract art of impersonation. I was about to explain why I had to keep Ess Pu distracted. I feared he might notice how fast the *sphyghi* were ripening.”
 
 “Pah,” Ramsay said, but relapsed into his chair as the comedians moved on and began a new skit. “Weel, continue.”
 
-“Misdirection,” Macduff said cheerfully. “Have you ever had a more incompetent crew member than I?”
+<a id="page150"></a>“Misdirection,” Macduff said cheerfully. “Have you ever had a more incompetent crew member than I?”
 
 “No,” Ramsay said, considering. “Never in my—”
 
-“Quite so. I was tossed like spindrift from task to task until I finally reached Atmospheric Controls, which was exactly where I wanted to be. Crawling down ventilating pipes has certain advantages. For example, it was the work of a moment to empty a phial of two-four-five-trichlorophenoxyacetic acid”—he rolled the syllables lushly—“trichlorophenoxyacetic acid into Ess Pu’s ventilator. The stuff must have got into everything, including the sphyghi.”
+“Quite so. I was tossed like spindrift from task to task until I finally reached Atmospheric Controls, which was exactly where I wanted to be. Crawling down ventilating pipes has certain advantages. For example, it was the work of a moment to empty a phial of two-four-five-trichlorophenoxyacetic acid”—he rolled the syllables lushly—“trichlorophenoxyacetic acid into Ess Pu’s ventilator. The stuff must have got into everything, including the *sphyghi*.”
 
-“Trichloro—what? Ye mean ye gimmicked the sphyghi before the pool?”
+“Trichloro—what? Ye mean ye gimmicked the *sphyghi before* the pool?”
 
 “Certainly. I told you the pool was a later by-product. My goal at first was simply to get Ess Pu in trouble on Xeria to save my own valuable person. Luckily I had a fair supply of various hormones with me. This particular one, as the merest child should know, bypasses the need for cross-pollination. Through a law of biology the results will always be seedless fruit. Ask any horticulturist. It’s done all the time.”
 
@@ -4060,9 +4061,9 @@ A modest disclaimer was no doubt on Macduff’s lips, but his eye was caught by 
 
 “That wasn’t no penguin,” the strutter giggled happily. “That was a Venusian!” Simultaneously he gestured, and a spotlight sprang like a tent over Macduff’s shrinking head.
 
-“What! What? How dare you!” screamed the outraged Macduff, recovering his voice at last amid ripples of laughter. “Libellous defamation of—of—I’ve never been so insulted in my life!” A repressed snort came from the Captain. The ruffled Macduff glared around furiously, rose to his full height and seized Ao’s hand.
+“What! What? *How dare you!*” screamed the outraged Macduff, recovering his voice at last amid ripples of laughter. “Libellous defamation of—of—I’ve never been so insulted in my life!” A repressed snort came from the Captain. The ruffled Macduff glared around furiously, rose to his full height and seized Ao’s hand.
 
-“Ignore them,” Ramsay suggested in an unsteady voice. “After all, ye canna deny ye’re Venusian by species, Macduff, even though ye insist ye were hatched in Glasga’—Borrn, I mean. Aye, ye’re Scots by birth and humanoid by classification, are ye na? And no more a penguin than I’m a monkey.”
+“Ignore them,” Ramsay suggested in an unsteady voice. “After all, ye canna deny ye’re Venusian by species, <a id="page151"></a>Macduff, even though ye insist ye were hatched in Glasga’—Borrn, I mean. Aye, ye’re Scots by birth and humanoid by classification, are ye na? And no more a penguin than I’m a monkey.”
 
 But Macduff was already marching toward the door. Ao trailed obediently after, casting back angelic looks at the Lesser Vegan male.
 
@@ -4097,7 +4098,7 @@ exit_the_professor
 # <a id="page152"></a>Exit The Professor
 
 .fl
-We Hogbens are right exclusive. That Perfesser feller from the city might have known that, but he come busting in without an invite, and I don’t figger he had call to complain afterward. In Kaintuck the polite thing is to stick to your own hill of beans and not come nosing around where you’re not wanted.
+<span class="smallcaps">We Hogbens are</span> right exclusive. That Perfesser feller from the city might have known that, but he come busting in without an invite, and I don’t figger he had call to complain afterward. In Kaintuck the polite thing is to stick to your own hill of beans and not come nosing around where you’re not wanted.
 
 Time we ran off the Haley boys with that shotgun gadget we rigged up—only we never could make out how it worked, somehow—that time, it all started because Rafe Haley come peeking and prying at the shed winder, trying to get a look at Little Sam. Then Rafe went round saying Little Sam had three haids or something.
 
@@ -4105,11 +4106,9 @@ Can’t believe a word them Haley boys say. Three haids! It ain’t natcheral, i
 
 So Maw and I rigged up that shotgun thing and peppered the Haley boys good. Like I said, we couldn’t figger out afterward how it worked. We’d tacked on some dry cells and a lot of coils and wires and stuff and it punched holes in Rafe as neat as anything.
 
-Coroner’s verdict was that the Haley boys died real sudden, and Sheriff Abernathy come up and had a drink of com with us and said for two cents he’d whale the tar outa me. I didn’t pay no mind. Only some damyankee reporter musta got wind of it, because a while later a big, fat, serious-looking man come around and begun to ask questions.
+Coroner’s verdict was that the Haley boys died real sudden, and Sheriff Abernathy come up and had a drink of corn with us and said for two cents he’d whale the tar outa me. I didn’t pay no mind. Only some damyankee reporter musta got wind of it, because a while later a big, fat, serious-looking man come around and begun to ask questions.
 
-Uncle Les was sitting on the porch, with his hat over hiss face. “You better get the heck back to your circus, mister,”
-
-he just said. “We had offers from old Barnum hisself and turned ’em down. Ain’t that right, Saunk?”
+Uncle Les was sitting on the porch, with his hat over his face. “You better get the heck back to your circus, mister,” <a id="page153"></a>he just said. “We had offers from old Barnum hisself and turned ’em down. Ain’t that right, Saunk?”
 
 “Sure is,” I said. “I never trusted Phineas. Called Little Sam a freak, he did.”
 
@@ -4117,7 +4116,7 @@ The big solemn-looking man, whose name was Perfesser Thomas Galbraith, looked at
 
 “I ain’t your son,” I said. “And I don’t know, nohow.”
 
-“You don’t look over eighteen,” he said, “big as you are. You couldn’t have known Bamum.”
+“You don’t look over eighteen,” he said, “big as you are. You couldn’t have known Barnum.”
 
 “Sure I did. Don’t go giving me the lie. I’ll wham you.”
 
@@ -4137,11 +4136,11 @@ He pulled out a notebook and started looking through it.
 
 “I’m a—a scientist,” he said. “Our foundation is studying eugenics, and we’ve got some reports about you. They sound unbelievable. One of our men has a theory that natural mutations can remain undetected in undeveloped cultural regions, and—” He slowed down and stared at Uncle Les. “Can you really fly?” he asked.
 
-Well, we don’t like to talk about that. The preacher gave us a good dressing-down once. Uncle Les had got lik-kered up and went sailing over the ridges, scaring a couple of bear hunters outa their senses. And it ain’t in the Good Book that men should fly, neither. Uncle Les generally does it only on the sly, when nobody’s watching.
+Well, we don’t like to talk about that. The preacher gave us a good dressing-down once. Uncle Les had got likkered up and went sailing over the ridges, scaring a couple of bear hunters outa their senses. And it ain’t in the Good Book that men should fly, neither. Uncle Les generally does it only on the sly, when nobody’s watching.
 
 So anyhow Uncle Les pulled his hat down further on his face and growled.
 
-“That’s plumb silly. Ain’t no way a man can fly. These here modem contraptions I hear tell about—’tween ourselves, they don’t really fly at all. Just a lot of crazy talk, that’s all.”
+<a id="page154"></a>“That’s plumb silly. Ain’t no way a man can fly. These here modem contraptions I hear tell about—’tween ourselves, they don’t really fly at all. Just a lot of crazy talk, that’s all.”
 
 Galbraith blinked and studied his notebook again.
 
@@ -4153,6 +4152,7 @@ Galbraith blinked and studied his notebook again.
 
 “Will you stop pestering me?” Uncle Les said, getting mad, on account of he felt embarrassed, I guess. Then he jumped up, threw his hat down on the porch and flew away. After a minute he swooped down for his hat and made a face at the Perfesser. He flew off down the gulch and we didn’t see him fer a while.
 
+.space
 I got mad, too.
 
 “You got no call to bother us,” I said. “Next thing Uncle Les will do like Paw, and that’ll be an awful nuisance. We ain’t seen hide nor hair of Paw since that other city feller was around. He was a census taker, I think.”
@@ -4179,13 +4179,13 @@ Galbraith didn’t say anything. He was looking kinda funny. I gave him a drink 
 
 “What does it do?”
 
-“Things,” I said.
+<a id="page155"></a>“Things,” I said.
 
 “Oh. May I look at it?”
 
 “Sure,” I said. “I’ll give you the dingus if you’ll go away.”
 
-He went over and looked at it. Paw got up from where he’d been sitting beside me, told me to get rid of the dam-yankee and went into the house. The Perfesser came back. “Extraordinary!” he said. “I’ve had training in electronics, and it seems to me you’ve got something very odd there. What’s the principle?”
+He went over and looked at it. Paw got up from where he’d been sitting beside me, told me to get rid of the damyankee and went into the house. The Perfesser came back. “Extraordinary!” he said. “I’ve had training in electronics, and it seems to me you’ve got something very odd there. What’s the principle?”
 
 “The what?” I said. “It makes holes in things.”
 
@@ -4217,11 +4217,11 @@ Finally I decided there was only two ways to handle things, and after what Sheri
 
 He halfway promised, though he didn’t want to. But he knuckled under and crossed his heart, on account of I said I’d wake up Little Sam if he didn’t. He sure wanted to see Little Sam, but I told him that was no good. Little Sam couldn’t go to New York, anyhow. He’s got to stay in his tank or he gets awful sick.
 
-Anyway, I satisfied the Perfesser pretty well and he went off, after I’d promised to meet him in town next morning. I felt sick, though, I can tell you. I ain’t been away from the folks overnight since that ruckus in the old country, when we had to make tracks fast.
+Anyway, I satisfied the Perfesser pretty well and he went off, after I’d promised to meet him in town next morning. I <a id="page156"></a>felt sick, though, I can tell you. I ain’t been away from the folks overnight since that ruckus in the old country, when we had to make tracks fast.
 
 Went to Holland, as I remember. Maw always had a soft spot fer the man that helped us get outa London. Named Little Sam after him. I fergit what his name was. Gwynn or Stuart or Pepys—I get mixed up when I think back beyond the War between the States.
 
-That night we chewed the rag. Paw being invisible, Maw kept thinking he was getting more’n his share of the com, but pretty soon she mellowed and let him have a demijohn. Everybody told me to mind my p’s and q’s.
+That night we chewed the rag. Paw being invisible, Maw kept thinking he was getting more’n his share of the corn, but pretty soon she mellowed and let him have a demijohn. Everybody told me to mind my p’s and q’s.
 
 “This here Perfesser’s awful smart,” Maw said. “All perfessers are. Don’t go bothering him any. You be a good boy or you’ll ketch heck from me.”
 
@@ -4245,7 +4245,7 @@ I just shuffled and muttered something, on account of I never like to look at Gr
 
 “So you’d go to this New York? ’Sblood, and hast thou forgot the way we shunned London and Amsterdam—and Nieuw Amsterdam—for fear of questioning? Wouldst thou be put in a freak show? Nor is that the worst danger.”
 
-Grandpaw’s the oldest one of us all and he gets kinda mixed up in his language sometimes. I guess the lingo you learned when you’re young sorta sticks with you. One thing, he can cuss better than anybody I’ve ever heard.
+Grandpaw’s the oldest one of us all and he gets kinda mixed up in his language sometimes. I guess the lingo you <a id="page157"></a>learned when you’re young sorta sticks with you. One thing, he can cuss better than anybody I’ve ever heard.
 
 “Shucks,” I said. “I was only trying to help.”
 
@@ -4259,7 +4259,7 @@ Grandpaw’s the oldest one of us all and he gets kinda mixed up in his language
 
 “But what are we to do?” Maw said.
 
-“Aw, heck,” Paw said. “I’ll just fix this Perfesser. Til drop him down the cistern.”
+“Aw, heck,” Paw said. “I’ll just fix this Perfesser. I’ll drop him down the cistern.”
 
 “An’ spoil the water?” Maw screeched. “You try it!”
 
@@ -4271,13 +4271,14 @@ We all turned white. Little Sam woke up again and started squealing. “But what
 
 He seemed to go to sleep then, though it was hard to tell.
 
+.space
 The next day I met Galbraith in town, all right, but first I run into Sheriff Abernathy in the street and he gave me a vicious look.
 
 “You stay outa trouble, Saunk,” he said. “Mind what I tell you, now.” It was right embarrassing.
 
 Anyway, I saw Galbraith and told him Grandpaw wouldn’t let me go to New York. He didn’t look too happy, but he saw there was nothing that could be done about it.
 
-His hotel room was full of scientific apparatus and kinda frightening. He had the shotgun gadget set up, but it didn’t look like he’d changed it any. He started to argue.
+<a id="page158"></a>His hotel room was full of scientific apparatus and kinda frightening. He had the shotgun gadget set up, but it didn’t look like he’d changed it any. He started to argue.
 
 “Ain’t no use,” I said. “We ain’t leaving the hills. I spoke outa turn yesterday, that’s all.”
 
@@ -4285,7 +4286,7 @@ His hotel room was full of scientific apparatus and kinda frightening. He had th
 
 “We ain’t mutants,” I said. “Scientists are always calling us outa our names. Roger Bacon called us homunculi, only—”
 
-“What?” Galbraith shouted. “Who did you say?”
+*“What?”* Galbraith shouted. “Who did you say?”
 
 “Uh—he’s a share-cropper over in the next county,” I said hasty-like, but I could see the Perfesser didn’t swaller it. He started to walk around the room.
 
@@ -4293,7 +4294,7 @@ His hotel room was full of scientific apparatus and kinda frightening. He had th
 
 “Oh, golly,” I said. “I know what that’d be like. Make a freak show outa us. It’d kill Little Sam. You gotta go away and leave us alone.”
 
-“Leave you alone? When you can create apparatus like this?” He pointed to the shotgun gadget. “How does that work?” he wanted to know, sudden-like.
+“Leave you alone? When you can create apparatus like this?” He pointed to the shotgun gadget. “How *does* that work?” he wanted to know, sudden-like.
 
 “I told you, I dunno. We just rigged it up. Listen, Perfesser. There’d be trouble if people came and looked at us. Big trouble. Grandpaw says so.”
 
@@ -4313,7 +4314,7 @@ Galbraith took a deep breath.
 
 “I thought this fundation thing of yours knows where you are.”
 
-“Ah—yes,” Galbraith said. “Naturally they do. But they don’t know about you."
+<a id="page159"></a>“Ah—yes,” Galbraith said. “Naturally they do. But they don’t know about *you*.”
 
 That gave me an idea. I coulda killed him easy, but if I had, I knew Grandpaw would of ruined me entire and, besides, there was the Sheriff to think of. So I said, “Shucks,” and nodded.
 
@@ -4325,7 +4326,7 @@ My, the questions that man asked! It left me dizzy. And all the while he kept ge
 
 “Homunculi—mm-m. You mentioned that he was a miner once?”
 
-“No, that was Grandpaw’s paw,” I said. “Tin mines, they were, in England. Only Grandpaw says it was called Britain then. That was during a sorta magic plague they had then. The people had to get the doctors—-droons? Droods?”
+“No, that was Grandpaw’s paw,” I said. “Tin mines, they were, in England. Only Grandpaw says it was called Britain then. That was during a sorta magic plague they had then. The people had to get the doctors—droons? Droods?”
 
 “Druids?”
 
@@ -4347,7 +4348,7 @@ I told him what I remembered from Grandpaw’s talk, and the Perfesser got very 
 
 “I don’t know how yet, myself. I guess we’re kinda freakish. Grandpaw was smart. He alius taught us not to show off.”
 
-“Protective camouflage,” Galbraith said. “Submerged in a rigid social culture, variations from the norm are more easily masked. In a modem, civilized culture, you’d stick out like a sore thumb. But here, the backwoods, you’re practically invisible.”
+“Protective camouflage,” Galbraith said. “Submerged in a rigid social culture, variations from the norm are more easily masked. In a modem, civilized culture, you’d stick <a id="page160"></a>out like a sore thumb. But here, in the backwoods, you’re practically invisible.”
 
 “Only Paw,” I said.
 
@@ -4373,7 +4374,7 @@ But he was getting ready to grab. I could tell. I know that look.
 
 I was standing by the window looking out, and all of a sudden I got an idea. I figgered it wouldn’t be smart to trust the Perfesser too much, anyhow. So I sort of ambled over to the shotgun gadget and made a few little changes on it.
 
-I knew what I wanted to do, all right, but if Galbraith had asked me why I was twisting wire here and bending a whozis there I couldn’t of told him. I got no eddication. Only now I knew the gadget would do what I wanted it to do.
+I knew what I wanted to do, all right, but if Galbraith had asked me why I was twisting a wire here and bending a whozis there I couldn’t of told him. I got no eddication. Only now I knew the gadget would do what I wanted it to do.
 
 The Perfesser had been writing in his little notebook. He looked up and saw me.
 
@@ -4383,11 +4384,11 @@ The Perfesser had been writing in his little notebook. He looked up and saw me.
 
 “In here?” he said, startled. “I don’t want to pay a bill for damages. It must be tested under safety conditions.”
 
-“See the weathercock out there, on the roof?” I pointed it out to him. “Won’t do no harm to aim at that. You can i just stand here by the winder and try it out.”
+“See the weathercock out there, on the roof?” I pointed <a id="page161"></a>it out to him. “Won’t do no harm to aim at that. You can just stand here by the winder and try it out.”
 
-“It—it isn’t dangerous?” He was aching to try the gadget, I could tell. I said it wouldn’t kill nobody, and he took a j long breath and went to the window and cuddled the stock j of the gun against his cheek.
+“It—it isn’t dangerous?” He was aching to try the gadget, I could tell. I said it wouldn’t kill nobody, and he took a long breath and went to the window and cuddled the stock of the gun against his cheek.
 
-I stayed back aways. I didn’t want the Sheriff to see me. I’d already spotted him, sitting on a bench outside the : feed-and-grain store across the street.
+I stayed back aways. I didn’t want the Sheriff to see me. I’d already spotted him, sitting on a bench outside the feed-and-grain store across the street.
 
 It happened just like I thought. Galbraith pulled the trigger, aiming at the weathercock on the roof, and rings of light started coming out of the muzzle. There was a fearful noise. Galbraith fell flat on his back, and the commotion was something surprising. People began screaming all over town.
 
@@ -4407,11 +4408,11 @@ The Perfesser kept wailing that he didn’t understand.
 
 The Sheriff’s smart. He’s known us Hogbens long enough so he ain’t surprised when funny things happen sometimes. Also, he knew Galbraith was a scientist feller. So there was a ruckus and people heard what was going on and the next thing they was trying to lynch Galbraith.
 
-But Abernathy got him away. I wandered around town for a while. The pastor was out looking at his church windows, which seemed to puzzle him. They was stained glass,, and he couldn’t figure out why they was hot. I coulda told him that. There’s gold in stained-glass windows; they use itt to get a certain kind of red.
+But Abernathy got him away. I wandered around town <a id="page162"></a>for a while. The pastor was out looking at his church windows, which seemed to puzzle him. They was stained glass, and he couldn’t figger out why they was hot. I coulda told him that. There’s gold in stained-glass windows; they use it to get a certain kind of red.
 
 Finally I went down to the jailhouse. I was still invisible. So I eavesdropped on what Galbraith was saying to the Sheriff.
 
-“It was Saunk Hogben,” the Perfesser kept saying. “I! tell you, he fixed that projector!”
+“It was Saunk Hogben,” the Perfesser kept saying. “I tell you, he fixed that projector!”
 
 “I saw you,” Abernathy said. “You done it. Ow!” He put up his hand to his jaw. “And you better stop it, fast! That crowd outside means business. Half the people in town have got toothaches.”
 
@@ -4421,7 +4422,7 @@ Then Galbraith said something that didn’t surprise me too much. “I’m havin
 
 So he was intending to cross us up, all along. I kinda felt that had been in his mind.
 
-“You’ll cure this toothache of mine—and everybody else’s—or Fll open the doors and let in that lynch mob!” the Sheriff howled. Then he went away to put an icebag on his cheek.
+“You’ll cure this toothache of mine—and everybody else’s—or I’ll open the doors and let in that lynch mob!” the Sheriff howled. Then he went away to put an icebag on his cheek.
 
 I snuck back aways, got visible again and made a lot of noise coming along the passage, so Galbraith could hear me. I waited till he got through cussing me out. I just looked stupid.
 
@@ -4433,19 +4434,17 @@ I snuck back aways, got visible again and made a lot of noise coming along the p
 
 “Induced selective radioactivity,” Galbraith muttered, which didn’t seem to mean much. “Listen. That crowd outside—do they ever have lynchings in this town?”
 
-“Not more’n once or twice a year,” I said. “And we already had two this year, so we filled our quota. Wish I
+“Not more’n once or twice a year,” I said. “And we already had two this year, so we filled our quota. Wish I <a id="page163"></a>could get you up to our place, though. We could hide you easy.”
 
-t| could get you up to our place, though. We could hide you i easy.”
-
-“You’d better do something!” he said. “Or I’ll get that | commission down from New York. You wouldn’t like that, would you?”
+“You’d better do something!” he said. “Or I’ll get that commission down from New York. You wouldn’t like that, would you?”
 
 I never seen such a man fer telling lies and keeping a straight face.
 
-“It’s a cinch,” I said. “I can rig up the gadget so it’ll switch off the rays immediate. Only I don’t want people to i connect us Hogbens with what’s going on. We like to live l quiet. Look, s’pose I go back to your hotel and change i over the gadget, and then all you have to do is get all the [ people with toothaches together and pull the trigger.”
+“It’s a cinch,” I said. “I can rig up the gadget so it’ll switch off the rays immediate. Only I don’t want people to connect us Hogbens with what’s going on. We like to live quiet. Look, s’pose I go back to your hotel and change over the gadget, and then all you have to do is get all the people with toothaches together and pull the trigger.”
 
 “But—well, but—”
 
-He was afraid of more trouble. I had to talk him into it. The crowd was yelling outside, so it wasn’t too hard. Final-I ly I went away, but I came back, invisible-like, and listened when Galbraith talked to the Sheriff.
+He was afraid of more trouble. I had to talk him into it. The crowd was yelling outside, so it wasn’t too hard. Finally I went away, but I came back, invisible-like, and listened when Galbraith talked to the Sheriff.
 
 They fixed it all up. Everybody with toothaches was going to the Town Hall and set. Then Abernathy would bring the Perfesser over, with the shotgun gadget, and try it out.
 
@@ -4457,51 +4456,44 @@ Abernathy had caught that behitation.
 
 “Then you better try it on me first. Just to make sure. I don’t trust you.”
 
-It seemed like nobody was trusting nobody.  <4>
-	
-	<4> hiked back to the hotel and made the switch-over in the shotgun gadget. And then I run into trouble. My invisibility was wearing thin. That’s the worst part of being just a kid.
+It seemed like nobody was trusting nobody.
 
-After I’m a few hundred years older I can stay invisible all the time if I want to. But I ain’t right mastered it yet Thing was, I needed help now because there was something I had to do, and I couldn’t do it with people watching.
+.space
+I hiked back to the hotel and made the switch-over in the shotgun gadget. And then I run into trouble. My invisibility was wearing thin. That’s the worst part of being just a kid.
 
-I went up on the roof and called Little Sam. After I’d timed in on his haid, I had him put the call through to Paw and Uncle Les. After a while Uncle Les come flying down from the sky, riding mighty heavy on account of he was
+After I’m a few hunnerd years older I can stay invisible all the time if I want to. But I ain’t right mastered it yet. Thing was, I needed help now because there was something I had to do, and I couldn’t do it with people watching.
 
+I went up on the roof and called Little Sam. After I’d tuned in on his haid, I had him put the call through to Paw and Uncle Les. After a while Uncle Les come flying down from the sky, riding mighty heavy on account of he was <a id="page164"></a>carrying Paw. Paw was cussing because a hawk had chased them.
 
+“Nobody seen us, though,” Uncle Les said. “I *think*.”
 
-carrying Paw. Paw was cussing because a hawk had chased ! them.
+“People got their own troubles in town today,” I said. “I need some help. That Perfesser’s gonna call down his commission and study us, no matter what he promises.”
 
-“Nobody seen us, though,” Uncle Les said. “I think.”' “People got their own troubles in town today,” I said.. “I need some help. That Perfesser’s gonna call down hiss commission and study us, no matter what he promises.” ’ “Ain’t much we can do, then,” Paw said. “We cain’t kill i that feller. Grandpaw said not to.”
+“Ain’t much we can do, then,” Paw said. “We cain’t kill that feller. Grandpaw said not to.”
 
-So I told ’em my idea. Paw being invisible, he could doi it easy. Then we made a little place in the roof so we could! see through it, and looked down into Galbraith’s room..
+So I told ’em my idea. Paw being invisible, he could do it easy. Then we made a little place in the roof so we could see through it, and looked down into Galbraith’s room.
 
-We was just in time. The Sheriff was standing there,, with his pistol out, just waiting, and the Perfesser pale: around the chops, was pointing the shotgun gadget at; Abernathy. It went along without a hitch. Galbraith pulled l the trigger, a purple ring of light popped out, and that was; all. Except that the Sheriff opened his mouth and gulped., “You wasn’t faking! My toothache’s gone!”
+We was just in time. The Sheriff was standing there, with his pistol out, just waiting, and the Perfesser, pale around the chops, was pointing the shotgun gadget at Abernathy. It went along without a hitch. Galbraith pulled the trigger, a purple ring of light popped out, and that was all. Except that the Sheriff opened his mouth and gulped.
 
-Galbraith was sweating, but he put up a good front “Sure it works,” he said. “Naturally. I told you—”
+“You wasn’t faking! My toothache’s gone!”
 
-“C’mon down to the Town Hall. Everybody’s waiting., You better cure us all, or it’ll be just too bad for you.”
+Galbraith was sweating, but he put up a good front. “Sure it works,” he said. “Naturally. I told you—”
 
-They went out. Paw snuck down after them, and Uncle: Les picked me up and flew on their trail, keeping low to  the roofs, where we wouldn’t be spotted. After a while we was fixed outside one of the Town Hall’s windows, watching.
+“C’mon down to the Town Hall. Everybody’s waiting. You better cure us all, or it’ll be just too bad for you.”
 
-I ain’t heard so much misery since the great plague of <5> London. The hall was jam-full, and everybody had a toothache and was moaning and yelling. Abernathy come ini with the Perfesser, who was carrying the shotgun gadget, and a scream went up.
-	
-	<5> hiked back to the hotel and made the switch-over in the shotgun gadget. And then I run into trouble. My invisibility was wearing thin. That’s the worst part of being just a kid.
+They went out. Paw snuck down after them, and Uncle Les picked me up and flew on their trail, keeping low to the roofs, where we wouldn’t be spotted. After a while we was fixed outside one of the Town Hall’s windows, watching.
 
-After I’m a few hundred years older I can stay invisible all the time if I want to. But I ain’t right mastered it yet Thing was, I needed help now because there was something I had to do, and I couldn’t do it with people watching.
-
-I went up on the roof and called Little Sam. After I’d timed in on his haid, I had him put the call through to Paw and Uncle Les. After a while Uncle Les come flying down from the sky, riding mighty heavy on account of he was
-
-
+I ain’t heard so much misery since the great plague of London. The hall was jam-full, and everybody had a toothache and was moaning and yelling. Abernathy come in with the Perfesser, who was carrying the shotgun gadget, and a scream went up.
 
 Galbraith set the gadget on the stage, pointing down at the audience, while the Sheriff pulled out his pistol again and made a speech, telling everybody to shet up and they’d get rid of their toothaches.
 
-I couldn’t see Paw, natcherally, but I knew he was up on the platform. Something funny was happening to the shotgun gadget. Nobody noticed, except me, and I was watching for it. Paw—invisible, of course—was making a few changes. I’d told him how, but he knew what to do as well
+I couldn’t see Paw, natcherally, but I knew he was up on the platform. Something funny was happening to the shotgun gadget. Nobody noticed, except me, and I was watching for it. Paw—invisible, of course—was making a few changes. I’d told him how, but he knew what to do as well <a id="page165"></a>as I did. So pretty soon the shotgun was rigged the way we wanted it.
 
-as T did. So pretty soon the shotgun was rigged the way we | wanted it.
+What happened after that was shocking. Galbraith aimed the gadget and pulled the trigger, and rings of light jumped out, yaller this time. I’d told Paw to fix the range so nobody outside the Town Hall would be bothered. But inside—
 
-What happened after that was shocking. Galbraith i aimed the gadget and pulled the trigger, and rings of light i jumped out, yaller this time. I’d told Paw to fix the range | so nobody outside the Town Hall would be bothered. But | inside—
+Well, it sure fixed them toothaches. Nobody’s gold filling can ache if he ain’t got a gold filling.
 
-Well, it sure fixed them toothaches. Nobody’s gold filling ! can ache if he ain’t got a gold filling.
-
-The gadget was fixed now so it worked on everything ( that wasn’t growing. Paw had got the range just right. The seats was gone all of a sudden, and so was part of the chan-: delier. The audience, being bunched together, got it good. Pegleg Jafle’s glass eye was gone, too. Them that had false teeth lost ’em. Everybody sorta got a once-over-lightly : haircut.
+The gadget was fixed now so it worked on everything that wasn’t growing. Paw had got the range just right. The seats was gone all of a sudden, and so was part of the chandelier. The audience, being bunched together, got it good. Pegleg Jaffe’s glass eye was gone, too. Them that had false teeth lost ’em. Everybody sorta got a once-over-lightly haircut.
 
 Also, the whole audience lost their clothes. Shoes ain’t growing things, and no more are pants or shirts or dresses. In a trice everybody in the hall was naked as needles. But, shucks, they’d got rid of their toothaches, hadn’t they?
 
@@ -4509,7 +4501,7 @@ We was back to home an hour later, all but Uncle Les, when the door busted open 
 
 “Funny thing happened,” Uncle Les said. “I was flying along outside town and there was the Perfesser running away from a big crowd of people, with sheets wrapped around ’em—some of ’em. So I picked him up. I brung him here, like he wanted.” Uncle Les winked at me.
 
-“Ooooh!” Galbraith said. “Aaaah! Are they coming?”
+“Ooooh!” Galbraith said. “*Aaaah!* Are they coming?”
 
 Maw went to the door.
 
@@ -4525,7 +4517,7 @@ The Perfesser glared at me.
 
 “Look,” I said, “if we hide you safe, will you promise to fergit all about that commission and leave us alone?”
 
-The Perfesser promised. “Hold on a minute,” I said, and went up to the attic to see Grandpaw.
+<a id="page166"></a>The Perfesser promised. “Hold on a minute,” I said, and went up to the attic to see Grandpaw.
 
 He was awake.
 
@@ -4561,7 +4553,8 @@ the_twonky
 
 # <a id="page167"></a>The Twonky
 
-The turnover at Mideastem Radio was so great that Mickey Lloyd couldn’t keep track of his men. Employees kept quitting and going elsewhere, at a higher salary. So when the big-headed little man in overalls wandered vaguely out of a storeroom, Lloyd took one look at the brown dungaree suit—company provided—and said mildly, “The whistle blew half an hour ago. Hop to work.”
+.fl
+<span class="smallcaps">The turnover at</span> Mideastem Radio was so great that Mickey Lloyd couldn’t keep track of his men. Employees kept quitting and going elsewhere, at a higher salary. So when the big-headed little man in overalls wandered vaguely out of a storeroom, Lloyd took one look at the brown dungaree suit—company provided—and said mildly, “The whistle blew half an hour ago. Hop to work.”
 
 “Work-k-k?” The man seemed to have trouble with the word.
 
@@ -4579,13 +4572,13 @@ With another glance at the badge, Lloyd gripped Joe’s arm and ran him through 
 
 The other drew his scrawny body erect. “I am—expert,” he remarked. “Make them better than Ponthwank.”
 
-“O.K.,” Lloyd said. “Make ’em, then.” And he wentt away.
+<a id="page168"></a>“O.K.,” Lloyd said. “Make ’em, then.” And he went away.
 
-The man called Joe hesitated, nursing the bruise on hiss head. The overalls caught his attention, and he examined! them wonderingly. Where—oh, yes. They had been hanging in the room from which he had first emerged. His owru garments had, naturally, dissipated during the trip—what trip?
+The man called Joe hesitated, nursing the bruise on his head. The overalls caught his attention, and he examined them wonderingly. Where—oh, yes. They had been hanging in the room from which he had first emerged. His own garments had, naturally, dissipated during the trip—what trip?
 
-Amnesia, he thought. He had fallen from the . . . the; something . . . when it slowed down and stopped. How; odd this huge, machine-filled barn looked! It struck not chord of remembrance.
+Amnesia, he thought. He had fallen from the . . . the something . . . when it slowed down and stopped. How odd this huge, machine-filled barn looked! It struck no chord of remembrance.
 
-Amnesia, that was it. He was a worker. He made things. As for the unfamiliarity of his surroundings, that meant nothing. He was still dazed. The clouds would lift from his; mind presently. They were beginning to do that already.
+Amnesia, that was it. He was a worker. He made things. As for the unfamiliarity of his surroundings, that meant nothing. He was still dazed. The clouds would lift from his mind presently. They were beginning to do that already.
 
 Work. Joe scuttled around the room, trying to goad his faulty memory. Men in overalls were doing things. Simple, obvious things. But how childish—how elemental! Perhaps this was a kindergarten.
 
@@ -4595,11 +4588,11 @@ Twonkies? The name jolted his memory again. Of course he knew how to make Twonki
 
 Joe went back into the shop and found a vacant bench. He began to build a Twonky. Occasionally he slipped off and stole the material he needed. Once, when he couldn’t locate any tungsten, he hastily built a small gadget and made it.
 
-His bench was in a distant corner, badly lighted, though it seemed quite bright to Joe’s eyes. Nobody noticed the console that was swiftly growing to completion there. Joe worked very, very fast. He ignored the noon whistle, and, at quitting time, his task was finished. It could, perhaps, stand another coat of paint; it lacked the Shimmertone of a standard Twonky. But none of the others had Shimmer-tone. Joe sighed, crawled under the bench, looked in vain for a relaxopad, and went to sleep on the floor.
+His bench was in a distant corner, badly lighted, though it seemed quite bright to Joe’s eyes. Nobody noticed the console that was swiftly growing to completion there. Joe worked very, very fast. He ignored the noon whistle, and, at quitting time, his task was finished. It could, perhaps, stand another coat of paint; it lacked the Shimmertone of a standard Twonky. But none of the others had <a id="page169"></a>Shimmertone. Joe sighed, crawled under the bench, looked in vain for a relaxopad, and went to sleep on the floor.
 
 A few hours later he woke up. The factory was empty. Odd! Maybe the working hours had changed. Maybe—Joe’s mind felt funny. Sleep had cleared away the mists of amnesia, if such it had been, but he still felt dazed.
 
-Muttering under his breath, he sent the Twonky into the stock room and compared it with the others. Superficially it ' was identical with a console radio-phonograph combination ' of the latest model. Following the pattern of the others, Joe had camouflaged and disguised the various organs and reactors.
+Muttering under his breath, he sent the Twonky into the stock room and compared it with the others. Superficially it was identical with a console radio-phonograph combination of the latest model. Following the pattern of the others, Joe had camouflaged and disguised the various organs and reactors.
 
 He went back into the shop. Then the last of the mists cleared from his mind. Joe’s shoulders jerked convulsively.
 
@@ -4607,7 +4600,8 @@ He went back into the shop. Then the last of the mists cleared from his mind. Jo
 
 With a startled glance around, he fled to the storeroom from which he had first emerged. The overalls he took off and returned to their hook. After that, Joe went over to a corner, felt around in the air, nodded with satisfaction and seated himself on nothing, three feet above the floor. Then Joe vanished.
 
-“Time,” said Kerry Westerfield, “is curved. Eventually it gets back to the same place where it started. That’s duplication.” He put his feet up on a conveniently outjutting rock of the chimney and stretched luxuriously. From the kitchen Martha made clinking noises with bottles and glasses.
+.space
+“Time,” said Kerry Westerfield, “is curved. Eventually it gets back to the same place where it started. That’s duplication.” He put his feet up on a conveniently out jutting rock of the chimney and stretched luxuriously. From the kitchen Martha made clinking noises with bottles and glasses.
 
 “Yesterday at this time I had a Martini,” Kerry said. “The time curve indicates that I should have another one now. Are you listening, angel?”
 
@@ -4615,23 +4609,21 @@ With a startled glance around, he fled to the storeroom from which he had first 
 
 “You get my point, then. Here’s another. Time describes a spiral instead of a circle. If you call the first cycle ‘a,’ the second one’s ‘a plus 1’—see? Which means a double Martini tonight.”
 
-“I knew where that would end,” Martha remarked, coming into the spacious, oak-raftered living room. She was a small, dark-haired woman, with a singularly pretty face and a figure to match. Her tiny gingham apron looked
+“I knew where that would end,” Martha remarked, coming into the spacious, oak-raftered living room. She was a small, dark-haired woman, with a singularly pretty face and a figure to match. Her tiny gingham apron looked <a id="page170"></a>slightly absurd in combination with slacks and silk blouse. “And they don’t make infinity-proof gin. Here’s your Martini.” She did things with the shaker and manipulated glasses.
 
-slightly absurd in combination with slacks and silk blouses “And they don’t make infinity-proof gin. Here’s your Mar-: tini.” She did things with the shaker and manipulated glass-; es.
+“Stir slowly,” Kerry cautioned. “Never shake. Ah—that’s it.” He accepted the drink and eyed it appreciatively. Black hair, sprinkled with grey, gleamed in the lamplight as he sipped the Martini. “Good. Very good.”
 
-“Stir slowly,” Kerry cautioned. “Never shake. Ah—that’s it.” He accepted the drink and eyed it appreciatively; Black hair, sprinkled with grey, gleamed in the lamplight as he sipped the Martini. “Good. Very good.”
-
-Martha drank slowly and eyed her husband. A nice guy; Kerry Westerfield. He was forty-odd, pleasantly ugly, with! a wide mouth and with an occasional sardonic gleam in his gray eyes as he contemplated life. They had been married for twelve years, and liked it.
+Martha drank slowly and eyed her husband. A nice guy, Kerry Westerfield. He was forty-odd, pleasantly ugly, with a wide mouth and with an occasional sardonic gleam in his gray eyes as he contemplated life. They had been married for twelve years, and liked it.
 
 From outside, the late, faint glow of sunset came through the windows, picking out the console cabinet that stood against the wall by the door. Kerry peered at it with appreciation.
 
 “A pretty penny,” he remarked. “Still—”
 
-“What? Oh. The men had a tough time getting it up the; stairs. Why don’t you try it, Kerry?”
+“What? Oh. The men had a tough time getting it up the stairs. Why don’t you try it, Kerry?”
 
 “Didn’t you?”
 
-“The old one was complicated enough,” Martha said in a baffled manner. “Gadgets. They confuse me. I was brought up on an Edison. You wound it up with a crank: and strange noises came out of a horn. That I could under- stand. But now—you push a button, and extraordinary things happen. Electric eyes, tone selections, records thai get played on both sides, to the accompaniment of weirc< groanings and clickings from inside the console—probably you understand those things. I don’t even want to. When-i ever I play a Crosby record in a superduper like that, Bing seems embarrassed.”
+“The old one was complicated enough,” Martha said in a baffled manner. “Gadgets. They confuse me. I was brought up on an Edison. You wound it up with a crank, and strange noises came out of a horn. That I could understand. But now—you push a button, and extraordinary things happen. Electric eyes, tone selections, records that get played on both sides, to the accompaniment of weird groanings and clickings from inside the console—probably you understand those things. I don’t even want to. Whenever I play a Crosby record in a superduper like that, Bing seems embarrassed.”
 
 Kerry ate his olive. “I’m going to play some Debussy.” He nodded towards a table. “There’s a new Crosby record for you. The latest.”
 
@@ -4641,21 +4633,20 @@ Martha wriggled happily. “Can I, maybe, huh?”
 
 “But you’ll have to show me how.”
 
-“Simple enough,” said Kerry, beaming at the console: “Those babies are pretty good, you know. They do everyj thing but think.”
+“Simple enough,” said Kerry, beaming at the console. “Those babies are pretty good, you know. They do everything but think.”
 
-“I wish they’d wash the dishes,” Martha remarked. She
+“I wish they’d wash the dishes,” Martha remarked. She <a id="page171"></a>set down her glass, got up and vanished into the kitchen.
 
-set down her glass, got up and vanished into the kitchen.,
+.space
+Kerry snapped on a lamp nearby and went over to examine the new radio, Mideastern’s latest model, with all the new improvements. It had been expensive—but what the hell? He could afford it. And the old one had been pretty well shot.
 
-Kerry snapped on a lamp nearby and went over to examine the new radio, Mideastem’s latest model, with all the new improvements. It had been expensive—but what the hell? He could afford it. And the old one had been pretty well shot.
-
-It was not, he saw, plugged in. Nor were there any wires ; in evidence—not even a ground. Something new, perhaps. Built-in antenna and ground. Kerry crouched down, looked for a socket, and plugged the cord into it.
+It was not, he saw, plugged in. Nor were there any wires in evidence—not even a ground. Something new, perhaps. Built-in antenna and ground. Kerry crouched down, looked for a socket, and plugged the cord into it.
 
 That done, he opened the doors and eyed the dials with every appearance of satisfaction. A beam of bluish light shot out and hit him in the eyes. From the depths of the console a faint, thoughtful clicking proceeded. Abruptly it stopped. Kerry blinked, fiddled with dials and switches, and bit at a fingernail.
 
 The radio said, in a distant voice, “Psychology pattern checked and recorded.”
 
-“Eh?” Kerry twirled a dial. “Wonder what that was? Amateur station—no, they’re off the air. Hm-m-m.” He shrugged and went over to a chair beside the shelves of albums. His gaze ran swiftly over the titles and composers’ names. Where was the Swan of Tuonela? There it was, next to Finlandia. Kerry took down the album and opened it in his lap. With his free hand he extracted a cigarette from his pocket, put it between his lips and fumbled for the matches on the table beside him. The first match he lit went out.
+“Eh?” Kerry twirled a dial. “Wonder what that was? Amateur station—no, they’re off the air. Hm-m-m.” He shrugged and went over to a chair beside the shelves of albums. His gaze ran swiftly over the titles and composers’ names. Where was the *Swan of Tuonela?* There it was, next to *Finlandia*. Kerry took down the album and opened it in his lap. With his free hand he extracted a cigarette from his pocket, put it between his lips and fumbled for the matches on the table beside him. The first match he lit went out.
 
 He tossed it into the fireplace and was about to reach for another when a faint noise caught his attention. The radio was walking across the room towards him. A whiplike tendril flicked out from somewhere, picked up a match, scratched it beneath the table top—as Kerry had done—and held the flame to the man’s cigarette.
 
@@ -4665,9 +4656,9 @@ When he could see again, the radio was back in its accustomed place.
 
 Kerry caught his lower lip between his teeth. “Martha,” he called.
 
-“Soup’s on,” her voice said.
+<a id="page172"></a>“Soup’s on,” her voice said.
 
-Kerry didn’t answer. He stood up, went over to the radio and looked at it hesitantly. The electric cord had been pulled out of its socket. Kerry gingerly replaced it
+Kerry didn’t answer. He stood up, went over to the radio and looked at it hesitantly. The electric cord had been pulled out of its socket. Kerry gingerly replaced it.
 
 He crouched to examine the console’s legs. They looked like finely finished wood. His exploratory hand told him nothing. Wood—hard and brittle.
 
@@ -4675,7 +4666,7 @@ How in hell—
 
 “Dinner!” Martha called.
 
-Kerry threw his cigarette into the fireplace and slowly walked out of the room. His wife, setting a gravy boat in place stared at him.
+Kerry threw his cigarette into the fireplace and slowly walked out of the room. His wife, setting a gravy boat in place, stared at him.
 
 “How many Martinis did you have?”
 
@@ -4701,13 +4692,11 @@ There was no reply. Kerry was brooding over a forkful of avocado. He muttered so
 
 Kerry nodded. “Sure.” For eight years he had taught at the University, and he certainly should know the schedule by this time!
 
-Later, over coffee and cigarettes, Martha glanced at her
+Later, over coffee and cigarettes, Martha glanced at her <a id="page173"></a>wristwatch. “Nearly train time. I’d better finish packing. The dishes—”
 
-:i wristwatch. “Nearly train time. I’d better finish packing. The dishes—”
+“I’ll do ’em.” Kerry wandered after his wife into the bedroom and made motions of futile helpfulness. After a while, he carried the bags down to the car. Martha joined him, and they headed for the depot.
 
-“I’ll do ’em.” Kerry wandered after his wife into the bedroom amd made motions of futile helpfulness. After a while, he carried the bags down to the car. Martha joined I him, and they headed for the depot.
-
-The train was on time. Half an hour after it had pulled ! out, Kerry drove the car back into the garage, let himself i into the house and yawned mightily. He was tired. Well, F the dishes, and then beer and a book in bed.
+The train was on time. Half an hour after it had pulled out, Kerry drove the car back into the garage, let himself into the house and yawned mightily. He was tired. Well, the dishes, and then beer and a book in bed.
 
 With a puzzled look at the radio, he entered the kitchen and started on the dishes. The hall phone rang. Kerry wiped his hands on a dish towel and answered it.
 
@@ -4737,7 +4726,7 @@ Fitz didn’t answer for a moment. His laugh was a bit hesitant. “Oh?”
 
 “I’ll call you back,” Kerry said, and hung up. He stood motionless for a while, chewing his lip. Then he walked back to the kitchen and paused to watch.
 
-The radio’s back was towards him. Several limber tentacles were manipulating the dishes, expertly sousing them in hot, soapy water, scrubbing them with the little mop, dipping them into the rinse water and then stacking them neatly in the metal rack. Those whip-lashes were the only sign of unusual activity. The legs were apparently solid.
+The radio’s back was towards him. Several limber tentacles were manipulating the dishes, expertly sousing them in hot, soapy water, scrubbing them with the little mop, dipping them into the rinse water and then stacking them <a id="page174"></a>neatly in the metal rack. Those whip-lashes were the only sign of unusual activity. The legs were apparently solid.
 
 “Hey!” Kerry said.
 
@@ -4749,6 +4738,7 @@ Kerry stepped back and fumbled out a cigarette. Instantly the radio turned, took
 
 It lit Kerry’s cigarette and went back to the sink, where it resumed the dishwashing.
 
+.space
 Kerry phoned Fitzgerald again. “I wasn’t kidding. I’m having hallucinations or something. That damned radio just lit a cigarette for me.”
 
 “Wait a minute.” Fitzgerald’s voice sounded undecided. “This is a gag, eh?”
@@ -4761,17 +4751,15 @@ He hung up, and Kerry, laying the phone back into its cradle, turned to see the 
 
 He followed the radio, to find it in its former place, motionless and impassive. He opened the doors, examining the turntable, the phonograph arm and the other buttons and gadgets. There was nothing apparently unusual. Again he touched the legs. They were not wood, after all. Some plastic, which seemed quite hard. Or—maybe they were wood, after all. It was difficult to make certain, without damaging the finish. Kerry felt a natural reluctance to use a knife on his new console.
 
-He tried the radio, getting local stations without trouble.
+He tried the radio, getting local stations without trouble. <a id="page175"></a>The tone was good—unusually good, he thought. The phonograph—
 
-! The tone was good—unusually good, he thought. The | phonograph—
+He picked up Halvorsen’s *Entrance of the Boyars* at random and slipped it into place, closing the lid. No sound emerged. Investigation proved that the needle was moving rhythmically along the groove, but without audible result. Well?
 
-He picked up Halvorsen’s Entrance of the Boyars at i random and slipped it into place, closing the lid. No sound I emerged. Investigation proved that the needle was moving i rhythmically along the groove, but without audible result. 1 Well?
-
-Kerry removed the record as the doorbell rang. It was ■ Fitzgerald, a gangling, saturnine man with a leathery, wrin-i kled face and a tousled mop of dull gray hair. He extended a large, bony hand.
+Kerry removed the record as the doorbell rang. It was Fitzgerald, a gangling, saturnine man with a leathery, wrinkled face and a tousled mop of dull gray hair. He extended a large, bony hand.
 
 “Where’s my drink?”
 
-“ ’Lo, Fitz. Come in the kitchen. Til mix. Highball?”
+“ ’Lo, Fitz. Come in the kitchen. I’ll mix. Highball?”
 
 “Highball.”
 
@@ -4781,7 +4769,7 @@ Kerry removed the record as the doorbell rang. It was ■ Fitzgerald, a gangling
 
 Kerry gave the other a glass. “It won’t play records.”
 
-“Oh, well. A minor matter, if it’ll do the housework. Let’s take a look at it.” Fitzgerald went into the living room, selected Afternoon of a Faun and approached the radio. “It isn’t plugged in.”
+“Oh, well. A minor matter, if it’ll do the housework. Let’s take a look at it.” Fitzgerald went into the living room, selected *Afternoon of a Faun* and approached the radio. “It isn’t plugged in.”
 
 “That doesn’t matter a bit,” Kerry said wildly.
 
@@ -4791,15 +4779,15 @@ It was.
 
 Kerry said, “Try that Halvorsen piece. Here.” He handed the disk to Fitzgerald, who pushed the reject switch and watched the lever arm lift.
 
-But this time the phonograph refused to play. It didn’t like Entrance of the Boyars.
+But this time the phonograph refused to play. It didn’t like *Entrance of the Boyars*.
 
 “That’s funny,” Fitzgerald grunted. “Probably the trouble’s with the record. Let’s try another.”
 
-There was no trouble with Daphnis and Chloe. But the radio silently rejected the composer’s Bolero.
+There was no trouble with *Daphnis and Chloë*. But the radio silently rejected the composer’s *Bolero*.
 
 Kerry sat down and pointed to a nearby chair. “That doesn’t prove anything. Come over here and watch. Don’t drink anything yet. You, uh, you feel perfectly normal?”
 
-“Sure. Well?”
+<a id="page176"></a>“Sure. Well?”
 
 Kerry took out a cigarette. The console walked across the room, picking up a matchbook on the way and politely held the flame. Then it went back to its place against the wall.
 
@@ -4811,13 +4799,13 @@ Fitzgerald didn’t say anything. After a while he took a cigarette from his poc
 
 “You don’t seem much surprised.”
 
-“I am, though. But I’ve seen robots before; Westing-house tried it, you know. Only this—” Fitzgerald tapped his teeth with a nail. “Who made it?”
+“I am, though. But I’ve seen robots before; Westinghouse tried it, you know. Only this—” Fitzgerald tapped his teeth with a nail. “Who made it?”
 
 “How the devil should I know?” Kerry demanded. “The radio people, I suppose.”
 
 Fitzgerald narrowed his eyes. “Wait a minute. I don’t quite understand—”
 
-“There’s nothing to understand. I bought this combination a few days ago. Turned in the old one. It was delivered this afternoon, and . . Kerry explained what had happened.
+“There’s nothing to understand. I bought this combination a few days ago. Turned in the old one. It was delivered this afternoon, and . . .” Kerry explained what had happened.
 
 “You mean you didn’t know it was a robot?”
 
@@ -4831,7 +4819,7 @@ Fitzgerald was willing, but the experiment proved impossible. The presumably woo
 
 “Damn!” he said finally. “Well, your guess is as good as mine. It’s a robot. Only I didn’t know they could make ’em like this. And why in a radio?”
 
-“Don’t ask me.” Fitzgerald shrugged. “Check up tomorrow. That’s the first step. Naturally, I’m pretty baffled. If a new sort of specialized robot has been invented, why put it in a console? And what makes those legs move? There aren’t any casters.”
+<a id="page177"></a>“Don’t ask me.” Fitzgerald shrugged. “Check up tomorrow. That’s the first step. Naturally, I’m pretty baffled. If a new sort of specialized robot has been invented, why put it in a console? And what makes those legs move? There aren’t any casters.”
 
 “I’ve been wondering about that, too.”
 
@@ -4841,14 +4829,15 @@ Fitzgerald was willing, but the experiment proved impossible. The presumably woo
 
 “Want to stay at my place tonight?”
 
-“No-no. No. I guess not. The—robot can’t hurt me.”
+“N-no. No. I guess not. The—robot can’t hurt me.”
 
 “I don’t think it wants to. It’s been helping you, hasn’t it?”
 
-“Yeah,” Kerry said, and went o'ff to mix another drink.
+“Yeah,” Kerry said, and went off to mix another drink.
 
 The rest of the conversation was inconclusive. Fitzgerald, several hours later, went home rather worried. He wasn’t as casual as he had pretended, for the sake of Kerry’s nerves. The impingement of something so entirely unexpected on normal life was subtly frightening. And yet, as he had said, the robot didn’t seem menacing.
 
+.space
 Kerry went to bed, with a new detective mystery. The radio followed him into the bedroom and gently took the book out of his hand. Kerry instinctively snatched for it.
 
 “Hey!” he said. “What the devil—”
@@ -4861,7 +4850,7 @@ He was allowed only one cup of coffee. The radio appeared, reprovingly took the 
 
 That was quite enough for Kerry Westerfield. He found his hat and topcoat and almost ran out of the house. He had a horrid feeling that the radio might follow him, but it didn’t, luckily for his sanity. He was beginning to be worried.
 
-During the morning he found time to telephone Mideast-em. The salesman knew nothing. It was a standard model combination, the latest. If it wasn’t giving satisfaction, of course, he’d be glad to—
+During the morning he found time to telephone <a id="page178"></a>Mideastern. The salesman knew nothing. It was a standard model combination, the latest. If it wasn’t giving satisfaction, of course, he’d be glad to—
 
 “It’s O.K.,” Kerry said. “But who made the thing? That’s what I want to find out.”
 
@@ -4877,6 +4866,7 @@ But Lloyd wasn’t very helpful. After much thought, he remembered that the comb
 
 “Don’t forget,” Kerry said, and went back to his class. The lecture on the Venerable Bede wasn’t too successful.
 
+.space
 At lunch he saw Fitzgerald, who seemed relieved when Kerry came over to his table. “Find out any more about your pet robot?” the psychology professor demanded.
 
 No one else was within hearing. With a sigh Kerry sat down and lit a cigarette. “Not a thing. It’s a pleasure to be able to do this myself.” He drew smoke into his lungs. “I phoned the company.”
@@ -4887,17 +4877,17 @@ No one else was within hearing. With a sigh Kerry sat down and lit a cigarette. 
 
 “That may be significant,” Fitzgerald said.
 
-Kerry told the other about the incidents of the book and i the coffee, and Fitzgerald squinted thoughtfully at his > milk. “I’ve given you some psych tests. Too much stimula-tion isn’t good for you.”
+Kerry told the other about the incidents of the book and the coffee, and Fitzgerald squinted thoughtfully at his milk. “I’ve given you some psych tests. Too much stimulation isn’t good for you.”
 
 “A detective yarn!”
 
-“Carrying it a bit to extremes, I’ll admit. But I can understand why the robot acted that way, though I dunnoi how it managed it.” He hesitated. “Without intelligence,, that is.”
+“Carrying it a bit to extremes, I’ll admit. But I can understand why the robot acted that way, though I dunno how it managed it.” He hesitated. “Without intelligence, that is.”
 
 “Intelligence?” Kerry licked his lips. “I’m not so sure that it’s just a machine. And I’m not crazy.”
 
-“No, you’re not. But you say the robot was in the front: room. How could it tell what you were reading?”
+“No, you’re not. But you say the robot was in the front room. How could it tell what you were reading?”
 
-“Short of X-ray vision and superfast scanning and assimilative powers, I can’t imagine. Perhaps it doesn’t want I me to read anything.”
+<a id="page179"></a>“Short of X-ray vision and superfast scanning and assimilative powers, I can’t imagine. Perhaps it doesn’t want me to read anything.”
 
 “You’ve said something,” Fitzgerald grunted. “Know much about theoretical machines of that type?”
 
@@ -4909,11 +4899,11 @@ Kerry told the other about the incidents of the book and i the coffee, and Fitzg
 
 “I’ve thought so. But I’d like to find out where your radio came from.”
 
-A page came over. “Telephone call for Mr. Wester-field.”
+A page came over. “Telephone call for Mr. Westerfield.”
 
 Kerry excused himself and left. When he returned, there was a puzzled frown knitting his dark brows. Fitzgerald looked at him inquiringly.
 
-“Guy named Lloyd, at the Mideastem plant. I was talking to him about the radio.”
+“Guy named Lloyd, at the Mideastern plant. I was talking to him about the radio.”
 
 “Any luck?”
 
@@ -4933,7 +4923,7 @@ Kerry shook his head. “No. Well, not much. He didn’t know who had built the 
 
 They looked at one another.
 
-Fitzgerald said. “I’d give fifty bucks to find out whether that robot was really built only two weeks ago.”
+<a id="page180"></a>Fitzgerald said. “I’d give fifty bucks to find out whether that robot was really built only two weeks ago.”
 
 “Why?”
 
@@ -4941,11 +4931,11 @@ Fitzgerald said. “I’d give fifty bucks to find out whether that robot was re
 
 “It saw me light one.”
 
-“And followed the example. The dishwashing—hm-mm. Induction, I suppose. If that gadget has been trained, it’s a robot. If it hasn’t—” Fitzgerald stopped.
+“And followed the example. The dishwashing—hm-m-m. Induction, I suppose. If that gadget has been trained, it’s a robot. If it hasn’t—” Fitzgerald stopped.
 
 Kerry blinked. “Yes?”
 
-“I don’t know what the devil it is. It bears the same relation to a robot that we bear to Eohippus. One thing I do know, Kerry; it’s very probable that no scientist todav has the knowledge it would take to make a—a thing like that.”
+“I don’t know what the devil it is. It bears the same relation to a robot that we bear to Eohippus. One thing I do know, Kerry; it’s very probable that no scientist today has the knowledge it would take to make a—a thing like that.”
 
 “You’re arguing in circles,” Kerry said. “It was made.”
 
@@ -4963,17 +4953,13 @@ Two hours later a taxi let Kerry out at his door. He was remarkably drunk. Thing
 
 He switched on a lamp.
 
-The radio came forward to meet him. Tentacles, thin but strong as metal, coiled gently around his body, holding him motionless. A pang of violent fear struck through Kerry. He struggled desperately and tried to yell, but his throat
-
-was dry.
+The radio came forward to meet him. Tentacles, thin but strong as metal, coiled gently around his body, holding him motionless. A pang of violent fear struck through Kerry. He struggled desperately and tried to yell, but his throat was dry.
 
 From the radio panel a beam of yellow light shot out, blinding the man. It swung down, aimed at his chest. Abruptly a queer taste was perceptible under Kerry’s tongue.
 
-After a minute or so, the ray clicked out, the tentacles flashed back out of sight and the console returned to its
+After a minute or so, the ray clicked out, the tentacles flashed back out of sight and the console returned to its <a id="page181"></a>corner. Kerry staggered weakly to a chair and relaxed, gulping.
 
-corner. Kerry staggered weakly to a chair and relaxed, gulping.
-
-He was sober. Which was quite impossible. Fourteen brandies infiltrate a definite amount of alcohol into the system. One can’t wave a magic wand and instantly reach a | state of sobriety. Yet that was exactly what had happened.
+He was sober. Which was quite impossible. Fourteen brandies infiltrate a definite amount of alcohol into the system. One can’t wave a magic wand and instantly reach a state of sobriety. Yet that was exactly what had happened.
 
 The—robot was trying to be helpful. Only Kerry would have preferred to remain drunk.
 
@@ -4985,9 +4971,9 @@ Kerry located a history twice as thick.
 
 Reaction time, ten seconds.
 
-Uh-huh. So the robot did read the books. That meant X-ray vision and superswift reactions. Jumping Jehosha-phat!
+Uh-huh. So the robot did read the books. That meant X-ray vision and superswift reactions. Jumping Jehoshaphat!
 
-Kerry tested more books, wondering what the criterion was. Alice in Wonderland was snatched from his hands; Millay’s poems were not. He made a list, with two columns, for future reference.
+Kerry tested more books, wondering what the criterion was. *Alice in Wonderland* was snatched from his hands; Millay’s poems were not. He made a list, with two columns, for future reference.
 
 The robot, then, was not merely a servant. It was a censor. But what was the standard of comparison?
 
@@ -4997,23 +4983,24 @@ After a while he remembered his lecture tomorrow, and thumbed through his notes.
 
 Kerry stood biting his lip. This was a bit too much. The damned robot was a monitor. He sidled towards the book, snatched it and was out in the hall before the radio could move.
 
-The thing was coming after him. He could hear the soft padding of it—its feet. Kerry scurried into the bedroom and locked the door. He waited, heart thumping, as the knob was tried gently.
+<a id="page182"></a>The thing was coming after him. He could hear the soft padding of its—its feet. Kerry scurried into the bedroom and locked the door. He waited, heart thumping, as the knob was tried gently.
 
 A wire-thin cilium crept through the crack of the door and fumbled with the key. Kerry suddenly jumped forward and shoved the auxiliary bolt into position. But that didn’t help, either. The robot’s precision tools—the specialized antennae—slid it back; and then the console opened the door, walked into the room and came toward Kerry.
 
 He felt a touch of panic. With a little gasp he threw the book at the thing, and it caught it deftly. Apparently that was all that was wanted, for the radio turned and went out, rocking awkwardly on its rubbery legs, carrying the forbidden volume. Kerry cursed quietly.
 
+.space
 The phone rang. It was Fitzgerald.
 
 “Well? How’d you make out?”
 
-“Have you got a copy of Cassen’s Social Literature of the Ages?”
+“Have you got a copy of Cassen’s *Social Literature of the Ages*?”
 
 “I don’t think so, no. Why?”
 
 “I’ll get it in the University library tomorrow, then.” Kerry explained what had happened. Fitzgerald whistled softly.
 
-“Interfering, is it? Hm-m-m. I wonder . .
+“Interfering, is it? Hm-m-m. I wonder . . .”
 
 “I’m afraid of the thing.”
 
@@ -5033,17 +5020,17 @@ Fitzgerald didn’t laugh. Rather soberly, he suggested, “Suppose you spend th
 
 “No,” Kerry said, his voice stubborn. “No so-and-so radio’s going to chase me out of my house. I’ll take an ax to the thing first.”
 
-“We-ell, you know what you’re doing, I suppose. Phone : me if—if anything happens.”
+<a id="page183"></a>“We-ell, you know what you’re doing, I suppose. Phone me if—if anything happens.”
 
-“O.K.,” Kerry said, and hung up. He went into the living room and eyed the radio coldly. What the devil was it—and what was it trying to do? Certainly it wasn’t merely a robot. Equally certainly, it wasn’t alive, in the sense that | a colloid brain is alive.
+“O.K.,” Kerry said, and hung up. He went into the living room and eyed the radio coldly. What the devil was it—and what was it trying to do? Certainly it wasn’t merely a robot. Equally certainly, it wasn’t alive, in the sense that a colloid brain is alive.
 
-Lips thinned, he went over and fiddled with the dials and ! switches. A swing band’s throbbing, erratic tempo came ; from the console. He tried the shortwave band—nothing j unusual there. So?
+Lips thinned, he went over and fiddled with the dials and switches. A swing band’s throbbing, erratic tempo came from the console. He tried the shortwave band—nothing unusual there. So?
 
 So nothing. There was no answer.
 
 After a while he went to bed.
 
-At luncheon the next day he brought Cassen’s Social \ Literature to show Fitzgerald.
+At luncheon the next day he brought Cassen’s *Social Literature* to show Fitzgerald.
 
 “What about it?”
 
@@ -5059,19 +5046,21 @@ Kerry looked at him. “I don’t know.”
 
 Fitzgerald rumpled his gray hair, narrowing his eyes and watching the other man intently. “Come again. I don’t quite—”
 
-With angry patience, Kerry said. “This morning I went into the library and looked up this reference. I read it all right. But it didn’t mean anything to me. Just words. Know how it is when you’re fagged out and have been reading a lot? You’ll run into a sentence with a lot of subjunctive clauses, and it doesn’t percolate. Well, it was like that.”
+With angry patience, Kerry said, “This morning I went into the library and looked up this reference. I read it all right. But it didn’t mean anything to me. Just words. Know how it is when you’re fagged out and have been reading a lot? You’ll run into a sentence with a lot of subjunctive clauses, and it doesn’t percolate. Well, it was like that.”
 
 “Read it now,” Fitzgerald said quietly, thrusting the book across the table.
 
 Kerry obeyed, looking up with a wry smile. “No good.”
 
-“Read it aloud. I’ll go over it with you, step by step.” But that didn’t help. Kerry seemed utterly unable to assimilate the sense of the passage.
+“Read it aloud. I’ll go over it with you, step by step.”
+
+But that didn’t help. Kerry seemed utterly unable to assimilate the sense of the passage.
 
 “Semantic block, maybe,” Fitzgerald said, scratching his ear. “Is this the first time it’s happened?”
 
 “Yes—no. I don’t know.”
 
-“Got any classes this afternoon? Good. Let’s run over to your place.”
+<a id="page184"></a>“Got any classes this afternoon? Good. Let’s run over to your place.”
 
 Kerry thrust away his plate. “All right. I’m not hungry. Whenever you’re ready—”
 
@@ -5087,35 +5076,32 @@ Fitzgerald tapped his teeth with the pencil. “Hm-m-m. The first time the radio
 
 “Not that. I mean—what it said.”
 
-Kerry blinked. “What it said?” He hesitated. ‘“Psychology pattern checked and noted,’ or something like that. I thought Fd tuned in on some station and got part of a quiz program or something. You mean—”
+Kerry blinked. “What it said?” He hesitated. “ ‘Psychology pattern checked and noted,’ or something like that. I thought I’d tuned in on some station and got part of a quiz program or something. You mean—”
 
 “Were the words easy to understand? Good English?”
 
 “No, now that I remember it,” Kerry scowled. “They were slurred quite a lot. Vowels stressed.”
 
-“Uh-huh. Well, let’s get on.” They tried a word-association test
+“Uh-huh. Well, let’s get on.” They tried a word-association test.
 
 Finally Fitzgerald leaned back, frowning. “I want to check this stuff with the last tests I gave you a few months ago. It looks funny to me—damned funny. I’d feel a lot better if I knew exactly what memory was. We’ve done considerable work on mnemonics—artificial memory. Still, it may not be that at all.”
 
 “Eh?”
 
-“That—machine. Either it’s got an artificial memory, has been highly trained or else it’s adjusted to a different milieu and culture. It has affected you—quite a lot” Kerry licked dry lips. “How?”
+“That—machine. Either it’s got an artificial memory, has been highly trained or else it’s adjusted to a different milieu and culture. It has affected you—quite a lot.”
+
+Kerry licked dry lips. “How?”
 
 “Implanted blocks in your mind. I haven’t correlated them yet. When I do, we may be able to figure out some sort of answer. No, that thing isn’t a robot. It’s a lot more than that.”
 
-Kerry took out a cigarette; the console walked across the
+Kerry took out a cigarette; the console walked across the <a id="page185"></a>room and lit it for him. The two men watched with a faint shrinking horror.
 
-1 room and lit it for him. The two men watched with a faint j shrinking horror.
-
-“You’d better stay with me tonight,” Fitzgerald suggest-
-
-J ed.
+“You’d better stay with me tonight,” Fitzgerald suggested.
 
 “No,” Kerry said. He shivered.
 
-j The next day Fitzgerald looked for Kerry at lunch, but j the younger man did not appear. He telephoned the house,
-
-I and Martha answered the call.
+.space
+The next day Fitzgerald looked for Kerry at lunch, but the younger man did not appear. He telephoned the house, and Martha answered the call.
 
 “Hello! When did you get back?”
 
@@ -5129,7 +5115,7 @@ I and Martha answered the call.
 
 “I—I don’t know. Come right away.”
 
-“O.K.,” Fitzgerald said, and hung up, biting his lips. He was worried. When, a short while later, he rang the Wester-field bell, he discovered that his nerves were badly out of control. But sight of Martha reassured him.
+“O.K.,” Fitzgerald said, and hung up, biting his lips. He was worried. When, a short while later, he rang the Westerfield bell, he discovered that his nerves were badly out of control. But sight of Martha reassured him.
 
 He followed her into the living room. Fitzgerald’s glance went at once to the console, which was unchanged, and then to Kerry, seated motionless by a window. Kerry’s face had a blank, dazed look. His pupils were dilated, and he seemed to recognize Fitzgerald only slowly.
 
@@ -5147,11 +5133,11 @@ Fitzgerald sat down. “Have you noticed anything funny about the radio?”
 
 “If Kerry takes out a cigarette, the thing will light it for him. Want to see how it works?”
 
-“No-no. Yes. I suppose so.” Martha’s eyes were wide. Fitzgerald gave Kerry a cigarette. The expected happened.
+“N-no. Yes. I suppose so.” Martha’s eyes were wide.
 
-Martha didn’t say a word. When the console had re-
+Fitzgerald gave Kerry a cigarette. The expected happened.
 
-turned to its place, she shivered and went over to Kerry. He looked at her vaguely.
+Martha didn’t say a word. When the console had <a id="page186"></a>returned to its place, she shivered and went over to Kerry. He looked at her vaguely.
 
 “He needs a doctor, Fitz.”
 
@@ -5159,9 +5145,7 @@ turned to its place, she shivered and went over to Kerry. He looked at her vague
 
 “What is that thing?”
 
-“It’s more than a robot. And it’s been readjusting Kerry.
-
-I told you what’s happened. When I checked Kerry’s psychology patterns, I found that they’d altered. He’s lost most of his initiative.”
+“It’s more than a robot. And it’s been readjusting Kerry. I told you what’s happened. When I checked Kerry’s psychology patterns, I found that they’d altered. He’s lost most of his initiative.”
 
 “Nobody on earth could have made that—”
 
@@ -5187,7 +5171,7 @@ Fitzgerald said, “It’d be rather a shame to wreck it, but—” His look was
 
 The console moved. It came out from its corner with a sidling, rocking gait and walked toward Fitzgerald. As he sprang up, the whiplike tentacles flashed out and seized him. A pale ray shone into the man’s eyes.
 
-Almost instantly it vanished; the tentacles withdrew, and the radio returned to its place. Fitzgerald stood motionless. Martha was on her feet, one hand at her mouth.
+Almost instantly it vanished; the tentacles withdrew, and <a id="page187"></a>the radio returned to its place. Fitzgerald stood motionless. Martha was on her feet, one hand at her mouth.
 
 “Fitz!” Her voice shook.
 
@@ -5199,7 +5183,7 @@ Fitzgerald frowned a little. “Eh? Hurt? I don’t—”
 
 “The radio. What did it do?”
 
-He looked toward the console. “Something wrong with | it? Afraid I’m not much of a repairman, Martha.”
+He looked toward the console. “Something wrong with it? Afraid I’m not much of a repairman, Martha.”
 
 “Fitz.” She came forward and gripped his arm. “Listen to me.” Quick words spilled from her mouth. The radio. Kerry. Their discussion.
 
@@ -5207,12 +5191,13 @@ Fitzgerald looked at her blankly, as though he didn’t quite understand. “I g
 
 “The radio—you know! You said it changed Kerry—” Martha paused, staring at the man.
 
-Fitzgerald was definitely puzzled. Martha was acting strangely. Queer! He’d always considered her a pretty levelheaded girl. But now she was talking nonsense. At least, he couldn’t figure out the meaning of her words; there was no sense to them.
+Fitzgerald was definitely puzzled. Martha was acting strangely. Queer! He’d always considered her a pretty level-headed girl. But now she was talking nonsense. At least, he couldn’t figure out the meaning of her words; there was no sense to them.
 
 And why was she talking about the radio? Wasn’t it satisfactory? Kerry had said it was a good buy, with a fine tone and the latest gadgets in it. Fitzgerald wondered, for a fleeting second, if Martha had gone crazy.
 
 In any case, he was late for his class. He said so. Martha didn’t try to stop him when he went out. She was pale as chalk.
 
+.space
 Kerry took out a cigarette. The radio walked over and held a match.
 
 “Kerry!”
@@ -5223,9 +5208,7 @@ She stared at the—the radio. Mars? Another world—another civilization? What 
 
 Martha let herself out of the house and went to the garage. When she returned, a small hatchet was gripped tightly in her hand.
 
-Kerry watched. He saw Martha walk over to the radio
-
-and lift the hatchet. Then a beam of light shot out, and Martha vanished. A little dust floated up in the afternoon sunlight.
+Kerry watched. He saw Martha walk over to the radio <a id="page188"></a>and lift the hatchet. Then a beam of light shot out, and Martha vanished. A little dust floated up in the afternoon sunlight.
 
 “Destruction of life-form threatening attack,” the radio said, slurring the words together.
 
@@ -5243,9 +5226,9 @@ He sat down in the chair again, rubbing his forehead. His free hand brought up a
 
 Kerry made a choking, sick sound and flung himself out of the chair. He remembered now. He picked up the hatchet and sprang towards the console, teeth bared in a mirthless rictus.
 
-Again the light beam flashed out..
+Again the light beam flashed out.
 
-Kerry vanished. The hatchet thudded onto the carpet.
+Kerry vanished. The hatchet thudded on to the carpet.
 
 The radio walked back to its place and stood motionless once more. A faint clicking proceeded from its radioatomic brain.
 
@@ -5253,6 +5236,7 @@ The radio walked back to its place and stood motionless once more. A faint click
 
 Click.
 
+.space
 “We’ll take it,” the boy said.
 
 “You won’t be making a mistake,” smiled the rental agent. “It’s quiet, isolated and the price is quite reasonable.”
@@ -5261,21 +5245,19 @@ Click.
 
 The agent shrugged. “Of course, an unfurnished place would run less. But—”
 
-“We haven’t been married long enough to have fumi-ture,” the boy grinned. He put an arm around his wife.
-
-' “Like it, Hon?”
+“We haven’t been married long enough to have any <a id="page189"></a>furniture,” the boy grinned. He put an arm around his wife. “Like it, Hon?”
 
 “Hm-m-m. Who lived here before?”
 
-The agent scratched his cheek. “Let’s see. Some people named Westerfield, I think. It was given to me for listing I just about a week ago. Nice place. If I didn’t own my own : house, I’d jump at it myself.”
+The agent scratched his cheek. “Let’s see. Some people named Westerfield, I think. It was given to me for listing just about a week ago. Nice place. If I didn’t own my own house, I’d jump at it myself.”
 
-1 “Nice radio,” the boy said. “Late model, isn’t it?” He went over to examine the console.
+“Nice radio,” the boy said. “Late model, isn’t it?” He went over to examine the console.
 
 “Come along,” the girl urged. “Let’s look at the kitchen again.”
 
 “O.K., Hon.”
 
-They went out of the room. From the hall came the sound of the agent’s smooth voice, growing fainter. Warm : afternoon sunlight slanted through the windows.
+They went out of the room. From the hall came the sound of the agent’s smooth voice, growing fainter. Warm afternoon sunlight slanted through the windows.
 
 For a moment there was silence. Then—
 
@@ -5287,41 +5269,39 @@ a_gnome_there_was
 
 # <a id="page190"></a>A Gnome There Was
 
-Tim Crockett should never have sneaked into the mine on Domsef Mountain. What is winked at in California may have disastrous results in the coal mines of Pennslyvania. Especially when gnomes are involved.
+.fl
+<span class="smallcaps">Tim Crockett should</span> never have sneaked into the mine on Dornsef Mountain. What is winked at in California may have disastrous results in the coal mines of Pennsylvania. Especially when gnomes are involved.
 
 Not that Tim Crockett knew about the gnomes. He was just investigating conditions among the lower classes, to use his own rather ill-chosen words. He was one of a group of southern Californians who had decided that labor needed them. They were wrong. They needed labor—at least eight hours of it a day.
 
-Crockett, like his colleagues, considered the laborer a combination of a gorilla and The Man with the Hoe, probably numbering the Kallikaks among his ancestors. He spoke fierily of down-trodden minorities, wrote incendiary articles for the group’s organ, Earth, and deftly maneuvered himself out of entering his father’s law office as a clerk. He had, he said, a mission. Unfortunately, he got little sympathy from either the workers or their oppressors.
+Crockett, like his colleagues, considered the laborer a combination of a gorilla and The Man with the Hoe, probably numbering the Kallikaks among his ancestors. He spoke fierily of down-trodden minorities, wrote incendiary articles for the group’s organ, *Earth*, and deftly maneuvered himself out of entering his father’s law office as a clerk. He had, he said, a mission. Unfortunately, he got little sympathy from either the workers or their oppressors.
 
 A psychologist could have analyzed Crockett easily enough. He was a tall, thin, intense-looking young man, with rather beady little eyes, and a nice taste in neckties. All he needed was a vigorous kick in the pants.
 
 But definitely not administered by a gnome!
 
-He was junketing through the country, on his father’s money, investigating labor conditions, to the profound annoyance of such laborers as he encountered. It was with this idea in mind that he surreptitiously got into the Ajax coal mine—or, at least, one shaft of it—after disguising himself as a miner and rubbing his face well with black
+He was junketing through the country, on his father’s money, investigating labor conditions, to the profound annoyance of such laborers as he encountered. It was with this idea in mind that he surreptitiously got into the Ajax coal mine—or, at least, one shaft of it—after disguising himself as a miner and rubbing his face well with black <a id="page191"></a>dust. Going down in the lift, he looked singularly untidy in the midst of a group of well-scrubbed faces. Miners look dirty only after a day’s work.
 
-fi dust. Going down in the lift, he looked singularly untidy in i the midst of a group of well-scrubbed faces. Miners look dirty only after a day’s work.
+Dornsef Mountain is honeycombed, but not with the shafts of the Ajax Company. The gnomes have ways of blocking their tunnels when humans dig too close. The whole place was a complete confusion to Crockett. He let himself drift along with the others, till they began to work. A filled car rumbled past on its tracks. Crockett hesitated, and then sidled over to a husky specimen who seemed to have the marks of a great sorrow stamped on his face.
 
-Domsef Mountain is honeycombed, but not with the ■\ shafts of the Ajax Company. The gnomes have ways of ! blocking their tunnels when humans dig too close. The j whole place was a complete confusion to Crockett. He let himself drift along with the others, till they began to work.
+“Look,” he said, “I want to talk to you.”
 
-; A filled car rumbled past on its tracks. Crockett hesitated,
-
-| and then sidled over to a husky specimen who seemed to ! have the marks of a great sorrow stamped on his face. “Look,” he said, “I want to talk to you.”
-
-“Inglis?” asked the other inquiringly. “Viskey. Chin, i Vine. Hell.”
+“Inglis?” asked the other inquiringly. “Viskey. Chin. Vine. Hell.”
 
 Having thus demonstrated his somewhat incomplete command of English, he bellowed hoarsely with laughter and returned to work, ignoring the baffled Crockett, who turned away to find another victim. But this section of the mine seemed deserted. Another loaded car rumbled past, and Crockett decided to see where it came from. He found out, after banging his head painfully and falling flat at least five times.
 
 It came from a hole in the wall. Crockett entered it, and simultaneously heard a hoarse cry from behind him. The unknown requested Crockett to come back.
 
-“So I can break your slab-sided neck,” he promised, adding a stream of sizzling profanity. “Come outa there!” Crockett cast one glance back, saw a gorillalike shadow lurching after him, and instantly decided that his stratagem had been discovered. The owners of the Ajax mine had sent a strong-arm man to murder him—or, at least, to beat him to a senseless pulp. Terror lent wings to Crockett’s flying feet. He rushed on, frantically searching for a side tunnel in which he might lose himself. The bellowing from behind re-echoed against the walls. Abruptly Crockett caught a significant sentence clearly.
+“So I can break your slab-sided neck,” he promised, adding a stream of sizzling profanity. “Come outa there!”
+
+Crockett cast one glance back, saw a gorillalike shadow lurching after him, and instantly decided that his stratagem had been discovered. The owners of the Ajax mine had sent a strong-arm man to murder him—or, at least, to beat him to a senseless pulp. Terror lent wings to Crockett’s flying feet. He rushed on, frantically searching for a side tunnel in which he might lose himself. The bellowing from behind re-echoed against the walls. Abruptly Crockett caught a significant sentence clearly.
 
 “—before that dynamite goes off!”
 
 It was at that exact moment that the dynamite went off.
 
-Crockett, however, did not know it. He discovered, quite briefly, that he was flying. Then he was halted, with painful suddenness, by the roof. After that he knew nothing at all,
-
-till he recovered to find a head regarding him steadfastly.
+.space
+Crockett, however, did not know it. He discovered, quite briefly, that he was flying. Then he was halted, with painful suddenness, by the roof. After that he knew nothing at all, <a id="page192"></a>till he recovered to find a head regarding him steadfastly.
 
 It was not a comforting sort of head—not one at which you would instinctively clutch for companionship. It was, in fact, a singularly odd, if not actually revolting, head. Crockett was too much engrossed with staring at it to realize that he was actually seeing in the dark.
 
@@ -5335,23 +5315,22 @@ He blinked, and when he reopened his eyes, the head had vanished. This was a rel
 
 Crockett sat up, groaning. Where was this curious silvery radiance coming from? It was like daylight on a foggy afternoon, coming from nowhere in particular, and throwing no shadows. “Radium,” thought Crockett, who knew very little of mineralogy.
 
-He was in a shaft that stretched ahead into dimness till it made a sharp turn perhaps fifty feet away. Behind him—behind him the roof had fallen. Instantly Crockett began to experience difficulty in breathing. He flung himself upon the rubbly mound, tossing rocks frantically here and there, gasping and making hoarse inarticulate noises.
+He was in a shaft that stretched ahead into dimness till it made a sharp turn perhaps fifty feet away. Behind him—behind him the roof had fallen. Instantly Crockett began to experience difficulty in breathing. He flung himself upon the rubbly mound, tossing rocks frantically here and there, gasping and making hoarse, inarticulate noises.
 
-He became aware, presently, of his hands. His movements slowed till he remained perfectly motionless in a half-crouching posture, glaring at the large, knobbly, and surprising objects that grew from his wrists. Could he, during his period of unconsciousness, have acquired mittens? Even as the thought came to him, Crockett realized that no mittens ever knitted resembled in the slightest degree what
+He became aware, presently, of his hands. His movements slowed till he remained perfectly motionless, in a half-crouching posture, glaring at the large, knobbly, and surprising objects that grew from his wrists. Could he, during his period of unconsciousness, have acquired mittens? Even as the thought came to him, Crockett realized that no mittens ever knitted resembled in the slightest degree what <a id="page193"></a>he had a right to believe to be his hands. They twitched slightly.
 
-tie had a right to believe to be his hands. They twitched j slightly.
+Possibly they were caked with mud—no. It wasn’t that. His hands had—altered. They were huge, gnarled, brown objects, like knotted oak roots. Sparse black hairs sprouted on their backs. The nails were definitely in need of a manicure—preferably with a chisel.
 
-I Possibly they were caked with mud—no. It wasn’t that His hands had—altered. They were huge, gnarled, brown objects, like knotted oak roots. Sparse black hairs sprouted jon their backs. The nails were definitely in need of a mani-jcure—preferably with a chisel.
-
-I Crockett looked down at himself. He made soft cheeping (noises, indicative of disbelief. He had squat bow legs, thick i and strong, and no more than two feet long—less, if anything. Uncertain with disbelief, Crockett explored his body, i It had changed—certainly not for the better.
+Crockett looked down at himself. He made soft cheeping noises, indicative of disbelief. He had squat bow legs, thick and strong, and no more than two feet long—less, if anything. Uncertain with disbelief, Crockett explored his body. It had changed—certainly not for the better.
 
 He was slightly more than four feet high, and about three feet wide, with a barrel chest, enormous splay feet, stubby thick legs, and no neck whatsoever. He was wearing red sandals, blue shorts, and a red tunic which left his lean but sinewy arms bare. His head—
 
-Turnip-shaped. The mouth—Yipel Crockett had inadvertently put his fist clear into it. He withdrew the offending hand instantly, stared around in a dazed fashion, and collapsed on the ground. It couldn’t be happening. It was quite impossible. Hallucinations. He was dying of asphyxiation, and delusions were preceding his death.
+Turnip-shaped. The mouth—*Yipe!* Crockett had inadvertently put his fist clear into it. He withdrew the offending hand instantly, stared around in a dazed fashion, and collapsed on the ground. It couldn’t be happening. It was quite impossible. Hallucinations. He was dying of asphyxiation, and delusions were preceding his death.
 
+.space
 Crockett shut his eyes, again convinced that his lungs were laboring for breath. “I’m dying,” he said. “I c-can’t breathe.”
 
-A contemptuous voice said, “I hope you don’t think you’re breathing airl”
+A contemptuous voice said, “I hope you don’t think you’re breathing *air!*”
 
 “I’m n-not—” Crockett didn’t finish the sentence. His eyes popped again. He was hearing things.
 
@@ -5359,39 +5338,41 @@ He heard it again. “You’re a singularly lousy specimen of gnome,” the voic
 
 Crockett, endeavoring to lick his dry lips, was horrified to discover the end of his moist tongue dragging limply over his eyes. He whipped it back, with a loud smacking noise, and managed to sit up. Then he remained perfectly motionless, staring.
 
-The head had reappeared. This time there was a body / under it.
+<a id="page194"></a>The head had reappeared. This time there was a body under it.
 
-“I’m Gru Magru,” said the head chattily. “You’ll be given a gnomic name, of course, unless your own is gutturalj. enough. What is it?”
+“I’m Gru Magru,” said the head chattily. “You’ll be given a gnomic name, of course, unless your own is guttural enough. What is it?”
 
-“Crockett,” the man responded, in a stunned, automatic  manner.
+“Crockett,” the man responded, in a stunned, automatic manner.
 
 “Hey?”
 
 “Crockett.”
 
-“Stop making noises like a frog and—oh, I see. Crockett. Fair enough. Now get up and follow me or I’ll kick the£ pants off you.”
+“Stop making noises like a frog and—oh, I see. Crockett. Fair enough. Now get up and follow me or I’ll kick the pants off you.”
 
-But Crockett did not immediately rise. He was watching Gru Magru—obviously a gnome. Short, squat and stunted,, the being’s figure resembled a bulging little barrel, topped by an inverted turnip. The hair grew up thickly to a peaks—the root, as it were. In the turnip face was a loose, immense slit of a mouth, a button of a nose, and two very} large eyes.
+But Crockett did not immediately rise. He was watching Gru Magru—obviously a gnome. Short, squat and stunted, the being’s figure resembled a bulging little barrel, topped by an inverted turnip. The hair grew up thickly to a peak—the root, as it were. In the turnip face was a loose, immense slit of a mouth, a button of a nose, and two very large eyes.
 
-“Get wp!” Gru Magru said.
+“Get *up!*” Gru Magru said.
 
 This time Crockett obeyed, but the effort exhausted him completely. If he moved again, he thought, he would go mad. It would be just as well. Gnomes—
 
-Gru Magru planted a large splay foot where it would da the most good, and Crockett described an arc which ended at a jagged boulder fallen from the roof. “Get up,” the gnome said, with gratuitous bad temper, “or I’ll kick you again. It’s bad enough to have an outlying prospect patrol, where I might run into a man any time, with—Up\ Or—’
+Gru Magru planted a large splay foot where it would do the most good, and Crockett described an arc which ended at a jagged boulder fallen from the roof. “Get up,” the gnome said, with gratuitous bad temper, “or I’ll kick you again. It’s bad enough to have an outlying prospect patrol, where I might run into a man any time, with—*Up*! Or—”
 
 Crockett got up. Gru Magru took his arm and impelled him into the depths of the tunnel.
 
-“Well, you’re a gnome now,” he said. “It’s the Nid law: Sometimes I wonder if it’s worth the trouble. But I supposed it is—since gnomes can’t propagate, and the average population has to be kept up somehow.”
+“Well, you’re a gnome now,” he said. “It’s the Nid law. Sometimes I wonder if it’s worth the trouble. But I suppose it is—since gnomes can’t propagate, and the average population has to be kept up somehow.”
 
 “I want to die,” Crockett said wildly.
 
-Gru Magru laughed. “Gnomes can’t die. They’re immortal, till the Day. Judgment Day, I mean.”
+Gru Magru laughed. “Gnomes *can’t* die. They’re immortal, till the Day. Judgment Day, I mean.”
 
-“You’re not logical,” Crockett pointed out, as though by disproving one factor he could automatically disprove the whole fantastic business. “You’re either flesh and blood |nd have to die eventually, or you’re not, and then you’re Hot real.”
+“You’re not logical,” Crockett pointed out, as though by disproving one factor he could automatically disprove the whole fantastic business. “You’re either flesh and blood <a id="page195"></a>and have to die eventually, or you’re not, and then you’re not real.”
 
-!t “Oh, we’re flesh and blood, right enough,” Gru Magru |aid. “But we’re not mortal. There’s a distinction. Not that I’ve anything against some mortals,” he hastened to explain. “Bats, now—and owls—they’re fine. But men!” He jhuddered. “No gnome can stand the sight of a man.”
+“Oh, we’re flesh and blood, right enough,” Gru Magru said. “But we’re not mortal. There’s a distinction. Not that I’ve anything against some mortals,” he hastened to explain. “Bats, now—and owls—they’re fine. But men!” He shuddered. “No gnome can stand the sight of a man.”
 
-I Crockett clutched at a straw. “I’m a man.” i “You were, you mean,” Gru said. “Not a very good specimen, either, for my ore. But you’re a gnome now. It’s [the Nid law.”
+Crockett clutched at a straw. “I’m a man.”
+
+“You were, you mean,” Gru said. “Not a very good specimen, either, for my ore. But you’re a gnome now. It’s the Nid law.”
 
 “You keep talking about the Nid law,” Crockett complained.
 
@@ -5409,9 +5390,9 @@ He was almost running now, dragging the wretched Crockett after him. The new gno
 
 “Well, it isn’t dark—”
 
-“Of course it’s dark,” the gnome snapped. “How could ve see if it wasn’t dark?”
+“Of course it’s dark,” the gnome snapped. “How could we see if it wasn’t dark?”
 
-There was no possible answer to this, except, Crockett thought wildly, a frantic shriek. And he needed all his breath for running. They were in a labyrinth now, turning! and twisting and doubling through innumerable tunnels.; and Crockett knew he could never retrace his steps. He re-' gretted having left the scene of the cave-in. But how could he have helped doing so?
+There was no possible answer to this, except, Crockett <a id="page196"></a>thought wildly, a frantic shriek. And he needed all his breath for running. They were in a labyrinth now, turning and twisting and doubling through innumerable tunnels, and Crockett knew he could never retrace his steps. He regretted having left the scene of the cave-in. But how could he have helped doing so?
 
 “Hurry!” Gru Magru urged. “Hurry!”
 
@@ -5419,25 +5400,26 @@ There was no possible answer to this, except, Crockett thought wildly, a frantic
 
 “There’s a fight going on!” the gnome said.
 
-Just then they rounded a corner and almost blundered into the fight. A seething mass of gnomes filled the tunnel! battling with frantic fury. Red and blue pants and tunics moved in swift patchwork frenzy; turnip heads popped up and down vigorously. It was apparently a free-for-all.
+.space
+Just then they rounded a corner and almost blundered into the fight. A seething mass of gnomes filled the tunnel, battling with frantic fury. Red and blue pants and tunics moved in swift patchwork frenzy; turnip heads popped up and down vigorously. It was apparently a free-for-all.
 
-“See!” Gru gloated. “A fight! I could smell it six tun-; nels away. Oh, a beauty!” He ducked as a malicious-looking little gnome sprang out of the huddle to seize a rock and hurl it with vicious accuracy. The missile missed its mark, and Gru, neglecting his captive, immediately hurled himself upon the little gnome, bore him down on the cavei floor, and began to beat his head against it. Both parties shrieked at the tops of their voices, which were lost in the deafening din that resounded through the tunnel.
+“See!” Gru gloated. “A fight! I could smell it six tunnels away. Oh, a beauty!” He ducked as a malicious-looking little gnome sprang out of the huddle to seize a rock and hurl it with vicious accuracy. The missile missed its mark, and Gru, neglecting his captive, immediately hurled himself upon the little gnome, bore him down on the cave floor, and began to beat his head against it. Both parties shrieked at the tops of their voices, which were lost in the deafening din that resounded through the tunnel.
 
-“Oh—my,” Crockett said weakly. He stood staring? which was a mistake. A very large gnome emerged from the pile, seized Crockett by the feet, and threw him away^ The terrified inadvertent projectile sailed through the tun-i nel to crash heavily into something which said, “Whoo-) dooj!” There was a tangle of malformed arms and legs
+“Oh—my,” Crockett said weakly. He stood staring, which was a mistake. A very large gnome emerged from the pile, seized Crockett by the feet, and threw him away. The terrified inadvertent projectile sailed through the tunnel to crash heavily into something which said, *“Whoo-doof!”* There was a tangle of malformed arms and legs.
 
-Crockett arose to find that he had downed a vicioussl looking gnome with flaming red hair and four large diail mond buttons on his tunic. This repulsive creature lay motionless, out for the count. Crockett took stock of his injuries-—there were none. His new body was hardy, anyway
+Crockett arose to find that he had downed a vicious-looking gnome with flaming red hair and four large diamond buttons on his tunic. This repulsive creature lay motionless, out for the count. Crockett took stock of his injuries—there were none. His new body was hardy, anyway.
 
 “You saved me!” said a new voice. It belonged to a—lady gnome. Crockett decided that if there was anything uglier than a gnome, it was the female of the species. The creature stood crouching just behind him, clutching a large rock in one capable hand.
 
 Crockett ducked.
 
-“I won’t hurt you,” the other howled above the din that silled the passage. “You saved me! Mugza was trying to |mll my ears off—oh! He’s waking up!”
+“I won’t hurt you,” the other howled above the din that <a id="page197"></a>filled the passage. “You saved me! Mugza was trying to pull my ears off—oh! He’s waking up!”
 
-If The red-haired gnome was indeed recovering conscious-ijess. His first act was to draw up his feet and, without rising, kick Crockett clear across the tunnel. The feminine jpiome immediately sat on Mugza’s chest and pounded his head with the rock till he subsided.
+The red-haired gnome was indeed recovering consciousness. His first act was to draw up his feet and, without rising, kick Crockett clear across the tunnel. The feminine gnome immediately sat on Mugza’s chest and pounded his head with the rock till he subsided.
 
-I Then she arose. “You’re not hurt? Good! I’m Brockle jBuhn . . . Oh, look! He’ll have his head off in a min-jite!”
+Then she arose. “You’re not hurt? Good! I’m Brockle Buhn . . . Oh, look! He’ll have his head off in a minute!”
 
-I Crockett turned to see that his erstwhile guide, Gru Ma-gru, was gnomefully tugging at the head of an unidentified opponent, attempting, apparently, to twist it clear off. ‘What’s it all about?” Crockett howled. “Uh—Brockle Buhn! Brockle Buhn!”
+Crockett turned to see that his erstwhile guide, Gru Magru, was gnomefully tugging at the head of an unidentified opponent, attempting, apparently, to twist it clear off. “What’s it all about?” Crockett howled. “Uh—Brockle Buhn! *Brockle Buhn!*”
 
 She turned unwillingly. “What?”
 
@@ -5455,96 +5437,95 @@ She turned unwillingly. “What?”
 
 “A—kiss?” Crockett repeated, in a baffled manner.
 
-“Yes. I was listening inside a knoll once, and heard two luman beings talking—male and female, by their voices. I lidn’t dare look at them, of course, but the man asked the voman for a kiss.”
+“Yes. I was listening inside a knoll once, and heard two human beings talking—male and female, by their voices. I didn’t dare look at them, of course, but the man asked the woman for a kiss.”
 
-“Oh,” Crockett said, rather blankly. “He asked for a riss, eh?”
+“Oh,” Crockett said, rather blankly. “He asked for a kiss, eh?”
 
-“And then there was a smacking noise and the woman ;aid it was wonderful. I’ve wondered ever since. Because if my gnome asked me for a kiss, I wouldn’t know what he neant.”
+“And then there was a smacking noise and the woman said it was wonderful. I’ve wondered ever since. Because if any gnome asked me for a kiss, I wouldn’t know what he meant.”
 
-“Gnomes don’t kiss?” Crockett asked in a perfunctory vay.
+“Gnomes don’t kiss?” Crockett asked in a perfunctory way.
 
-“Gnomes dig,” said Brockle Buhn. “And we eat. I like o eat. Is a kiss like mud soup?”
+“Gnomes dig,” said Brockle Buhn. “And we eat. I like to eat. Is a kiss like mud soup?”
 
-“Well, not exactly.” Somehow Crockett managed to ex-: plain the mechanics of osculation.
+<a id="page198"></a>“Well, not exactly.” Somehow Crockett managed to explain the mechanics of osculation.
 
-The gnome remained silent, pondering deeply. At last she said, with the air of one bestowing mud soup upon E hungry applicant, “I’ll give you a kiss.”
+The gnome remained silent, pondering deeply. At last she said, with the air of one bestowing mud soup upon a hungry applicant, “I’ll give you a kiss.”
 
-Crockett had a nightmare picture of his whole head being engulfed in that enormous maw. He backed away:, “No-no,” he got out. “I—I’d rather not.”
+Crockett had a nightmare picture of his whole head being engulfed in that enormous maw. He backed away. “N-no,” he got out. “I—I’d rather not.”
 
-“Then let’s fight,” said Brockle Buhn, without rancor’ and swung a knotted fist which smacked painfully athwart Crockett’s ear. “Oh, no,” she said regretfully, turning] away. “The fight’s over. It wasn’t very long, was it?”
+“Then let’s fight,” said Brockle Buhn, without rancor, and swung a knotted fist which smacked painfully athwart Crockett’s ear. “Oh, no,” she said regretfully, turning away. “The fight’s over. It wasn’t very long, was it?”
 
-Crockett, rubbing his mangled ear, saw that in every direction gnomes were picking themselves up and hurrying off about their business. They seemed to have forgotten all about the recent conflict. The tunnel was once more silent; save for the padpadding of gnomes’ feet on the rock. Gru Magru came over, grinning happily.
+.space
+Crockett, rubbing his mangled ear, saw that in every direction gnomes were picking themselves up and hurrying off about their business. They seemed to have forgotten all about the recent conflict. The tunnel was once more silent, save for the pad-padding of gnomes’ feet on the rock. Gru Magru came over, grinning happily.
 
-“Hello, Brockle Buhn,” he greeted. “A good fight: Who’s this?” He looked down at the prostrate body of Mugza, the red-haired gnome.
+“Hello, Brockle Buhn,” he greeted. “A good fight. Who’s this?” He looked down at the prostrate body of Mugza, the red-haired gnome.
 
 “Mugza,” said Brockle Buhn. “He’s still out. Let’s kick him.”
 
-They proceeded to do it with vast enthusiasm, while Crockett watched and decided never to allow himself to be knocked unconscious. It definitely wasn’t safe. At last, however, Gru Magru tired of the sport and took Crocked by the arm again. “Come along,” he said, and they sauntered along the tunnel, leaving Brockle Buhn jumping up and down on the senseless Mugza’s stomach.
+They proceeded to do it with vast enthusiasm, while Crockett watched and decided never to allow himself to be knocked unconscious. It definitely wasn’t safe. At last, however, Gru Magru tired of the sport and took Crockett by the arm again. “Come along,” he said, and they sauntered along the tunnel, leaving Brockle Buhn jumping up and down on the senseless Mugza’s stomach.
 
 “You don’t seem to mind hitting people when they’re knocked out,” Crockett hazarded.
 
-“It’s much more fun,” Gru said happily. “That way yor can tell just where you want to hit ’em. Come along. YouT have to be inducted. Another day, another gnome. Keeps the population stable,” he explained, and fell to humming i little song.
+“It’s *much* more fun,” Gru said happily. “That way you can tell just where you want to hit ’em. Come along. You’ll have to be inducted. Another day, another gnome. Keeps the population stable,” he explained, and fell to humming a little song.
 
-“Look,” Crockett said. “I just thought of something You say human beings are turned into gnomes to keep th< population stable. But if gnomes don’t die, doesn’t tha
+“Look,” Crockett said. “I just thought of something. You say human beings are turned into gnomes to keep the population stable. But if gnomes don’t die, doesn’t that <a id="page199"></a>mean that there are more gnomes now than ever? The population keeps rising, doesn’t it?”
 
-si ean that there are more gnomes now than ever? The pop-ation keeps rising, doesn’t it?”
+“Be still,” Gru Magru commanded. “I’m singing.”
 
-I “Be still,” Gru Magru commanded. “I’m singing.”
+It was a singularly tuneless song. Crockett, his thoughts veering madly, wondered if the gnomes had a national anthem. Probably “Rock Me to Sleep.” Oh, well.
 
-! It was a singularly timeless song. Crockett, his thoughts Bering madly, wondered if the gnomes had a national an-aem. Probably “Rock Me to Sleep.” Oh, well.
+“We’re going to see the Emperor,” Gru said at last. “He always sees the new gnomes. You’d better make a good impression, or he’ll put you to placer-mining lava.”
 
-'| “We’re going to see the Emperor,” Gru said at last. “He sways sees the new gnomes. You’d better make a good impression, or he’ll put you to placer-mining lava.”
+“Uh—” Crockett glanced down at his grimy tunic. “Hadn’t I better clean up a bit? That fight made me a mess.”
 
-! “Uh—” Crockett glanced down at his grimy tunic. Hadn’t I better clean up a bit? That fight made me a ness.”
-
-“It wasn’t the fight,” Gru said insultingly. “What’s wrong nth you, anyway? I don’t see anything amiss.”
+“It wasn’t the fight,” Gru said insultingly. “What’s wrong with you, anyway? I don’t see anything amiss.”
 
 “My clothes—they’re dirty.”
 
-“Don’t worry about that,” said the other. “It’s good fil-ny dirt, isn’t it? Here!” He halted, and, stooping, seized a iandful of dust, which he rubbed into Crockett’s face and air. “That’ll fix you up.”
+“Don’t worry about that,” said the other. “It’s good filthy dirt, isn’t it? Here!” He halted, and, stooping, seized a handful of dust, which he rubbed into Crockett’s face and hair. “That’ll fix you up.”
 
-“I—pffht! . . . Thanks . . . pjjh!” said the newest pnome. “I hope I’m dreaming. Because if I’m not—” He lidn’t finish. Crockett was feeling unwell.
+“I—*pffht!* . . . Thanks . . . *pffh!*” said the newest gnome. “I hope I’m dreaming. Because if I’m not—” He didn’t finish. Crockett was feeling unwell.
 
-They went through a labyrinth, far under Domsef fountain, and emerged at last in a bare, huge chamber vith a throne of rock at one end of it. A small gnome was itting on the throne paring his toenails. “Bottom of the lay to you,” Gru said. “Where’s the Emperor?”
+.space
+They went through a labyrinth, far under Dornsef Mountain, and emerged at last in a bare, huge chamber with a throne of rock at one end of it. A small gnome was sitting on the throne paring his toenails. “Bottom of the day to you,” Gru said. “Where’s the Emperor?”
 
-“Taking a bath,” said the other. “I hope he drowns, dud, mud, mud—morning, noon and night. First it’s too lot. Then it’s too cold. Then it’s too thick. I work my fin-;ers to the bone mixing his mud baths, and all I get is a :ick,” the small gnome continued plaintively. “There’s uch a thing as being too dirty. Three mud baths a day—hat’s carrying it too far. And never a thought for me! Oh, to. I’m a mud puppy, that’s what I am. He called me that oday. Said there were lumps in the mud. Well, why not? fhat damned loam we’ve been getting is enough to turn a vorm’s stomach. You’ll find His Majesty in there,” the lit-le gnome finished, jerking his foot toward an archway in he wall.
+“Taking a bath,” said the other. “I hope he drowns. Mud, mud, mud—morning, noon and night. First it’s too hot. Then it’s too cold. Then it’s too thick. I work my fingers to the bone mixing his mud baths, and all I get is a kick,” the small gnome continued plaintively. “There’s such a thing as being too dirty. Three mud baths a day—that’s carrying it too far. And never a thought for me! Oh, no. I’m a mud puppy, that’s what I am. He called me that today. Said there were lumps in the mud. Well, why not? That damned loam we’ve been getting is enough to turn a worm’s stomach. You’ll find His Majesty in there,” the little gnome finished, jerking his foot toward an archway in the wall.
 
-Crockett was dragged into the next room, where, in- a sunken bath filled with steaming, brown mud, a very fat gnome sat, only his eyes discernible through the oozy coat-! ing that covered him. He was filling his hands with mud and letting it drip over his head, chuckling in a senile sort of way as he did so.
+<a id="page200"></a>Crockett was dragged into the next room, where, in a sunken bath filled with steaming, brown mud, a very fat gnome sat, only his eyes discernible through the oozy coating that covered him. He was filling his hands with mud and letting it drip over his head, chuckling in a senile sort of way as he did so.
 
-“Mud,” he remarked pleasantly to Gru Magru, in a voice like a lion’s bellow. “Nothing like it. Good rich mudJ Ah!”
+“Mud,” he remarked pleasantly to Gru Magru, in a voice like a lion’s bellow. “Nothing like it. Good rich mud. *Ah!*”
 
-Gru was bumping his head on the floor, his large, capa-. ble hand around Crockett’s neck forcing the other to follow suit.
+Gru was bumping his head on the floor, his large, capable hand around Crockett’s neck forcing the other to follow suit.
 
-“Oh, get up,” said the Emperor. “What’s this? Whafs this gnome been up to? Out with it.”
+“Oh, get up,” said the Emperor. “What’s this? What’s this gnome been up to? Out with it.”
 
 “He’s new,” Gru explained. “I found him topside. The Nid law, you know.”
 
-“Yes, of course. Let’s have a look at you. Ugh! I’m Podrang the Second, Emperor of the Gnomes. What havei you to say to that?”
+“Yes, of course. Let’s have a look at you. Ugh! I’m Podrang the Second, Emperor of the Gnomes. What have you to say to that?”
 
 All Crockett could think of was: “How—how can you be Podrang the Second? I thought Podrang the Third was the first emperor.”
 
-“A chatterbox,” said Podrang II, disappearing beneath the surface of the mud and spouting as he rose again: “Take care of him, Gru. Easy work at first. Digging am thracite. Mind you don’t eat any while you’re on the job,” he cautioned the dazed Crockett. “After you’ve been here £ century, you’re allowed one mud bath a day. Nothing like ’em,” he added, bringing up a gluey handful to smear over his face.
+“A chatterbox,” said Podrang II, disappearing beneath the surface of the mud and spouting as he rose again. “Take care of him, Gru. Easy work at first. Digging anthracite. Mind you don’t eat any while you’re on the job,” he cautioned the dazed Crockett. “After you’ve been here a century, you’re allowed one mud bath a day. Nothing like ’em,” he added, bringing up a gluey handful to smear over his face.
 
-Abruptly he stiffened. His lion’s bellow rang out
+Abruptly he stiffened. His lion’s bellow rang out.
 
-“Drook! Drook!”
+“Drook! *Drook!*”
 
-The little gnome Crockett had seen in the throne room scurried in, ringing his hands. “Your Majesty! Isn’t the mud warm enough?”
+The little gnome Crockett had seen in the throne room scurried in, wringing his hands. “Your Majesty! Isn’t the mud warm enough?”
 
-“You crawling blob!” roared Podrang II. “You slobber-: ing, offspring of six thousand individual offensive stenches! You mica-eyed, incompetent, draggle-eared, writhinj blot on the good name of gnomes! You geological mistake! You—You—”
+“You crawling blob!” roared Podrang II. “You slobbering, offspring of six thousand individual offensive stenches! You mica-eyed, incompetent, draggle-eared, writhing blot on the good name of gnomes! You geological mistake! You—You—”
 
-Drook took advantage of his master’s temporary inartio;
-
-jjulacy. “It’s the best mud, Your Maiesty! I refined it my-1 self. Oh, Your Majesty, what’s wrong?”
+Drook took advantage of his master’s temporary <a id="page201"></a>inarticulacy. “It’s the best mud, Your Majesty! I refined it myself. Oh, Your Majesty, what’s wrong?”
 
 “There’s a worm in it!” His Majesty bellowed, and launched into a stream of profanity so horrendous that it practically made the mud boil. Clutching his singed ears, Crockett allowed Gru Magru to drag him away.
 
-‘Td like to get the old boy in a fight,” Gru remarked, when they were safely in the depths of a tunnel, “but he’d use magic, of course. That’s the way he is. Best emperor we’ve ever had. Not a scrap of fair play in his bloated 1 body.”
+“I’d like to get the old boy in a fight,” Gru remarked, when they were safely in the depths of a tunnel, “but he’d use magic, of course. That’s the way he is. Best emperor we’ve ever had. Not a scrap of fair play in his bloated body.”
 
 “Oh,” Crockett said blankly. “Well, what next?”
 
 “You heard Podrang, didn’t you? You dig anthracite. And if you eat any, I’ll kick your teeth in.”
 
+.space
 Brooding over the apparent bad tempers of gnomes, Crockett allowed himself to be conducted to a gallery where dozens of gnomes, both male and female, were using picks and mattocks with furious vigor. “This is it,” Gru said. “Now! You dig anthracite. You work twenty hours, and then sleep six.”
 
 “Then what?”
@@ -5559,35 +5540,32 @@ Brooding over the apparent bad tempers of gnomes, Crockett allowed himself to be
 
 “Eh?” Crockett started slightly. “What was that?”
 
-“Negative and positive. We need ores, so we’re attracted
-
-to them. Daylight is harmful to us, so if we think we’re getting too close to the surface, we think of light, and it repels us. Try it!”
+“Negative and positive. We need ores, so we’re attracted <a id="page202"></a>to them. Daylight is harmful to us, so if we think we’re getting too close to the surface, we think of light, and it repels us. Try it!”
 
 Crockett obeyed. Something seemed to be pressing down the top of his head.
 
-“Straight up,” Gra nodded. “But ifs a long way. I saw daylight once. And—a man, too.” He stared at the other. “I forgot to explain. Gnomes can’t stand the sight of human beings. They—well, there’s a limit to how much ugliness a gnome can look at. Now you’re one of us, you’ll feel the same way. Keep away from daylight, and never look at a man. It’s as much as your sanity is worth.”
+“Straight up,” Gru nodded. “But it’s a long way. I saw daylight once. And—a man, too.” He stared at the other. “I forgot to explain. Gnomes can’t stand the sight of human beings. They—well, there’s a limit to how much ugliness a gnome can look at. Now you’re one of us, you’ll feel the same way. Keep away from daylight, and never look at a man. It’s as much as your sanity is worth.”
 
 There was a thought stirring in Crockett’s mind. He could, then, find his way out of this maze of tunnels, simply by employing his new sense to lead him to daylight. After that—well, at least he would be aboveground.
 
-Gra Magra shoved Crockett into a place between two busy gnomes, and thrust a pick into his hands. “There. Get to work.”
+Gru Magru shoved Crockett into a place between two busy gnomes, and thrust a pick into his hands. “There. Get to work.”
 
-“Thanks for—” Crockett began, when Gra suddenly kicked him and then took his departure, humming happily to himself. Another gnome came up, saw Crockett standing motionless, and told him to get busy, accompanying the command with a blow on his already tender ear. Perforce Crockett seized the pick and began to chop anthracite out of the wall.
+“Thanks for—” Crockett began, when Gru suddenly kicked him and then took his departure, humming happily to himself. Another gnome came up, saw Crockett standing motionless, and told him to get busy, accompanying the command with a blow on his already tender ear. Perforce Crockett seized the pick and began to chop anthracite out of the wall.
 
+.space
 “Crockett!” said a familiar voice. “It’s you! I thought they’d send you here.”
 
 It was Brockle Buhn, the feminine gnome Crockett had already encountered. She was swinging a pick with the others, but dropped it now to grin at her companion.
 
 “You won’t be here long,” she consoled. “Ten years or so. Unless you run into trouble, and then you’ll be put at really hard work.”
 
-Crockett’s arms were already aching. “Hard work! My arms are going to fall off in a minute.”
+Crockett’s arms were already aching. “*Hard* work! My arms are going to fall off in a minute.”
 
 He leaned on his pick. “Is this your regular job?”
 
 “Yes—but I’m seldom here. Usually I’m being punished. I’m a troublemaker, I am. I eat anthracite.”
 
-She demonstrated, and Crockett shuddered at the audi-
-
-ble crunching sound. Just then the overseer came up. Broc-ikle Buhn swallowed hastily.
+She demonstrated, and Crockett shuddered at the <a id="page203"></a>audible crunching sound. Just then the overseer came up. Brockle Buhn swallowed hastily.
 
 “What’s this?” he snarled. “Why aren’t you at work?”
 
@@ -5595,15 +5573,15 @@ ble crunching sound. Just then the overseer came up. Broc-ikle Buhn swallowed ha
 
 “Oh—just the two of you? Or can I join in?”
 
-“Free for all,” the unladylike gnome offered, and struck I the unsuspecting Crockett over the head with her pick. He ( went out like a light.
+“Free for all,” the unladylike gnome offered, and struck the unsuspecting Crockett over the head with her pick. He went out like a light.
 
-Awakening some time later, he investigated bruised ribs l and decided Brockle Buhn must have kicked him after he’d | lost consciousness. What a gnome! Crockett sat up, finding himself in the same tunnel, dozens of gnomes busily digging anthracite.
+Awakening some time later, he investigated bruised ribs and decided Brockle Buhn must have kicked him after he’d lost consciousness. What a gnome! Crockett sat up, finding himself in the same tunnel, dozens of gnomes busily digging anthracite.
 
 The overseer came toward him. “Awake, eh? Get to work!”
 
 Dazedly Crockett obeyed. Brockle Buhn flashed him a delighted grin. “You missed it. I got an ear—see?” She exhibited it. Crockett hastily lifted an exploring hand. It wasn’t his.
 
-Dig . . . dig . . . dig . . . the hours dragged past. Crockett had never worked so hard in his life. But he noticed, not a gnome complained. Twenty hours of toil, with one brief rest period—he’d slept through that. Dig . . . dig. . . dig . . .
+Dig . . . dig . . . dig . . . the hours dragged past. Crockett had never worked so hard in his life. But, he noticed, not a gnome complained. Twenty hours of toil, with one brief rest period—he’d slept through that. Dig . . . dig . . . dig . . .
 
 Without ceasing her work, Brockle Buhn said, “I think you’ll make a good gnome, Crockett. You’re toughening up already. Nobody’d ever believe you were once a man.”
 
@@ -5619,29 +5597,29 @@ Without ceasing her work, Brockle Buhn said, “I think you’ll make a good gno
 
 “Ever heard of a union?” Crockett asked, his gaze intent.
 
-“Is it an ore?” Brockle Buhn shook her head. “No, Fve never heard of it. What’s a union?”
+“Is it an ore?” Brockle Buhn shook her head. “No, I’ve never heard of it. What’s a union?”
 
 Crockett explained. No genuine labor organizer would have accepted that explanation. It was, to say the least, biased.
 
 Brockle Buhn seemed puzzled. “I don’t see what you mean, exactly, but I suppose it’s all right.”
 
-“Try another tack,” Crockett said. “Don’t you ever get!: tired of working twenty hours a day?”
+<a id="page204"></a>“Try another tack,” Crockett said. “Don’t you ever get tired of working twenty hours a day?”
 
 “Sure. Who wouldn’t?”
 
 “Then why do it?”
 
-“We always have,” Brockle Buhn said indulgently. “We: can’t stop.”
+“We always have,” Brockle Buhn said indulgently. “We can’t stop.”
 
-“Suppose you all did,” Crockett insisted. “Every damni gnome. Suppose you had a sit-down strike.”
+“Suppose you all did,” Crockett insisted. “Every damn gnome. Suppose you had a sit-down strike.”
 
 “I’d be punished—beaten with stalactites, or something.”
 
 “Suppose you all had a sit-down strike.”
 
-“You’re crazy,” Brockle Buhn said. “Such a thing’s never happened. It—it’s human.”
+“You’re crazy,” Brockle Buhn said. “Such a thing’s never happened. It—it’s *human*.”
 
-“Kisses never happened underground, either,” said I Crockett. “No, I don’t want one! And I don’t want to fight,, either. Good heavens, let me get the setup here. Most of: the gnomes work to support the privileged classes.”
+“Kisses never happened underground, either,” said Crockett. “No, I don’t want one! And I don’t want to fight, either. Good heavens, let me get the set-up here. Most of the gnomes work to support the privileged classes.”
 
 “No. We just work.”
 
@@ -5649,7 +5627,7 @@ Brockle Buhn seemed puzzled. “I don’t see what you mean, exactly, but I supp
 
 “We always have. And the Emperor wants us to.”
 
-“Has the Emperor ever worked?” Crockett demanded,, with an air of triumph. “No! He just takes mud baths!: Why shouldn’t every gnome have the same privilege? Why—”
+“Has the Emperor ever worked?” Crockett demanded, with an air of triumph. “No! He just takes mud baths! Why shouldn’t every gnome have the same privilege? Why—”
 
 He talked on, at great length, as he worked. Brockle Buhn listened with increasing interest. And eventually she swallowed the bait—hook, line and sinker.
 
@@ -5659,13 +5637,15 @@ An hour later she was nodding agreeably. “I’ll pass the word along. Tonight.
 
 “Well—not very many. Thirty?”
 
-“We’ll have to organize first. We’ll need a definite plan.” Brockle Buhn went off at a tangent. “Let’s fight.”
+“We’ll have to organize first. We’ll need a definite plan.”
+
+Brockle Buhn went off at a tangent. “Let’s fight.”
 
 “No! Will you listen? We need a—a council. Who’s the worst troublemaker here?”
 
 “Mugza, I think,” she said. “The red-haired gnome you knocked out when he hit me.”
 
-Crockett frowned slightly. Would Mugza hold a grudge? Probably not, he decided. Or, rather, he’d be no more ill tempered than other gnomes. Mugza might attempt to throttle Crockett on sight, but he’d no doubt do the same to any other gnome. Besides, as Brockle Buhn went on to explain, Mugza was the gnomic equivalent of a duke. His support would be valuable.
+Crockett frowned slightly. Would Mugza hold a grudge? Probably not, he decided. Or, rather, he’d be no more ill tempered than other gnomes. Mugza might attempt to <a id="page205"></a>throttle Crockett on sight, but he’d no doubt do the same to any other gnome. Besides, as Brockle Buhn went on to explain, Mugza was the gnomic equivalent of a duke. His support would be valuable.
 
 “And Gru Magru,” she suggested. “He loves new things, especially if they make trouble.”
 
@@ -5675,6 +5655,7 @@ Crockett frowned slightly. Would Mugza hold a grudge? Probably not, he decided. 
 
 But he had time for a few more words with Brockle Buhn. She’d arrange it. That night there would be a secret meeting of the conspirators.
 
+.space
 Crockett had been looking forward to exhausted slumber, but this chance was too good to miss. He had no wish to continue his unpleasant job digging anthracite. His body ached fearfully. Besides, if he could induce the gnomes to strike, he might be able to put the squeeze on Podrang II. Gru Magru had said the Emperor was a magician. Couldn’t he, then, transform Crockett back into a man?
 
 “He’s never done that,” Brockle Buhn said, and Crockett realized he had spoken his thought aloud.
@@ -5683,65 +5664,64 @@ Crockett had been looking forward to exhausted slumber, but this chance was too 
 
 Brockle Buhn merely shuddered, but Crockett had a little gleam of hope. To be human again!
 
-Dig . . . dig . . . dig . . . dig . . . with monotonous, deadening regularity Crockett sank into a stupor. Unless he got the gnomes to strike, he was faced with an eternity of arduous toil. He was scarcely conscious of knocking off, of feeling Brockle Buhn’s gnarled hand under his arm, of being led through passages to a tiny cubicle, which was his new home. The gnome left him there, and he crawled into a stony bunk and went to sleep.
+Dig . . . dig . . . dig . . . dig . . . with monotonous, deadening regularity. Crockett sank into a stupor. Unless he got the gnomes to strike, he was faced with an eternity of arduous toil. He was scarcely conscious of knocking off, of feeling Brockle Buhn’s gnarled hand under his arm, of being led through passages to a tiny cubicle, which was his new home. The gnome left him there, and he crawled into a stony bunk and went to sleep.
 
-Presently a casual kick aroused him. Blinking, Crockett sat up, instinctively dodging the blow Gru Magru was aiming at his head. He had four guests—Gru, Brockle Buhn, Drook and the red-haired Mugza.
+Presently a casual kick aroused him. Blinking, Crockett sat up, instinctively dodging the blow Gru Magru was <a id="page206"></a>aiming at his head. He had four guests—Gru, Brockle Buhn, Drook and the red-haired Mugza.
 
 “Sorry I woke up too soon,” Crockett said bitterly. “If I hadn’t, you could have got in another kick.”
 
-“There’s lots of time,” Gru said. “Now, what’s this all about? I wanted to sleep, but Brockle Buhn here said there was going to be a fight. A big one, huh?”
+“There’s lots of time,” Gru said. “Now, what’s this all about? I wanted to sleep, but Brockle Buhn here said there was going to be a fight. A *big* one, huh?”
 
 “Eat first,” Brockle Buhn said firmly. “I’ll fix mud soup for everybody.” She bustled away, and presently was busy in a corner, preparing refreshments. The other gnomes squatted on their haunches, and Crockett sat on the edge of his bunk, still dazed with sleep.
 
 But he managed to explain his idea of the union. It was received with interest—chiefly, he felt, because it involved the possibility of a tremendous scrap.
 
-“You mean every Domsef gnome jumps the Emperor?” Gru asked.
+“You mean every Dornsef gnome jumps the Emperor?” Gru asked.
 
 “No, no! Peaceful arbitration. We just refuse to work. All of us.”
 
-“I can’t,” Drook said. “Podrang’s got to have his mud baths, the bloated old slug. He’d send me to the fumaroles till I was roasted.”
+“*I* can’t,” Drook said. “Podrang’s got to have his mud baths, the bloated old slug. He’d send me to the fumaroles till I was roasted.”
 
 “Who’d take you there?” Crockett asked.
 
 “Oh—the guards, I suppose.”
 
-“But they’d be on strike, too. Nobodyd obey Podrang, till he gave in”
+“But they’d be on strike, too. *Nobody’d* obey Podrang, till he gave in.”
 
 “Then he’d enchant me,” Drook said.
 
 “He can’t enchant us all,” Crockett countered.
 
-“But he could enchant me,” Drook said with great firmness. “Besides, he could put a spell on every gnome in Domsef. Turn us into stalactites or something.”
+“But he could enchant *me*,” Drook said with great firmness. “Besides, he *could* put a spell on every gnome in Dornsef. Turn us into stalactites or something.”
 
 “Then what? He wouldn’t have any gnomes at all. Half a loaf is better than none. We’ll just use logic on him. Wouldn’t he rather have a little less work done than none at all?”
 
 “Not him,” Gru put in. “He’d rather enchant us. Oh, he’s a bad one, he is,” the gnome finished approvingly.
 
-But Crockett couldn’t quite believe this. It was too alien to his understanding of psychology—human psychology, of course. He turned to Mugza, who was glowering furiously,
+.space
+But Crockett couldn’t quite believe this. It was too alien to his understanding of psychology—human psychology, of course. He turned to Mugza, who was glowering furiously.
 
 “What do you think about it?”
 
-“I want to fight,” the other said rancorously. “I want to ;j kick somebody.”
+<a id="page207"></a>“I want to fight,” the other said rancorously. “I want to kick somebody.”
 
-“Wouldn’t you rather have mud baths three times a | day?”
+“Wouldn’t you rather have mud baths three times a day?”
 
-! Mugza grunted. “Sure. But the Emperor won’t let me.”
+Mugza grunted. “Sure. But the Emperor won’t let me.”
 
 “Why not?”
 
 “Because I want ’em.”
 
-“You can’t be contented,” Crockett said desperately, j “There’s more to life than—than digging.”
+“You can’t be contented,” Crockett said desperately. “There’s more to life than—than digging.”
 
-:	“Sure. There’s fighting. Podrang lets us fight whenever
-
-\ we want.”
+“Sure. There’s fighting. Podrang lets us fight whenever we want.”
 
 Crockett had a sudden inspiration. “But that’s just it. He’s going to stop all fighting! He’s going to pass a new law forbidding fighting except to himself.”
 
-It was an effective shot in the dark. Every gnome ' jumped.
+It was an effective shot in the dark. Every gnome jumped.
 
-“Stop—fighting!” That was Gru, angry and disbelieving. “Why, we’ve always fought.”
+“Stop—*fighting!*” That was Gru, angry and disbelieving. “Why, we’ve always fought.”
 
 “Well, you’ll have to stop,” Crockett insisted.
 
@@ -5763,9 +5743,9 @@ The little gnome considered. “He’d swear. And kick me.”
 
 “Uh-huh.” Crockett nodded. “A good point. Solidarity is what we need. If Podrang finds a few gnomes together, he can scare the hell out of them. But if we’re all together—that’s it! When the strike’s called, we’ll all meet in the biggest cave in the joint.”
 
-“That’s the Council Chamber,” Gru said. “Next to Pod-rang’s throne room.”
+“That’s the Council Chamber,” Gru said. “Next to Podrang’s throne room.”
 
-“O.K. We’ll meet there. How many gnomes will join us?”
+<a id="page208"></a>“O.K. We’ll meet there. How many gnomes will join us?”
 
 “All of ’em,” Mugza grunted, throwing his soup bowl at Drook’s head. “The Emperor can’t stop us fighting.”
 
@@ -5775,59 +5755,57 @@ The little gnome considered. “He’d swear. And kick me.”
 
 “What are those?”
 
-“They’re not really eggs,” Gru broke in. “They’re magic jewels for wholesale enchantments. Different spells in each one. The green ones, I think, are for turning people into earthworms. Podrang just breaks one, and the spell spreads out for twenty feet or so. The red ones are—let’s see. Transforming gnomes into human beings—though that’s a bit too tough. No . . . yes. The blue ones—”
+“They’re not really eggs,” Gru broke in. “They’re magic jewels for wholesale enchantments. Different spells in each one. The green ones, I think, are for turning people into earthworms. Podrang just breaks one, and the spell spreads out for twenty feet or so. The red ones are—let’s see. Transforming gnomes into human beings—though that’s a bit *too* tough. No . . . yes. The blue ones—”
 
-“Into human beings!” Crockett’s eyes widened. “Where are the eggs kept?”
+“Into *human beings!*” Crockett’s eyes widened. “Where are the eggs kept?”
 
 “Let’s fight,” Mugza offered, and hurled himself bodily on Drook, who squeaked frantically and beat his attacker over the head with his soup bowl, which broke. Brockle Buhn added to the excitement by kicking both battlers impartially, till felled by Gru Magru. Within a few moments the room resounded with the excited screams of gnomic battle. Inevitably Crockett was sucked in . . .
 
+.space
 Of all the perverted, incredible forms of life that had ever existed, gnomes were about the oddest. It was impossible to understand their philosophy. Their minds worked along different paths from human intelligences. Self-preservation and survival of the race—these two vital human instincts were lacking in gnomes. They neither died nor propagated. They just worked and fought. Bad-tempered little monsters, Crockett thought irritably. Yet they had existed for—ages. Since the beginning, maybe. Their social organism was the result of evolution far older than man’s. It might be well suited to gnomes. Crockett might be throwing the unnecessary monkey wrench in the machinery.
 
-So what? He wasn’t going to spend eternity digging anthracite, even though, in retrospect, he remembered feeling a curious thrill of obscure pleasure as he worked. Digging might be fun for gnomes. Certainly it was their raison d’etre. In time Crockett himself might lose his human affil-
+So what? He wasn’t going to spend eternity digging anthracite, even though, in retrospect, he remembered feeling a curious thrill of obscure pleasure as he worked. Digging might be fun for gnomes. Certainly it was their *raison d’être*. In time Crockett himself might lose his human <a id="page209"></a>affiliations, and be metamorphosed completely into a gnome. What had happened to other humans who had undergone such an—alteration as he had done? All gnomes look alike. But maybe Gru Magru had once been human—or Drook—or Brockle Buhn.
 
-| iations, and be metamorphosed completely into a gnome, j What had happened to other humans who had undergone i such an—alteration as he had done? All gnomes look alike.
+They were gnomes now, at any rate, thinking and existing completely as gnomes. And in time he himself would be exactly like them. Already he had acquired the strange tropism that attracted him to metals and repelled him from daylight. But he didn’t *like* to dig!
 
-! But maybe Gru Magru had once been human—or Drook |—or Brockle Buhn.
+He tried to recall the little he knew about gnomes—miners, metal-smiths, living underground. There was something about the Piets—dwarfish men who hid underground when invaders came to England, centuries ago. That seemed to tie in vaguely with the gnomes’ dread of human beings. But the gnomes themselves were certainly not descended from Piets. Very likely the two separate races and species had become identified through occupying the same habitat.
 
-They were gnOmes now, at any rate, thinking and exist-| ing completely as gnomes. And in time he himself would be j exactly like them. Already he had acquired the strange [ tropism that attracted him to metals and repelled him from j daylight. But he didn’t like to dig!
-
-He tried to recall the little he knew about gnomes—min-f ers, metalsmiths, living underground. There was something about the Piets—dwarfish men who hid underground ! when invaders came to England, centuries ago. That seemed to tie in vaguely with the gnomes’ dread of human beings. But the gnomes themselves were certainly not descended from Piets. Very likely the two separate races and species had become identified through occupying the same habitat.
-
-Well, that was no help. What about the Emperor? He wasn’t, apparently, a gnome with a high I.Q., but he was a magician. Those jewels—Cockatrice Eggs—were significant. If he could get hold of the ones that transformed gnomes into men . . .
+Well, that was no help. What about the Emperor? He wasn’t, apparently, a gnome with a high I.Q., but he *was* a magician. Those jewels—Cockatrice Eggs—were significant. If he could get hold of the ones that transformed gnomes into men . . .
 
 But obviously he couldn’t, at present. Better wait. Till the strike had been called. The strike . . .
 
 Crockett went to sleep.
 
-He was roused, painfully, by Brockle Buhn, who seemed to have adopted him. Very likely it was her curiosity about the matter of a kiss. From time to time she offered to give Crockett one, but he steadfastly refused. In lieu of it, she supplied him with breakfast. At least, he thought grimly, he’d get plenty of iron in his system, even though the rusty chips rather resembled com flakes. As a special inducement Brockle Buhn sprinkled coal dust over the mess.
+He was roused, painfully, by Brockle Buhn, who seemed to have adopted him. Very likely it was her curiosity about the matter of a kiss. From time to time she offered to give Crockett one, but he steadfastly refused. In lieu of it, she supplied him with breakfast. At least, he thought grimly, he’d get plenty of iron in his system, even though the rusty chips rather resembled corn flakes. As a special inducement Brockle Buhn sprinkled coal dust over the mess.
 
 Well, no doubt his digestive system had also altered. Crockett wished he could get an X-ray picture of his insides. Then he decided it would be much too disturbing. Better not to know. But he could not help wondering. Gears in his stomach? Small millstones? What would happen if he inadvertently swallowed some emery dust? Maybe he could sabotage the Emperor that way.
 
-Perceiving that his thoughts were beginning to veer wildly, Crockett gulped the last of his meal and followed Broc—Ide Buhn to the anthracite tunnel.
+<a id="page210"></a>Perceiving that his thoughts were beginning to veer wildly, Crockett gulped the last of his meal and followed Brockle Buhn to the anthracite tunnel.
 
 “How about the strike? How’s it coming?”
 
-‘Tine, Crockett.” She smiled, and Crockett winced at the? sight. “Tonight all the gnomes will meet in the Roaring^ Cave. Just after work.”
+“Fine, Crockett.” She smiled, and Crockett winced at the sight. “Tonight all the gnomes will meet in the Roaring Cave. Just after work.”
 
-There was no time for more conversation. The overseen appeared, and the gnomes snatched up their picks.. Dig . . . dig . . . dig . . . It kept up at the same pace. . Crockett sweated and toiled. It wouldn’t be for long. His; mind slipped a cog, so that he relapsed into a waking slumber, his muscles responding automatically to the need. Dig,. dig, dig. Sometimes a fight. Once a rest period. Then dig" again.
+There was no time for more conversation. The overseer appeared, and the gnomes snatched up their picks. Dig . . . dig . . . dig . . . It kept up at the same pace. Crockett sweated and toiled. It wouldn’t be for long. His mind slipped a cog, so that he relapsed into a waking slumber, his muscles responding automatically to the need. Dig, dig, dig. Sometimes a fight. Once a rest period. Then dig again.
 
-Five centuries later the day ended. It was time to sleep.,
+Five centuries later the day ended. It was time to sleep.
 
-But there was something much more important. The union meeting in the Roaring Cave. Btockle Buhn conducted] Crockett there, a huge cavern hung with glittering green-stalactites. Gnomes came pouring into it. Gnomes and] more gnomes. The turnip heads were everywhere. A dozen fights started. Gru Magru, Mugza and Drook found places? near Crockett. During a lull Brockle Buhn urged him to as platform of rock jutting from the floor.
+.space
+But there was something much more important. The union meeting in the Roaring Cave. Brockle Buhn conducted Crockett there, a huge cavern hung with glittering green stalactites. Gnomes came pouring into it. Gnomes and more gnomes. The turnip heads were everywhere. A dozen fights started. Gru Magru, Mugza and Drook found places near Crockett. During a lull Brockle Buhn urged him to a platform of rock jutting from the floor.
 
 “Now,” she whispered. “They all know about it. Tell them what you want.”
 
-Crockett was looking out over the bobbing heads, the? red and blue garments, all lit by that eerie silver glow. “Fellow gnomes,” he began weakly.
+Crockett was looking out over the bobbing heads, the red and blue garments, all lit by that eerie silver glow. “Fellow gnomes,” he began weakly.
 
-“Fellow gnomes!” The words roared out, magnified byj the acoustics of the cavern. That bull bellow gave Crockett courage. He plunged on.
+*“Fellow gnomes!”* The words roared out, magnified by the acoustics of the cavern. That bull bellow gave Crockett courage. He plunged on.
 
-“Why should you work twenty hours a day? Why should you be forbidden to eat the anthracite you dig, while Pod-rang squats in his bath and laughs at you? Fellow gnomes, the Emperor is only one; you are many! He can’t make you work. How would you like mud soup three times a: day? The Emperor can’t fight you all. If you refuse to work!—all of you—he’ll have to give in! He’ll have to!”
+“Why should you work twenty hours a day? Why should you be forbidden to eat the anthracite you dig, while Podrang squats in his bath and laughs at you? Fellow gnomes, the Emperor is only one; you are many! He can’t make you work. How would you like mud soup three times a day? The Emperor can’t fight you all. If you refuse to work—all of you—he’ll have to give in! He’ll have to!”
 
-“Tell ’em about the nonfighting edict,” Gru Magru called!
+“Tell ’em about the non-fighting edict,” Gru Magru called.
 
-Crockett obeyed. That got ’em. Fighting was dear to ev-8 ery gnomic heart. And Crockett kept on talking.
+<a id="page211"></a>Crockett obeyed. That got ’em. Fighting was dear to every gnomic heart. And Crockett kept on talking.
 
-“Podrang will try to back down, you know. He’ll pretend he never intended to forbid fighting. That’ll show he’s i afraid of you! We hold the whip hand! We’ll strike—and the Emperor can’t do a damn thing about it. When he runs out of mud for his baths, he’ll capitulate soon enough.”
+“Podrang will try to back down, you know. He’ll pretend he never intended to forbid fighting. That’ll show he’s afraid of you! We hold the whip hand! We’ll strike—and the Emperor can’t do a damn thing about it. When he runs out of mud for his baths, he’ll capitulate soon enough.”
 
 “He’ll enchant us all,” Drook muttered sadly.
 
@@ -5849,77 +5827,73 @@ Mugza and Gru Magru joined them. “He’ll be along directly,” the latter sai
 
 “There’s a gnome who’s asleep,” Crockett said. “If you sneak up on him, you can land a good one right in his face.”
 
-Mugza, drooling slightly, departed on his errand, and simultaneously Podrang II, Emperor of the Domsef Gnomes, stumped into the cavern. It was the first time Crockett had seen the ruler without a coating of mud, and he could not help gulping at the sight. Podrang was very ugly. He combined in himself the most repulsive qualities of every gnome Crockett had previously seen. The result was perfectly indescribable.
+Mugza, drooling slightly, departed on his errand, and simultaneously Podrang II, Emperor of the Dornsef Gnomes, stumped into the cavern. It was the first time Crockett had seen the ruler without a coating of mud, and he could not help gulping at the sight. Podrang was *very* ugly. He combined in himself the most repulsive qualities of every gnome Crockett had previously seen. The result was perfectly indescribable.
 
-“Ah,” said Podrang, halting and swaying on his short bow legs. “I have guests. Drook! Where in the name of the nine steaming hells is my bath?” But Drook had duckedt from sight.
+<a id="page212"></a>“Ah,” said Podrang, halting and swaying on his short bow legs. “I have guests. Drook! Where in the name of the nine steaming hells is my bath?” But Drook had ducked from sight.
 
-The Emperor nodded. “I see. Well, I won’t lose myij temper, I won’t lose my temper! I WON’T—”
+The Emperor nodded. “I see. Well, I won’t lose my temper, *I won’t lose my temper!* I WON’T—”
 
-He paused as a stalactite was dislodged from the roof and crashed down. In the momentary silence, Crocketti stepped forward, cringing slightly.
+He paused as a stalactite was dislodged from the roof and crashed down. In the momentary silence, Crockett stepped forward, cringing slightly.
 
 “W-we’re on strike,” he announced. “It’s a sit-down strike. We won’t work till—”
 
-“Yaah!” screamed the infuriated Emperor. “You won’t work, eh? Why, you boggle-eyed, flap-tongued, drag-bellied offspring of unmentionable algae! You seething little leprous blotch of bat-nibbled fungus! You cringing parasite on the underside of a dwarfish and ignoble worm!!! Yaah!”
+*“Yaah!”* screamed the infuriated Emperor. “You won’t work, eh? Why, you boggle-eyed, flap-tongued, drag-bellied offspring of unmentionable algae! You seething little leprous blotch of bat-nibbled fungus! You cringing parasite on the underside of a dwarfish and ignoble worm! Yaah!”
 
-“Fight!” the irrepressible Mugza yelled, and flung himself on Podrang, only to be felled by a well-placed foulii blow.
+“Fight!” the irrepressible Mugza yelled, and flung himself on Podrang, only to be felled by a well-placed foul blow.
 
-Crockett’s throat felt dry. He raised his voice, trying toe keep it steady.
+Crockett’s throat felt dry. He raised his voice, trying to keep it steady.
 
 “Your Majesty! If you’ll just wait a minute—”
 
-“You mushroom-nosed spawn of degenerate black bats,” the enraged Emperor shrieked at the top of hiss voice. “I’ll enchant you all! I’ll turn you into naiadst Strike, will you! Stop me from having my mud bath, will you? By Kronos, Nid, Ymir and Loki, you’ll have cause toe regret this! Yah!” he finished, inarticulate with fury.
+“You mushroom-nosed spawn of degenerate black bats,” the enraged Emperor shrieked at the top of his voice. “I’ll enchant you all! I’ll turn you into naiads! Strike, will you! Stop me from having my mud bath, will you? By Kronos, Nid, Ymir and Loki, you’ll have cause to regret this! *Yah!*” he finished, inarticulate with fury.
 
-“Quick!” Crockett whispered to Gru and Brockle Buhnj “Get between him and the door, so he can’t get hold of the Cockatrice Eggs.”
+“Quick!” Crockett whispered to Gru and Brockle Buhn. “Get between him and the door, so he can’t get hold of the Cockatrice Eggs.”
 
-“They’re not in the throne room,” Gru Magru explained unhelpfully. “Podrang just grabs them out of the air,”
+“They’re not in the throne room,” Gru Magru explained unhelpfully. “Podrang just grabs them out of the air.”
 
-“Oh!” the harassed Crockett groaned. At that strategic moment Brockle Buhn’s worst instincts overcame her. With? a loud shriek of delight she knocked Crockett down, kicked him twice and sprang for the Emperor.
+“Oh!” the harassed Crockett groaned. At that strategic moment Brockle Buhn’s worst instincts overcame her. With a loud shriek of delight she knocked Crockett down, kicked him twice and sprang for the Emperor.
 
-She got in one good blow before Podrang hammered her atop the head with one gnarled fist, and instantly her turnip-shaped skull seemed to prolapse into her torso. The (Emperor, bright purple with fury, reached out—and a yellow crystal appeared in his hand.
+She got in one good blow before Podrang hammered her atop the head with one gnarled fist, and instantly her turnip-shaped skull seemed to prolapse into her torso. The <a id="page213"></a>Emperor, bright purple with fury, reached out—and a yellow crystal appeared in his hand.
 
 It was one of the Cockatrice Eggs.
 
-Bellowing like a musth elephant, Podrang hurled it. A (circle of twenty feet was instantly cleared among the smassed gnomes. But it wasn’t vacant. Dozens of bats rose land fluttered about, adding to the confusion.
+Bellowing like a *musth* elephant, Podrang hurled it. A circle of twenty feet was instantly cleared among the massed gnomes. But it wasn’t vacant. Dozens of bats rose and fluttered about, adding to the confusion.
 
-Confusion became chaos. With yells of delighted fury, ithe gnomes rolled forward toward their ruler. “Fight!” the :cry thundered out, reverberating from the roof. “Fight!” j Podrang snatched another crystal from nothingness—a green one, this time. Thirty-seven gnomes were instantly [transformed into earthworms, and were trampled. The Emperor went down under an avalanche of attackers, who abruptly disappeared, turned into mice by another of the Cockatrice Eggs.
+Confusion became chaos. With yells of delighted fury, the gnomes rolled forward toward their ruler. “Fight!” the cry thundered out, reverberating from the roof. *“Fight!”*
+
+Podrang snatched another crystal from nothingness—a green one, this time. Thirty-seven gnomes were instantly transformed into earthworms, and were trampled. The Emperor went down under an avalanche of attackers, who abruptly disappeared, turned into mice by another of the Cockatrice Eggs.
 
 Crockett saw one of the crystals sailing toward him, and ran like hell. He found a hiding place behind a stalagmite, and from there watched the carnage. It was definitely a sight worth seeing, though it could not be recommended to a nervous man.
 
-The Cockatrice Eggs exploded in an incessant stream. Whenever that happened, the spell spread out for twenty feet or more before losing its efficacy. Those caught on the fringes of the circle were only partially transformed. Crockett saw one gnome with a mole’s head. Another was a worm from the waist down. Another was—ulpl Some of the spell patterns were not, apparently, drawn even from known mythology.
+The Cockatrice Eggs exploded in an incessant stream. Whenever that happened, the spell spread out for twenty feet or more before losing its efficacy. Those caught on the fringes of the circle were only partially transformed. Crockett saw one gnome with a mole’s head. Another was a worm from the waist down. Another was—*ulp*! Some of the spell patterns were not, apparently, drawn even from known mythology.
 
 The fury of noise that filled the cavern brought stalactites crashing down incessantly from the roof. Every so often Podrang’s battered head would reappear, only to go down again as more gnomes sprang to the attack—to be enchanted. Mice, moles, bats and other things filled the Council Chamber. Crockett shut his eyes and prayed.
 
 He opened them in time to see Podrang snatch a red crystal out of the air, pause and then deposit it gently behind him. A purple Cockatrice Egg came next. This crashed against the floor, and thirty gnomes turned into tree toads.
 
-Apparently only Podrang was immune to his own magic.
+Apparently only Podrang was immune to his own magic. <a id="page214"></a>The thousands who had filled the cavern were rapidly thinning, for the Cockatrice Eggs seemed to come from an inexhaustible source of supply. How long would it be before Crockett’s own turn came? He couldn’t hide here forever.
 
-The thousands who had filled the cavern were rapidly thinning, for the Cockatrice Eggs seemed to come from an inexhaustible source of supply. How long would it be before Crockett’s own turn came? He couldn’t hide here forever.
-
-His gaze riveted to the red crystal Podrang had so carefully put down. He was remembering something—the Cockatrice Egg that would transform gnomes into human beings. Of course! Podrang wouldn’t use that, since the very sight of men was so distressing to gnomes. If Crockett could get his hands on that red crystal . . .
+His gaze riveted to the red crystal Podrang had so carefully put down. He was remembering something—the Cockatrice Egg that would transform gnomes into human beings. Of course! Podrang wouldn’t use *that*, since the very sight of men was so distressing to gnomes. If Crockett could get his hands on that red crystal . . .
 
 He tried it, sneaking through the confusion, sticking close to the wall of the cavern, till he neared Podrang. The Emperor was swept away by another onrush of gnomes, who abruptly changed into dormice, and Crockett got the red jewel. It felt abnormally cold.
 
-He almost broke it at his feet before a thought stopped and chilled him. He was far under Domsef Mountain, in a labyrinth of caverns. No human being could find his way out. But a gnome could, with the aid of his strange tropism to daylight
+He almost broke it at his feet before a thought stopped and chilled him. He was far under Dornsef Mountain, in a labyrinth of caverns. No human being could find his way out. But a gnome could, with the aid of his strange tropism to daylight.
 
 A bat flew against Crockett’s face. He was almost certain it squeaked, “What a fight!” in a parody of Brockle Buhn’s voice, but he couldn’t be sure. He cast one glance over the cavern before turning to flee.
 
-It was a complete and utter chaos. Bats, moles, worms, ducks, eels and a dozen other species crawled, flew, ran,, bit, shrieked, snarled, grunted, whooped and croaked all over the place. From all directions the remaining gnomes—only about a thousand now—were converging on a surging; mound of gnomes that marked where the Emperor was. As i Crockett stared the mound dissolved, and a number of: gecko lizards ran to safety.
+It was a complete and utter chaos. Bats, moles, worms, ducks, eels and a dozen other species crawled, flew, ran, bit, shrieked, snarled, grunted, whooped and croaked all over the place. From all directions the remaining gnomes—only about a thousand now—were converging on a surging mound of gnomes that marked where the Emperor was. As Crockett stared the mound dissolved, and a number of gecko lizards ran to safety.
 
-“Strike, will youl" Podrang bellowed. “I’ll show your'
+*“Strike, will you!”* Podrang bellowed. *“I’ll show you!”*
 
-Crockett turned and fled. The throne room was deserted, and he ducked into the first tunnel. There, he concentrated on thinking of daylight. His left ear felt compressed. He sped on till he saw a side passage on the left, slanting up,, and turned into it at top speed. The muffled noise of combat died behind him.
+Crockett turned and fled. The throne room was deserted, and he ducked into the first tunnel. There, he concentrated on thinking of daylight. His left ear felt compressed. He sped on till he saw a side passage on the left, slanting up, and turned into it at top speed. The muffled noise of combat died behind him.
 
-He clutched the red Cockatrice Egg tightly. What had: gone wrong? Podrang should have stopped to parley. OnlyT
+He clutched the red Cockatrice Egg tightly. What had gone wrong? Podrang should have stopped to parley. Only<a id="page215"></a>—only he hadn’t. A singularly bad-tempered and short-sighted gnome. He probably wouldn’t stop till he’d depopulated his entire kingdom. At the thought Crockett hurried along faster.
 
-•—only he hadn’t. A singularly bad-tempered and short-j sighted gnome. He probably wouldn’t stop till he’d depopulated his entire kingdom. At the thought Crockett hurried along faster.
-
-The tropism guided him. Sometimes he took the wrong [ tunnel, but always, whenever he thought of daylight, he f would feel the nearest daylight pressing against him. His p short, bowed legs were surprisingly hardy.
+The tropism guided him. Sometimes he took the wrong tunnel, but always, whenever he thought of daylight, he would feel the nearest daylight pressing against him. His short, bowed legs were surprisingly hardy.
 
 Then he heard someone running after him.
 
-He didn’t turn. The sizzling blast of profanity that curled his ears told him the identity of the pursuer. Podrang had ! no doubt cleared the Council Chamber, to the last gnome,
-
-; and was now intending to tear Crockett apart pinch by . pinch. That was only one of the things he promised.
+He didn’t turn. The sizzling blast of profanity that curled his ears told him the identity of the pursuer. Podrang had no doubt cleared the Council Chamber, to the last gnome, and was now intending to tear Crockett apart pinch by pinch. That was only one of the things he promised.
 
 Crockett ran. He shot along the tunnel like a bullet. The tropism guided him, but he was terrified lest he reach a dead end. The clamor from behind grew louder. If Crockett hadn’t known better, he would have imagined that an army of gnomes pursued him.
 
@@ -5935,9 +5909,8 @@ But Crockett had already slammed the red gem down on the rock at his feet. There
 
 The roof fell in.
 
-A short while later, Crockett dragged himself painfully from the debris. A glance showed him that the way to the
-
-outer world was still open. And—thank heaven!—daylight: looked normal again, not that flaming blaze of eye-searing ; white.
+.space
+A short while later, Crockett dragged himself painfully from the debris. A glance showed him that the way to the <a id="page216"></a>outer world was still open. And—thank heaven!—daylight looked normal again, not that flaming blaze of eye-searing white.
 
 He looked toward the depths of the tunnel, and froze. Podrang was emerging, with some difficulty, from a mound of rubble. His low curses had lost none of their fire.
 
@@ -5945,11 +5918,11 @@ Crockett turned to run, stumbled over a rock, and fell flat. As he sprang up, he
 
 The gnome stood transfixed for a moment. Then he yelled, spun on his heel, and fled into the darkness. He was gone. The sound of his rapid footfalls died.
 
-Crockett swallowed with difficulty. Gnomes are afraid of men—whew! That had been a close squeak. But now . . .
+Crockett swallowed with difficulty. *Gnomes are afraid of men—whew!* That had been a close squeak. But now . . .
 
-He was more relieved than he had thought. Subconsciously he must have been wondering whether the spell would work, since Podrang had flung six or seven Cockatrice Eggs at him. But he had smashed the red one first Even the strange, silvery gnome-light was gone. The depths of the cave were utterly black—and silent.
+He was more relieved than he had thought. Subconsciously he must have been wondering whether the spell would work, since Podrang had flung six or seven Cockatrice Eggs at him. But he had smashed the red one first. Even the strange, silvery gnome-light was gone. The depths of the cave were utterly black—and silent.
 
-Crockett headed for the entrance. He pulled himself out, luxuriating in the warmth of the afternoon sun. He was near the foot of Domsef Mountain, in a patch of brambles. A hundred feet away a farmer was plowing one terrace of a field.
+Crockett headed for the entrance. He pulled himself out, luxuriating in the warmth of the afternoon sun. He was near the foot of Dornsef Mountain, in a patch of brambles. A hundred feet away a farmer was plowing one terrace of a field.
 
 Crockett stumbled toward him. As he approached, the man turned.
 
@@ -5957,7 +5930,7 @@ He stood transfixed for a moment. Then he yelled, spun on his heel, and fled.
 
 His shrieks drifted back up the mountain as Crockett, remembering the Cockatrice Eggs, forced himself to look down at his own body.
 
-Then he screamed too. But the sound was not one that: could ever have emerged from a human throat.
+Then he screamed too. But the sound was not one that could ever have emerged from a human throat.
 
 Still, that was natural enough—under the circumstances.
 
@@ -5967,31 +5940,30 @@ the_big_night
 
 # <a id="page217"></a>The Big Night
 
-Chapter 7. Last of the Hyper Ships
+## Chapter 1. Last of the Hyper Ships
 
-She came lumbering up out of the ecliptic plane of the planets like a wallowing space beast, her jet tubes scarred and stained, a molten streak across her middle where Venus’s turgid atmosphere had scarred her, and every ancient spot weld in her fat body threatened to rip apart the moment she hit stress again.
+.fl
+<span class="smallcaps">She came lumbering</span> up out of the ecliptic plane of the planets like a wallowing space beast, her jet tubes scarred and stained, a molten streak across her middle where Venus’s turgid atmosphere had scarred her, and every ancient spot weld in her fat body threatened to rip apart the moment she hit stress again.
 
-The skipper was drunk in his cabin, his maudlin voice echoing through the compartments as he bewailed the unsympathetic harshness of the Interplanetary Trade Commission,
+The skipper was drunk in his cabin, his maudlin voice echoing through the compartments as he bewailed the unsympathetic harshness of the Interplanetary Trade Commission.
 
-There was a mongrel crew from a dozen worlds, half of them shanghaied. Logger Hilton, the mate, was trying to make sense out of the tattered charts, and La Cucaracha, her engines quaking at the suicidal thought, was plunging ahead through space into the Big Night.
+There was a mongrel crew from a dozen worlds, half of them shanghaied. Logger Hilton, the mate, was trying to make sense out of the tattered charts, and *La Cucaracha*, her engines quaking at the suicidal thought, was plunging ahead through space into the Big Night.
 
 In the control room a signal light flared. Hilton grabbed a mike.
 
 “Repair crew!” he yelled. “Get out on the skin and check jet A-six. Move!”
 
-He turned back to his charts, chewing his lip and glancing at the pilot, a tiny, inhuman Selenite, with his arachnoid multiple limbs and fragile-seeming body. Ts’ss—that was his name, or approximated it—was wearing the awkward audio-converter mask that could make his subsonic voice audible to human ears, but, unlike Hilton, he wasn’t wearing space armor. No Lunarian ever needed protection against deep space. In their million years on the Moon,
+He turned back to his charts, chewing his lip and glancing at the pilot, a tiny, inhuman Selenite, with his arachnoid multiple limbs and fragile-seeming body. Ts’ss—that was his name, or approximated it—was wearing the awkward audio-converter mask that could make his subsonic voice audible to human ears, but, unlike Hilton, he wasn’t wearing space armor. No Lunarian ever needed protection against deep space. In their million years on the Moon, <a id="page218"></a>they had got used to airlessness. Nor did the ship’s atmosphere bother Ts’ss. He simply didn’t trouble to breathe it.
 
-they had got used to airlessness. Nor did the ship’s atmosphere bother Ts’ss. He simply didn’t trouble to breathe it.
+“Blast you, take it easy!” Hilton said. “Want to tear off our hide?”
 
-“Blast you, take it easy!” Hilton said. “Want to tear off i our hide?”
+Through the mask the Selenite’s faceted eyes glittered at the mate.
 
-Through the mask the Selenite’s faceted eyes glittered at! the mate.
-
-“No, sir. I’m going as slowly as I can on jet fuel. As soon as I know the warp formulae, things’!! ease up a bit.”
+“No, sir. I’m going as slowly as I can on jet fuel. As soon as I know the warp formulae, things’ll ease up a bit.”
 
 “Ride it! Ride it—without jets!”
 
-“We need the acceleration to switch over to warp, sir.”'
+“We need the acceleration to switch over to warp, sir.”
 
 “Never mind,” Hilton said. “I’ve got it now. Somebody must have been breeding fruit-flies all over these charts. Here’s the dope.” He dictated a few equations that Ts’ss’ photographic memory assimilated at once.
 
@@ -6007,11 +5979,12 @@ A distant howling came from far off.
 
 “What for?” Hilton asked.
 
-Several of the Selenite’s multiple limbs pantomimed the action of drinking. Hilton grimaced, rose and fought the acceleration down the companionway. He shot a glance at the visio-screens and saw they were past Jupiter already, which was a relief. Going through the giant planet’s gravity-pull wouldn’t have helped La Cucaracha’s aching bones. But they were safely past now. Safely! He grinned wryly as he opened the captain’s door and went in.
+Several of the Selenite’s multiple limbs pantomimed the action of drinking. Hilton grimaced, rose and fought the acceleration down the companionway. He shot a glance at the visio-screens and saw they were past Jupiter already, which was a relief. Going through the giant planet’s gravity-pull wouldn’t have helped *La Cucaracha*’s aching bones. But they were safely past now. Safely! He grinned wryly as he opened the captain’s door and went in.
 
+.space
 Captain Sam Danvers was standing on his bunk, making a speech to an imaginary Interplanetary Trade Commission. He was a big man, or rather he had been once, but now the flesh had shrunk and he was beginning to stoop a little. The skin of his wrinkled face was nearly black with space-tan. A stubble of gray hair stood up angrily.
 
-Somehow, though, he looked like Logger Hilton. Both were deep-space men. Hilton was thirty years younger, but he, too, had the same dark tan and the same look in his blue eyes. There’s an old saying that when you go out into the Big Night, beyond Pluto’s orbit, that enormous emptiness gets into you and looks out through your eyes. Hilton had that. So did Captain Danvers.
+Somehow, though, he looked like Logger Hilton. Both were deep-space men. Hilton was thirty years younger, but he, too, had the same dark tan and the same look in his blue eyes. There’s an old saying that when you go out into <a id="page219"></a>the Big Night, beyond Pluto’s orbit, that enormous emptiness gets into you and looks out through your eyes. Hilton had that. So did Captain Danvers.
 
 Otherwise—Hilton was huge and heavy where Danvers was a little frail now, and the mate’s broad chest bulged his white tunic. He hadn’t had time yet to change from dress uniform, though he knew that even this cellulose fabric couldn’t take the dirt of a space-run without showing it. Not on La Cucaracha, anyway.
 
@@ -6021,7 +5994,7 @@ Captain Danvers interrupted his speech to ask Hilton what the devil he wanted. T
 
 “Routine inspection, sir,” he observed, and took down a fire extinguisher from the wall. Danvers sprang from the bunk, but Hilton moved too fast. Before the captain reached him, Hilton had emptied the tank down the nearest disposal vent.
 
-“Old juice,” he explained. “Fll refill her.”
+“Old juice,” he explained. “I’ll refill her.”
 
 “Listen, Mr. Hilton,” Danvers said, swaying slightly and stabbing a long forefinger at the mate’s nose. “If you think I had whiskey in there, you’re crazy.”
 
@@ -6029,7 +6002,7 @@ Captain Danvers interrupted his speech to ask Hilton what the devil he wanted. T
 
 Danvers weaved to the disposal port and peered down it vaguely.
 
-“Caffeine. Huh? Look, if you haven’t got sense enough to take La Cucaracha into hyper, you ought to resign.”
+“Caffeine. Huh? Look, if you haven’t got sense enough to take *La Cucaracha* into hyper, you ought to resign.”
 
 “Sure, sure. But in hyper it won’t take long to get to Fria. You’ll have to handle the agent there.”
 
@@ -6037,17 +6010,15 @@ Danvers weaved to the disposal port and peered down it vaguely.
 
 “Look, skipper, when you came aboard you were so high you forgot to tell me about it,” Hilton said. “You just said we’d changed our course and to head for Fria. How come?”
 
-“Interplanetary Trade Commission,” Danvers growled. “They had their crew checking over La Cucaracha.”
+“Interplanetary Trade Commission,” Danvers growled. “They had their crew checking over *La Cucaracha*.”
 
 “I know. Routine inspection.”
 
-“Well, those fat slobs have the brassbound nerve to tell
-
-me my ship’s unsafe! That the gravity-drag from Sirius is too strong—and that we couldn’t go to Sirius Thirty!”
+“Well, those fat slobs have the brassbound nerve to tell <a id="page220"></a>me my ship’s unsafe! That the gravity-drag from Sirius is too strong—and that we couldn’t go to Sirius Thirty!”
 
 “Could be they’re right,” Hilton said thoughtfully. “We had trouble landing on Venus.”
 
-“She’s old.” Danvers’ voice was defensive. “But what of it? I’ve taken La Cucaracha around Betelgeuse and plenty closer to Sirius than Sirius Thirty. The old lady’s got what it takes. They built atomic engines in those days.”
+“She’s old.” Danvers’ voice was defensive. “But what of it? I’ve taken *La Cucaracha* around Betelgeuse and plenty closer to Sirius than Sirius Thirty. The old lady’s got what it takes. They built atomic engines in those days.”
 
 “They’re not building them now,” Hilton said, and the skipper turned purple.
 
@@ -6055,7 +6026,9 @@ me my ship’s unsafe! That the gravity-drag from Sirius is too strong—and tha
 
 “That reminds me,” Hilton said. “Where’s yours?”
 
-“Ah, I was too hot. The refrigerating unit’s haywire.” The mate found the lightweight armor in a closet and deftly began to repair the broken switch.
+“Ah, I was too hot. The refrigerating unit’s haywire.”
+
+The mate found the lightweight armor in a closet and deftly began to repair the broken switch.
 
 “You don’t need to keep the helmet closed, but you’d better wear the suit,” he said absently. “I’ve issued orders to the crew. All but Ts’ss, and he doesn’t need any protection.”
 
@@ -6063,19 +6036,20 @@ Danvers looked up. “How’s she running?” he asked quickly.
 
 “Well, she could use an overhaul,” Hilton said. “I want to get into hyperspace fast. This straight running is a strain. I’m afraid of landing, too.”
 
-“Uh. Okay, there’ll be an overhaul when we get back—if we make a profit. You know how much we made this last trip. Tell you what—you supervise the job and take a bigger cut for it.”
+“Uh. Okay, there’ll be an overhaul when we get back—*if* we make a profit. You know how much we made this last trip. Tell you what—you supervise the job and take a bigger cut for it.”
 
+.space
 Hilton’s fingers slowed on the switch. He didn’t look around.
 
 “I’ll be looking for a new berth,” he said. “Sorry, skipper. But I won’t be aboard after this voyage.”
 
 There was silence behind him. Hilton grimaced and began to work again on the spacesuit. He heard Danvers say:
 
-“You won’t find many hyper ships needing mates these 1 days.”
+<a id="page221"></a>“You won’t find many hyper ships needing mates these days.”
 
-“I know. But I’ve got engineering training. Maybe they J would use me on the matter transmitters. Or as an outpost-er—a trader.”
+“I know. But I’ve got engineering training. Maybe they would use me on the matter transmitters. Or as an outposter—a trader.”
 
-“Oh, for the love of Pete! Logger, what are you talking about? A—trader? A filthy outposter? You’re a hyper ship man!”
+“Oh, for the love of Pete! Logger, what are you talking about? A—*trader?* A filthy outposter? You’re a hyper ship man!”
 
 “In twenty years there won’t be a hyper ship running,” Hilton said.
 
@@ -6093,45 +6067,40 @@ Danvers leaned over and touched a button that opened the deadlight. He stared at
 
 “You won’t get this on a matter transmitter,” he said slowly. “Look at it, Logger.”
 
-Hilton leaned forward and looked across the captain’s shoulder. The void blazed. To one side a great arc of Jupiter’s titan bulk blared coldly bright. Several of the moons were riding in the screen’s field, and an asteroid or two caught Jupiter’s light in their tenuous atmospheres and hung like shining veiled miniature worlds against that blazing backdrop. And through and beyond the shining stars and moons and planets showed the Big Night, the black emptiness that beats like an ocean on the rim of the Solar System.
+Hilton leaned forward and looked across the Captain’s shoulder. The void blazed. To one side a great arc of Jupiter’s titan bulk blared coldly bright. Several of the moons were riding in the screen’s field, and an asteroid or two caught Jupiter’s light in their tenuous atmospheres and hung like shining veiled miniature worlds against that blazing backdrop. And through and beyond the shining stars and moons and planets showed the Big Night, the black emptiness that beats like an ocean on the rim of the Solar System.
 
 “So it’s pretty,” Hilton said. “But it’s cold, too.”
 
-“Maybe. Maybe it is. But I like it. Well, get a job as a
+“Maybe. Maybe it is. But I like it. Well, get a job as a <a id="page222"></a>trader, you jackass. I’ll stick to *La Cucaracha*. I know I can trust the old lady.”
 
-trader, you jackass. I’ll stick to La Cucaracha. I know III can trust the old lady.”
+For answer the old lady jumped violently and gave a wallowing lurch.
 
-For answer the old lady jumped violently and gave at wallowing lurch.
+## Chapter 2. Bad News
 
-Chapter 2. Bad News
+.fl
+<span class="smallcaps">Hilton instantly exploded</span> out of the cabin. The ship was bucking hard. Behind him the mate heard Danvers shouting something about incompetent pilots, but he knew it probably wasn’t the Selenite’s fault. He was in the control cabin while *La Cucaracha* was still shuddering on the downswing of the last jump. Ts’ss was a tornado of motion, his multiple legs scrabbling frantically at a dozen instruments.
 
-Hilton instantly exploded out of the cabin. The ship > was bucking hard. Behind him the mate heard Danvers; shouting something about incompetent pilots, but he knewr it probably wasn’t the Selenite’s fault. He was in the con- ■ trol cabin while La Cucaracha was still shuddering on the '• downswing of the last jump. Ts’ss was a tornado of motion, j his multiple legs scrabbling frantically at a dozen instru- • ments.
-
-“I’ll call the shot!” Hilton snapped, and Ts’ss instantly concentrated on the incredibly complicated controls that; were guiding the ship into hyper.
+“I’ll call the shot!” Hilton snapped, and Ts’ss instantly concentrated on the incredibly complicated controls that were guiding the ship into hyper.
 
 The mate was at the auxiliary board. He jerked down levers.
 
 “Hyper stations!” he shouted. “Close helmets! Grab the braces, you sun-jumpers! Here we go!”
 
-A needle swung wildly across a gauge, hovering at the mark. Hilton dropped into a seat, sliding his arms under the curved braces and hooking his elbows around them. His ankles found similar supports beneath him. The visio-screens blurred and shimmered with crawling colors, flicking back and forth, on and off, as La Cucaracha fought the see-saw between hyper and normal space.
+A needle swung wildly across a gauge, hovering at the mark. Hilton dropped into a seat, sliding his arms under the curved braces and hooking his elbows around them. His ankles found similar supports beneath him. The visor screens blurred and shimmered with crawling colors, flicking back and forth, on and off, as La Cucaracha fought the see-saw between hyper and normal space.
 
 Hilton tried another mike. “Captain Danvers. Hyper stations. All right?”
 
-“Yeah, I’m in my suit,” Danvers’ voice said. “Can you take it? Need me? whiat’s wrong with Ts’ss?”
+“Yeah, I’m in my suit,” Danvers’ voice said. “Can you take it? Need me? What’s wrong with Ts’ss?”
 
 “The vocor at my board blew out, Cap’n,” Ts’ss said. “I couldn’t reach the auxiliary.”
 
-“We must need an overhaul bad,” Danvers said, and cut
-
-off.
+“We must need an overhaul bad,” Danvers said, and cut off.
 
 Hilton grinned. “We need a rebuilding job,” he muttered, and let his fingers hang over the control buttons, ready in case Ts’ss slipped.
 
-But the Selenite was like a precision machine; he never
+But the Selenite was like a precision machine; he never <a id="page223"></a>slipped. The old *Cucaracha* shook in every brace. The atomic engines channeled fantastic amounts of energy into the dimensional gap. Then, suddenly, the see-saw balanced for an instant, and in that split second the ship slid across its powerbridge and was no longer matter. It no longer existed, in the three-dimensional plane. To an observer, it would have vanished. But to an observer in hyperspace, it would have sprung into existence from white nothingness.
 
-slipped. The old Cucaracha shook in every brace. The i atomic engines channeled fantastic amounts of energy into i the dimensional gap. Then, suddenly, the see-saw balanced i for an instant, and in that split second the ship slid across its powerbridge and was no longer matter. It no longer existed, in the three-dimensional plane. To an observer, it would have vanished. But to an observer in hyperspace, it would have sprung into existence from white nothingness.
-
-Except that there were no hyperspatial observers. In fact, there wasn’t anything in hyper—it was, as some scientist had once observed, just stuff, and nobody knew what the stuff was. It was possible to find out some of hyper’s properties, but you couldn’t go much further than that. It was white, and it must have been energy, of a sort, for it flowed like an inconceivably powerful tide, carrying ships with it at speeds that would have destroyed the crew in normal space. Now, in the grip of the hyper current, La Cucaracha was racing toward the Big Night at a velocity that would take it past Pluto’s orbit in a matter of seconds.
+Except that there *were* no hyperspatial observers. In fact, there wasn’t anything in hyper—it was, as some scientist had once observed, just stuff, and nobody knew what the stuff was. It was possible to find out some of hyper’s properties, but you couldn’t go much further than that. It was white, and it must have been energy, of a sort, for it flowed like an inconceivably powerful tide, carrying ships with it at speeds that would have destroyed the crew in normal space. Now, in the grip of the hyper current, *La Cucaracha* was racing toward the Big Night at a velocity that would take it past Pluto’s orbit in a matter of seconds.
 
 But you couldn’t see Pluto. You had to work blind here, with instruments. And if you got on the wrong level, it was just too bad—for you!
 
@@ -6151,18 +6120,19 @@ An annunciator clicked. Somebody said:
 
 “Yes, sir. But this fella’s new. Looks like he never rode a hyper ship before. Anyhow, his leg’s broken. He’s in sick bay.”
 
-Hilton thought for a moment. La Cucaracha was understaffed anyway. Few good men would willingly ship on such an antique.
+<a id="page224"></a>Hilton thought for a moment. *La Cucaracha* was understaffed anyway. Few good men would willingly ship on such an antique.
 
 “I’ll come down,” he said, and nodded at Ts’ss. Then he went along the companionway, glancing in at the skipper, who had gone to sleep. He used the handholds to pull himself along, for there was no accelerative gravity in hyper. In sick bay he found the surgeon, who doubled in brass as cook, finishing a traction splint on a pale, sweating youngster who was alternately swearing feebly and groaning.
 
 “What’s the matter with him?” Hilton asked.
 
-Bruno, the sawbones, gave a casual soft salute. “Simple fracture. I’m giving him a walker splint, so he’11 be able to get around. And he shot his cookies, so he can’t be used to hyper.”
+Bruno, the sawbones, gave a casual soft salute. “Simple fracture. I’m giving him a walker splint, so he’ll be able to get around. And he shot his cookies, so he can’t be used to hyper.”
 
 “Looks like it,” Hilton said, studying the patient. The boy opened his eyes, glared at Hilton.
 
 “I was shanghaied!” he yelped. “I’ll sue you for all you’re worth!”
 
+.space
 The first officer was unperturbed.
 
 “I’m not the skipper, I’m mate,” Hilton said. “And I can tell you right now that we’re not worth much. Ever hear about discipline?”
@@ -6822,33 +6792,32 @@ The song, as Rutherford wrote it in German, had nothing to do with gingerbread, 
 
 We’ll start, I suppose, with the night Rutherford threw a shoe at his son. He had reason. Phil Rutherford was in charge of semantics at the University, and he was battling a hangover and trying to correct papers at the same time. Physical disabilities had kept him out of the army, and he was brooding over that, wondering if he should gulp some more Sherman units of thiamin, and hating his students. The papers they had handed in were no good. For the most part, they smelled. Rutherford had an almost illicit love for words, and it distressed him to see them kicked around thus. As Humpty Dumpty had said, the question was which was to be the master.
 
-Usually it wasn’t the students. Jerry O’Brien had a good
+Usually it wasn’t the students. Jerry O’Brien had a good <a id="page250"></a>paper, though, and Rutherford went over it carefully, pencil in hand. The radio in the living room didn’t bother him; the door was closed, anyhow. But, abruptly, the radio stopped.
 
-paper, though, and Rutherford went over it carefully, pencil in hand. The radio in the living room didn’t bother him;; the door was closed, anyhow. But, abruptly, the radio-stopped.
-
-“Hi,” said Rutherford’s thirteen-year-old son, poking hist untidy head across the threshold. There was an ink smudge; on the end of the youth’s nose. “Hi, pop. Finished my, homework. Can I go to the show?”
+“Hi,” said Rutherford’s thirteen-year-old son, poking his untidy head across the threshold. There was an ink smudge on the end of the youth’s nose. “Hi, pop. Finished my homework. Can I go to the show?”
 
 “It’s too late,” Rutherford said, glancing at his wrist-watch. “Sorry. But you’ve an early class tomorrow.”
 
-“Nom d’un plume,” Bill murmured. He was discovering; French.
+*“Nom d’un plume,”* Bill murmured. He was discovering French.
 
 “Out. I’ve got work to do. Go listen to the radio.”
 
-“They make with com tonight. Oh, well—■” Bill retreated,, leaving the door ajar. From the other room came confused,, muffled sounds. Rutherford returned to his work.
+“They make with corn tonight. Oh, well—” Bill retreated, leaving the door ajar. From the other room came confused, muffled sounds. Rutherford returned to his work.
 
-He became aware, presently, that Bill was repeating a; monotonous, rhythmic string of phrases. Automatically > Rutherford caught himself listening, straining to catch the: words. When he did, they were meaningless—the familiar i catch phrases of kids.
+He became aware, presently, that Bill was repeating a monotonous, rhythmic string of phrases. Automatically Rutherford caught himself listening, straining to catch the words. When he did, they were meaningless—the familiar catch phrases of kids.
 
 “Ibbety zibbety zibbety zam—”
 
-It occurred to Rutherford that he had been hearing this for some time, the mystic doggerel formula for choosing: sides—“and out goes you\” One of those things that stick; in your mind rather irritatingly.
+It occurred to Rutherford that he had been hearing this for some time, the mystic doggerel formula for choosing sides—“and out goes *you*!” One of those things that stick in your mind rather irritatingly.
 
-“Ibbety zibbety—” Bill kept chanting it in an absent-minded monotone, and Rutherford got up to close the door..
+“Ibbety zibbety—” Bill kept chanting it in an absent-minded monotone, and Rutherford got up to close the door.
 
-It didn’t quite stop. He could still hear just enough of: the rhythmic noises to start his mind moving in a similar ' rhythm. Ibbety zibbety—the hell with it.
+It didn’t quite stop. He could still hear just enough of the rhythmic noises to start his mind moving in a similar rhythm. Ibbety zibbety—the hell with it.
 
-After a while Rutherford discovered that his lips were : moving silently, and he shoved the papers back on his; desk, muttering darkly. He was tired, that was it. And correcting exams required concentration. He was glad when the bell rang.
+After a while Rutherford discovered that his lips were moving silently, and he shoved the papers back on his desk, muttering darkly. He was tired, that was it. And correcting exams required concentration. He was glad when the bell rang.
 
-It was Jerry O’Brien, his honor student. Jerry was a tall,, thin, dark boy with a passion for the same low-down music that attracted Rutherford. Now he came in grinning.
+.space
+It was Jerry O’Brien, his honor student. Jerry was a tall, thin, dark boy with a passion for the same low-down music that attracted Rutherford. Now he came in grinning.
 
 “Hi, prof,” he greeted the older man. “I’m in. Just got my papers today.”
 
@@ -7831,17 +7800,17 @@ Underhill went on, “We’d have to upset the whole apple cart to get anywhere.
 
 “So far—yes. But they’re traditionally rigid and unswerving. A decision made three hundred years ago can’t be changed except by a long court process. If we can find a loophole in those laws, they can’t touch us.”
 
-“All right, find the loophole,” Munn said grumpily. “I’m ;j going back to the ship and help Steve build an X-ray ma-! chine.”
+“All right, find the loophole,” Munn said grumpily. “I’m going back to the ship and help Steve build an X-ray machine.”
 
-“I think I’ll go down to the stock exchange and snoop,” J Underhill said. “It’s just possible—”
+“I think I’ll go down to the stock exchange and snoop,” Underhill said. “It’s just possible—”
 
-After a week, the X-ray device was finished. Munn and f Thirkell looked through the Vyring law records and found | they were permitted to sell a self-created device without be-longing to a tarkomar, provided they obeyed certain trivial 1 restrictions. Leaflets were printed and strewed around the ! city, and the Venusians came to watch Munn and Thirkell i demonstrating the merits of Roentgen rays.
+After a week, the X-ray device was finished. Munn and f Thirkell looked through the Vyring law records and found they were permitted to sell a self-created device without belonging to a tarkomar, provided they obeyed certain trivial restrictions. Leaflets were printed and strewed around the city, and the Venusians came to watch Munn and Thirkell demonstrating the merits of Roentgen rays.
 
-Mike Soaring Eagle knocked off work for the day and | recklessly smoked a dozen cigarettes from his scanty store, I burning with dull fury as he puffed. He had run into trouble [ with his hydroponic cultures.
+Mike Soaring Eagle knocked off work for the day and recklessly smoked a dozen cigarettes from his scanty store, I burning with dull fury as he puffed. He had run into trouble with his hydroponic cultures.
 
-“Crazy!” he told Bronson. “Luther Burbank would | have gone nuts—the way I’m going. How the devil can I i guess-pollinate those ambiguous specimens of Venusian : flora?”
+“Crazy!” he told Bronson. “Luther Burbank would have gone nuts—the way I’m going. How the devil can I guess-pollinate those ambiguous specimens of Venusian flora?”
 
-- “Well, it doesn’t seem exactly fair,” Bronson consoled. “Eighteen sexes, eh?”
+“Well, it doesn’t seem exactly fair,” Bronson consoled. “Eighteen sexes, eh?”
 
 “Eighteen so far. And four varieties that apparently haven’t any sex at all. How can you crossbreed those perverted mushrooms? You’d have to exhibit the result in a side show.”
 
@@ -8021,13 +7990,13 @@ A man digging a hole. Just why the spectacle should be so fascinating no one has
 
 Mike Soaring Eagle kept working. An hour passed. Another. There were regular, brief rest periods, and Mike | kept rotating his tools, to get all his muscles into play. Af-1 ter breaking earth for a while with the mattock, he would | shovel it into the wheelbarrow, roll his burden up a plank i and dump it on an ever growing pile some distance away. I Three hours. Four. Mike knocked off for a brief lunch, i Bronson kept track of the time on his scoreboard.
 
-Thirkell gave the Navaho another pill. “How’re you | doing?”
+Thirkell gave the Navaho another pill. “How’re you doing?”
 
 i “Fine. I’m tough enough.”
 
 “I know, but these stimulants—they’ll help.”
 
-Underhill was at a typewriter. He had already ground ] out a tremendous lot of copy, for he had been working k since Mike Soaring Eagle started. Bronson had discovered t a long-forgotten talent and was juggling makeshift Indian 1 clubs and colored balls. He’d been keeping that up for i quite a while, too.
+Underhill was at a typewriter. He had already ground out a tremendous lot of copy, for he had been working k since Mike Soaring Eagle started. Bronson had discovered a long-forgotten talent and was juggling makeshift Indian clubs and colored balls. He’d been keeping that up for quite a while, too.
 
 Captain Rufus Munn was working a sewing machine. He didn’t especially like the task, but it was precision work, and therefore helpful to the plan. All the party except Thirkell was doing something, and the physician was busy administering pills and trying to look like an alchemist.
 
@@ -8105,13 +8074,13 @@ Mike Soaring Eagle said, “The tarkomars have forbidden work to any Venusian ta
 
 Underhill grinned. “So the base—the man-hour unit—had gone cockeyed. One little monkey wrench, thrown where it’ll do the most good. It’s spreading, too. Not only Vyring. The news is going all over Venus, and the workers in the other cities are asking why half of Vyring’s laborers should get better pay. That’s where the equal standard of exchange helps us—one monetary system all over Venus. Nothing has ever been off par here for centuries. Now—” Munn said, “Now the system’s toppling. It’s a natural fault in a perfectly integrated, rigid setup. For want of a
 
-i nail the tarkomars are losing their grip. They’ve forgotten 1 how to adjust.”
+i nail the tarkomars are losing their grip. They’ve forgotten how to adjust.”
 
-“It’ll spread,” Underhill said confidently. “It’ll spread. | Steve, here comes another customer.”
+“It’ll spread,” Underhill said confidently. “It’ll spread. Steve, here comes another customer.”
 
-Underhill was wrong. Jorust and the Vyring tarkomar S leader came in. “May you be worthy of your ancestors’ j names,” Munn said politely. “Drag up a chair and have a i drink. We’ve still got a few bulbs of beer left.”
+Underhill was wrong. Jorust and the Vyring tarkomar S leader came in. “May you be worthy of your ancestors’ names,” Munn said politely. “Drag up a chair and have a drink. We’ve still got a few bulbs of beer left.”
 
-Jorust obeyed, but the Venusian rocked on his feet and I glowered. The woman said, “Malsi is distressed. These | Power Pills are causing trouble.”
+Jorust obeyed, but the Venusian rocked on his feet and I glowered. The woman said, “Malsi is distressed. These Power Pills are causing trouble.”
 
 “I don’t know why,” Munn said. “They increase production, don’t they?”
 
@@ -8283,11 +8252,11 @@ Paw was daid drunk. No good trying to wake him up.
 
 And I was scared to death I would wake the baby if I tried to call on Grandpaw.
 
-Uncle Lem scuttled right along, his checkered legs a-1 twinkling. He was worrying at the top of his mind, too. 1 He’d caught sight of a crowd in a side-street gathered i around a big truck, looking up at a man standing on it and 1 waving bottles in both hands.
+Uncle Lem scuttled right along, his checkered legs a twinkling. He was worrying at the top of his mind, too. He’d caught sight of a crowd in a side-street gathered around a big truck, looking up at a man standing on it and waving bottles in both hands.
 
-He seemed to be making a speech about headaches. I i could hear him all the way to the corner. There was big banners tacked along the sides of the truck that said, pugh i HEADACHE CURE.
+He seemed to be making a speech about headaches. I could hear him all the way to the corner. There was big banners tacked along the sides of the truck that said, pugh HEADACHE CURE.
 
-“Oh, worry, worry!” Uncle Lem thunk. “Oh, bless my i toes, what am I going to do? I never dreamed anybody’d marry Lily Lou Mutz. Oh, worry!”
+“Oh, worry, worry!” Uncle Lem thunk. “Oh, bless my toes, what am I going to do? I never dreamed anybody’d marry Lily Lou Mutz. Oh, worry!”
 
 Well, I reckon we’d all been surprised when Lily Lou Mutz up and got herself a husband awhile back—around > ten years ago, I figgered. But what it had to do with Uncle Lem I couldn’t think. Lily Lou was just about the ugliest female that ever walked. Ugly ain’t no word for her, pore gal.
 
@@ -8429,7 +8398,7 @@ Well, he started to tell me and it was kinda mixed up. Right at first I got a no
 
 I Chromosome had done it for him and after I got straight I on that part he’d gone cantering off into a rigamarole j about the alpha waves of the brain.
 
-Shucks, I knowed that much my own self. Everybody j musta noticed the way them little waves go a-sweeping over ■ the tops of people’s haids when they’re thinking. I’ve 1 watched Grandpaw sometimes when he had as many as six * hundred different thoughts foffering each other up and » down them little paths where his brain is. Hurts my eyes to ; look too close when Grandpaw’s thinking, i “So that’s how it is, Saunk,” Uncle Lem wound up. i “And this here little rattlesnake’s inherited the whole she-i bang.”
+Shucks, I knowed that much my own self. Everybody j musta noticed the way them little waves go a-sweeping over ■ the tops of people’s haids when they’re thinking. I’ve watched Grandpaw sometimes when he had as many as six hundred different thoughts foffering each other up and » down them little paths where his brain is. Hurts my eyes to ; look too close when Grandpaw’s thinking, “So that’s how it is, Saunk,” Uncle Lem wound up. i “And this here little rattlesnake’s inherited the whole she-i bang.”
 
 “Well, why don’t you get this here Gene Chromosome i feller to unscramble Junior and put him back the way other people are?” I asked. “I can see how easy you could do it. Look here, Uncle Lem.” I focused down real sharp on Junior and made my eyes go funny the way you have to when you want to look inside a person.
 
@@ -8475,17 +8444,17 @@ Uncle Lemuel just squeezed his eyes tighter shut.
 
 1 Bubonic plague to start with maybe. And after that—”
 
-“Uncle Lem,” I said, feeling uneasy. “I dunno what | Grandpaw would say to this. Maybe—”
+“Uncle Lem,” I said, feeling uneasy. “I dunno what Grandpaw would say to this. Maybe—”
 
-Uncle Lem popped his eyes wide open for just a second. 1 He glared at me, frantic.
+Uncle Lem popped his eyes wide open for just a second. He glared at me, frantic.
 
-“I can’t help it if I’ve got a heart of gold,” he said. “I’m a fine old feller and everybody picks on me. Well, I won’t » stand for it. You can push me just so far. Now I don’t care ; if Ed Pugh kills off the whole human race. I don’t care ! if Grandpaw does find out what I done. I don’t care a hoot | about nothing no more.” He gave a kind of wild laugh.
+“I can’t help it if I’ve got a heart of gold,” he said. “I’m a fine old feller and everybody picks on me. Well, I won’t stand for it. You can push me just so far. Now I don’t care if Ed Pugh kills off the whole human race. I don’t care if Grandpaw does find out what I done. I don’t care a hoot about nothing no more.” He gave a kind of wild laugh.
 
-“I’m gonna get out from under. I won’t know nothing | about nothing. I’m gonna snatch me a few winks, Saunk.”
+“I’m gonna get out from under. I won’t know nothing about nothing. I’m gonna snatch me a few winks, Saunk.”
 
 And with that he went rigid all over and fell flat on his • face on the sidewalk, stiff as a poker.
 
-Chapter 3. Over a Barrel
+## Chapter 3. Over a Barrel
 
 Well, worried as I was, I had to smile. Uncle Lem’s kin-da cute sometimes. I knowed he’d put hisself to sleep again, the way he always does when trouble catches up with him. Paw says it’s catalepsy but cats sleep a lot lighter than that.
 
@@ -8615,7 +8584,7 @@ I heard Grandpaw give a sorta sigh in my mind.
 
 “But Grandpaw—” I said.
 
-“Do as 1 say!” It gave me a headache, he spoke so firm. “Quick, Saunk! Tell Pugh we’ll give him what he wants.”
+“Do as I say!” It gave me a headache, he spoke so firm. “Quick, Saunk! Tell Pugh we’ll give him what he wants.”
 
 Well, I didn’t dare disobey. But this once I really came close to defying Grandpaw.
 
@@ -10029,11 +9998,11 @@ He was dyspeptic this morning, and generally disliked ! the world. Prospect of a
 
 It was Park Avenue, all right. There were no showcases or counters. It might be an art gallery, for a few good oils ; were displayed on the walls. An air of overpowering luxu- ■ ry, with the bleakness of an unlived-in place, struck Carmi- ■ chael.
 
-Through a curtain at the back came a very tall man with carefully combed white hair, a ruddy, healthy face and: sharp blue eyes. He might have been sixty. He wore expen-sive but careless tweeds, which somehow jarred with the: decor.
+Through a curtain at the back came a very tall man with carefully combed white hair, a ruddy, healthy face and sharp blue eyes. He might have been sixty. He wore expensive but careless tweeds, which somehow jarred with the decor.
 
 “Good morning,” the man said, with a quick glance at Carmichael’s clothes. He seemed slightly surprised. “May I help you?”
 
-“Maybe.” Carmichael introduced himself and showed 1 his press card.
+“Maybe.” Carmichael introduced himself and showed his press card.
 
 “Oh? My name is Talley. Peter Talley.”
 
@@ -10429,7 +10398,7 @@ He had felt a little surer since the simile of the key had occurred to him. The 
 
 Remembering that, he leaned back in his chair and reached for an old and well-worn book. It fell open easily at a familiar passage. Peter Talley’s lips moved as he read the passage once again, in his room behind the shop on Park Avenue.
 
-“And 1 say also unto thee, that thou art Peter. . . . And 1 will give unto thee the keys of the Kingdom of Heaven. . . "
+“And I say also unto thee, that thou art Peter. . . . And I will give unto thee the keys of the Kingdom of Heaven. . . "
 
 ---
 

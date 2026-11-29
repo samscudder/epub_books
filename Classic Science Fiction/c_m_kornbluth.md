@@ -285,7 +285,7 @@ introduction
 
 It isn’t easy for me to speak of him objectively. A collaboration is too close a relationship for impersonal appraisal. And yet I have no doubt that Kornbluth’s work deserves critical study. From first to last, it was lucid, inventive, economical, and informed. Cyril was a wise as well as a talented man.
 
-He was also a sardonic soul. The comedy present in almost everything he wrote relates to the essential hypocrisies and foolishnesses of mankind. His target was not always Man in the abstract and general. Sometimes it was one particular man, or woman, thinly disguised as a character in a story—and thinly sliced, into quivering bits. Once or twice it was me. Cyril and I were good friends, but there was too much ego in both of our cosmoses for the relationship to be always tranquil. We had our differences, and one of the periods when we were having them coincided with his writing the novel *Gunner Cade*, in collaboration with Judith Merril. There is a character in the book who is pitifully corrupt and whiningly ineffectual. It is not an accident that the character’s name is what Judy’s first daughter called me when she was first learning to talk: Thread wick.
+He was also a sardonic soul. The comedy present in almost everything he wrote relates to the essential hypocrisies and foolishnesses of mankind. His target was not always Man in the abstract and general. Sometimes it was one particular man, or woman, thinly disguised as a character in a story—and thinly sliced, into quivering bits. Once or twice it was me. Cyril and I were good friends, but there was too much ego in both of our cosmoses for the relationship to be always tranquil. We had our differences, and one of the periods when we were having them coincided with his writing the novel *Gunner Cade*, in collaboration with Judith Merril. There is a character in the book who is pitifully corrupt and whiningly ineffectual. It is not an accident that the character’s name is what Judy’s first daughter called me when she was first learning to talk: Threadwick.
 
 Cyril’s total catalogue comprises about a dozen novels and about fifty shorter stories, alone or in collaboration. Nearly all were science fiction. Of the novels, seven were done with me and two with Judith Merril (in one of which I had some slight part).
 
@@ -293,15 +293,15 @@ Of his own science-fiction novels, there were three. The first was *Takeoff*. Ev
 
 *Takeoff* did well, so Cyril wrote another one, *The Syndic*. That also did well. Then he wrote a third, *Not This August*, and for a while it looked as though that novel might do at least an order of magnitude better than anything of his before. To begin with, this one was not serialized in a science-fiction magazine, but in a large-circulation slick. Then the New York Sunday *News* took it up. *Not This August* is a cold-war story of the purest ray serene. The Commies have conquered America, and in the novel the Americans, with wit and spunk and good old U.S. knowhow, regather their strength and destroy the invaders. The *News*’s editorial writer was turned on by all this, and he devoted his whole Sunday column to a glowing plug for this real Amurrican type of book. However, the people who read News editorials apparently don’t read books, for in the long run, the bottom line for *Not This August* was just as good as, but not visibly better than, that for *Takeoff*.
 
-These are good novels; but, for my taste, they are not the best there is of Cyril Kombluth. His unique contribution to science fiction is in the shorter stories. One of the words I used to describe Kornbluth’s work was “economical.” He did not ramble, and he did not digress. If he used ten words to describe a character or set a scene, every word of the ten worked.
+These are good novels; but, for my taste, they are not the best there is of Cyril Kornbluth. His unique contribution to science fiction is in the shorter stories. One of the words I used to describe Kornbluth’s work was “economical.” He did not ramble, and he did not digress. If he used ten words to describe a character or set a scene, every word of the ten worked.
 
-Perhaps if Kombluth’s major work had been written in the 1960s and 70s instead of in the 40s and SOs he might have been corrupted, as many writers have been, by the hard market fact that it is as easy to get a novel published as a short story . . . and a novel brings in a lot more money—wherefore so many bad sf novels get published. <a id="pagexi"></a>He might have been tempted, but I don’t think so. I think Cyril was too much a craftsman to do that.
+Perhaps if Kornbluth’s major work had been written in the 1960s and 70s instead of in the 40s and 50s he might have been corrupted, as many writers have been, by the hard market fact that it is as easy to get a novel published as a short story . . . and a novel brings in a lot more money—wherefore so many bad sf novels get published. <a id="pagexi"></a>He might have been tempted, but I don’t think so. I think Cyril was too much a craftsman to do that.
 
 In any case, when Cyril was writing, that particular temptation did not exist. There were many, many markets for science-fiction short stories and novelettes—something like thirty-five magazines just before his death—so he was free to write his stories to the length they themselves dictated.
 
 He began by filling up the Futurian magazines (the ones edited by Donald A. Wollheim, Robert A. W. Lowndes, and myself) with stories that were often somewhat slim, tricksy, and special, (“The Rocket of 1955,” “The City in the Sofa,” “Thirteen O’Clock”) but always bright and brightly written. He was in his teens when he wrote them. The best and worst that can be said of them is that they were damn good teenage stories. Cyril didn’t write for several years during World War II. When he began again, in the early 40s, he had matured. He wrote “The Luckiest Man in Denv,” “The Adventurer,” and “That Share of Glory,” and then began to hit his stride, in the novelettes and novellas of the 50s.
 
-I had a little to do with a couple of his best stories. I say it with some pride, maybe more pride than is justified, but it is something I feel good about.
+I had a little to do with a couple of his best stories. I say it with, some pride, maybe more pride than is justified, but it is something I feel good about.
 
 Once, I think while he was still in Chicago, possibly even earlier, Cyril mentioned to me that he had thought of writing a story about medical instruments of the future coming back to the present. Years later, when Horace Gold was badgering Cyril for stories for *Galaxy* and Cyril complained that he couldn’t think of anything he felt like writing at that moment, I reminded him of the notion. A week later he had written “The Little Black Bag” (which, as it happened, appeared in John Campbell’s *Astounding* instead of Horace Gold’s *Galaxy* anyway). I think “The Little Black Bag” is my very favorite of Cyril’s stories. It has been reprinted endlessly and adapted for TV by Rod Serling, and I think it will go on for a long time.
 
@@ -311,7 +311,7 @@ I have seen the criticism directed against “The Marching Morons,” including 
 
 There were more stories—many, many more, and all good. Cyril had never written better than he was writing in the 50s, right up to the day his wife called to say that he had shoveled snow out of his driveway and then run to catch a train; he had a heart attack on the station platform and died on the spot.
 
-Cyril died too young. There isn’t any doubt about that He was growing and developing every year. It’s interesting, as an intellectual exercise, to wonder what he might have written for us if he had lived a normal span.
+Cyril died too young. There isn’t any doubt about that. He was growing and developing every year. It’s interesting, as an intellectual exercise, to wonder what he might have written for us if he had lived a normal span.
 
 I do know some of what his intention was, and that was that a good deal of what he was intending to write would not have been science fiction. He had already published four novels of his own outside the sf field (and three in collaboration with me: *Presidential Year*, *A Town Is Drowning*, and *Sorority House*—the last under Cyril’s potboiler pseudonym, Jordan Park). One of his own novels was called *The Naked Storm*, in which a trainful of people is marooned by a blizzard in the Donner Pass. One was *Valerie*, about a Scottish girl accused of witchcraft in the days of the burnings. *Man of Cold Rages* was about an ex-dictator; *Half* was about a sexually incomplete man.
 
@@ -332,13 +332,13 @@ A fundamental characteristic of most wars is that nobody wins them. It seems to 
 All of us learned something from the New Wave. I know I did. I think that in that struggle Cyril would have produced some richly rewarding works, even finer than the stories that survive. If he were writing now he might not choose between being poet and science-fiction writer. He might at the same time be both.
 
 .space
-It’s hard for me to realize that if Cyril Kombluth were alive today he would be in his fifties.
+It’s hard for me to realize that if Cyril Kornbluth were alive today he would be in his fifties.
 
 My memories of him are very clear, and we were both so young. I have a vagrant recollection of a particular Sunday morning—it must have been around 1939—in the summer. We had stayed up all night—to talk, or for no reason at all. (We did that a lot.) I lived in Brooklyn at the time, at one corner of Prospect Park, and Isaac Asimov’s family owned a candy store at the opposite corner, and Cyril and I decided to walk across the park to call on the Asimovs. We had powerful motives for this. Isaac’s mother could always be counted on to supply us with free chocolate malteds. And I can remember our wandering across the park in the bright summer dawn, pausing now and then to climb trees and practice the call of the plover-tailed teal. We must not have been very good at it. No teal ever came down to investigate.
 
 Dawns were bright and warm, in the summer of 1939.
 
-So it is not only as a writer that I remember Cyril Kombluth. He was part of my growing up. As a person he was what he was as a writer: bright, sardonic, and immensely rewarding. Cyril had a great deal to say, and he said it ail tersely, wittily, and with grace. I do not think we shall soon see his like again.
+So it is not only as a writer that I remember Cyril Kornbluth. He was part of my growing up. As a person he was what he was as a writer: bright, sardonic, and immensely rewarding. Cyril had a great deal to say, and he said it all tersely, wittily, and with grace. I do not think we shall soon see his like again.
 
 .space.right
 —Frederik Pohl
@@ -351,16 +351,16 @@ the_rocket_of_1955
 # <a id="page1"></a>The Rocket of 1955
 
 .intro_block
-It is always a mistake to put a date on a science-fiction story, and now that 1955 is embalmed in history we know that the first attempt at space travel didn’t go this way at all. But when it was written—when Cyril was in his teens. World War II was just settling into the routine of grinding human beings into garbage, and space travel was still only a crazy science-fiction idea—it might have.
+It is always a mistake to put a date on a science-fiction story, and now that 1955 is embalmed in history we know that the first attempt at space travel didn’t go this way at all. But when it was written—when Cyril was in his teens, World War II was just settling into the routine of grinding human beings into garbage, and space travel was still only a crazy science-fiction idea—it might have.
 
 .fl
 <span class="smallcaps">The scheme was</span> all Fein’s, but the trimmings that made it more than a pipe dream and its actual operation depended on me. How long the plan had been in incubation I do not know, but Fein, one spring day, broke it to me in crude form. I pointed out some errors, corrected and amplified on the thing in general, and told him that I’d have no part of it—and changed my mind when he threatened to reveal certain indiscretions committed by me some years ago.
 
 It was necessary that I spend some months in Europe, conducting research work incidental to the scheme. I returned with recorded statements, old newspapers, and photostatic copies of certain documents. There was a brief, quiet interview with that old, bushy-haired Viennese worshipped incontinently by the mob; he was convinced by the evidence I had compiled that it would be wise to assist us.
 
-You all know what happened next—it was the professor’s historic radio broadcast. Fein had drafted the thing, I had rewritten it, and told the astronomer to assume a German accent while reading. Some of the phrases were beautiful: “American dominion over the <a id="page2"></a>very planets! . . . veil at last ripped aside . . . man defies gravity . . . travel through limidess space . . . plant the red-white-and-blue banner in the soil of Mars!”
+You all know what happened next—it was the professor’s historic radio broadcast. Fein had drafted the thing, I had rewritten it, and told the astronomer to assume a German accent while reading. Some of the phrases were beautiful: “American dominion over the <a id="page2"></a>very planets! . . . veil at last ripped aside . . . man defies gravity . . . travel through limitless space . . . plant the red-white-and-blue banner in the soil of Mars!”
 
-The requested contributions poured in. Newspapers and magazines ostentatiously donated yard-long checks of a few thousand dollars; die government gave a welcome half-million; heavy sugar came from the “Rocket Contribution Week” held in the nation’s public schools; but independent contributions were the largest. We cleared seven million dollars, and then started to build the spaceship.
+The requested contributions poured in. Newspapers and magazines ostentatiously donated yard-long checks of a few thousand dollars; the government gave a welcome half-million; heavy sugar came from the “Rocket Contribution Week” held in the nation’s public schools; but independent contributions were the largest. We cleared seven million dollars, and then started to build the spaceship.
 
 The virginium that took up most of the money was tin plate; the monoatomic fluorine that gave us our terrific speed was hydrogen. The take-off was a party for the newsreels: the big, gleaming bullet extravagant with vanes and projections; speeches by the professor; Farley, who was to fly it to Mars, grinning into the cameras. He climbed an outside ladder to the nose of the thing, then dropped into the steering compartment. I screwed down the sound-proof door, smiling as he hammered to be let out. To his surprise, there was no duplicate of the elaborate dummy controls he had been practicing on for the past few weeks.
 
@@ -529,7 +529,7 @@ It was not like the Cavern, for the Cavern had been out of Time and Space, and t
 
 What happened there does not bear telling, but I was made known to certain ones who never departed from there. All came to them as they existed. They had not color or the seeming of color, or any seeming of shape.
 
-There I learned that eventually I would join with them; that I had been selected as the one of my planet who was to dwell without being forever in that Noplace.
+There I learned that eventually I would join with them; that I had been selected as the one of my planet who was to dwell without being forever in that No-place.
 
 Guru and I left, having said the word.
 
@@ -554,7 +554,7 @@ Last night I saw Guru again and for the last time. He bowed as I approached him.
 
 “Teach me the word.”
 
-“You can withdraw—with what you master you can master also this world. Gold without reckoning; sard-onyx and gems, Peter! Rich crushed velvet—stiff, scraping, embroidered tapestries!”
+“You can withdraw—with what you master you can master also this world. Gold without reckoning; sardonyx and gems, Peter! Rich crushed velvet—stiff, scraping, embroidered tapestries!”
 
 “Teach me the word.”
 
@@ -583,26 +583,26 @@ the_only_thing_we_learn
 # <a id="page12"></a>The Only Thing We Learn
 
 .intro_block
-Another member of the Futurians was a tall, good-looking young man named Dirk Wylie. Like Cyril Kornbluth, Dirk was in the Battle of the Bulge; like him, he received there the injuries that ultimately killed him. (And like Cyril, it was not a wound. What Cyril got was a strained heart. What Dirk got was a back disability that developed by slow and painful stages into tuberculosis of the spine—apparently from getting hurt jumping off a truck.) Dirk, with some help from me, started a literary agency in the last two years of his life, and one of his first clients was Cyril Kornbluth, off in Chicago writing stories when his news-wire jab permitted. The first sale for Cyril the agency made was a long mystery novelette called *The Yogi Says Yes* to the Trojan magazine group in July 1948; three months later it sold his first post-war sf story, “The Only Thing We Learn.”
+Another member of the Futurians was a tall, good-looking young man named Dirk Wylie. Like Cyril Kornbluth, Dirk was in the Battle of the Bulge; like him, he received there the injuries that ultimately killed him. (And like Cyril, it was not a wound. What Cyril got was a strained heart. What Dirk got was a back disability that developed by slow and painful stages into tuberculosis of the spine—apparently from getting hurt jumping off a truck.) Dirk, with some help from me, started a literary agency in the last two years of his life, and one of his first clients was Cyril Kornbluth, off in Chicago writing stories when his news-wire job permitted. The first sale for Cyril the agency made was a long mystery novelette called *The Yogi Says Yes* to the Trojan magazine group in July 1948; three months later it sold his first post-war sf story, “The Only Thing We Learn.”
 
 .fl
 <span class="smallcaps">The professor, though</span> he did not know the actor’s phrase for it, was counting the house—peering through a spyhole in the door through which he would in a moment appear before the class. He was pleased with what he saw. Tier after tier of young people, ready with notebooks and styli, chattering tentatively, glancing at the door against which his nose was flattened, waiting for the pleasant interlude known as “Archaeo-Literature 203” to begin.
 
 The professor stepped back, smoothed his tunic, crooked four books on his left elbow, and made his entrance. Four swift strides brought him to the lectern and, for the thousandth-odd time, he impassively swept the lecture hall with his gaze. Then he gave a wry little smile. Inside, for the thousandth-odd time, he was <a id="page13"></a>nagged by the irritable little thought that the lectern really ought to be a foot or so higher.
 
-The irritation did not show. He was out to win the audience, and he did. A dead silence, the supreme tribute, gratified him. Imperceptibly, the lights of the lecture hall began to dim and the light on the lectern to brighten
+The irritation did not show. He was out to win the audience, and he did. A dead silence, the supreme tribute, gratified him. Imperceptibly, the lights of the lecture hall began to dim and the light on the lectern to brighten.
 
 He spoke.
 
 “Young gentlemen of the Empire, I ought to warn you that this and the succeeding lectures will be most subversive.”
 
-There was a little rustle of incomprehension from the audience—but by then the lectern light was strong enough to show die twinkling smile about his eyes that belied his stem mouth, and agreeable chuckles sounded in the gathering darkness of the tiered seats. Glow lights grew bright gradually at the students’ tables, and they adjusted their notebooks in the narrow ribbons of illumination. He waited for the small commotion to subside.
+There was a little rustle of incomprehension from the audience—but by then the lectern light was strong enough to show the twinkling smile about his eyes that belied his stern mouth, and agreeable chuckles sounded in the gathering darkness of the tiered seats. Glow lights grew bright gradually at the students’ tables, and they adjusted their notebooks in the narrow ribbons of illumination. He waited for the small commotion to subside.
 
 “Subversive—” He gave them a link to cling to. “Subversive because I shall make every effort to tell both sides of our ancient beginnings with every resource of archaeology and with every clue my diligence has discovered in our epic literature.
 
 “There *were* two sides, you know—difficult though it may be to believe that if we judge by the Old Epic alone—such epics as the noble and tempestuous *Chant of Remd*, the remaining fragments of *Krall’s Voyage*, or the gory and rather out-of-date *Battle For the Ten Suns*.” He paused while styli scribbled across the notebook pages.
 
-“The Middle Epic is marked, however, by what I might call the rediscovered ethos.” From his voice, every student knew that that phrase, surer than death and taxes, would appear on an examination paper. The styli scribbled. “By this I mean an awakening of fellowfeeling with the Home Suns People, which had once been filial loyalty to them when our ancestors were few and pioneers, but which turned into contempt when their numbers grew.
+“The Middle Epic is marked, however, by what I might call the rediscovered ethos.” From his voice, every student knew that that phrase, surer than death and taxes, would appear on an examination paper. The styli scribbled. “By this I mean an awakening of fellow-feeling with the Home Suns People, which had once been filial loyalty to them when our ancestors were few and pioneers, but which turned into contempt when their numbers grew.
 
 “The Middle Epic writers did not despise the Home <a id="page14"></a>Suns People, as did the bards of the Old Epic. Perhaps this was because they did not have to—since their long war against the Home Suns was drawing to a victorious close.
 
@@ -614,7 +614,7 @@ There was a little rustle of incomprehension from the audience—but by then the
 
 All this he fired at them crisply, enjoying himself. Let them not think him a dreamy litterateur, or, worse, a flat precisionist, but let them be always a little off-balance before him, never knowing what came next, and often wondering, in class and out. The styli paused after heading Three.
 
-“We shall examine first, by our archaeo-literary technique, the second book of the *Chant of Remd*. As the selected youth of the Empire, you know much about it, of course—much that is false, some that is true, and a great deal that is irrelevant. You know that Book One hurls us into the middle of things, aboard ship with Al-gan and his great captain, Remd, on their way from the triumph over a Home Suns stronghold, the planet Telse. We watch Remd on his diversionary action that splits the Ten Suns Fleet into two halves. But before we see the destruction of those halves by the Horde of Algan, we are told in Book Two of the battle for Telse.”
+“We shall examine first, by our archaeo-literary technique, the second book of the *Chant of Remd*. As the selected youth of the Empire, you know much about it, of course—much that is false, some that is true, and a great deal that is irrelevant. You know that Book One hurls us into the middle of things, aboard ship with Algan and his great captain, Remd, on their way from the triumph over a Home Suns stronghold, the planet Telse. We watch Remd on his diversionary action that splits the Ten Suns Fleet into two halves. But before we see the destruction of those halves by the Horde of Algan, we are told in Book Two of the battle for Telse.”
 
 He opened one of his books on the lectern, swept the amphitheater again, and read sonorously.
 
@@ -629,7 +629,7 @@ From the wrath of Remd—
 .space
 “Or, in less sumptuous language, one fission bomb—or a stick of time-on-target bombs—was dropped. An unprepared and disorganized populace did not take the standard measure of dispersing, but huddled foolishly to await Algan’s gunfighters and the death they brought.
 
-“One of the things you believe because you have seen them in notes to elementary-school editions of *Remd* is that Telse was the fourth planet of the star, Sol. Archaeology denies it by establishing that the fourth planet—actually called Marse, by the way—was in those days weather-roofed at “least, and possibly atmosphere-roofed as well. As potential warriors, you know that one does not waste fissionable material on a roof, and there is no mention of chemical explosives being used to crack the roof. Marse, therefore, was not the locale of *Remd*, Book Two.
+“One of the things you believe because you have seen them in notes to elementary-school editions of *Remd* is that Telse was the fourth planet of the star, Sol. Archaeology denies it by establishing that the fourth planet—actually called Marse, by the way—was in those days weather-roofed at least, and possibly atmosphere-roofed as well. As potential warriors, you know that one does not waste fissionable material on a roof, and there is no mention of chemical explosives being used to crack the roof. Marse, therefore, was not the locale of *Remd*, Book Two.
 
 “Which planet was? The answer to that has been established by X-radar, differential decay analyses, video-coring, and every other resource of those scientists still quaintly called ‘diggers.’ We know and can prove that Telse was the *third* planet of Sol. So much for the opening of the attack. Let us jump to Canto Three, the Storming of the Dynastic Palace.
 
@@ -709,7 +709,7 @@ The little man asked him.
 
 “I know of no organization called the Frontier League,” Arris said. “If you are referring to the brigands who have recently been operating in Galactic <a id="page19"></a>East, you could at least call them by their proper names.” Really, he thought—civilians!
 
-“So sorry. But the brigands should have the Regulus Ouster by now, shouldn’t they?” he asked, insinuatingly.
+“So sorry. But the brigands should have the Regulus Cluster by now, shouldn’t they?” he asked, insinuatingly.
 
 This was serious—a grave breach of security. Arris turned to the little man.
 
@@ -719,7 +719,7 @@ This was serious—a grave breach of security. Arris turned to the little man.
 
 Arris searched his memory. “You mean Squadron Commander Romo broke security? I can’t believe it!”
 
-“No, commander. 1 mean Rome—a place—a time—a civilization. I got it also from Babylon, Assyria, the Mogul Raj—every one of them. You don’t understand me, of course.”
+“No, commander. I mean Rome—a place—a time—a civilization. I got it also from Babylon, Assyria, the Mogul Raj—every one of them. You don’t understand me, of course.”
 
 “I understand that you’re trifling with Service security and that you’re a fat little, malevolent, worthless drone and scribbler!”
 
@@ -765,7 +765,7 @@ It took a torpedo portside and its plumbing drifted through space in a tangle. S
 
 Finally, it drifted away, under feeble jets of power. Two more of the fantastic rebel fleet wandered into action, but the wing commander’s horrified eyes were on the first pile of scrap. It was going *somewhere*—
 
-The ship neared the thin-skinned, unarmored, gleaming hospital vessel, rammed it, amidships, square in one of the red crosses, and then blew itself up, apparently with everything left in its powder magazine, taking the hospital ship with it.
+The ship neared the thin-skinned, unarmored, gleaming hospital vessel, rammed it amidships, square in one of the red crosses, and then blew itself up, apparently with everything left in its powder magazine, taking the hospital ship with it.
 
 The sickened wing commander would never have recognized what he had seen as it was told in a later version, thus:
 
@@ -788,9 +788,9 @@ Lunar relay flickered out as overloaded fuses flashed into vapor. Arris distract
 
 “Not to me.”
 
-“Then how did they do it?” the wing commander asked the civilian in a low, desperate whisper. “They don’t even wear ,45’s. Intelligence says their enlisted men have hit their officers and got away with it. They *elect* ship captains! Glen, what does it all mean?”
+“Then how did they do it?” the wing commander asked the civilian in a low, desperate whisper. “They don’t even wear .45’s. Intelligence says their enlisted men have hit their officers and got away with it. They *elect* ship captains! Glen, what does it all mean?”
 
-“It means,” said the fat little man with a timbre of doom in his voice, “that they’ve returned. They always have. They always will. You see, commander, there is always somewhere a wealthy, powerful city, or nation, or world. In it are those whose blood is not right for a wealthy, powerful place. They must seek danger and overcome it. So they go out—on the marshes, in the desert, on the tundra, the planets, or the stars. Being strong, they grow stronger by fighting the tundra, the planets or the stars. They—they change. They sing new songs. They know new heroes. And then, one day, they return to their old home.
+“It means,” said the fat little man with a timbre of doom in his voice, “that they’ve returned. They always have. They always will. You see, commander, there is always somewhere a wealthy, powerful city, or nation, or world. In it are those whose blood is not right for a wealthy, powerful place. They must seek danger and overcome it. So they go out—on the marshes, in the desert, on the tundra, the planets, or the stars. Being strong, they grow stronger by fighting the tundra, the planets, or the stars. They—they change. They sing new songs. They know new heroes. And then, one day, they return to their old home.
 
 “They return to the wealthy, powerful city, or nation or world. They fight its guardians as they fought the tundra, the planets, or the stars—a way that strikes terror to the heart. Then they sack the city, nation, or world and sing great, ringing sagas of their deeds. They always have. Doubtless they always will.”
 
@@ -816,7 +816,7 @@ the_adventurer
 # The Adventurer
 
 .intro_block
-At the time “The Adventurer” was written, R∗ch∗rd M. N∗x∗n wot not quite yet even Vice President. So it isn’t about him. It it?
+At the time “The Adventurer” was written, R∗ch∗rd M. N∗x∗n was not quite yet even Vice President. So it isn’t about him. Is it?
 
 .fl
 <span class="smallcaps">President Folsom XXIV</span> said petulantly to his Secretary of the Treasury: “Blow me to hell, Bannister, if I understood a single word of that. *Why* can’t I buy the Nicolaides Collection? And don’t start with the rediscount and the Series W business again. Just tell me *why*.”
@@ -843,11 +843,11 @@ Panels slid down abruptly in the walls, revealing grim-faced Secret Servicemen. 
 
 “Take that—that traitor away!” the President yelled. His finger pointed at the Secretary of Defense, who slumped over the table, sobbing. Two Secret Servicemen half-carried him from the room.
 
-<a id="page25"></a>President Folsom XXIV leaned back thrusting out his lower lip. He told the Secretary of the Treasury: “*Get* me the money for the Nicolaides Collection. Do you understand? I don’t care how you do it. *Get* it.” He glared at the Secretary of Public Opinion. “Have you any comments?”
+<a id="page25"></a>President Folsom XXIV leaned back, thrusting out his lower lip. He told the Secretary of the Treasury: “*Get* me the money for the Nicolaides Collection. Do you understand? I don’t care how you do it. *Get* it.” He glared at the Secretary of Public Opinion. “Have you any comments?”
 
 “No, Mr. President.”
 
-“All right, then.” The President unbent and said plaintively: “I don’t see why you can’t all be more reasonable. Pm a very reasonable man. I don’t see why I can’t have a few pleasures along with my responsibilities. Really I don’t. And I’m sensitive. I don’t *like* these scenes. Very well. That’s all. The Cabinet meeting is adjourned.”
+“All right, then.” The President unbent and said plaintively: “I don’t see why you can’t all be more reasonable. I’m a very reasonable man. I don’t see why I can’t have a few pleasures along with my responsibilities. Really I don’t. And I’m sensitive. I don’t *like* these scenes. Very well. That’s all. The Cabinet meeting is adjourned.”
 
 They rose and left silently in the order of their seniority. The President noticed that the panels were still down and pushed the button that raised them again and hid the granite-faced Secret Servicemen. He took out of his pocket a late Morrison fingering-piece and turned it over in his hand, a smile of relaxation and bliss spreading over his face. *Such* amusing textual contrast! *Such* unexpected variations on the classic sequences!
 
@@ -858,11 +858,13 @@ The Cabinet, less the Secretary of Defense, was holding a rump meeting in an unt
 
 The professionally gruff Secretary of Public Opinion said: “We should murder the bastard. I don’t care what happens—”
 
-The Director of the Budget said dryly: “We all know what would happen. President Folsom XXV would take office. No; we’ve got to keep plugging as before. Nothing short of the invincible can topple the Republic. . .”
+The Director of the Budget said dryly: “We all know what would happen. President Folsom XXV would take office. No; we’ve got to keep plugging as before. Nothing short of the invincible can topple the Republic . . .”
 
 “What about a war?” the Secretary of Commerce demanded fiercely. “We’ve no proof that our program will work. What about a war?”
 
-State said wearily: “Not while there’s a balance of power, my dear man. The Io-Callisto Question proved that. The Republic and the Soviet fell all over themselves trying to patch thing up as soon as it seemed that there would be real shooting. Folsom XXIV and his excellency Premier Yersinsky know at least that much.” The Secretary of the Treasury said; “What would you all think of Steiner for Defense?”
+State said wearily: “Not while there’s a balance of power, my dear man. The Io-Callisto Question proved that. The Republic and the Soviet fell all over themselves trying to patch things up as soon as it seemed that there would be real shooting. Folsom XXIV and his excellency Premier Yersinsky know at least that much.”
+
+The Secretary of the Treasury said: “What would you all think of Steiner for Defense?”
 
 The Director of the Budget was astonished. “Would he take it?”
 
@@ -891,7 +893,7 @@ The ranks closed and the Cabinet told Steiner what good were brains. He ended by
 .space
 The Moon is all Republic. Mars is all Soviet. Titan is all Republic. Ganymede is all Soviet. But Io and Callisto, by the Treaty of Greenwich, are half-and-half Republic and Soviet.
 
-Down the main street of the principal settlement on Io runs an invisible line. On one side of the line, the principal settlement is known as New Pittsburgh. On the other side it is known as Nizhni-Magnitogorsk.
+<a id="page27"></a>Down the main street of the principal settlement on Io runs an invisible line. On one side of the line, the principal settlement is known as New Pittsburgh. On the other side it is known as Nizhni-Magnitogorsk.
 
 Into a miner’s home in New Pittsburgh one day an eight-year-old boy named Grayson staggered, bleeding from the head. His eyes were swollen almost shut.
 
@@ -905,15 +907,13 @@ A woman came in from the kitchen. She was tall and thin. In a flat voice she sai
 
 In the same flat voice: “I have to buy food.”
 
-*“1 said gimme a dollar!”* The man slapped her face—it did not change—and wrenched a small purse from the string that suspended it around her neck. The boy suddenly was a demon, flying at his father with fists and teeth. It lasted only a second or two. The father kicked him into a corner where he lay, still glaring, wordless and dry-eyed. The mother had not moved; her husband’s handmark was still red on her face when he hulked out, clutching the money bag.
+*“I said gimme a dollar!”* The man slapped her face—it did not change—and wrenched a small purse from the string that suspended it around her neck. The boy suddenly was a demon, flying at his father with fists and teeth. It lasted only a second or two. The father kicked him into a corner where he lay, still glaring, wordless and dry-eyed. The mother had not moved; her husband’s handmark was still red on her face when he hulked out, clutching the money bag.
 
 Mrs. Grayson at last crouched in the corner with the eight-year-old boy. “Little Tommy,” she said softly. “My little Tommy! Did you cross the line again?”
 
-He was blubbering in her arms, hysterically, as she caressed him. At last he was able to say: “I didn’t cross the line, Mom. Not this time. It was in school. They said our name was really Krasinsky. God damn him!” the boy shrieked. “They said his grandfather was named
+He was blubbering in her arms, hysterically, as she caressed him. At last he was able to say: “I didn’t cross the line, Mom. Not this time. It was in school. They said our name was really Krasinsky. God damn him!” the boy shrieked. “They said his grandfather was named Krasinsky and he moved over the line and changed his name to Grayson! God damn him! Doing that to us!”
 
-Krasinsky and he moved over the line and changed his name to Grayson! God damn him! Doing that to us!”
-
-“Now darling,” his mother said, caressing him. “Now, darling.” His trembling began to ebb. She said; “Let’s get out the spools. Tommy. You mustn’t fall behind in school. You owe that to me. don’t you, darling?”
+“Now darling,” his mother said, caressing him. “Now, darling.” His trembling began to ebb. She said: “Let’s get out the spools, Tommy. You mustn’t fall behind in school. You owe that to me, don’t you, darling?”
 
 “Yes, Mom,” he said. He threw his spindly arms around her and kissed her. “Get out the spools. We’ll show him. I mean them.”
 
@@ -922,7 +922,7 @@ President Folsom XXIV lay on his deathbed, feeling no pain, mostly because his p
 
 “A firebrand, they tell me,” the A.P. man said unhappily.
 
-“Firebrands I don’t mind.” the U.P. man said. “He can send out all the inflammatory notes he wants just as long as he isn’t a fiend for exercise. I’m not as young as I once was. You boys wouldn’t remember the *old* President, Folsom XXII. He used to do point-to-point hiking. He worshipped old F.D.R.”
+“Firebrands I don’t mind,” the U.P. man said. “He can send out all the inflammatory notes he wants just as long as he isn’t a fiend for exercise. I’m not as young as I once was. You boys wouldn’t remember the *old* President, Folsom XXII. He used to do point-to-point hiking. He worshipped old F.D.R.”
 
 The I.N.S. man said, lowering his voice: “Then he was worshipping the wrong Roosevelt. Teddy was the athlete.”
 
@@ -936,7 +936,7 @@ The door opened abruptly; a colonel of infantry was standing there, breathing ha
 
 “Nobody leaves the room,” the colonel said grimly. “I represent General Slocum, Acting President of the Republic. The College of Electors is acting now to ratify—”
 
-A burst of gimfire caught the colonel in the back; he spun and fell, with a single hoarse cry. More gunfire sounded through the White House. A Secret Serviceman ducked his head through the door: “President’s dead? You boys stay put. We’ll have this thing cleaned up in an hour—” He vanished.
+A burst of gunfire caught the colonel in the back; he spun and fell, with a single hoarse cry. More gunfire sounded through the White House. A Secret Serviceman ducked his head through the door: “President’s dead? You boys stay put. We’ll have this thing cleaned up in an hour—” He vanished.
 
 The doctor sputtered his alarm and the newsmen ignored him with professional poise. The A.P. man asked: “Now who’s Slocum? Defense Command?”
 
@@ -970,22 +970,20 @@ The President Elect’s finger left the trigger of the auto-rifle and his lip dr
 
 The door opened unexpectedly and a tired-looking man with three stars on each shoulder stood there, barehanded. “All right,” he said drearily. “I was fool enough to think something could be done about the regime. But you fat-faced imbeciles are going to go on and on and—”
 
-The stutter of the auto-rifle cut him off. The President Elect’s knuckles were white as he clutched the piece’s forearm and grip; the torrent of slugs continued to hack and plow the general’s body until the magazine was empty. “Bum that,” he said curtly, turning his back on it. “Dr. Bames, come here. I want to know about my father’s passing.”
+The stutter of the auto-rifle cut him off. The President Elect’s knuckles were white as he clutched the piece’s forearm and grip; the torrent of slugs continued to hack and plow the general’s body until the magazine was empty. “Burn that,” he said curtly, turning his back on it. “Dr. Barnes, come here. I want to know about my father’s passing.”
 
-The doctor, hoarse and red-eyed from the whiff of phosphorus smoke, spoke with him. The U P. man had sagged dmnkenly into a chair, but the other newsmen noted that Dr. Bames glanced at them as he spoke, in a confidential murmur.
+The doctor, hoarse and red-eyed from the whiff of phosphorus smoke, spoke with him. The U.P. man had sagged drunkenly into a chair, but the other newsmen noted that Dr. Barnes glanced at them as he spoke, in a confidential murmur.
 
 “Thank you, doctor,” the President Elect said at last, decisively. He gestured to a Secret Serviceman. “Take those traitors away.” They went, numbly.
 
 The Secretary of State cleared his throat. “Mr. President,” he said, “I take this opportunity to submit the resignations of myself and fellow Cabinet members according to custom.”
 
-“That’s all right,” the President Elect said. “You may as well stay on. I intend to run things myself anyway.” He hefted the auto-rifle. “You,” he said to the Secretary of Public Opinion. “You have some work to do. Have the memory of my	father’s—artistic—
-
-preoccupations obliterated as soon as possible. I wish the Republic to assume a warlike posture—yes; what is it?”
+“That’s all right,” the President Elect said. “You may as well stay on. I intend to run things myself anyway.” He hefted the auto-rifle. “You,” he said to the Secretary of Public Opinion. “You have some work to do. Have the memory of my father’s—artistic—preoccupations obliterated as soon as possible. I wish the Republic to assume a warlike posture—yes; what is it?”
 
 A trembling messenger said: “Mr. President, I have the honor to inform you that the College of Electors has elected you President of the Republic—unanimously.”
 
 .space
-Cadet Fourth Classman Thomas Grayson lay on his bunk and sobbed in an agony of loneliness. The letter from his mother was crumpled in his hand; “—prouder than words can tell of your appointment to the Academy. Darling, I hardly knew my grandfather but I know that you will serve as brilliantly as he did, to the eternal credit of the Republic. You must be brave and strong for my sake—”
+Cadet Fourth Classman Thomas Grayson lay on his bunk and sobbed in an agony of loneliness. The letter from his mother was crumpled in his hand: “—prouder than words can tell of your appointment to the Academy. Darling, I hardly knew my grandfather but I know that you will serve as brilliantly as he did, to the eternal credit of the Republic. You must be brave and strong for my sake—”
 
 He would have given everything he had or ever could hope to have to be back with her, and away from the bullying, sneering fellow-cadets of the Corps. He kissed the letter—and then hastily shoved it under his mattress as he heard footsteps.
 
@@ -995,7 +993,7 @@ He popped to a brace, but it was only his roommate Ferguson. Ferguson was from E
 
 “Thought it was night inspection.”
 
-“Any minute now. They’re down the hall. Lemme tighten your bunk or you’ll be in trouble—” Tightening the bunk he pulled out the letter and said, calfishly: “Ab-hah! Who is she?—” and opened it
+“Any minute now. They’re down the hall. Lemme tighten your bunk or you’ll be in trouble—” Tightening the bunk he pulled out the letter and said, calfishly: “Ah-*hah!* Who is she?—” and opened it.
 
 When the cadet officers reached the room they found Ferguson on the floor being strangled black in the face by spidery little Grayson. It took all three of them to pull him off. Ferguson went to the infirmary and Grayson went to the Commandant’s office.
 
@@ -1011,9 +1009,9 @@ Bushwah, the Commandant thought. A snow job and a crude one. He studied the youn
 
 He studied Grayson’s folder. It was too early to tell about academic work, but the fourth-classman was a bear—or a fool—for extra duty. He had gone out for half a dozen teams and applied for membership in the exacting Math Club and Writing Club. The Commandant glanced up; Grayson was still in his extreme brace. The Commandant suddenly had the queer idea that Grayson could hold it until it killed him.
 
-“One hundred hours of pack drill,” he barked, “to he completed before quarter-term. Cadet Gravson, if you succeed in walking off your tours, remember that there is a tradition of fellowship in the Corps which its members are expected to observe. Dismiss.”
+“One hundred hours of pack drill,” he barked, “to be completed before quarter-term. Cadet Grayson, if you succeed in walking off your tours, remember that there is a tradition of fellowship in the Corps which its members are expected to observe. Dismiss.”
 
-After Grayson’s steel-sharp salute and exit the Commandant dug deeper into the folder. Apparently there was something wrong with the boy’s left arm. but it had been passed by the examining team that visited Io. Most unusual. Most irregular. But nothftig could be done about it now.
+After Grayson’s steel-sharp salute and exit the Commandant dug deeper into the folder. Apparently there was something wrong with the boy’s left arm, but it had been passed by the examining team that visited Io. Most unusual. Most irregular. But nothing could be done about it now.
 
 .space
 The President, softer now in body than on his election day, and infinitely more cautious, snapped: “It’s all very well to create an incident. But where’s the money to come from? Who wants the rest of Io anyway? And what will happen if there’s war?”
@@ -1026,14 +1024,14 @@ State said: “All our evaluations indicate that the Soviet Premier would consid
 
 President Folsom XXV studied them narrowly. To him the need for a border incident culminating in a forced purchase of Soviet Io did not seem as pressing as they thought, but they were, after all, specialists. And there was no conceivable way they could benefit from it personally. The only alternative was that they were offering their professional advice and that it would be best to heed it. Still, there was a vague, nagging something . . .
 
-Nonsense, he decided. The spy dossiers on his Cabinet showed nothing but the usual. One had been blackmailed by an actress after an affair and railroaded her off the Earth. Another had a habit of taking bribes to advance favorite sons in civil and military service. And so on. The Republic could not suffer at their hands; the Republic and the dynasty were impregnable. You simply spied on everybody—including the spies—and ordered summary executions often enough to show that you meant it, and kept the public ignorant; deaf-dumb-blind ignorant. The spy system was simplicity itself; you had only to let things get as tangled and confused as possible until nobody knew who was who. The executions were literally no problem, for guilt or innocence made no matter. And mind control, when there were four newspapers, six magazines, and three radio and television stations, was a job for a handful of clerks.
+Nonsense, he decided. The spy dossiers on his Cabinet showed nothing but the usual. One had been blackmailed by an actress after an affair and railroaded her off the Earth. Another had a habit of taking bribes to advance favorite sons in civil and military service. And so on. The Republic could not suffer at their hands; the Republic and the dynasty were impregnable. You simply spied on everybody—including the spies—and ordered summary executions often enough to show that you meant it, and kept the public ignorant: deaf-dumb-blind ignorant. The spy system was simplicity itself; you had only to let things get as tangled and confused as possible until nobody knew who was who. The executions were literally no problem, for guilt or innocence made no matter. And mind control, when there were four newspapers, six magazines, and three radio and television stations, was a job for a handful of clerks.
 
 No; the Cabinet couldn’t be getting away with anything. The system was unbeatable.
 
 President Folsom XXV said: “Very well. Have it done.”
 
 .space
-Mrs. Grayson, widow, of New Pittsburgh, Io, disappeared one night. It was in all the papers and on all the broadcasts. Some time later she was found dragging herself back across the line between Nizhni-Magni-togorsk and New Pittsburgh in sorry shape. She had a terrible tale to tell about what she had suffered at the hands and so forth of the Nizhni-Magnitogorskniks. A diplomatic note from the Republic to the Soviet was answered by another note which was answered by the dispatch of the Republic’s First Fleet to Io which was answered by the dispatch of the Soviet’s First and Fifth Fleets to Io.
+Mrs. Grayson, widow, of New Pittsburgh, Io, disappeared one night. It was in all the papers and on all the broadcasts. Some time later she was found dragging herself back across the line between Nizhni-Magnitogorsk and New Pittsburgh in sorry shape. She had a terrible tale to tell about what she had suffered at the hands and so forth of the Nizhni-Magnitogorskniks. A diplomatic note from the Republic to the Soviet was answered by another note which was answered by the dispatch of the Republic’s First Fleet to Io which was answered by the dispatch of the Soviet’s First and Fifth Fleets to Io.
 
 The Republic’s First Fleet blew up the customary deserted target hulk, fulminated over a sneak sabotage attack, and moved in its destroyers. Battle was joined.
 
@@ -1053,7 +1051,7 @@ They discussed him nervously aboard the flagship.
 
 “He’s—he’s a *winner*. Now I wonder what I mean by that?”
 
-“I know what you mean. They turn up every so often. People who can’t be stopped. People who have everything. Napoleons. Alexanders. Stalins. Up from, nowhere.”
+“I know what you mean. They turn up every so often. People who can’t be stopped. People who have everything. Napoleons. Alexanders. Stalins. Up from nowhere.”
 
 “Suleiman. Hitler. Folsom I. Jenghiz Khan.”
 
@@ -1096,15 +1094,15 @@ Steiner was the spokesman. “Grayson,” he said soberly, “we were Folsom’s
 
 “Very well, gentlemen.” Admirals and captains backed out, looking concerned.
 
-Steiner said: “Grayson, the story goes back many years. My predecessor, William Malvem, determined to overthrow the regime, holding that it was an affront to the human spirit. There have been many such attempts. All have broken up on the rocks of espionage, terrorism, and opinion control—the three weapons which the regime holds firmly in its hands.
+Steiner said: “Grayson, the story goes back many years. My predecessor, William Malvern, determined to overthrow the regime, holding that it was an affront to the human spirit. There have been many such attempts. All have broken up on the rocks of espionage, terrorism, and opinion control—the three weapons which the regime holds firmly in its hands.
 
-“Malvem tried another approach than espionage versus espionage, terrorism versus terrorism, and opinion control versus opinion control. He determined to use the basic fact that certain men make history: that there are men born to be mould breakers. They are the Philips of Macedon, the Napoleons, Stalins and Hitlers, the Suleimans—the adventurers. Again and again they flash across history, bringing down an ancient empire, turning ordinary soldiers of the line into unkillable demons of battle, uprooting cultures, breathing new life into moribund peoples.
+“Malvern tried another approach than espionage versus espionage, terrorism versus terrorism, and opinion control versus opinion control. He determined to use the basic fact that certain men make history: that there are men born to be mould breakers. They are the Philips of Macedon, the Napoleons, Stalins and Hitlers, the Suleimans—the adventurers. Again and again they flash across history, bringing down an ancient empire, turning ordinary soldiers of the line into unkillable demons of battle, uprooting cultures, breathing new life into moribund peoples.
 
 “There are common denominators among all the adventurers. Intelligence, of course. Other things are more mysterious but are always present. They are foreigners. Napoleon the Corsican. Hitler the Austrian. Stalin the Georgian. Philip the Macedonian. Always there is an Oedipus complex. Always there is physical deficiency. Napoleon’s stature. Stalin’s withered arm—and yours. Always there is a minority disability, real or fancied.
 
 “This is a shock to you, Grayson, but you must face it. *You were manufactured.*
 
-“Malvem packed the Cabinet with the slyest doubledealers he could find and they went to work. Eighty-six infants were planted on the outposts of the Republic in simulated family environments. Your mother was not your mother but one of the most brilliant actresses ever to drop out of sight on Earth. Your intelligence heredity was so good that we couldn’t turn you down for lack of a physical deficiency. We withered your arm with gamma radiation. I hope you will forgive us. There was no other way.
+“Malvern packed the Cabinet with the slyest double-dealers he could find and they went to work. Eighty-six infants were planted on the outposts of the Republic in simulated family environments. Your mother was not your mother but one of the most brilliant actresses ever to drop out of sight on Earth. Your intelligence heredity was so good that we couldn’t turn you down for lack of a physical deficiency. We withered your arm with gamma radiation. I hope you will forgive us. There was no other way.
 
 “Of the eighty-six you are the one that worked. Somehow the combination for you was minutely different from all the other combinations, genetically or environmentally, and it worked. That is all we were after. The mould has been broken, you know now what you are. Let come whatever chaos is to come; the dead hand of the past no longer lies on—”
 
@@ -1124,7 +1122,7 @@ In 1971 I was speaking at the First General Assembly of the World Future Society
 .fl
 <span class="smallcaps">Old Dr. Full</span> felt the winter in his bones as he limped down the alley. It was the alley and the back door he had chosen rather than the sidewalk and the front door because of the brown paper bag under his arm. He knew perfectly well that the flat-faced, stringy-haired women of his street and their gap-toothed, sour-smelling husbands did not notice if he brought a bottle of cheap wine to his room. They all but lived on the stuff themselves, varied with whiskey when pay checks were boosted by overtime. But Dr. Full, unlike them, was ashamed. A complicated disaster occurred as he limped down the littered alley. One of the neighborhood dogs—a mean little black one he knew and hated, with its teeth always bared and always snarling with menace—hurled at his legs through a hole in the board fence that lined his path. Dr. Full flinched, then swung his leg in what was to have been a satisfying kick to the animal’s gaunt ribs. But the winter in his bones weighed down the leg. His foot failed to clear a half-buried brick, and he sat down abruptly, cursing. When he smelled unbottled wine and realized his brown paper package had slipped from under his arm and smashed, his curses died on his lips. The snarling black dog was circling him at a yard’s distance, tensely stalking, but he ignored it in the greater disaster.
 
-With stiff fingers as he sat on the filth of the alley, Dr. Full unfolded the brown paper bag’s top, which had been crimped over, grocer-wise. The early autumnal dusk had come; he could not see plainly what was left He lifted out the jug-handled top. of his half gallon, and some fragments, and then the bottom of the bottle. Dr. Full was far too occupied to exult as he noted that there was a good pint left. He had a problem, and emotions could be deferred until the fitting time.
+With stiff fingers as he sat on the filth of the alley, Dr. Full unfolded the brown paper bag’s top, which had been crimped over, grocer-wise. The early autumnal dusk had come; he could not see plainly what was left. He lifted out the jug-handled top of his half gallon, and some fragments, and then the bottom of the bottle. Dr. Full was far too occupied to exult as he noted that there was a good pint left. He had a problem, and emotions could be deferred until the fitting time.
 
 The dog closed in, its snarl rising in pitch. He set down the bottom of the bottle and pelted the dog with the curved triangular glass fragments of its top. One of them connected, and the dog ducked back through the fence, howling. Dr. Full then placed a razor-like edge of the half-gallon bottle’s foundation to his lips and drank from it as though it were a giant’s cup. Twice he had to put it down to rest his arms, but in one minute he had swallowed the pint of wine.
 
@@ -1132,7 +1130,7 @@ He thought of rising to his feet and walking through the alley to his room, but 
 
 A three-year-old girl in a cut-down winter coat squeezed through the same hole in the board fence from which the black dog had sprung its ambush. Gravely she toddled up to Dr. Full and inspected him with her dirty forefinger in her mouth. Dr. Full’s happiness had been providentially made complete; he had been supplied with an audience.
 
-“Ah, my dear,” he said hoarsely. And then: “Prepos-serous accusation. ‘If that’s what you call evidence,’ I should have told them, ‘you better stick to your doctoring.’ I should have told them: ‘I was here before your County Medical Society. And the License Commissioner never proved a thing on me. So, gennulmen, doesn’t it stand to reason? I appeal to you as fellow memmers of a great profession—’ ”
+“Ah, my dear,” he said hoarsely. And then: “Preposterous accusation. ‘If that’s what you call evidence,’ I should have told them, ‘you better stick to your doctoring.’ I should have told them: ‘I was here before your County Medical Society. And the License Commissioner never proved a thing on me. So, gennulmen, doesn’t it stand to reason? I appeal to you as fellow memmers of a great profession—’ ”
 
 The little girl, bored, moved away, picking up one of the triangular pieces of glass to play with as she left. Dr. Full forgot her immediately, and continued to himself earnestly: “But so help me, they couldn’t prove a thing. Hasn’t a man got any rights?” He brooded over the question, of whose answer he was so sure, but on which the Committee on Ethics of the County Medical Society had been equally certain. The winter was creeping into his bones again, and he had no money and no more wine.
 
@@ -1142,13 +1140,13 @@ The amber bottle, the crisp snap of the sealing as he cut it, the pleasurable ex
 
 He almost felt inclined to defer the image of the amber bottle for her, but not seriously. He knew that it was there, shoved well to the rear under the sink, behind the rusty drain where he had hidden it. He would have a drink and then magnanimously return to help the child. Dr. Full got to his other knee and then his feet, and proceeded at a rapid totter down the littered alley toward his room, where he would hunt with calm optimism at first for the bottle that was not there, then with anxiety, and then with frantic violence. He would hurl books and dishes about before he was done looking for the amber bottle of whiskey, and finally would beat his swollen knuckles against the brick wall until old scars on them opened and his thick old blood oozed over his hands. Last of all, he would sit down somewhere on the floor, whimpering, and would plunge into the abyss of purgative nightmare that was his sleep.
 
-After twenty generations of shilly-shallying and “we’ll cross that bridge when we come to it,” genus homo had bred himself into an impasse. Dogged biometricians had pointed out with irrefutable logic that mental subnormals were outbreeding mental normals and supemormals, and that the process was occurring on an exponential curve. Every fact that could be mustered in the argument proved the biometricians’ case, and led inevitably to the conclusion that genus homo was going to wind up in a preposterous jam quite soon. If you think that had any effect on breeding practices, you do not know genus homo.
+After twenty generations of shilly-shallying and “we’ll cross that bridge when we come to it,” genus homo had bred himself into an impasse. Dogged biometricians had pointed out with irrefutable logic that mental subnormals were outbreeding mental normals and supernormals, and that the process was occurring on an exponential curve. Every fact that could be mustered in the argument proved the biometricians’ case, and led inevitably to the conclusion that genus homo was going to wind up in a preposterous jam quite soon. If you think that had any effect on breeding practices, you do not know genus homo.
 
 There was, of course, a sort of masking effect produced by that other exponential function, the accumulation of technological devices. A moron trained to punch an adding machine seems to be a more skillful computer than a medieval mathematician trained to count on his fingers. A moron trained to operate the twenty-first century equivalent of a linotype seems to be a better typographer than a Renaissance printer limited to a few fonts of movable type. This is also true of medical practice.
 
-It was a complicated affair of many factors. The su-pemormals “improved the product” at greater speed than the subnormals degraded it, but in smaller quantity because elaborate training of their children was practiced on a custom-made basis. The fetish of higher education had some weird avatars by the twentieth generation: “colleges” where not a member of the student body could read words of three syllables; “universities” where such degrees as “Bachelor of Typewriting,” “Master of Shorthand” and “Doctor of Philosophy (Card Filing)” were conferred with the traditional pomp. The handful of supemormals used such devices in order that the vast majority might keep some semblance of a social order going.
+It was a complicated affair of many factors. The supernormals “improved the product” at greater speed than the subnormals degraded it, but in smaller quantity because elaborate training of their children was practiced on a custom-made basis. The fetish of higher education had some weird avatars by the twentieth generation: “colleges” where not a member of the student body could read words of three syllables; “universities” where such degrees as “Bachelor of Typewriting,” “Master of Shorthand” and “Doctor of Philosophy (Card Filing)” were conferred with the traditional pomp. The handful of supernormals used such devices in order that the vast majority might keep some semblance of a social order going.
 
-Some day the supemormals would mercilessly cross the bridge: at the twentieth generation they were standing irresolutely at its approaches wondering what had hit them. And the ghosts of twenty generations of biometricians chuckled malignantly.
+Some day the supemormals would mercilessly cross the bridge; at the twentieth generation they were standing irresolutely at its approaches wondering what had hit them. And the ghosts of twenty generations of biometricians chuckled malignantly.
 
 It is a certain Doctor of Medicine of this twentieth generation that we are concerned with. His name was Hemingway—John Hemingway, B.Sc., M.D. He was a general practitioner, and did not hold with running to specialists with every trifling ailment. He often said as much, in approximately these words: “Now, uh, what I mean is you got a good old G.P. See what I mean? Well, uh, now a good old G.P. don’t claim he knows all about lungs and glands and them things, get me? But you got a G.P., you got, uh, you got a, well, you got a . . . all-around man! That’s what you got when you got a G.P.—you got a all-around man.”
 
@@ -1172,7 +1170,7 @@ Everybody thought hard, and there were various suggestions:
 
 “Yeah—you called somebody a swish. Who did you call a swish?”
 
-“Not swish—switch."
+“Not swish—switch.”
 
 Dr. Gillis’s noble brow grooved with thought, and he declared: “Switch is right. It was about time travel. What we call travel through time. So I took the tube numbers he gave me and I put them into the circuit builder; I set it for ‘series’ and there it is—my timetraveling machine. It travels things through time real good.” He displayed a box.
 
@@ -1190,13 +1188,13 @@ Dr. Hemingway told her: “Time travel. It travels things through time.”
 
 “Well,” said Dr. Gillis, “they don’t come back. I tried it backwards and they don’t come back. I guess maybe that dummy Mike give me a bum steer.”
 
-There was wholesale condemnation of “Mike” but Dr. Hemingway took no part in it. He was nagged by a vague feeling that there was something he would have to do. He reasoned: “I am a doctor, and a doctor has got to have a little black bag. I ain't got a little black bag—so ain’t I a doctor no more?” He decided that this was absurd. He knew he was a doctor. So it must be the bag’s fault for not being there. It was no good, and he would get another one tomorrow from that dummy Al, at the clinic. Al could find things good, but he was a dummy—never liked to talk sociable to you.
+There was wholesale condemnation of “Mike” but Dr. Hemingway took no part in it. He was nagged by a vague feeling that there was something he would have to do. He reasoned: “I am a doctor, and a doctor has got to have a little black bag. I ain’t got a little black bag—so ain’t I a doctor no more?” He decided that this was absurd. He knew he was a doctor. So it must be the bag’s fault for not being there. It was no good, and he would get another one tomorrow from that dummy Al, at the clinic. Al could find things good, but he was a dummy—never liked to talk sociable to you.
 
-So the next day Dr. Hemingway remembered to get another little black bag from his keeper—-another little black bag with which he could perform tonsillectomies, appendectomies, and the most difficult confinements, and with which he could diagnose and cure his kind until the day when the supemormals could bring themselves to cross that bridge. A1 was kinda nasty about the missing little black bag, but Dr. Hemingway didn’t exactly remember what had happened, so no tracer was sent out, so—
+So the next day Dr. Hemingway remembered to get another little black bag from his keeper—another little black bag with which he could perform tonsillectomies, appendectomies, and the most difficult confinements, and with which he could diagnose and cure his kind until the day when the supemormals could bring themselves to cross that bridge. A1 was kinda nasty about the missing little black bag, but Dr. Hemingway didn’t exactly remember what had happened, so no tracer was sent out, so—
 
 Old Dr. Full awoke from the horrors of the night to the horrors of the day. His gummy eyelashes pulled apart convulsively. He was propped against a corner of his room, and something was making a little drumming noise. He felt very cold and cramped. As his eyes focused on his lower body, he croaked out a laugh. The drumming noise was being made by his left heel, agitated by fine tremors against the bare floor. It was going to be the D.T.’s again, he decided dispassionately. He wiped his mouth with his bloody knuckles, and the fine tremor coarsened; the snare-drum beat became louder and slower. He was getting a break this fine morning, he decided sardonically. You didn’t get the horrors until you had been tightened like a violin string, just to the breaking point. He had a reprieve, if a reprieve into his old body with the blazing, endless headache just back of the eyes and the screaming stiffness in the joints were anything to be thankful for.
 
-There was something or other about a kid, he thought vaguely. He was going to doctor some kid. His eyes rested on a little black bag in the center of the room, and he forgot about the kid. “I could have sworn,” said Dr. Full, “I hocked that two years ago!” He hitched over and reached the bag, and then realized it was some stranger’s kit, arriving here he did not know how. He tentatively touched the lock and it snapped open and lay flat, rows and rows of instruments and medications tucked into loops in its four walls. It seemed vastly larger open than closed. He didn’t see how it could possibly fold up into that compact size again, but decided it was some stunt of the instrument makers. Since his time—-that made it worth more at the bock shop, he thought with satisfaction.
+There was something or other about a kid, he thought vaguely. He was going to doctor some kid. His eyes rested on a little black bag in the center of the room, and he forgot about the kid. “I could have sworn,” said Dr. Full, “I hocked that two years ago!” He hitched over and reached the bag, and then realized it was some stranger’s kit, arriving here he did not know how. He tentatively touched the lock and it snapped open and lay flat, rows and rows of instruments and medications tucked into loops in its four walls. It seemed vastly larger open than closed. He didn’t see how it could possibly fold up into that compact size again, but decided it was some stunt of the instrument makers. Since his time—that made it worth more at the hock shop, he thought with satisfaction.
 
 Just for old times’ sake, he let his eyes and fingers rove over the instruments before he snapped the bag shut and headed for Uncle’s. More than a few were a little hard to recognize—exactly that is. You could see the things with blades for cutting, the forceps for holding and pulling, the retractors for holding fast, the needles and gut for suturing, the hypos—a fleeting thought crossed his mind that he could peddle the hypos separately to drug addicts.
 
@@ -1204,13 +1202,13 @@ Let’s go, he decided, and tried to fold up the case. It didn’t fold until he
 
 With a definite objective, it was not too hard for him to get to his feet. He decided to go down the front steps, out the front door, and down the sidewalk. But first—
 
-He snapped the bag open again on his kitchen table, and pored through the medication tubes. “Anything to sock the autonomic nervous system good and hard,” he mumbled. The tubes were numbered, and there was a plastic card which seemed to list them. The left margin of the card was a nindown of the systems—-vascular, muscular, nervous. He followed the last entry across to the right. There were columns for “stimulant.” “depressant,” and so on. Under “nervous system” and “depressant” he found the number 17. and shakily located the little glass tube which bore it. It was full of pretty blue pills and he took one.
+He snapped the bag open again on his kitchen table, and pored through the medication tubes. “Anything to sock the autonomic nervous system good and hard,” he mumbled. The tubes were numbered, and there was a plastic card which seemed to list them. The left margin of the card was a rundown of the systems—vascular, muscular, nervous. He followed the last entry across to the right. There were columns for “stimulant,” “depressant,” and so on. Under “nervous system” and “depressant” he found the number 17, and shakily located the little glass tube which bore it. It was full of pretty blue pills and he took one.
 
 It was like being struck by a thunderbolt.
 
 Dr. Full had so long lacked any sense of well-being except the brief glow of alcohol that he had forgotten its very nature. He was panic-stricken for a long moment at the sensation that spread through him slowly, finally tingling in his fingertips. He straightened up, his pains gone and his leg tremor stilled.
 
-That was great, he thought. He’d be able to *run* to the hock shop, pawn the little black bag, and get some booze. He started down the stairs. Not even the street, bright with mid-morning sun, into which he emerged made him quail. The little black bag in his left hand had a satisfying, authoritative weight. He was walking erect, he noted, and not in the somewhat furtive crouch that had grown on him in recent years. A little self-respect, he told himself, that’s what I need. Just because a man's down doesn’t mean—
+That was great, he thought. He’d be able to *run* to the hock shop, pawn the little black bag, and get some booze. He started down the stairs. Not even the street, bright with mid-morning sun, into which he emerged made him quail. The little black bag in his left hand had a satisfying, authoritative weight. He was walking erect, he noted, and not in the somewhat furtive crouch that had grown on him in recent years. A little self-respect, he told himself, that’s what I need. Just because a man’s down doesn’t mean—
 
 “Docta, please-a come wit’!” somebody yelled at him, tugging his arm. “Da litt-la girl, she’s-a burn’ up!” It was one of the slum’s innumerable flat-faced, stringy-haired women, in a slovenly wrapper.
 
@@ -1262,13 +1260,13 @@ The mother came timidly in, her eyes red. But she let out a whoop of joy when sh
 
 “Try him on some wine, ma,” said the girl sardonically.
 
-“Hyass! Hyass!” breathed the woman delightedly. “You like-a wine, docta?” She had a carafe of purplish liquid before him in an instant, and the blond girl snickered as the doctor’s hand twitched out at it He drew his hand back, while there grew in his head the old image of how it would smell and then taste and then warm his stomach and limbs. He made the kind of calculation at which he was practiced; the delighted woman would not notice as he downed two tumblers, and he could overawe her through two tumblers more with his tale of Teresa’s narrow brush with the Destroying Angel, and then—why, then it would not matter. He would be drunk.
+“Hyass! Hyass!” breathed the woman delightedly. “You like-a wine, docta?” She had a carafe of purplish liquid before him in an instant, and the blond girl snickered as the doctor’s hand twitched out at it. He drew his hand back, while there grew in his head the old image of how it would smell and then taste and then warm his stomach and limbs. He made the kind of calculation at which he was practiced; the delighted woman would not notice as he downed two tumblers, and he could overawe her through two tumblers more with his tale of Teresa’s narrow brush with the Destroying Angel, and then—why, then it would not matter. He would be drunk.
 
 But for the first time in years, there was a sort of counter-image: a blend of the rage he felt at the blond girl to whom he was so transparent, and of pride at the cure he had just effected. Much to his own surprise, he drew back his hand from the carafe and said, luxuriating in the words: “No, thank you. I don’t believe I’d care for any so early in the day.” He covertly watched the blond girl’s face, and was gratified at her surprise. Then the mother was shyly handing him two bills and saying: “Is no much-a money, docta—but you come again, see Teresa?”
 
 “I shall be glad to follow the case through,” he said. “But now excuse me—I really must be running along.” He grasped the little black bag firmly and got up; he wanted very much to get away from the wine and the older girl.
 
-“Wait up, doc,” said she, Tm going your way.” She followed him out and down the street. He ignored her until he felt her hand on the black bag. Then old Dr. Full stopped and tried to reason with her:
+“Wait up, doc,” said she, “I’m going your way.” She followed him out and down the street. He ignored her until he felt her hand on the black bag. Then old Dr. Full stopped and tried to reason with her:
 
 “Look, my dear. Perhaps you’re right. I might have stolen it. To be perfectly frank, I don’t remember how I got it. But you’re young and you can earn your own money—”
 
@@ -1290,11 +1288,11 @@ She was thinking hard. “Don’t fly off the handle, doc. I don’t get this bu
 
 “They would. They make a living from it. Wherever this kit came from—”
 
-She seized on that, with a devilish faculty she seemed to have of eliciting answers without asking questions. “I thought so. You don’t know either, huh? Well, maybe I can find out for you. Cmon in here. I ain’t letting go of that thing. There’s money in it—some way, I don’t know how, there’s money in it.” He followed her into a cafeteria and to an almost-empty corner. She was oblivious to stares and snickers from the other customers as she opened the little black bag—it almost covered a cafeteria table—and ferreted through it. She picked out a retractor from a loop, scrutinized it, contemptuously threw it down, picked out a speculum, threw it down, picked out the lower half of an O.B. forceps, turned it over, close to her sharp young eyes—and saw what the doctor’s dim old ones could not have seen.
+She seized on that, with a devilish faculty she seemed to have of eliciting answers without asking questions. “I thought so. You don’t know either, huh? Well, maybe I can find out for you. C’mon in here. I ain’t letting go of that thing. There’s money in it—some way, I don’t know how, there’s money in it.” He followed her into a cafeteria and to an almost-empty corner. She was oblivious to stares and snickers from the other customers as she opened the little black bag—it almost covered a cafeteria table—and ferreted through it. She picked out a retractor from a loop, scrutinized it, contemptuously threw it down, picked out a speculum, threw it down, picked out the lower half of an O.B. forceps, turned it over, close to her sharp young eyes—and saw what the doctor’s dim old ones could not have seen.
 
 All old Dr. Full knew was that she was peering at the neck of the forceps and then turned white. Very carefully, she placed the half of the forceps back in its loop of cloth and then replaced the retractor and the speculum. “Well?” he asked. “What did you see?”
 
-“ ‘Made in U.S.A.,’ ” she quoted hoarsely. “ ‘Patent Applied for July 2450’ ”
+“ ‘Made in U.S.A.,’ ” she quoted hoarsely. “ ‘Patent Applied for July 2450.’ ”
 
 He wanted to tell her she must have misread the inscription, that it must be a practical joke, that—
 
@@ -1304,9 +1302,7 @@ But he knew she had read correctly. Those bandage shears: they had driven his fi
 
 Old Dr. Full didn’t answer. His hands had been playing idly with that plastic card from the kit on which had been printed the rows and columns that had guided him twice before. The card had a slight convexity; you could snap the convexity back and forth from one side to the other. He noted, in a daze, that with each snap a different text appeared on the cards. Snap. “The knife with the blue dot in the handle is for tumors only. Diagnose tumors with your Instrument Seven, the Swelling Tester. Place the Swelling Tester—” Snap. “An overdose of the pink pills in Bottle 3 can be fixed with one white pill from Bottle—” Snap. “Hold the suture needle by the end without the hole in it. Touch it to one end of the wound you want to close and let go. After it has made the knot, touch it—” Snap. “Place the top half of the O.B. Forceps near the opening. Let go. After it has entered and conformed to the shape of—” Snap.
 
-The slot mas saw “FLANNERY 1—MEDICAL” in the upper left corner of the hunk of copy. He automatically scribbled “trim to .75” on it and skimmed it across the horseshoe-shaped copy desk to Piper, who had
-
-been handling Edna Flannery’s quack-expose series. She was a nice youngster, he thought, but like all youngsters she overwrote. Hence, the “trim.”
+The slot man saw “FLANNERY 1—MEDICAL” in the upper left corner of the hunk of copy. He automatically scribbled “trim to .75” on it and skimmed it across the horseshoe-shaped copy desk to Piper, who had been handling Edna Flannery’s quack-expose series. She was a nice youngster, he thought, but like all youngsters she overwrote. Hence, the “trim.”
 
 Piper dealt back a city hall story to the slot, pinned down Flannery’s feature with one hand and began to tap his pencil across it, one tap to a word, at the same steady beat as a teletype carriage traveling across the roller. He wasn’t exactly reading it this first time. He was just looking at the letters and words to find out whether, as letters and words, they conformed to Herald style. The steady tap of his pencil ceased at intervals as it drew a black line ending with a stylized letter “d” through the word “breast” and scribbled in “chest” instead, or knocked down the capital “E” in “East” to lower case with a diagonal, or closed up a split word—in whose middle Flannery had bumped the space bar of her typewriter—with two curved lines like parentheses rotated through ninety degrees. The thick black pencil zipped a ring around the “30,” which, like all youngsters, she put at the end of her stories. He turned back to the first page for the second reading. This time the pencil drew lines with the stylized “d’s” at the end of them through adjectives and whole phrases, printed big “L’s” to mark paragraphs, hooked some of Flannery’s own paragraphs together with swooping recurved lines.
 
@@ -1320,7 +1316,7 @@ The M.E. read:
 
 “The sordid tale of medical quackery which the Herald has exposed in this series of articles undergoes a change of pace today which the reporter found a welcome surprise. Her quest for the facts in the case of today’s subject started just the same way that her exposure of one dozen shyster M.D.’s and faith-healing phonies did. But she can report for a change that Dr. Bayard Full is, despite unorthodox practices which have drawn the suspicion of the rightly hypersensitive medical associations, a true healer living up to the highest ideals of his profession.
 
-“Dr. Full’s name was given to the Heralds reporter by the ethical committee of a county medical association, which reported that he had been expelled from the association on July 18, 1941, for allegedly ‘milking’ several patients suffering from trivial complaints. According to sworn statements in the committee’s files, Dr. Full had told them they suffered from cancer, and that he had a treatment which would prolong their lives. After his expulsion from the association, Dr. Full dropped out of their sight—until he opened a midtown ‘sanitarium’ in a brownstone front which had for years served as a rooming house.
+“Dr. Full’s name was given to the Herald’s reporter by the ethical committee of a county medical association, which reported that he had been expelled from the association on July 18, 1941, for allegedly ‘milking’ several patients suffering from trivial complaints. According to sworn statements in the committee’s files, Dr. Full had told them they suffered from cancer, and that he had a treatment which would prolong their lives. After his expulsion from the association, Dr. Full dropped out of their sight—until he opened a midtown ‘sanitarium’ in a brownstone front which had for years served as a rooming house.
 
 “The Herald’s reporter went to that sanitarium, on East 89th Street, with the full expectation of having numerous imaginary ailments diagnosed and of being promised a sure cure for a flat sum of money. She expected to find unkempt quarters, dirty instruments, and the mumbo-jumbo paraphernalia of the shyster M.D. which she had seen a dozen times before.
 
@@ -1330,7 +1326,7 @@ The M.E. read:
 
 “Dr. Full’s alleged past, as described by the medical society spokesman, is hard to reconcile with its present appearance. He is a clear-eyed, white-haired man in his sixties, to judge by his appearance—a little above middle height and apparently in good physical condition. His voice was firm and friendly, untainted by the ingratiating whine of the shyster M.D. which the reporter has come to know too well.
 
-“The receptionist did not leave the room as he began his examination after a few questions as to the nature and location of the pain. As the reporter lay face down on a treatment table the doctor pressed some instrument to the small of her back. In about one minute he made this astounding statement: 'Young woman, there is no reason for you to have any pain where you say you do. I understand they’re saying nowadays that emotional upsets cause pains like that. You’d better go to a psychologist or psychiatrist if the pain keeps up. There is no physical cause for it, so I can do nothing for you.’
+“The receptionist did not leave the room as he began his examination after a few questions as to the nature and location of the pain. As the reporter lay face down on a treatment table the doctor pressed some instrument to the small of her back. In about one minute he made this astounding statement: ‘Young woman, there is no reason for you to have any pain where you say you do. I understand they’re saying nowadays that emotional upsets cause pains like that. You’d better go to a psychologist or psychiatrist if the pain keeps up. There is no physical cause for it, so I can do nothing for you.’
 
 “His frankness took the reporter’s breath away. Had he guessed she was, so to speak, a spy in his camp? She tried again: ‘Well, doctor, perhaps you’d give me a physical checkup, I feel run down all the time, besides the pains. Maybe I need a tonic.’ This is never-failing bait to shyster M.D.’s—an invitation for them to find all sorts of mysterious conditions wrong with a patient, each of which ‘requires’ an expensive treatment. As explained in the first article of this series, of course, the reporter underwent a thorough physical checkup before she embarked on her quack hunt, and was found to be in one hundred percent perfect condition, with the exception of a ‘scarred’ area at the bottom tip of her left lung resulting from a childhood attack of tuberculosis and a tendency toward ‘hyperthyroidism’—overactivity of the thyroid gland which makes it difficult to put on weight and sometimes causes a slight shortness of breath.
 
@@ -1340,7 +1336,7 @@ The M.E. read:
 
 “He selected an instrument from the board which, the reporter knew, is called a ‘speculum’—a scissorlike device which spreads apart body openings such as the orifice of the ear, the nostril, and so on, so that a doctor can look in during an examination. The instrument was, however, too large to be an aural or nasal speculum but too small to be anything else. As the Herald’s reporter was about to ask further questions, the attending receptionist told her: ‘It’s customary for us to blindfold our patients during lung examinations—do you mind?’ The reporter, bewildered, allowed her to tie a spotlessly clean bandage over her eyes, and waited nervously for what would come next.
 
-“She still cannot say exactly what happened while she was blindfolded—but X rays confirm her suspicions. She felt a cold sensation at her ribs on the left side—a cold that seemed to enter inside her body. Then there was a snapping feeling, and the cold sensation was gone. She heard Dr. Full say in a matter-of-fact voice: ‘You have an old tubercular scar down there. It isn’t doing any particular harm, but an active person like you needs all the oxygen she can get. Lie still and Til fix it for you.’
+“She still cannot say exactly what happened while she was blindfolded—but X rays confirm her suspicions. She felt a cold sensation at her ribs on the left side—a cold that seemed to enter inside her body. Then there was a snapping feeling, and the cold sensation was gone. She heard Dr. Full say in a matter-of-fact voice: ‘You have an old tubercular scar down there. It isn’t doing any particular harm, but an active person like you needs all the oxygen she can get. Lie still and I’ll fix it for you.’
 
 “Then there was a repetition of the cold sensation, lasting for a longer time. ‘Another batch of alveoli and some more vascular glue,’ the Herald’s reporter heard Dr. Full say, and the receptionist’s crisp response to the order. Then the strange sensation departed and the eye bandage was removed. The reporter saw no scar on her ribs, and yet the doctor assured her: ‘That did it. We took out the fibrosis—and a good fibrosis it was, too; it walled off the infection so you’re still alive to tell the tale. Then we planted a few clumps of alveoli—they’re the little gadgets that get the oxygen from the air you breathe into your blood. I won’t monkey with your thyroxin supply. You’ve got used to being the kind of person you are, and if you suddenly found yourself easygoing and all the rest of it, chances are you’d only be upset. About the backache: just check with the county medical society for the name of a good psychologist or psychiatrist. And look out for quacks; the woods are full of them.’
 
@@ -1352,7 +1348,7 @@ The M.E. read:
 
 “The Herald’s reporter, however, sees no two ways about it. She concludes that Dr. Bayard Full—whatever his alleged past may have been—is now an unorthodox but highly successful practitioner of medicine, to whose hands the reporter would trust herself in any emergency.
 
-“Not so is the case of “Rev.’ Annie Dimsworth—a female harpy who, under the guise of ‘faith’ preys on the ignorant and suffering who come to her sordid ‘healing parlor’ for help and remain to feed ‘Rev.’ Annie’s bank account, which now totals up to $53,238.64. Tomorrow’s article will show, with photostats of bank statements and sworn testimony that—”
+“Not so is the case of ‘Rev.’ Annie Dimsworth—a female harpy who, under the guise of ‘faith’ preys on the ignorant and suffering who come to her sordid ‘healing parlor’ for help and remain to feed ‘Rev.’ Annie’s bank account, which now totals up to $53,238.64. Tomorrow’s article will show, with photostats of bank statements and sworn testimony that—”
 
 The managing editor turned down “FLANNERY LAST ADD—MEDICAL” and tapped his front teeth with a pencil, trying to think straight. He finally told the copy chief: “Kill the story. Run the teaser as a box.” He tore off the last paragraph—the “teaser” about “Rev.” Annie—and handed it to the desk man, who stumped back to his Masonite horseshoe.
 
@@ -1360,7 +1356,7 @@ The make-up editor was back, dancing with impatience as he tried to catch the M.
 
 Dr. Full had become almost fond of Angie. As his practice had grown to engross the neighborhood illnesses, and then to a corner suite in an uptown taxpayer building, and finally to the sanitarium, she seemed to have grown with it. Oh, he thought, we have our little disputes—
 
-The girl, for instance, was too much interested in money. She had wanted to specialize in cosmetic surgery—removing winkles from wealthy old women and whatnot. She didn’t realize, at first, that a thing like this was in their trust, that they were the stewards and not the owners of the little black bag and its fabulous contents.
+The girl, for instance, was too much interested in money. She had wanted to specialize in cosmetic surgery—removing wrinkles from wealthy old women and whatnot. She didn’t realize, at first, that a thing like this was in their trust, that they were the stewards and not the owners of the little black bag and its fabulous contents.
 
 He had tried, ever so cautiously, to analyze them, but without success. All the instruments were slightly radioactive, for instance, but not quite so. They would make a Geiger-Mueller counter indicate, but they would not collapse the leaves of an electroscope. He didn’t pretend to be up on the latest developments, but as he understood it, that was just plain wrong. Under the highest magnification there were lines on the instruments’ superfinished surfaces: incredibly fine lines, engraved in random hatchments which made no particular sense. Their magnetic properties were preposterous. Sometimes the instruments were strongly attracted to magnets, sometimes less so, and sometimes not at all.
 
@@ -1376,15 +1372,13 @@ It was nice that she had been showing so much interest in the surgical side late
 
 Dr. Full was in the treatment room that had been the brownstone’s front parlor; through the window he saw Angie’s yellow convertible roll to a stop before the stoop. He liked the way she looked as she climbed the stairs; neat, not flashy, he thought. A sensible girl like that, she’d understand. There was somebody with her—a fat woman, puffing up the steps, overdressed and petulant. Now, what could she want?
 
-Angie let herself in and went into the treatment room, followed by the fat woman. “Doctor,” said the blond girl gravely, “may I present Mrs. Coleman?” Charm school had not taught her everything, but Mrs.
-
-Coleman, evidently noveau riche, thought the doctor, did not notice the blunder.
+Angie let herself in and went into the treatment room, followed by the fat woman. “Doctor,” said the blond girl gravely, “may I present Mrs. Coleman?” Charm school had not taught her everything, but Mrs. Coleman, evidently noveau riche, thought the doctor, did not notice the blunder.
 
 “Miss Aquella told me so much about you, doctor, and your remarkable system!” she gushed.
 
 Before he could answer, Angie smoothly interposed: “Would you excuse us for just a moment, Mrs. Coleman?”
 
-She took the doctor’s arm and led him into the reception hall. “Listen,” she said swiftly, “I know this goes against your grain, but I couldn’t pass it up. I met this old thing in the exercise class at Elizabeth Barton’s. Nobody else’ll talk to her there. She’s a widow. I guess her husband was a black marketeer or something, and she has a pile of dough. I gave her a line about how you had a system of massaging wrinkles out. My idea is, you blindfold her, cut her neck open with the Cutaneous Series knife, shoot some Firmol into the muscles, spoon out some of that blubber with an Adipose Series curette and spray it all with Skintite. When you take the blindfold off she’s got rid of a wrinkle and doesn’t know what happened. She’ll pay five hundred dollars. Now, don’t say ‘no,’ doc. Just this once, let’s do it my way, can’t you? Fve been working on this deal all along too, haven’t I?”
+She took the doctor’s arm and led him into the reception hall. “Listen,” she said swiftly, “I know this goes against your grain, but I couldn’t pass it up. I met this old thing in the exercise class at Elizabeth Barton’s. Nobody else’ll talk to her there. She’s a widow. I guess her husband was a black marketeer or something, and she has a pile of dough. I gave her a line about how you had a system of massaging wrinkles out. My idea is, you blindfold her, cut her neck open with the Cutaneous Series knife, shoot some Firmol into the muscles, spoon out some of that blubber with an Adipose Series curette and spray it all with Skintite. When you take the blindfold off she’s got rid of a wrinkle and doesn’t know what happened. She’ll pay five hundred dollars. Now, don’t say ‘no,’ doc. Just this once, let’s do it my way, can’t you? I’ve been working on this deal all along too, haven’t I?”
 
 “Oh,” said the doctor, “very well.” He was going to have to tell her about the Master Plan before long anyway. He would let her have it her way this time.
 
@@ -1400,9 +1394,9 @@ Mrs. Coleman stirred and jabbered: “Doctor, that felt so peculiar! Are you sur
 
 “Quite sure, madam,” said the doctor wearily. “Would you please try not to talk during the massage?”
 
-He nodded at Angie, who stood ready with the retractors. The blade sank in to its three centimeters, miraculously cutting only the dead homy tissues of the epidermis and the five tissue of the dermis, pushing aside mysteriously all major and minor blood vessels and muscular tissue, declining to affect any system or organ except the one it was—tuned to, could you say? The doctor didn’t know the answer, but he felt tired and bitter at this prostitution. Angie slipped in the retractor blades and rocked them as he withdrew the knife, then pulled to separate the lips of the incision. It bloodlessly exposed an unhealthy string of muscle, sagging in a dead-looking loop from blue-gray ligaments. The doctor took a hypo. Number IX, pre-set to “g,” and raised it to his eye level. The mist came and went; there probably was no possibility of an embolus with one of these gadgets, but why take chances? He shot one cc. of “g”—identified as “Firmol” by the card—into the muscle. He and Angie watched as it tightened up against the pharynx.
+He nodded at Angie, who stood ready with the retractors. The blade sank in to its three centimeters, miraculously cutting only the dead homy tissues of the epidermis and the live tissue of the dermis, pushing aside mysteriously all major and minor blood vessels and muscular tissue, declining to affect any system or organ except the one it was—tuned to, could you say? The doctor didn’t know the answer, but he felt tired and bitter at this prostitution. Angie slipped in the retractor blades and rocked them as he withdrew the knife, then pulled to separate the lips of the incision. It bloodlessly exposed an unhealthy string of muscle, sagging in a dead-looking loop from blue-gray ligaments. The doctor took a hypo. Number IX, pre-set to “g,” and raised it to his eye level. The mist came and went; there probably was no possibility of an embolus with one of these gadgets, but why take chances? He shot one cc. of “g”—identified as “Firmol” by the card—into the muscle. He and Angie watched as it tightened up against the pharynx.
 
-He took the Adipose Series curette, a small one, and spooned out yellowish tissue, dropping it into the incinerator box, and then nodded to Angie. She eased out the retractors and the gaping Incision slipped together into unbroken skin, sagging now. The doctor had the atomizer—dialed to “Skintite”—ready. He sprayed, and the skin shrank up into the new firm throat line.
+He took the Adipose Series curette, a small one, and spooned out yellowish tissue, dropping it into the incinerator box, and then nodded to Angie. She eased out the retractors and the gaping incision slipped together into unbroken skin, sagging now. The doctor had the atomizer—dialed to “Skintite”—ready. He sprayed, and the skin shrank up into the new firm throat line.
 
 As he replaced the instruments, Angie removed Mrs. Coleman’s bandage and gaily announced: “We’re finished! And there’s a mirror in the reception hall—”
 
@@ -1410,7 +1404,7 @@ Mrs. Coleman didn’t need to be invited twice. With incredulous fingers she fel
 
 He was grateful for that much.
 
-She followed Mrs. Coleman into the reception hall, and the doctor dreamed over the case of instruments. A ceremony, certainly—he was entitled to one. Not everybody, he thought, would turn such a sure source of money over to the good of humanity. But you reached an age when money mattered less, and when you thought of these things you had done that might be open to misunderstanding if, just if, there chanced to be any of that, well, that judgment business. The doctor wasn’t a religious man, but you certainly found yourself thinking hard, about some things when your time drew near—
+She followed Mrs. Coleman into the reception hall, and the doctor dreamed over the case of instruments. A ceremony, certainly—he was entitled to one. Not everybody, he thought, would turn such a sure source of money over to the good of humanity. But you reached an age when money mattered less, and when you thought of these things you had done that might be open to misunderstanding if, just if, there chanced to be any of that, well, that judgment business. The doctor wasn’t a religious man, but you certainly found yourself thinking hard about some things when your time drew near—
 
 Angie was back, with a bit of paper in her hands. “Five hundred dollars,” she said matter-of-factly. “And you realize, don’t you, that we could go over her an inch at a time—at five hundred dollars an inch?”
 
@@ -1424,7 +1418,7 @@ There was bright fear in her eyes, he thought—but why?
 
 “No—I really feel we’ve gone far enough on your own. The instruments—”
 
-“Don’t say it, doc!” she hissed. “Don’t say it, or you’ll be sorry!” In her face there was a look that reminded Him of the hollow-eyed, gaunt-faced, dirty-blond creature she had been. From under the charm-school finish there burned the guttersnipe whose infancy had been spent on a sour and filthy mattress, whose childhood had been play in the littered alley, and whose adolescence had been the sweatshops and the aimless gatherings at night under the glaring street lamps.
+“Don’t say it, doc!” she hissed. “Don’t say it, or you’ll be sorry!” In her face there was a look that reminded him of the hollow-eyed, gaunt-faced, dirty-blond creature she had been. From under the charm-school finish there burned the guttersnipe whose infancy had been spent on a sour and filthy mattress, whose childhood had been play in the littered alley, and whose adolescence had been the sweatshops and the aimless gatherings at night under the glaring street lamps.
 
 He shook his head to dispel the puzzling notion. “It’s this way,” he patiently began. “I told you about the family that invented the O.B. forceps and kept them a secret for so many generations, how they could have given them to the world but didn’t?”
 
@@ -1434,15 +1428,15 @@ He shook his head to dispel the puzzling notion. “It’s this way,” he patie
 
 Angie snatched the little black bag and dashed for the door, with panic in her eyes. He scrambled after her, catching her arm, twisting it in a sudden rage. She clawed at his face with her free hand, babbling curses. Somehow, somebody’s finger touched the little black bag, and it opened grotesquely into the enormous board, covered with shining instruments, large and small. Half a dozen of them joggled loose and fell to the floor.
 
-"Now see what you’ve done!” roared the doctor, unreasonably. Her hand was still viselike on the handle, but she was standing still, trembling with choked-up rage. The doctor bent stiffly to pick up the fallen instruments. Unreasonable girl! he thought bitterly. Making a scene—
+“Now see what you’ve done!” roared the doctor, unreasonably. Her hand was still viselike on the handle, but she was standing still, trembling with choked-up rage. The doctor bent stiffly to pick up the fallen instruments. Unreasonable girl! he thought bitterly. Making a scene—
 
 Pain drove in between his shoulderblades and he fell face down. The light ebbed. “Unreasonable girl!” he tried to croak. And then: “They’ll know I tried, anyway—”
 
-Angie looked down on his prone body, with the han-die of the Number Six Cautery Series knife protruding from it. “—will cut through all tissues. Use for amputations before you spread on the Re-Gro. Extreme caution should be used in the vicinity of vital organs and major blood vessels or nerve trunks—”
+Angie looked down on his prone body, with the handle of the Number Six Cautery Series knife protruding from it. “—will cut through all tissues. Use for amputations before you spread on the Re-Gro. Extreme caution should be used in the vicinity of vital organs and major blood vessels or nerve trunks—”
 
 “I didn’t mean to do that,” said Angie, dully, cold with horror. Now the detective would come, the implacable detective who would reconstruct the crime from the dust in the room. She would run and turn and twist, but the detective would find her out and she would be tried in a courtroom before a judge and jury; the lawyer would make speeches, but the jury would convict her anyway, and the headlines would scream: “BLOND KILLER GUILTY!” and she’d maybe get the chair, walking down a plain corridor where a beam of sunlight struck through the dusty air, with an iron door at the end of it. Her mink, her convertible, her dresses, the handsome man she was going to meet and marry—
 
-The mist of cinematic cliches cleared, and she knew what she would do next Quite steadily, she picked the incinerator box from its loop in the board—a metal cube with a different-textured spot on one side. “—to dispose of fibroses or other unwanted matter, simply touch the disk—” You dropped something in and touched the disk. There was a sort of soundless whistle, very powerful and unpleasant if you were too close, and a sort of lightless flash. When you opened the box again, the contents were gone. Angie took another of the Cautery Series knives and went grimly to work. Good thing there wasn’t any blood to speak of—She finished the awful task in three hours.
+The mist of cinematic cliches cleared, and she knew what she would do next. Quite steadily, she picked the incinerator box from its loop in the board—a metal cube with a different-textured spot on one side, “—to dispose of fibroses or other unwanted matter, simply touch the disk—” You dropped something in and touched the disk. There was a sort of soundless whistle, very powerful and unpleasant if you were too close, and a sort of lightless flash. When you opened the box again, the contents were gone. Angie took another of the Cautery Series knives and went grimly to work. Good thing there wasn’t any blood to speak of—She finished the awful task in three hours.
 
 She slept heavily that night, totally exhausted by the wringing emotional demands of the slaying and the subsequent horror. But in the morning, it was as though the doctor had never been there. She ate breakfast, dressed with unusual care—and then undid the unusual care. Nothing out of the ordinary, she told herself. Don’t do one thing different from the way you would have done it before. After a day or two, you can phone the cops. Say he walked out spoiling for a drunk, and you’re worried. But don’t rush it, baby—don’t rush it.
 
@@ -1460,7 +1454,7 @@ Angie wordlessly took one of the smaller Cutaneous Series knives and passed it t
 
 It didn’t convince her, but it did startle her. “What did you do with it? The blade folds up into the handle—that’s it!”
 
-“Now look closely, Mrs. Coleman,” said Angie, thinking desperately of the five hundred dollars. “Look very closely and you’ll see that the, uh, the snb-skin massager simply slips beneath the tissues without doing any harm, tightening and firming the muscles themselves instead of having to work through layers of skin and adipose tissue. It’s the secret of the doctor’s method. Now, how can outside massage have the effect that we got last night?”
+“Now look closely, Mrs. Coleman,” said Angie, thinking desperately of the five hundred dollars. “Look very closely and you’ll see that the, uh, the sub-skin massager simply slips beneath the tissues without doing any harm, tightening and firming the muscles themselves instead of having to work through layers of skin and adipose tissue. It’s the secret of the doctor’s method. Now, how can outside massage have the effect that we got last night?”
 
 Mrs. Coleman was beginning to calm down. “It did work, all right,” she admitted, stroking the new line of her neck. “But your arm’s one thing and my neck’s another! Let me see you do that with your neck!”
 
@@ -1468,7 +1462,7 @@ Angie smiled—
 
 A1 returned to the clinic after an excellent lunch that had almost reconciled him to three more months he would have to spend on duty. And then, he thought, and then a blessed year at the blessedly super-normal South Pole working on his specialty—which happened to be telekinesis exercises for ages three to six. Meanwhile, of course, the world had to go on and of course he had to shoulder his share in the running of it.
 
-Before settling down to desk work he gave a routine glance at the bag board. What he saw made him stiffen with shocked surprise. A red light was on next to one of the numbers—the first since he couldn’t think when. He read off the number and murmured “O.K., 674,101. That fixes you." He put the number on a card sorter and in a moment the record was in his hand. Oh, yes—Hemingway’s bag. The big dummy didn’t remember how or where he had lost it; none of them ever did. There were hundreds of them floating around.
+Before settling down to desk work he gave a routine glance at the bag board. What he saw made him stiffen with shocked surprise. A red light was on next to one of the numbers—the first since he couldn’t think when. He read off the number and murmured “O.K., 674,101. That fixes you.” He put the number on a card sorter and in a moment the record was in his hand. Oh, yes—Hemingway’s bag. The big dummy didn’t remember how or where he had lost it; none of them ever did. There were hundreds of them floating around.
 
 Al’s policy in such cases was to leave the bag turned on. The things practically ran themselves, it was practically impossible to do harm with them, so whoever found a lost one might as well be allowed to use it. You turn it off, you have a social loss—you leave it on, it may do some good. As he understood it, and not very well at that, the stuff wasn’t “used up.” A temporalist had tried to explain it to him with little success that the prototypes in the transmitter had been transducted through a series of point-events of transfinite cardinality. A1 had innocently asked whether that meant prototypes had been stretched, so to speak, through all time, and the temporalist had thought he was joking and left in a huff.
 
@@ -1480,7 +1474,7 @@ A1 stood for a moment at the bag board by the glowing red light that had been sp
 
 “Yah,” jeered the woman. “You’d fool around with my neck, but you wouldn’t risk your own with that thing!”
 
-Angie smiled with serene confidence a smile that was to shock hardened morgue attendants. She set the Cutaneous Series knife to three centimeters before drawing it across her neck. Smiling, knowing the blade would cut only the dead homy tissue of the epidermis and the live tissue of the dermis, mysteriously push aside all major arid minor blood vessels and muscular tissue—
+Angie smiled with serene confidence a smile that was to shock hardened morgue attendants. She set the Cutaneous Series knife to three centimeters before drawing it across her neck. Smiling, knowing the blade would cut only the dead horny tissue of the epidermis and the live tissue of the dermis, mysteriously push aside all major and minor blood vessels and muscular tissue—
 
 Smiling, the knife plunging in and its microtomesharp metal shearing through major and minor blood vessels and muscular tissue and pharynx, Angie cut her throat.
 
@@ -1493,7 +1487,7 @@ the_luckiest_man_in_denv
 # <a id="page70"></a>The Luckiest Man in Denv
 
 .intro_block
-One of the words that seems most applicable to Kornbluth's work Is “economical.” For some audiences this is not a virtue; Kornbluth grew up in science fiction and made full use of its short-hand vocabulary; he expected his audience to understand it without explanation, and so is sometimes too telegraphic and too compact for readers who expect to be told everything in full detail, and twice. *The Luckiest Man in Denv* contains six major characters, almost as many plot turns, a working model of a whole new social structure, and the germ of a textbook’s worth of warning about the waste of scarce resources . . . all in five thousand words!
+One of the words that seems most applicable to Kornbluth’s work is “economical.” For some audiences this is not a virtue; Kornbluth grew up in science fiction and made full use of its short-hand vocabulary: he expected his audience to understand it without explanation, and so is sometimes too telegraphic and too compact for readers who expect to be told everything in full detail, and twice. *The Luckiest Man in Denv* contains six major characters, almost as many plot turns, a working model of a whole new social structure, and the germ of a textbook’s worth of warning about the waste of scarce resources . . . all in five thousand words!
 
 .fl
 <span class="smallcaps">May’s man Reuben,</span> of the eighty-third level, Atomist, knew there was something wrong when the binoculars flashed and then went opaque. Inwardly he cursed, hoping that he had not committed himself to anything. Outwardly he was unperturbed. He handed the binoculars back to Rudolph’s man Almon, of the eighty-ninth level, Maintainer, with a smile.
@@ -1506,9 +1500,9 @@ This pair was unremarkable. Through it, Reuben studied the thousand setbacks and
 
 “Could we—?” he asked cryptically, with a little upward jerk of his chin.
 
-“It’s better not to,” Almon said hastily, taking the glasses from his hands. “What if somebody with stars happened to see, you know? How’d you like it if you saw some impudent fellow peering up at you?”
+“It’s better not to,” Almon said hastily, taking the glasses from his hands. “What if somebody with stars happened to see, you know? How’d *you* like it if you saw some impudent fellow peering up at you?”
 
-“He wouldn’t dare!” said Reuben, pretending to be stupid and indignant, and joined a moment later in Al-mon’s sympathetic laughter.
+“He wouldn’t dare!” said Reuben, pretending to be stupid and indignant, and joined a moment later in Almon’s sympathetic laughter.
 
 “Never mind,” said Almon. “We are young. Some day, who knows? Perhaps we shall look from the ninety-fifth level, or the hundredth.”
 
@@ -1520,13 +1514,13 @@ He left the windy parapet for the serene luxury of an eighty-ninth-level corrido
 
 She was decked out nicely—too nicely. She wore a steely hued corselet and a touch of scent; her hair was dressed long. The combination appealed to him, and instantly he was on his guard. Why had she gone to the trouble of learning his tastes? What was she up to? After all, she was Griffin’s woman.
 
-“Coming down?" she asked, awed. “Where have you been?”
+“Coming *down?*” she asked, awed. “Where have you been?”
 
 “The eighty-ninth, as a guest of that fellow Almon. The vista is immense.”
 
 “I’ve never been . . .” she murmured, and then said decisively: “You belong up there. And higher. Griffin laughs at me, but he’s a fool. Last night in chamber we got to talking about you, I don’t know how, and he finally became quite angry and said he didn’t want to hear another word.” She smiled wickedly. “I was revenged, though.”
 
-Blank-faced, he said: “You must be a good hand at revenge, Selene, and at stirring up the need’for it.”
+Blank-faced, he said: “You must be a good hand at revenge, Selene, and at stirring up the need for it.”
 
 The slight hardening of her smile meant that he had scored and he hurried by with a rather formal salutation.
 
@@ -1554,7 +1548,7 @@ May surveyed him, and Reuben noted that there were pouches of skin depending fro
 
 “You’re a well-made boy, Reuben. Do you have women?”
 
-“Yes, sir,” said Reuben hastily. “One after another—I always have women. I’m making up at this time to a charming thing called Selene. Well-rounded, yet firm, soft but supple, with long red hair and long white legs—”
+“Yes, sir,” said Reuben hastily. “One after another—I *always* have women. I’m making up at this time to a charming thing called Selene. Well-rounded, yet firm, soft but supple, with long red hair and long white legs—”
 
 “Spare me the details,” muttered the general. “It takes all kinds. An Atomist, you said. That has a future, to be sure. I myself was a Controller long ago. The calling seems to have gone out of fashion—”
 
@@ -1566,7 +1560,7 @@ Reuben wished he could be saved by a direct hit. The binoculars, Selene, the rai
 
 “I really don’t know, sir,” he said miserably. “At the time there seemed to be very little difference—Controller, Atomist, Missiler, Maintainer. We have a saying, ‘The buttons are different,’ which usually ends any conversation on the subject.”
 
-“Indeed?” asked May distractedly. His face was thinly filmed with sweat. “Do you suppose EUay intends to clobber us this time?” he asked almost hoarsely. “It’s been some weeks since they made a maximum effort, hasn’t it?”
+“Indeed?” asked May distractedly. His face was thinly filmed with sweat. “Do you suppose Ellay intends to clobber us this time?” he asked almost hoarsely. “It’s been some weeks since they made a maximum effort, hasn’t it?”
 
 “Four,” said Reuben. “I remember because one of my best Servers was killed by a falling corridor roof—the only fatality and it had to happen to my team!”
 
@@ -1600,7 +1594,7 @@ May said after a moment: “That’s better. And don’t look so shocked, youngs
 
 He nodded. It had been a silly brawl two years ago over precedence at the refectory; he disliked being reminded of it.
 
-“Good,” said May grimly. “The way these things are done, your double kills you in a secluded spot, disposes of your body, and takes over your role. We shall reverse it. You will kill the double and take over his role.”
+“Good,” said May grimly. “The way these things are done, your double kills you in a secluded spot, disposes of your body, and takes over your role. We shall reverse it. You will kill the double and take over *his* role.”
 
 The powerful, methodical voice ticked off possibilities and contingencies, measures and countermeasures. Reuben absorbed them and felt his awe return. Perhaps May had not really been frightened under the table; perhaps it had been he reading his own terror in the general’s face. May was actually talking to him of backgrounds and policies. “Up from the eighty-third level!” he swore to himself as the great names were uttered.
 
@@ -1620,13 +1614,13 @@ He tried to think about carpets and not the exciting contrast of metallic cloth 
 
 “I saw one through an open door,” he remembered. “It looked odd, but I suppose a person gets used to them. Perhaps I didn’t see a very good one. Aren’t the good ones very thick?”
 
-“Yes,” she said. “Your feet sink into them. I wish I had a good carpet and four chairs and a small table as high as my knees to put things on and as many pillows as I wanted. Griffin’s such a fool. Do you think I’ll ever get those things? I’ve never caught the eye of a general. Am I pretty enough to get one, do you think?”
+“Yes,” she said. “Your feet sink into them. I wish I had a *good* carpet and four chairs and a small table as high as my knees to put things on and as many pillows as I wanted. Griffin’s such a fool. Do you think I’ll ever get those things? I’ve never caught the eye of a general. Am I pretty enough to get one, do you think?”
 
 He said uneasily: “Of course you’re a pretty thing, Selene. But carpets and chairs and pillows—” It made him uncomfortable, like the thought of peering up through binoculars from a parapet.
 
 “I want them,” she said unhappily. “I like you very much, but I want so many things and soon I’ll be too old even for the eighty-third level, before I’ve been up higher, and I’ll spend the rest of my life tending babies or cooking in the creche or the refectory.”
 
-She stopped abruptly, pulled herself together, and gave him a smile that was somehow ghastly in the halflight
+She stopped abruptly, pulled herself together, and gave him a smile that was somehow ghastly in the half-light.
 
 “You bungler,” he said, and she instantly looked at the door with the smile frozen on her face. Reuben took a pistol from under his pillow and demanded, “When do you expect him?”
 
@@ -1634,7 +1628,7 @@ She stopped abruptly, pulled herself together, and gave him a smile that was som
 
 “My double. Don’t be a fool, Selene. May and I—” he savored it—“May and I know all about it. He warned me to beware of a diversion by a woman while the double slipped in and killed me. When do you expect him?”
 
-“I really do like you,” Selene sobbed. “But Almon promised to take me up there and I knew when I was where they’d see me that I’d meet somebody really important. I really do like you, but soon I’ll be too old—”
+“I really *do* like you,” Selene sobbed. “But Almon promised to take me up there and I *knew* when I was where they’d see me that I’d meet somebody really important. I really do like you, but soon I’ll be too old—”
 
 “Selene, listen to me. Listen to me! You’ll get your chance. Nobody but you and me will know that the substitution didn’t succeed!”
 
@@ -1642,7 +1636,9 @@ She stopped abruptly, pulled herself together, and gave him a smile that was som
 
 It was 2349. Reuben sprang from bed and stood by the door, his pistol silenced and ready. At 2350 a naked man slipped swiftly into the room, heading for the bed as he raised a ten-centimeter poignard. He stopped in dismay when he realized that the bed was empty.
 
-Reuben killed him with a bullet through the throat. “But he doesn’t look a bit like me,” he said in bewilderment, closely examining the face. “Just in a general way.”
+Reuben killed him with a bullet through the throat.
+
+“But he doesn’t look a bit like me,” he said in bewilderment, closely examining the face. “Just in a general way.”
 
 Selene said dully: “Almon told me people always say that when they see their doubles. It’s funny, isn’t it? He looks just like you, really.”
 
@@ -1654,7 +1650,9 @@ She produced a small flat box. “A shadow suit. You were to be left here and so
 
 She listlessly asked: “How do you know I won’t betray you?”
 
-“You won’t, Selene.” His voice bit. “You’re broken.” She nodded vaguely, started to say something, and then went out without saying it.
+“You won’t, Selene.” His voice bit. “You’re *broken.*”
+
+She nodded vaguely, started to say something, and then went out without saying it.
 
 Reuben luxuriously stretched in his narrow bed. Later, his beds would be wider and softer, he thought. He drifted into sleep on a half-formed thought that some day he might vote with other generals on the man to wear the five stars—or even wear them himself, Master of Denv.
 
@@ -1666,9 +1664,9 @@ There was a joyous murmur and Reuben trotted off on his task.
 
 All forenoon he was occupied with drawing plutonium slugs from hyper-suspicious storekeepers in the great rock-quarried vaults, and seeing them through countless audits and assays all the way to Weapons Assembly. Oscar supervised the scores there who assembled the curved slugs and the explosive lenses into sixty-kilogram warheads.
 
-In mid-afternoon there was an incident. Reuben saw Oscar step aside for a moment to speak to a Maintainer whose guard fell on one of the Assembly Servers, and dragged him away as he pleaded innocence. He had been detected in sabotage. When the warheads were in and the Missilers seated, waiting at their boards, the two Atonrists rode up to the eighty-third’s refectory.
+In mid-afternoon there was an incident. Reuben saw Oscar step aside for a moment to speak to a Maintainer whose guard fell on one of the Assembly Servers, and dragged him away as he pleaded innocence. He had been detected in sabotage. When the warheads were in and the Missilers seated, waiting at their boards, the two Atomists rode up to the eighty-third’s refectory.
 
-The news of a near-maximum effort was in the air; it was electric. Reuben heard on all sides in tones of selfcongratulation: “We’ll clobber them tonight!”
+The news of a near-maximum effort was in the air; it was electric. Reuben heard on all sides in tones of self-congratulation: “We’ll clobber them tonight!”
 
 “That Server you caught,” he said to Oscar. “What was he up to?”
 
@@ -1680,7 +1678,7 @@ Oscar sniffed doubtfully. “He’s probably insane, like all the Angelos. I’v
 
 “They’ll brainbum him, I suppose?”
 
-“I suppose. Listenl”
+“I suppose. *Listen*!”
 
 Deck One was firing. One, two, three, four, five, six. One, two, three, four, five, six. One, two, three, four, five, six.
 
@@ -1688,7 +1686,7 @@ People turned to one another and shook hands, laughed and slapped shoulders hear
 
 Five minutes later an exultant voice filled most of Denv.
 
-“Recon missile report,” it said. “Eighteen launched, eighteen perfect trajectories. Fifteen shot down by Ellay first-line interceptors, three shot down by Ellay second-line interceptors. Extensive blast damage observed in Griffith Park area of Ellayl”
+“Recon missile report,” it said. “Eighteen launched, eighteen perfect trajectories. Fifteen shot down by Ellay first-line interceptors, three shot down by Ellay second-line interceptors. Extensive blast damage observed in Griffith Park area of Ellay!”
 
 There were cheers.
 
@@ -1712,11 +1710,11 @@ Reuben looked at May. Did one speak directly to the man who wore the stars, even
 
 “But they did!” gasped Reuben. “The Recon missile report said there was blast damage from the three that got through and it didn’t say anything about the others failing to fire.”
 
-The other general suddenly looked sick and May looked even kindlier. The man who wore the stars turned inquiringly to the chief of the Maintained, who nodded and said: “That was the Recon missile report, sir.”
+The other general suddenly looked sick and May looked even kindlier. The man who wore the stars turned inquiringly to the chief of the Maintainers, who nodded and said: “That was the Recon missile report, sir.”
 
-The general snapped: “What I said was that he would attempt to sabotage the attack. Evidently he failed. I also said he is a faulty double, somehow slipped with great ease into my good friend May’s organization. You will find that his left thumb print is a clumsy forgery of the real Reuben’s thumb print and that his hair has been artificially darkened.”
+The general snapped: “What I said was that he would *attempt* to sabotage the attack. Evidently he failed. I also said he is a faulty double, somehow slipped with great ease into my good friend May’s organization. You will find that his left thumb print is a clumsy forgery of the real Reuben’s thumb print and that his hair has been artificially darkened.”
 
-The old man nodded at the chief of the Maintained, who said: “We have his card, sir.”
+The old man nodded at the chief of the Maintainers, who said: “We have his card, sir.”
 
 Reuben abruptly found himself being fingerprinted and deprived of some hair.
 
@@ -1726,7 +1724,7 @@ Reuben abruptly found himself being fingerprinted and deprived of some hair.
 
 The general began a rearguard action: “My information about his hair seems to have been inaccurate. But the fingerprint means only that Ellay spies substituted his prints for Reuben’s prints in the files—”
 
-“Enough, sir,” said the old man with the stad. “Dismissed. All of you. Rudolph, I am surprised. All of you, go”
+“Enough, sir,” said the old man with the stars. “Dismissed. All of you. Rudolph, I am surprised. All of you, go.”
 
 Reuben found himself in a vast apartment with May, who was bubbling and chuckling uncontrollably until he popped three of the green capsules into his mouth hurriedly.
 
@@ -1736,11 +1734,11 @@ He fumbled out the green capsules again.
 
 “Sir,” said Reuben, alarmed.
 
-“Only temporary,” May muttered, and swallowed a fourth. “But you’re right. You leave them alone. There are big things to be done in your tune, not in mine. I told you I needed a young man who could claw his way to the top. Rudolph’s a fool. He doesn’t need the capsules because he doesn’t ask questions. Funny, I thought a coup like the double affair would hit me hard, but I don’t feel a thing. It’s not like the old days. I used to plan and plan, and when the trap went snap it was better than this stuff. But now I don’t feel a thing.”
+“Only temporary,” May muttered, and swallowed a fourth. “But you’re right. You leave them alone. There are big things to be done in your time, not in mine. I told you I needed a young man who could claw his way to the top. Rudolph’s a fool. He doesn’t need the capsules because he doesn’t ask questions. Funny, I thought a coup like the double affair would hit me hard, but I don’t feel a thing. It’s not like the old days. I used to plan and plan, and when the trap went *snap* it was better than this stuff. But now I don’t feel a thing.”
 
 He leaned forward from his chair; the pupils of his eyes were black bullets.
 
-“Do you want to work?" he demanded. “Do you want your world stood on its head and your brains to crack and do the only worthwhile job there is to do? Answer me!”
+“Do you want to *work?*” he demanded. “Do you want your world stood on its head and your brains to crack and do the only worthwhile job there is to do? Answer me!”
 
 “Sir, I am a loyal May’s man. I want to obey your orders and use my ability to the full.”
 
@@ -1750,15 +1748,15 @@ Reuben stiffened.
 
 “I’m not accusing you of being a spy. It’s really all right to go outside of Denv. I’ve been outside. There isn’t much to see at first—a lot of ground pocked and tom up by shorts and overs from Ellay and us. Farther out, especially east, it’s different. Grass, trees, flowers. Places where you could grow food.
 
-“When I went outside, it troubled me. It made me ask questions. I wanted to know how we started. Yes—started. It wasn’t always like this. Somebody built Denv. Am I getting the idea across to you? It wasn’t always like this!
+“When I went outside, it troubled me. It made me ask questions. I wanted to know how we started. Yes—started. *It wasn’t always like this.* Somebody built Denv. Am I getting the idea across to you? *It wasn’t always like this!*
 
 “Somebody set up the reactors to breed uranium and make plutonium. Somebody tooled us up for the missiles. Somebody wired the boards to control them. Somebody started the hydroponics tanks.
 
-“I’ve dug through the archives. Maybe I found something. I saw mountains of strength reports, ration reports, supply reports, and yet I never got back to the beginning. I found a piece of paper and maybe I understood it and maybe I didn’t. It was about the water of the Colorado River and who should get how much of it How can you divide water in a river? But it could have been the start of Denv, Ellay, and the missile attacks.”
+“I’ve dug through the archives. Maybe I found something. I saw mountains of strength reports, ration reports, supply reports, and yet I never got back to the beginning. I found a piece of paper and maybe I understood it and maybe I didn’t. It was about the water of the Colorado River and who should get how much of it. How can you divide water in a river? But it could have been the start of Denv, Ellay, and the missile attacks.”
 
 The general shook his head, puzzled, and went on: “I don’t see clearly what’s ahead. I want to make peace between Denv and Ellay, but I don’t know how to start or what it will be like. I think it must mean not firing, not even making any more weapons. Maybe it means that some of us, or a lot of us, will go out of Denv and live a different kind of life. That’s why I’ve clawed my way up. That’s why I need a young man who can claw with the best of them. Tell me what you think.”
 
-“I think,” said Reuben measuredly, “it’s magnificent—the salvation of Denv. Til back you to my dying breath if you’ll let me.”
+“I think,” said Reuben measuredly, “it’s magnificent—the salvation of Denv. I’ll back you to my dying breath if you’ll let me.”
 
 May smiled tiredly and leaned back in the chair as Reuben tiptoed out.
 
@@ -1766,21 +1764,21 @@ What luck, Reuben thought—what unbelievable luck to be at a fulcrum of history
 
 He searched the level for Rudolph’s apartment and gained admission.
 
-To the general, he said: “Sir, I have to report that your friend May is insane. He has just been raving to me, advocating the destruction of civilization as we know it, and urging me to follow in his footsteps. I pretended to agree—since I can be of greater service to you if Tm in May’s confidence.”
+To the general, he said: “Sir, I have to report that your friend May is insane. He has just been raving to me, advocating the destruction of civilization as we know it, and urging me to follow in his footsteps. I pretended to agree—since I can be of greater service to you if I’m in May’s confidence.”
 
 “So?” said Rudolph thoughtfully. “Tell me about the double. How did that go wrong?”
 
 “The bunglers were Selene and Almon. Selene because she alarmed me instead of distracting me. Almon because he failed to recognize her incompetence.”
 
-“They shall be brainbumed. That leaves an eighty-ninth-level vacancy in my organization, doesn’t it?”
+“They shall be brainburned. That leaves an eighty-ninth-level vacancy in my organization, doesn’t it?”
 
-“You’ve very kind, sir, but I think I should remain a May’s man—outwardly. If I earn any rewards, I can wait for them. I presume that May will be elected to wear the five stars. He won’t live more than two years after that, at the rate he is taking drugs.”
+“You’re very kind, sir, but I think I should remain a May’s man—outwardly. If I earn any rewards, I can wait for them. I presume that May will be elected to wear the five stars. He won’t live more than two years after that, at the rate he is taking drugs.”
 
 “We can shorten it,” grinned Rudolph. “I have pharmacists who can see that his drugs are more than normal strength.”
 
 “That would be excellent, sir. When he is too enfeebled to discharge his duties, there may be an attempt to rake up the affair of the double to discredit you. I could then testify that I was your man all along and that May coerced me.”
 
-They put their heads together, the two saviors of civilization as they knew it, and conspired ingeniously long into the endless night
+They put their heads together, the two saviors of civilization as they knew it, and conspired ingeniously long into the endless night.
 
 ---
 
@@ -1789,68 +1787,40 @@ the_silly_season
 # <a id="page84"></a>The Silly Season
 
 .intro_block
-When World War II was over, Cyril Kornbluth went to the University at Chicago on the G.I. Bill, in an accelerated program aiming at a master's degree. What kept him from making it was that our mutual friend Richard Wilson was also in Chicago, working as Bureau Manager for a news-wire service called Trans-Radio Press. He offered Cyril a chance to make a few bucks now and then as a stringer and then got him full-time on the staff; when Dick Wilson moved on to bigger things Cyril inherited the job as Chicago bureau chief. Many sf writers have used reporters as viewpoint characters in their stories, Cyril *was* a reporter. It makes a difference.
+When World War II was over, Cyril Kornbluth went to the University of Chicago on the G.I. Bill, in an accelerated program aiming at a master’s degree. What kept him from making it was that our mutual friend Richard Wilson was also in Chicago, working as Bureau Manager for a news-wire service called Trans-Radio Press. He offered Cyril a chance to make a few bucks now and then as a stringer and then got him full-time on the staff; when Dick Wilson moved on to bigger things Cyril inherited the job as Chicago bureau chief. Many sf writers have used reporters as viewpoint characters in their stories. Cyril *was* a reporter. It makes a difference.
 
 .fl
-<span class="smallcaps">It was a</span> hot summer afternoon in the Omaha bureau of the World Wireless Press Service, and the control bureau in New York kept nagging me for copy. But since it was a hot summer afternoon, there was no copy. A wrapup of local baseball had cleared about an hour ago, and that was that. Nothing but baseball happens in die summer. During the dog days, politicians are in the Maine woods fishing and boozing, burglars are too tired to burgle, and wives think it over and decide not to decapitate their husbands.
+<span class="smallcaps">It was a</span> hot summer afternoon in the Omaha bureau of the World Wireless Press Service, and the control bureau in New York kept nagging me for copy. But since it was a hot summer afternoon, there was no copy. A wrapup of local baseball had cleared about an hour ago, and that was that. Nothing but baseball happens in the summer. During the dog days, politicians are in the Maine woods fishing and boozing, burglars are too tired to burgle, and wives think it over and decide not to decapitate their husbands.
 
-I pawed through some press releases. One sloppy stencil-duplicated sheet began: “Did you know that the lemonade way to summer comfort and health has been endorsed by leading physiotherapists from Maine to California? The Federated Lemon-Growers Association revealed today that a survey of 2,500 physiotherapists in 57 cities of more than 25,000 population disclosed that 87 per cent of them drink lemonade at least once a
+I pawed through some press releases. One sloppy stencil-duplicated sheet began: “Did you know that the lemonade way to summer comfort and health has been endorsed by leading physiotherapists from Maine to California? The Federated Lemon-Growers Association revealed today that a survey of 2,500 physiotherapists in 57 cities of more than 25,000 population disclosed that 87 per cent of them drink lemonade at least once a day between June and September, and that another 72 per cent not only drink the cooling and healthful beverage but actually prescribe it—”
 
-M
+Another note tapped out on the news circuit printer from New York: “<span class="smallcaps">960m-hw kicker? nd snst-ny</span>”
 
-day between June and September, and that another 72 per cent not only drink the cooling and healthful beverage but actually prescribe it—”
+That was New York saying they needed a bright and sparkling little news item immediately—“soonest.” I went to the eastbound printer and punched out: “<span class="smallcaps">96ny-upcmng fu mins-om</span>”
 
-Another note tapped out on the news circuit printer from New York: “960m-hw kicker? nd snst-ny”
+The lemonade handout was hopeless; I dug into the stack again. The State University summer course was inviting the governor to attend its summer conference on aims and approaches in adult secondary education. The Agricultural College wanted me to warn farmers that white-skinned hogs should be kept from the direct rays of the summer sun. The manager of a fifth-rate local pug sent a writeup of his boy and a couple of working press passes to his next bout in the Omaha Arena. The Schwartz and White Bandage Company contributed a glossy eight-by-ten of a blonde in a bathing suit improvised from two S. & W. Redi-Dressings.
 
-That was New York saying they needed a bright and sparkling little news item immediately—“soonest.” I went to the eastbound printer and punched out: “96ny-
+Accompanying text: “Pert starlet Miff McCoy is ready for any seaside emergency. That’s not only a darling swim suit she has on—it’s two standard all-purpose Redi-Dressing bandages made by the Schwartz and White Bandage Company of Omaha. If a broken rib results from too-strenuous beach athletics, Miff’s dress can supply the dressing.” Yeah. The rest of the stack wasn’t even that good. I dumped them all in the circular file, and began to wrack my brains in spite of the heat.
 
-UPCMNG FU MINS-OM"
+I’d have to fake one, I decided. Unfortunately, there had been no big running silly season story so far this summer—no flying saucers, or monsters in the Florida Everglades, or chloroform bandits terrifying the city. If there had, I could have hopped on and faked a “with.” As it was, I’d have to fake a “lead,” which is harder and riskier.
 
-The lemonade handout was hopeless; I dug into the stack again. The State University summer course was inviting the governor to attend its summer conference on aims and approaches in adult secondary education. The Agricultural College wanted me to warn farmers that white-skinned hogs should be kept from the direct rays of the summer sun. The manager of a fifth-rate local pug sent a writeup of his boy and a couple of working press passes to his next bout in the Omaha Arena. The Schwartz and White Bandage Company contributed a glossy eight-by-ten oF a blonde in a bathing suit improvised from two S. & W. Redi-Dressings.
+The flying saucers? I couldn’t revive them; they’d been forgotten for years, except by newsmen. The giant turtle of Lake Huron had been quiet for years, too. If I started a chloroform bandit scare, every old maid in the state would back me up by swearing she heard the bandit trying to break in and smelled chloroform—but the cops wouldn’t like it. Strange messages from space received at the State University’s radar lab? That might do it. I put a sheet of copy paper in the typewriter and sat, glaring at it and hating the silly season.
 
-Accompanying text: “Pert starlet Miff McCoy is ready for any seaside emergency. That’s not only a darling swim suit she has on—it’s two standard all-purpose Redi-Dressing bandages made by the Schwartz and White Bandage Company of Omaha. If a broken rib results from too-strenuous beach athletics, Miff’s dress can supply the dressing.” Yeah. The rest of the stack wasn’t even that good. I dumped them all in the circular file, and began to wrack my brains in spite of the heat
+There was a slight reprieve—the Western Union tie-line printer by the desk dinged at me and its sickly-yellow bulb lit up. I tapped out: “<span class="smallcaps">ww ga pls,</span>” and the machine began to eject yellow, gummed tape which told me this:
 
-I’d have to fake one, I decided. Unfortunately, there had been no big running silly season story so far this summer—no flying saucers, or monsters in the Florida Everglades, or chloroform bandits terrifying the city. If there had, I could have hopped on and faked a “with.” As it was, Td have to fake a “lead,” which is harder and riskier.
+“<span class="smallcaps">wu c062-dpr collect—ft hicks ark aug 22 105p—worldwireless omaha—town marshal pinkney crawles died mysterious circumstances fishtripping ozark hamlet rush city today. rushers phoned hicksers ‘burned death shining domes appeared yesterweek.’ jeeping body hicksward. queried rush constable p.c. allenby learning ‘seven glassy domes each housesize clearing mile south town. rushers untouched, unapproached. crawles warned but touched and died burns.’ note desk—rush fonecall 1.85. shall i upfollow?—benson—fishtripping rushers hicksers yesterweek jeeping hicksward housesize 1.85 428p clr . . .</span>”
 
-The flying saucers? I couldn’t revive them; they’d been forgotten for years, except by newsmen. The giant turtle of Lake Huron had been quiet for years, too. If I started a chloroform bandit scare, every old maid in the state would back me up by swearing she heard the ban-
+It was just what the doctor ordered. I typed an acknowledgment for the message and pounded out a story, fast. I punched it and started the tape wiggling through the eastbound transmitter before New York could send any more irked notes. The news circuit printer from New York clucked and began relaying my story immediately: “<span class="smallcaps">ww72 (kicker)</span>
 
-dit trying to break in and smelled chloroform—but the cops wouldn’t like it. Strange messages from space received at the State University’s radar lab? That might do it. I put a sheet of copy paper in the typewriter and sat, glaring at it and hating the silly season.
-
-There was a slight reprieve—the Western Union tieline printer by the desk dinged at me and its sickly-yellow bulb lit up. I tapped out: “ww ga pls,” and the machine began to eject yellow, gummed tape which told me this:
-
-“wu C062-DPR COLLECT—FT HICKS ARK AUG 22 105p—WORLDWIRELESS OMAHA—TOWN MARSHAL PINKNEY CRAWLES DIED MYSTERIOUS CIRCUMSTANCES FISHTRIPPING OZARK HAMLET RUSH CITY TODAY. RUSHERS PHONED HICKSERS ‘BURNED DEATH SHINING DOMES APPEARED YESTERWEEK.’ JEEPING BODY HICKSWARD. QUERIED RUSH CONSTABLE P.C. ALLENBY LEARNING ‘SEVEN GLASSY DOMES EACH HOUSESIZE CLEARING MILE SOUTH TOWN. RUSHERS UNTOUCHED, UNAPPROACHED. CRAWLES WARNED ^UT TOUCHED AND DIED BURNS.’ NOTE DESK—RUSH FONECALL 1.85. SHALL I UPFOL-
-
-LOW?—BENSON	FISHTRIPPING RUSHERS HICKSERS
-
-YESTERWEEK JEEPING HICKSWARD HOUSESIZE 1.85 428P CLR . . .”
-
-It was just what the doctor ordered. I typed an acknowledgment for the message and pounded out a story, fast. I punched it and started the tape wiggling through the eastbound transmitter before New York could send any more irked notes. The news circuit printer from New York clucked and began relaying my story immediately: “ww72 (kicker)
-
-FORT HICKS, ARKANSAS, AUG 22	(WW)	
-
-MYSTERIOUS DEATH TODAY STRUCK DOWN A LAW ENFORCEMENT OFFICER IN A TINY OZARK MOUNTAIN HAMLET. MARSHAL PINKNEY CRAWLES OF FORT HICKS, ARKANSAS, DIED OF BURNS WHILE ON A FISHING TRIP TO THE LITTLE VILLAGE OF RUSH CITY. TERRIFIED NATIVES OF RUSH CITY BLAMED THE TRAGEDY ON WHAT THEY CALLED ‘SHINING DOMES.’ THEY SAID THE SO-CALLED DOMES APPEARED IN A CLEARING LAST WEEK ONE MILE SOUTH OF TOWN. THERE ARE SEVEN OF THE MYSTERIOUS OBJECTS—EACH ONE THE SIZE OF A HOUSE. THE IN-
-
-HABITANTS OF RUSH CITY DID NOT DARE APPROACH THEM. THEY WARNED THE VISITING MARSHAL
-
-CRAWLES	BUT HE DID NOT HEED THEIR WARNING.
-
-RUSH CITY’S CONSTABLE P.C. ALLENBY WAS A WITNESS
-
-TO THE TRAGEDY. SAID HE:	“THERE ISN’T MUCH TO
-
-TELL. MARSHAL CRAWLES JUST WALKED UP TO ONE OF THE DOMES AND PUT HIS HAND ON IT. THERE WAS A BIG FLASH, AND WHEN I COULD SEE AGAIN, HE WAS BURNED TO DEATH.’ CONSTABLE ALLENBY IS RETURNING THE BODY OF MARSHAL CRAWLES TO FORT HICKS.
-
-602p220m”
+<span class="smallcaps">fort hicks, arkansas, aug 22—(ww)—mysterious death today struck down a law enforcement officer in a tiny ozark mountain hamlet. marshal pinkney crawles of fort hicks, arkansas, died of burns while on a fishing trip to the little village of rush city. terrified natives of rush city blamed the tragedy on what they called ‘shining domes.’ they said the so-called domes appeared in a clearing last week one mile south of town. there are seven of the mysterious objects—each one the size of a house. the inhabitants of rush city did not dare approach them. they warned the visiting marshal crawles—but he did not heed their warning. rush city’s constable p.c. allenby was a witness to the tragedy. said he:—“there isn’t much to tell. marshal crawles just walked up to one of the domes and put his hand on it. there was a big flash, and when i could see again, he was burned to death.’ constable allenby is returning the body of marshal crawles to fort hicks. 602p220m</span>”
 
 That, I thought, should hold them for a while. I remembered Benson’s “note desk” and put through a long distance call to Fort Hicks, person to person. The Omaha operator asked for Fort Hicks information, but there wasn’t any. The Fort Hicks operator asked whom she wanted. Omaha finally admitted that we wanted to talk to Mr. Edwin C. Benson. Fort Hicks figured out loud and then decided that Ed was probably at the police station if he hadn’t gone home for supper yet. She connected us with the police station, and I got Benson. He had a pleasant voice, not particularly backwoods Arkansas. I gave him some of the old oil about a fine dispatch, and a good, conscientious job, and so on. He took it with plenty of dry reserve, which was odd. Our rural stringers always ate that kind of stuff up. Where, I asked him, was he from?
 
-“Fort Hicks,” he told me, “but I’ve moved around. I did the courthouse beat in Little Rock—” I nearly laughed out loud at that, but the laugh died out as he went on—“rewrite for the A.P. in New Orleans, got to be bureau chief there but I didn’t like wire service work. Got an opening on the Chicago Trib desk. That didn’t last—they sent me to head up their Washington bureau. There I switched to the New York Times. They made me a war correspondent and I got hurt—back to Fort Hicks. 1 do some magazine writing now. Did you want a follow-up on the Rush City story?”
+“Fort Hicks,” he told me, “but I’ve moved around. I did the courthouse beat in Little Rock—” I nearly laughed out loud at that, but the laugh died out as he went on—“rewrite for the A.P. in New Orleans, got to be bureau chief there but I didn’t like wire service work. Got an opening on the Chicago Trib desk. That didn’t last—they sent me to head up their Washington bureau. There I switched to the New York Times. They made me a war correspondent and I got hurt—back to Fort Hicks. I do some magazine writing now. Did you want a follow-up on the Rush City story?”
 
 “Sure,” I told him weakly. “Give it a real ride—use your own judgment. Do you think it’s a fake?”
 
-“I saw Pink’s body a little while ago at the undertaker’s parlor, and I had a talk with Allenby, from Rush
-
-City. Pink got burned all right, and Allenby didn’t make his story up. Maybe somebody else did—he’s pretty dumb—but as far as 1 can tell, this is the real thing. I’ll keep the copy coming. Don’t forget about that dollar eighty-five phone call, will you?”
+“I saw Pink’s body a little while ago at the undertaker’s parlor, and I had a talk with Allenby, from Rush City. Pink got burned all right, and Allenby didn’t make his story up. Maybe somebody else did—he’s pretty dumb—but as far as I can tell, this is the real thing. I’ll keep the copy coming. Don’t forget about that dollar eighty-five phone call, will you?”
 
 I told him I wouldn’t, and hung up. Mr. Edwin C. Benson had handed me quite a jolt. I wondered how badly he had been hurt, that he had been forced to abandon a brilliant news career and bury himself in the Ozarks.
 
@@ -1894,7 +1864,7 @@ I took his car and got to Rush City in two hours. It was an unpainted collection
 
 “I’m Sam Williams, from World Wireless,” I said. “You come to have a look at the domes?”
 
-“World Wireless broke that story, didn’t they?” he asked me, with a look 1 couldn’t figure out.
+“World Wireless broke that story, didn’t they?” he asked me, with a look I couldn’t figure out.
 
 “We did. Our Fort Hicks stringer wired it to us.”
 
@@ -2017,7 +1987,7 @@ the_remorseful
 # <a id="page100"></a>The Remorseful
 
 .intro_block
-One of the things that most attracts me to science fiction Is Its capacity to give what Harlaw Shapley calls “the view from a distant star,” the perspective on our humanity through the eyes of nonhumans. *The Remorseful* strikes me as a fine example of this, but If I said I remembered it primarily for this quality I would be lying to you. The memory has to do with censorship. When he wrote the story, Cyril had a line In the first paragraph that said “he masturbated incessantly.” The editor who published it, after great soul-searching, deferred to the prudery of the time and changed "masturbated" to "brooded." Well, times have changed. If Cyril were alive today and an editor so peremptorily altered his meaning, I think he would punch the clod in the head. I know I would, and so I am pleased here, for the first time in print, to restore Cyril's original language to the story. On the other hand, I know just how the original editor felt when he made the change, because he was me.
+One of the things that most attracts me to science fiction Is Its capacity to give what Harlaw Shapley calls “the view from a distant star,” the perspective on our humanity through the eyes of nonhumans. *The Remorseful* strikes me as a fine example of this, but If I said I remembered it primarily for this quality I would be lying to you. The memory has to do with censorship. When he wrote the story, Cyril had a line In the first paragraph that said “he masturbated incessantly.” The editor who published it, after great soul-searching, deferred to the prudery of the time and changed “masturbated” to “brooded.” Well, times have changed. If Cyril were alive today and an editor so peremptorily altered his meaning, I think he would punch the clod in the head. I know I would, and so I am pleased here, for the first time in print, to restore Cyril’s original language to the story. On the other hand, I know just how the original editor felt when he made the change, because he was me.
 
 .fl
 <span class="smallcaps">It does not</span> matter when it happened. This is because he was alone and time had ceased to have any meaning for him. At first he had searched the rubble for other survivors, which kept him busy for a couple of years. Then he wandered across the continent in great, vague quarterings, but the plane one day would not take off and he knew he would never find anybody anyway. He was by then in his forties, and a kind of sexual delirium overcame him. He searched out and pored over pictures of women, preferring leggy, high-breasted types. They haunted his dreams; he masturbated incessantly with closed eyes, tears leaking from them and running down his filthy bearded face. One day that phase ended for no reason and he took up his wanderings again, on foot.
@@ -2064,7 +2034,7 @@ They landed.
 
 Five thousand insects of each “life” heaved on fifteen thousand wires to open the port and let down the landing ramp. While they heaved a few hundred felt the pangs of death on them. They communicated the minute all-they-knew to blank-minded standby youngsters, died, and were eaten. Other hundreds stopped heaving briefly, gave birth, and resumed heaving.
 
-The three Visitors swarmed down the ramp, three living black carpets. For maximum visibility they arranged themselves in three thin black lines'which advanced slowly over the rugged terrain. At the tip of each line a few of the insects occasionally strayed too far from their connecting flies and dropped out of the “life” field. These staggered in purposeless circles. Some blundered back into the field; some did not and died, leaving a minute hiatus in the “life’s” memory—perhaps the shape of the full-stop symbol in the written language of a planet long ago visited, long ago dust. Normally the thin line was not used for exploring any but the smoothest terrain; the fact that they took a small calculated risk was a measure of the Visitors’ slightly irked curiosity.
+The three Visitors swarmed down the ramp, three living black carpets. For maximum visibility they arranged themselves in three thin black lines’which advanced slowly over the rugged terrain. At the tip of each line a few of the insects occasionally strayed too far from their connecting flies and dropped out of the “life” field. These staggered in purposeless circles. Some blundered back into the field; some did not and died, leaving a minute hiatus in the “life’s” memory—perhaps the shape of the full-stop symbol in the written language of a planet long ago visited, long ago dust. Normally the thin line was not used for exploring any but the smoothest terrain; the fact that they took a small calculated risk was a measure of the Visitors’ slightly irked curiosity.
 
 With three billion faceted eyes the Visitors saw immediately that this was no semi-deserted world, and that furthermore it was probably the world which had colonized the puzzling outer planet. Entities were everywhere; the air was thick with them in some places. There were numerous artifacts, all in ruins. Here the entities of the planet clustered, but here the bafflement deepened. The artifacts were all decidedly material and ponderous—but	the entities were insubstantial.
 
@@ -2103,14 +2073,14 @@ gomez
 # <a id="page107"></a>Gomez
 
 .intro_block
-New York was not always a nightmare city, and Cyril (as did I) loved to ramble around the neighborhoods. We rambled a lot of them together, but where my particular turf was Brooklyn his was uptown Manhattan, including the Spanish-speaking neighborhoods. He had an observant eye, and also a listening ear, which he sharpened up in neighborhood bars. I don't know who Julio was—barman? delivery boy? numbers runner?—but I know where Cyril found him: sitting an a stool, with an elbow an the mahogany, talking about baseball or why the Mayor of New York was clearly insane.
+New York was not always a nightmare city, and Cyril (as did I) loved to ramble around the neighborhoods. We rambled a lot of them together, but where my particular turf was Brooklyn his was uptown Manhattan, including the Spanish-speaking neighborhoods. He had an observant eye, and also a listening ear, which he sharpened up in neighborhood bars. I don’t know who Julio was—barman? delivery boy? numbers runner?—but I know where Cyril found him: sitting an a stool, with an elbow an the mahogany, talking about baseball or why the Mayor of New York was clearly insane.
 
 .fl
 <span class="smallcaps">Now that I’m</span> a cranky, constipated old man I can afford to say that the younger generation of scientists makes me sick to my stomach. Short-order fry cooks of destruction, they hear through the little window the dim order: “Atom bomb rare, with cobalt sixty!” and sing it back and rattle their stinking skillets and sling the deadly hash—just what the customer ordered, with never a notion invading their smug, too-heated havens that there’s a small matter of right and wrong that takes precedence even over their haute cuisine.
 
 There used to be a slew of them who yelled to high heaven about it Weiner, Urey, Szilard, Morrison—dead now, and worse. Unfashionable. The greatest of them you have never heard of. Admirial MacDonald never did clear the story. He was Julio Gomez, and his story was cleared yesterday by a fellow my Jewish friends call Malach Hamovis, the Hovering Angel of Death. A black-bordered letter from Rosa advised me that Malach Hamovis had come in on runway six with his flaps down and picked up Julio at the age of thirty-nine. Pneumonia.
 
-“But,” Rosa painfully wrote, “Julio would want you to know he died not too unhappy, after a good though short life with much of satisfaction . . ."
+“But,” Rosa painfully wrote, “Julio would want you to know he died not too unhappy, after a good though short life with much of satisfaction . . .”
 
 I think it will give him some more satisfaction, wherever he is, to know that his story at last is getting told.
 
@@ -2124,7 +2094,7 @@ I found Sugarman in his office at the top of the modest physics building’s squ
 
 “Fine; fine. Sit down, please. Well, what shall we talk about?”
 
-“Well, Dr. Sugarman, I’d like to have your ideas on the really fundamental issues of atomic energy, A-bomb control and so on. What in your opinion is the single most important factor in these problems?"
+“Well, Dr. Sugarman, I’d like to have your ideas on the really fundamental issues of atomic energy, A-bomb control and so on. What in your opinion is the single most important factor in these problems?”
 
 His eyes twinkled; he was going to surprise me. “Education!” he said, and leaned back waiting for me to register shock.
 
@@ -2141,7 +2111,7 @@ He said impressively: “Education—technical education—is the key to the und
 .thin
 *Beg to introduce self to you the atomic Scientist as a youth 17 working with diligence to perfect self in Mathematical Physics. The knowledge of English is imperfect since am in New-York 1 year only from Puerto Rico and due to Father and Mother poverty must wash the dishes in the restaurant. So esteemed sir excuse imperfect English which will better.*
 
-*I hesitate intruding your valuable Scientist time but hope you sometime spare minutes for diligents such as I. My difficulty is with neutron cross-section absorption of boron steel in Reactor which theory 1 am working out. Breeder reactors demand*
+*I hesitate intruding your valuable Scientist time but hope you sometime spare minutes for diligents such as I. My difficulty is with neutron cross-section absorption of boron steel in Reactor which theory I am working out. Breeder reactors demand*
 $$
 u = \frac{x}{1} + \frac{x^5}{1} + \frac{x^{10}}{1} + \frac{x^{15}}{1} + \cdots
 $$
@@ -2155,7 +2125,7 @@ $$
 $$
 v^5 = u\frac{1-2u+4u^2-3u^2+u^4}{1+3u+4u^2+2u^3+u^4}
 $$
-*indicating only a fourfold breeder gain. Intuitively 1 dissatisfy with this gain and beg to intrude your time to ask wherein I neglect. With the most sincere thanks.*
+*indicating only a fourfold breeder gain. Intuitively I dissatisfy with this gain and beg to intrude your time to ask wherein I neglect. With the most sincere thanks.*
 
 .right
 *J. Gomez*
@@ -2258,21 +2228,21 @@ The Porto Bello Lunchroom was a store-front restaurant in the middle of a shabby
 
 “Vilchek and I will go in,” said the admiraL “Higgins, stand by the restaurant door and tackle anyone who comes flying out. Let’s go, reporter. And remember that I do the talking.”
 
-The noon-hour crowd at the Porto Bello’s ten tables looked up at us when we came in. The admiral said to a woman at a primitive cashier’s table: “Nueva York Board of Health, sefiora."
+The noon-hour crowd at the Porto Bello’s ten tables looked up at us when we came in. The admiral said to a woman at a primitive cashier’s table: “Nueva York Board of Health, sefiora.”
 
 “Ah!” she muttered angrily. “Por favor, no aquV In back, understand? Come.” She beckoned a pretty waitress to take over at the cash drawer and led us into the steamy little kitchen. It was crowded with us, an old cook, and a young dishwasher. The admiral and the woman began a rapid exchange of Spanish. He played his part well. I myself couldn’t keep my eyes off the kid dishwasher who somehow or other had got hold of one of America’s top atomic secrets.
 
 Gomez was seventeen, but he looked fifteen. He was small-boned and lean, with skin the color of bright Virginia tobacco in an English cigarette. His hair was straight and glossy-black and a litde long. Every so often he wiped his hands on his apron and brushed it back from his damp forehead. He was working like hell, dipping and swabbing and rinsing and drying like a machine, but he didn’t look pushed or angry. He wore a half-smile that I later found out was his normal, relaxed expression and his eyes were far away from the kitchen of the Porto Bello Lunchroom. The elderly cook was making it clear by the exaggerated violence of his gesture and a savage frown that he resented these people invading his territory. I don’t think Gomez even knew we were there. A sudden, crazy idea came into my head.
 
-The admiral had turned to him. "C6mo se llama, chico?”
+The admiral had turned to him. “C6mo se llama, chico?”
 
 He started and put down the dish he was wiping. “Julio Gomez, senor. Porque, por favor? Que pasa?”
 
 He wasn’t the least bit scared.
 
-"Nueva York Board of Health,” said the admiral. “Con su permiso—” He took Gomez’s hands in his and looked at them gravely, front and back, making tsk-tsk noises. Then, decisively: "Vamanos, Julio. Siento mu-cho. Us ted esta muy enfermo." Everybody started talking at once, the woman doubtless objecting to the slur on her restaurant and the cook to losing his dishwasher and Gomez to losing time from the job.
+“Nueva York Board of Health,” said the admiral. “Con su permiso—” He took Gomez’s hands in his and looked at them gravely, front and back, making tsk-tsk noises. Then, decisively: “Vamanos, Julio. Siento mu-cho. Us ted esta muy enfermo.” Everybody started talking at once, the woman doubtless objecting to the slur on her restaurant and the cook to losing his dishwasher and Gomez to losing time from the job.
 
-The admiral gave them broadside for broadside and outlasted them. In five minutes we were leading Gomez silently from the restaurant "La loteria!" a woman customer said in a loud whisper. “O las mutas" somebody said back. Arrested for policy or marihuana, they thought. The pretty waitress at the cashier’s table looked stricken and said nervously: “Julio7” as we passed, but he didn’t notice.
+The admiral gave them broadside for broadside and outlasted them. In five minutes we were leading Gomez silently from the restaurant “La loteria!” a woman customer said in a loud whisper. “O las mutas” somebody said back. Arrested for policy or marihuana, they thought. The pretty waitress at the cashier’s table looked stricken and said nervously: “Julio7” as we passed, but he didn’t notice.
 
 Gomez sat in the car with the half-smile on his lips and his eyes a million miles away as we rolled downtown to Foley Square. The admiral didn’t look as though he’d approve of any questions from me. We got out at the Federal Building and Gomez spoke at last He said in surprise: “This, it is not the hospital!”
 
@@ -2282,7 +2252,7 @@ The glass door said “U.S. Atomic Energy Commission, Office of Security and Int
 
 It started. The admiral produced the letter and asked in English: “Have you ever seen this before?” He made it clear from the way he held it that Gomez wasn’t going to get his hands on it.
 
-“Si, seguro. I write it last week. This is funny business. I am not really sick like you say, no?” He seemed reh'eved.
+“Si, seguro. I write it last week. This is funny business. I am not really sick like you say, no?” He seemed reh’eved.
 
 “No. Where did you get these equations?”
 
@@ -2308,13 +2278,13 @@ In the silence of the room I could hear the faint buzz of the voice on the other
 
 His young men stared at one another in frank astonishment “Five years,” said one, “and—”
 
-“Nix," said another, looking pointedly at me.
+“Nix,” said another, looking pointedly at me.
 
 Gomez asked brightly: “What goes on anyhow? This is damn funny business, I think.”
 
 “Relax, kid,” I told him. “Looks as if you’ll make out all—”
 
-“Nix," said the nixer again savagely, and I shut up and waited.
+“Nix,” said the nixer again savagely, and I shut up and waited.
 
 After a while somebody came in with coffee and sandwiches and we ate them. After another while the admiral came in with Dr. Mines. Mines was a whitehaired, wrinkled Connecticut Yankee. All I knew about him was that he’d been in mild trouble with Congress for stubbornly plugging world government and getting on some of the wrong letterheads. But I learned right away that he was all scientist and didn’t have a phony bone in his body. .
 
@@ -2324,7 +2294,7 @@ After a while somebody came in with coffee and sandwiches and we ate them. After
 
 “That’s as may be,” said Dr. Mines. “Now, the admiral tells me you describe the u-v relationship as ‘obvious.’ I should call it a highly abstruse derivation in the theory of continued fractions and complex multiplication.”
 
-Gomez strangled and gargled helplessly trying to talk, and finally asked, his eyes shining: "For favor, could I have piece paper?”
+Gomez strangled and gargled helplessly trying to talk, and finally asked, his eyes shining: “For favor, could I have piece paper?”
 
 They got him a stack of paper and the party was on.
 
@@ -2352,9 +2322,9 @@ Dr. Mines was abruptly sobered. “Yes,” he said. “Unquestionably he did. An
 
 “No.”
 
-"Srinivasa Ramanujan?”
+“Srinivasa Ramanujan?”
 
-"No!"
+“No!”
 
 “Oh. Well, Ramanujan was born in 1887 and died in 1920. He was a poor Hindu who failed twice in college and then settled down as a government clerk. With only a single obsolete textbook to go on he made himself a very great mathematician. In 1913 he sent some of his original work to a Cambridge professor. He was immediately recognized and called to England, where he was accepted as a first-rank man, became a member of the Royal Society, a Fellow of Trinity, and so forth.”
 
@@ -2538,7 +2508,7 @@ I told Leitzer, who hit the ceiling. But all it boiled down to was that he since
 
 We got on the 4:05 Jersey Central, with Higgins and Dalhousie tailing us at a respectful distance. Gomez didn’t notice them and I didn’t tell him. He was having too much fun. He had a shine put on his shoes at Penn Station and worried about the taxi fare as we rode up to Spanish Harlem.
 
-His parents lived in a neat little three-room apartment. A lot of the furniture looked brand-new, and I was pretty sure who had paid for it. The mother and father spoke only Spanish, and mumbled shyly when "mi amigo Beel’’ was introduced. I had a very halting conversation with the father while the mother and Gomez rattled away happily and she poked his ribs to point up the age-old complaint of any mother anywhere that he wasn’t eating enough.
+His parents lived in a neat little three-room apartment. A lot of the furniture looked brand-new, and I was pretty sure who had paid for it. The mother and father spoke only Spanish, and mumbled shyly when “mi amigo Beel’’ was introduced. I had a very halting conversation with the father while the mother and Gomez rattled away happily and she poked his ribs to point up the age-old complaint of any mother anywhere that he wasn’t eating enough.
 
 The father, of course, thought the boy was a janitor or something in the Pentagon and, as near as I could make out, he was worried about his Julio being grabbed off by a man-hungry government girl. I kept reassuring him that his Julio was a good boy, a very good boy, and he seemed to get some comfort out of it.
 
@@ -2616,7 +2586,7 @@ I was shaken out of my sleep by the strong, skinny hand of Admiral MacDonald. It
 
 “By God,” the admiral said, “we’ve got to do something about this. I’m going to have him drafted and assigned to special duty. This is the last time—”
 
-’’Look," I said. “You’ve got to stop treating him like a chesspiece. You’ve got duty-honor-country on the brain and thank God for that. Somebody has to; it’s your profession. But can’t you get it through your head that Gomez is a kid and that you’re wrecking his life by forcing him to grind out science like a machine? And I’m just a stupe of a layman, but have you professionals worried once about digging too deep and blowing up the whole shebang?”
+’’Look,” I said. “You’ve got to stop treating him like a chesspiece. You’ve got duty-honor-country on the brain and thank God for that. Somebody has to; it’s your profession. But can’t you get it through your head that Gomez is a kid and that you’re wrecking his life by forcing him to grind out science like a machine? And I’m just a stupe of a layman, but have you professionals worried once about digging too deep and blowing up the whole shebang?”
 
 He gave me a piercing look and said nothing.
 
@@ -2630,7 +2600,7 @@ He breezed in with his blushing bride on his arm. The admiral rose automatically
 
 Gomez took the pencil and paper and sat down at the writing table silently. I took Rosa by the arm. She was trembling. “It’s all right,” I said. “They can’t do a thing to him.” The admiral glared briefly at me and then returned his gaze to Gomez.
 
-The boy made a couple of tentative marks. Then his eyes went wide and he clutched his hair “Dios mioi” he said. "Estd perdido! Olvidado!"
+The boy made a couple of tentative marks. Then his eyes went wide and he clutched his hair “Dios mioi” he said. “Estd perdido! Olvidado!”
 
 Which means: “My God, it’s lost! Forgotten!”
 
@@ -2673,7 +2643,7 @@ the_advent_on_channel_12
 # <a id="page135"></a>The Advent on Channel Twelve
 
 .intro_block
-In the mid-50s Cyril’s two sons were both very small, but not to small that they hadn't discovered television. The Mickey Mouse Club was a visitor in the Kornbluth home every night, and the two little kids, and Cyril himself, never missed it. I don't know what the boys thought of this national mania (everywhere you went kids were singing the Mouseketeer sang and wearing mouse-ear hats), but I can tell what Cyril thought of it—and so can you, from reading *The Advent an Channel Twelve.*
+In the mid-50s Cyril’s two sons were both very small, but not to small that they hadn’t discovered television. The Mickey Mouse Club was a visitor in the Kornbluth home every night, and the two little kids, and Cyril himself, never missed it. I don’t know what the boys thought of this national mania (everywhere you went kids were singing the Mouseketeer sang and wearing mouse-ear hats), but I can tell what Cyril thought of it—and so can you, from reading *The Advent an Channel Twelve.*
 
 .fl
 <span class="smallcaps">It came to</span> pass in the third quarter of the fiscal year that the Federal Reserve Board did raise the rediscount rate and money was tight in the land. And certain bankers which sate in New York sent to Ben Graffis in Hollywood a writing which said, Money is tight in the land so let Poopy Panda up periscope and fire all bow tubes.
@@ -2729,7 +2699,7 @@ the_marching_morons
 # <a id="page138"></a>The Marching Morons
 
 .intro_block
-I described in this book's Introduction my special Interest In this story and “The Little Black Bag.” So, a year or two after both had been published, when Cyril and I were working out a plot for a new novel (it was published as *Search the Sky*), we returned to the "marching morons" for the finale to the novel. We often borrowed from each other's heads, both for collaborations and once in a while for our own individual work, but I think this was the only time we borrowed from already published work.
+I described in this book’s Introduction my special Interest In this story and “The Little Black Bag.” So, a year or two after both had been published, when Cyril and I were working out a plot for a new novel (it was published as *Search the Sky*), we returned to the “marching morons” for the finale to the novel. We often borrowed from each other’s heads, both for collaborations and once in a while for our own individual work, but I think this was the only time we borrowed from already published work.
 
 .fl
 <span class="smallcaps">Some things had</span> not changed. A potter’s wheel was still a potter’s wheel and clay was still clay. Efim Hawkins had built his shop near Goose Lake, which had a narrow band of good fat clay and a narrow beach of
@@ -2819,10 +2789,10 @@ HONEST JOHN BARLOW
 *Morticians preparing him for embalming discovered, however, that their subject war—though certainly not living—just as certainly not dead. The University was notified and a series of exhaustive tests was begun, including attempts to duplicate the trance state on volunteers. After a bad run of seven cases that ended fatally, the attempts were abandoned.*
 
 .thin
-*Honest John was long an exhibit at the University museum, and livened many a football game as mascot of the University’s Blue Crushers. The bounds of taste were overstepped, however, when a pledge to Sigma Delta Chi was ordered in ‘03 to "kidnap” Honest John from his loosely guarded glass museum case and introduce him into the Rachel Swanson Memorial Girls’ Gymnasium shower room.*
+*Honest John was long an exhibit at the University museum, and livened many a football game as mascot of the University’s Blue Crushers. The bounds of taste were overstepped, however, when a pledge to Sigma Delta Chi was ordered in ‘03 to “kidnap” Honest John from his loosely guarded glass museum case and introduce him into the Rachel Swanson Memorial Girls’ Gymnasium shower room.*
 
 .thin
-*On May 22, 2003, the University Board of Regents issued the following order: "By unanimous vote, it is directed that the remains of Honest John Barlow be removed from the University museum and conveyed to the University’s Lieutenant James Scott HI Memorial Biological Laboratories and there be securely locked in a specially prepared vault. It is further directed that all possible measures for the preservation of these remains be taken by the laboratory administration and that access to these remains be denied to all persons except qualified scholars authorized in writing by the Board. The Board reluctantly takes this action in view of recent notices and photographs in the nation’s press which, to say the least, reflect but small credit upon the University.’’*
+*On May 22, 2003, the University Board of Regents issued the following order: “By unanimous vote, it is directed that the remains of Honest John Barlow be removed from the University museum and conveyed to the University’s Lieutenant James Scott HI Memorial Biological Laboratories and there be securely locked in a specially prepared vault. It is further directed that all possible measures for the preservation of these remains be taken by the laboratory administration and that access to these remains be denied to all persons except qualified scholars authorized in writing by the Board. The Board reluctantly takes this action in view of recent notices and photographs in the nation’s press which, to say the least, reflect but small credit upon the University.’’*
 
 .space
 It was far from his field, but Hawkins understood what had happened—an early and accidental blundering onto the bare bones of the Levantman shock anesthesia, which had since been replaced by other methods. To bring subjects out of Levantman shock, you let them have a squirt of simple saline in the trigeminal nerve. Interesting. And now about that bronze—
@@ -2895,7 +2865,7 @@ The man babbled as they stumped toward the shop. “Where are we going—The Cou
 
 ‘Who? Oh, no. We call them ‘President’ and ‘Congress.’ No, that wouldn’t do any good at all. I’m just taking you to see some people.”
 
-“I ought to make plenty out of this. Plenty! I could write books. Get some smart young fellow to put it into words for me and I'll bet I could turn out a best-seller. What’s the setup on things like that?”
+“I ought to make plenty out of this. Plenty! I could write books. Get some smart young fellow to put it into words for me and I’ll bet I could turn out a best-seller. What’s the setup on things like that?”
 
 “It’s about Uke that. Smart young fellows. But there aren’t any best-sellers any more. People don’t read much nowadays. We’ll find something equally profitable for you to do.”
 
@@ -2947,7 +2917,7 @@ He passed over a surprisingly light object like a football helmet, with no trail
 
 He snatched off the helmet and gave the psychist an injured look. Tinny-Peete grinned and turned a dial associated with the pushbutton layout. The man from the past donned the helmet again and found the voice had lowered to normal.
 
-“The show of shows! The supershow! The super-duper show! The quiz of quizzes! *Take it and stick it!*"
+“The show of shows! The supershow! The super-duper show! The quiz of quizzes! *Take it and stick it!*”
 
 There were shrieks of laughter in the background.
 
@@ -2957,7 +2927,7 @@ There were shrieks of laughter in the background.
 
 “Name? Uh—”
 
-“Hoddaya like that, folks? She don’t remember her name! Hah? *Would you buy that for a quarter?*" The question was spoken with arch significance, and the au-
+“Hoddaya like that, folks? She don’t remember her name! Hah? *Would you buy that for a quarter?*” The question was spoken with arch significance, and the au-
 
 dience shrieked, howled, and whistled its appreciation.
 
@@ -3021,7 +2991,7 @@ The light changed to green and he started the pickup. Barlow stiffened as he rea
 
 The city grew on them slowly: scattered buildings, denser buildings, taller buildings, and a red light ahead. The car rolled to a stop in zero braking time, the rush of air cut off an instant after it stopped, and Barlow was out of the car and running frenziedly down a sidewalk one instant after that
 
-*They’ll track me down,* he thought, panting. *It’s a secret police thing. They'll get you—mind-reading machines, television eyes everywhere, afraid yoitll tell their slaves about freedom and stuff. They don’t let anybody cross them, like that story I once read.*
+*They’ll track me down,* he thought, panting. *It’s a secret police thing. They’ll get you—mind-reading machines, television eyes everywhere, afraid yoitll tell their slaves about freedom and stuff. They don’t let anybody cross them, like that story I once read.*
 
 Winded, he slowed to a walk and congratulated himself that he had guts enough not to turn around. That was what they always watched for. Walking, he was just another business-suited back among hundreds. He would be safe, he would be safe—
 
@@ -3081,7 +3051,7 @@ Barlow whirled to his feet and saw it was Tinny-Peete, his driver.
 
 “So you’ve got me,” said Barlow.
 
-"*Got* you?”
+“*Got* you?”
 
 “Don’t pretend. I can put two and two together. You’re the secret police. You and the rest of the aristocrats live in luxury on the sweat of these oppressed slaves. You’re afraid of me because you have to keep them ignorant.”
 
@@ -3169,7 +3139,7 @@ Barlow’s face went poker-blank, the result of years of careful discipline. “
 
 “Those were normal, suspicious customers and these are morons, born suckers. You just figure out a con they’ll fall for; they won’t know enough to do any smart checking.”
 
-The psychist and the hawk-faced man 'had also had training; they kept themselves from looking with sudden hope at each other.
+The psychist and the hawk-faced man ‘had also had training; they kept themselves from looking with sudden hope at each other.
 
 “You seem to have something in mind,” said the psychist.
 
@@ -3213,7 +3183,7 @@ Barlow, sensing a seller’s market, said, “Power!”
 
 “How?”
 
-“I'll save that till I get the right signatures on the deal.”
+“I’ll save that till I get the right signatures on the deal.”
 
 The hawk-faced man said, “I’d like to work with you on it, Barlow. My name’s Ryan-Ngana.” He put out his hand.
 
@@ -3319,7 +3289,7 @@ Mrs. Garvy was resting after dinner before the ordeal of turning on the dishwash
 
 “Oh,” said his wife uncertainly.
 
-And the next day, on *Henry's Other Mistress*, there was a new character who had just breezed in: Buzz Rentshaw, Master Rocket Pilot of the Venus run. On *Henry’s Other Mistress*, “the broadcast drama about you and your neighbors, *folksy* people, *ordinary* people, *real* people!” Mrs. Garvy listened with amazement over a cooling cup of coffee as Buzz made hay of her hazy convictions.
+And the next day, on *Henry’s Other Mistress*, there was a new character who had just breezed in: Buzz Rentshaw, Master Rocket Pilot of the Venus run. On *Henry’s Other Mistress*, “the broadcast drama about you and your neighbors, *folksy* people, *ordinary* people, *real* people!” Mrs. Garvy listened with amazement over a cooling cup of coffee as Buzz made hay of her hazy convictions.
 
 MONA: Darling, it’s so good to see you again!
 
@@ -3353,7 +3323,7 @@ He chanted the antiphonal: “Tut, my dear girl, what seems to be the trouble?�
 
 “Well, that happens to everybody occasionally, my dear. I suggest a vacation on Venus.”
 
-The freud stared, open-mouthed, at the empty chair. His nurse came in and demanded, “Hey, you see how she scrammed? What was the matter with her?"
+The freud stared, open-mouthed, at the empty chair. His nurse came in and demanded, “Hey, you see how she scrammed? What was the matter with her?”
 
 He took off his glasses and whiskers meditatively. “You can search me. I told her she should maybe try a vacation on Venus.” A momentary bafflement came into his face and he dug through his desk drawers until he found a copy of the four-color, profusely illustrated journal of his profession. It had come that morning and he had lip-read it, though looking mostly at the pictures. He leafed to the article Advantages of the Planet Venus in Rest Cures.
 
@@ -3572,7 +3542,7 @@ Paul: Stop, you fooll pierre: A fool, am I?
 
 Long shot down steep, cob-blestoned French village street, pierre darts out of alley in middle distance, looks wildly around, and runs toward camera, pistol in hand. Annette and Paul appear from same alley and dash after him.
 
-Cut to cu of pierre's face; beard stubble and sweat.
+Cut to cu of pierre’s face; beard stubble and sweat.
 
 Annette: Darling!
 
@@ -3674,7 +3644,7 @@ You smiled and shrugged; he comes and goes as he pleases, you know. Irresponsibl
 
 or
 
-“For goodness’ sake, Grade, I wasn’t going to go to Cuba! When you heard me on the extension phone I was just ordering a dozen Havana cigars!"
+“For goodness’ sake, Grade, I wasn’t going to go to Cuba! When you heard me on the extension phone I was just ordering a dozen Havana cigars!”
 
 or
 
@@ -3738,7 +3708,7 @@ Irritably he felt in his pocket for the Seal and moved, stumbling a little, to o
 
 Galardo came to him in his dream and spoke under a storm-green sky: “Take your mind off your troubles, Edward. It was stolen like the first penny, like the quiz answers, like the pity for your bereavement.” His hand, a tambourine, was out.
 
-“Never shall I yield,” he declaimed to the miserable wretch. “By the honneur of a Gascon, I stole it fair and square; ’tis mine, knave! En garde!"
+“Never shall I yield,” he declaimed to the miserable wretch. “By the honneur of a Gascon, I stole it fair and square; ’tis mine, knave! En garde!”
 
 Galardo quailed and ran, melting into the sky, the altar, the tambourine.
 
@@ -3772,7 +3742,7 @@ He spreads out what he dug from his pocket.
 
 The bartender takes the pale one on the house you only sipped and dumps it in the sink; his hands are iron on you and you float while he chants:
 
-"Decent man. Decent place.
+“Decent man. Decent place.
 
 Hold their liquor. Got it here.
 
@@ -3790,7 +3760,7 @@ The tall black figure that steps between is Galardo.
 
 The short one has a tambourine.
 
-“Take it!" He thrust out the Seal on his shaking palm. “If you won’t tell me anything, you won’t. Take it and go away!”
+“Take it!” He thrust out the Seal on his shaking palm. “If you won’t tell me anything, you won’t. Take it and go away!”
 
 Galardo inspects it and sadly says: “Thiss appearss to be a blank wash-er.”
 
@@ -3811,7 +3781,7 @@ the_mindworm
 # <a id="page185"></a>The Mindworm
 
 .intro_block
-What's the difference between science fiction and fantasy? Easy, you say: fantasy is about fairies and vampires and werewolves, while science fiction is about Man and the year 8000 A.D. But it's not a very satisfactory answer, because there have been first-rate stories about werewolves, say (for instance, James Blish's “There Shall Be No Darkness”] that are clearly science fiction. The difference is that in a science fiction story you are willing to believe, for the duration of the story at least, that it might under certain circumstances be true—somewhere else, or at some future time—while in fantasy you don't think for a moment it's true, but are just enjoying the gooseflesh or the romp. And then you come across something like *The Mindworm* . . .
+What’s the difference between science fiction and fantasy? Easy, you say: fantasy is about fairies and vampires and werewolves, while science fiction is about Man and the year 8000 A.D. But it’s not a very satisfactory answer, because there have been first-rate stories about werewolves, say (for instance, James Blish’s “There Shall Be No Darkness”] that are clearly science fiction. The difference is that in a science fiction story you are willing to believe, for the duration of the story at least, that it might under certain circumstances be true—somewhere else, or at some future time—while in fantasy you don’t think for a moment it’s true, but are just enjoying the gooseflesh or the romp. And then you come across something like *The Mindworm* . . .
 
 .fl
 <span class="smallcaps">The handsome j. g.</span> and the pretty nurse held out against it as long as they reasonably could, but blue Pacific water, languid tropical nights, the low atoll dreaming on the horizon—and the complete absence of any other nice young people for company on the small, uncomfortable parts boat—did their work. On June 30th they watched through dark glasses as the dazzling thing burst over the fleet and the atoll. Her manicured hand gripped his arm in excitement and terror. Unfelt radiation sleeted through their loins.
@@ -3833,11 +3803,11 @@ The boy said: “What’s ‘neurasthenic’ mean?”
 
 The doctor later said to the director: “It made my flesh creep. I was looking at his little spindling body and dishing out the old pep talk about growing big and strong, and inside my head I was thinking ‘we’d call him neurasthenic in the old days’ and then out he popped with it. What should we do? Should we do anything? Maybe it’ll go away. I don’t know anything about these things. I don’t know whether anybody does.”
 
-“Reads minds, does he?” asked the director. *Be damned if he’s going to read my mind about Schultz Meat Market's ten percent.* “Doctor, I think I’m going to take my vacation a little early this year. Has anybody shown any interest in adopting the child?”
+“Reads minds, does he?” asked the director. *Be damned if he’s going to read my mind about Schultz Meat Market’s ten percent.* “Doctor, I think I’m going to take my vacation a little early this year. Has anybody shown any interest in adopting the child?”
 
 “Not him. He wasn’t a baby doll when we got him, and at present he’s an exceptionally unattractive-looking kid. You know how people don’t give a damn about anything but their looks.”
 
-"Some couples would take anything, or so they tell me.
+“Some couples would take anything, or so they tell me.
 
 “Unapproved for foster-parenthood., you mean?”
 
@@ -5326,7 +5296,7 @@ The kid stopped in the street and said to me: “You don’t have to follow me a
 
 “Take it easy. I know a place where they won’t spit in your eye.”
 
-He pulled himself together and made a joke of it. “This 1 have to see,” he said. “Near here?”
+He pulled himself together and made a joke of it. “This I have to see,” he said. “Near here?”
 
 “A few blocks.”
 
@@ -6360,7 +6330,7 @@ His leg was getting numb; good. His cast probably pinched some major nerve, and 
 
 He tried it out and found he could get across the floor inefficiently. With a strong-enough bannister he could get downstairs but not, he thought, up them. That was all right. He was going to the basement.
 
-God-damning the medieval Nazis and their comball castle every inch of the way, he went to the basement; there he had a windfall. A dozen drunken SS men were living it up in a corner far from the censorious eyes of their company commander; they were playing a game which might have been called Spin the Corporal. They saw Royland limping and wept sentimental tears for poor ol’ doc with a bum leg; they carried him two winding miles to the storeroom he wanted, and shot the lock off for him. They departed, begging him to call on ol’ Company K any time, bes’ fellas in Chicago, doc. Ol’ Bruno here can tear the arm off a Latvik shriker with his bare hands, honest, doc! Jus’ the way you twist a drumstick off a turkey. You wan’ us to get a Latvik an’ show you?”
+God-damning the medieval Nazis and their comball castle every inch of the way, he went to the basement; there he had a windfall. A dozen drunken SS men were living it up in a corner far from the censorious eyes of their company commander; they were playing a game which might have been called Spin the Corporal. They saw Royland limping and wept sentimental tears for poor ol’ doc with a bum leg; they carried him two winding miles to the storeroom he wanted, and shot the lock off for him. They departed, begging him to call on ol’ Company K any time, bes’ fellas in Chicago, doc. Ol’ Bruno here can tear the arm off a Latvik shriker with his bare hands, honest, doc! Jus’ the way you twist a drumstick off a turkey. You wan’ us to get a Latvik an’ show you?
 
 He got rid of them at last, clicked on the light, and began his search. His leg was now ice cold, painfully so. He rummaged through the uncatalogued botanicals and found after what seemed like hours a crate shipped from Jalasca. Royland opened it by beating its corners against the concrete floor. It yielded and spilled plastic envelopes; through the clear material of one he saw the wrinkled black things. He did not even compare them with the color plate in his pocket. He tore the envelope open and crammed them into his mouth, and chewed and swallowed.
 
@@ -6368,9 +6338,7 @@ Maybe there had to be a Hopi dancing and chanting, maybe there didn’t have to 
 
 . . . his tongue was thick and the fireballs were beginning to dance around him, the circling circles . . .
 
-Charles Miller Nahataspe whispered: “Close. Close.
-
-I was so frightened.”
+Charles Miller Nahataspe whispered: “Close. Close. I was so frightened.”
 
 Royland lay on the floor of the hut, his leg unsplinted, unfractured, but aching horribly. Drowsily he felt his ribs; he was merely slender now, no longer gaunt. He mumbled: “You were working to pull me back from this side?”
 
@@ -6403,9 +6371,10 @@ about_the_author
 # <a id="page337"></a>About the Author
 
 .intro_block
-Once, when one of C.M. Kornbluth’s short story collections was published, he was asked to write a short autobiographical sketch to indude in it. This is it.
+Once, when one of C.M. Kornbluth’s short story collections was published, he was asked to write a short autobiographical sketch to include in it. This is it.
 
 .fl
-<span class="smallcaps">I was born</span> in New York City in 1923, and was educated in the city schools as tar as freshman year at C.C.N.Y., when I was dropped for the usual reasons. I had already begun to contribute to the science-fiction magazines and became a full-time writer after leaving college, though most people regarded me as an unemployed bum. I weakened once to the extent of getting a job as a hand-screw-machine operator, but quit after a few months to enlist in the army. In three years of service I acquired a wife, a combat infantry badge, two ETO campaign stars, a PFC stripe, and a constant ringing in the ears.[^1] After my discharge I settled in Chicago, where I combined writing blood-and-guts detective stories with acquiring an education according to the precepts of the University of Chicago. A friend managing the local bureau of a moribund news agency got me a job on its desk, and it was goodbye, Chancellor Hutchins. I rose to bureau chief eventually, paralleling the news job with contributions to the science-fiction magazines and such fantastic chores as writing a syndicated review of phonograph records for children. In 1951, at the urging of my wife, my agent, and my doctor, I resigned my job to come east as a full-time free-lance writer again. Since then I’ve sired two children and eleven books, including this one. I live now in a Tioga <a id="page338"></a>County, New York, farmhouse, and visit New York City infrequently. I drive a senile Ford timidly and not well; I like to cook, specializing in Italian and Chinese dishes. I have been accused of being a compulsive reader. My writing habits have changed over the years from white-hot all-night sessions to a-little-every-day and plenty of polishing. 1 have no formal hobbies, but am interested in practically every human activity except sports. I have no settled opinions about writing; currently I’m concerned most over the invasion of science fiction by exponents of the so-called “mandarin style.”
+<span class="smallcaps">I was born</span> in New York City in 1923, and was educated in the city schools as far as freshman year at C.C.N.Y., when I was dropped for the usual reasons. I had already begun to contribute to the science-fiction magazines and became a full-time writer after leaving college, though most people regarded me as an unemployed bum. I weakened once to the extent of getting a job as a hand-screw-machine operator, but quit after a few months to enlist in the army. In three years of service I acquired a wife, a combat infantry badge, two ETO campaign stars, a PFC stripe, and a constant ringing in the ears.[^1] After my discharge I settled in Chicago, where I combined writing blood-and-guts detective stories with acquiring an education according to the precepts of the University of Chicago. A friend managing the local bureau of a moribund news agency got me a job on its desk, and it was goodbye, Chancellor Hutchins. I rose to bureau chief eventually, paralleling the news job with contributions to the science-fiction magazines and such fantastic chores as writing a syndicated review of phonograph records for children. In 1951, at the urging of my wife, my agent, and my doctor, I resigned my job to come east as a full-time free-lance writer again. Since then I’ve sired two children and eleven books, including this one. I live now in a Tioga <a id="page338"></a>County, New York, farmhouse, and visit New York City infrequently. I drive a senile Ford timidly and not well; I like to cook, specializing in Italian and Chinese dishes. I have been accused of being a compulsive reader. My writing habits have changed over the years from white-hot all-night sessions to a-little-every-day and plenty of polishing. I have no formal hobbies, but am interested in practically every human activity except sports. I have no settled opinions about writing; currently I’m concerned most over the invasion of science fiction by exponents of the so-called “mandarin style.”
 
 [^1]: The “constant ringing in the ears” turned out to be essential malignant hypertension, and a few years later it caused his death.
+

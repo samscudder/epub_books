@@ -11,9 +11,9 @@ css: classic_science_fiction.css
 
 language: en-US
 
-publisher: Del Rey Books
+publisher: Ballantine Books
 
-subject: Science Fiction Anthology
+subject: Science Fiction / Anthology
 
 description: These incomparably lively tales are a veritable smorgasbord of spirits, spacefarers, and slightly screwball science.
 ---
@@ -1261,7 +1261,7 @@ employment
 
 *If I land the job you’ll probably be my boss, so you’re entitled to an explanation of why I want to leave a well-paying private job and go to work for the state.*
 
-*As you know, I was working for Lucifer Oil in 1957 when the depression hit, and pretty quick 1 was out of a job, and with a family to support. Through one of the journals I got in touch with Gil Platt, my present employer, who was looking for an experienced geologist. You’ve probably heard of him—he started out in paleontology, but never worked up very high in that field because he was temperamentally unable to work under anybody. Then he took to inventing prospecting devices, and for twenty years he’s been as busy as a cat on fly paper, developing and patenting his gadgets and pursuing his paleo on the side. All the money he made in prospector royalties went into paleo expeditions and into litigation. In time he accumulated outstanding collections of patents, lawsuits pertaining thereto, and fossils.*
+*As you know, I was working for Lucifer Oil in 1957 when the depression hit, and pretty quick I was out of a job, and with a family to support. Through one of the journals I got in touch with Gil Platt, my present employer, who was looking for an experienced geologist. You’ve probably heard of him—he started out in paleontology, but never worked up very high in that field because he was temperamentally unable to work under anybody. Then he took to inventing prospecting devices, and for twenty years he’s been as busy as a cat on fly paper, developing and patenting his gadgets and pursuing his paleo on the side. All the money he made in prospector royalties went into paleo expeditions and into litigation. In time he accumulated outstanding collections of patents, lawsuits pertaining thereto, and fossils.*
 
 *About 1956 the Linvald Fund decided he’d done such good work as to deserve a little financial elbow room, arid put him on their list. He’d designed a new prospector that looked quite wonderful, but that would take time and money to reduce to practice. So those monthly checks from Oslo were welcome.*
 
@@ -2933,7 +2933,7 @@ his charming questionee, Wilcox tried praise: “I’m surprised that you live u
 
 “No; it must be that. I cannot explain. But, Mr. Wilcox, it would mean much to me.” She rolled her large eyes meltingly at him.
 
-Wilcox’s morals began to assert themselves. He said stiffly: “I’m afraid I don’t know what 1 could do for you.”
+Wilcox’s morals began to assert themselves. He said stiffly: “I’m afraid I don’t know what I could do for you.”
 
 “You could find a nice, clean place that has a job open, and a Norway maple growing in front of it. If you did, I would like you very, very much.” Another roll of the optics.
 
@@ -6267,7 +6267,7 @@ After several hours, exhaustion forced the Emperor to desist. Falling into the s
 
 That day, the Proscribed Palace saw a great scurrying and searching. Scores of felt-slippered servants shuffled about, opening, poking, prying, and peering. When night fell, the book had not been found.
 
-Beshrew me! said Tsotuga to himself. Poor Yaebu is lost unless we find the accursed book. 1 must be more careful with that fan.
+Beshrew me! said Tsotuga to himself. Poor Yaebu is lost unless we find the accursed book. I must be more careful with that fan.
 
 Again, as spring advanced, things went smoothly for a while. But the day came when Tsotuga was rollerskating about the paths of the palace gardens with Minister of War Chingitu. Questioned sharply about the recent defeat of the Kuromonian army by the nomads of the steppes, Chingitu offered excuses that Tsotuga knew to be mendacious. Away went Tsotuga’s temper. “The real reason,” roared the Emperor, “is that your cousin, the Quartermaster-General, has been grafting and filling posts with his worthless relatives, so that our soldiers were ill armed! And you know it! Take that!”
 

@@ -70,7 +70,7 @@ Things are not always what they seem—in fact, not even what they seem to seem!
 blurb
 
 .heading
-*FREDERIK POHL*
+<a id="pagei"></a>**FREDERIK POHL**
 
 .space.thin
 **“HIS FIELD OF INTEREST**<br />is contemporary urban society and its chain of production and consumption . . .
@@ -97,7 +97,7 @@ THE BEST OF FREDERIK POHL
 other_books
 
 .noindent
-Watch for all the volumes in Ballantine’s Classic Library of Science Fiction—big, definitive collections by the true masters in the field. Each book in the series is introduced by a well-known science fiction writer or by a distinguished critic.
+<a id="pageii"></a>Watch for all the volumes in Ballantine’s Classic Library of Science Fiction—big, definitive collections by the true masters in the field. Each book in the series is introduced by a well-known science fiction writer or by a distinguished critic.
 
 .center
 **Now Available in a Ballantine Edition:**
@@ -132,7 +132,7 @@ Watch for all the volumes in Ballantine’s Classic Library of Science Fiction�
 
 titlepage
 
-# THE BEST OF<br />*Frederik Pohl*
+# <a id="pageiii"></a>THE BEST OF<br />*Frederik Pohl*
 
 .editor
 Introduction by
@@ -149,7 +149,7 @@ BALLANTINE BOOKS • NEW YORK
 
 copyright
 
-Copyright © 1975 by Frederik Pohl
+<a id="pageiv"></a>Copyright © 1975 by Frederik Pohl
 
 Introduction: *A Variety of Excellence* Copyright © 1975 by Lester del Rey
 
@@ -175,9 +175,9 @@ Ballantine Books, Ltd., Toronto, Canada
 acknowlegments
 
 .center
-ACKNOWLEDGMENTS
+<a id="pagev"></a>ACKNOWLEDGMENTS
 
-.revindent
+.space.revindent
 “Tunnel under the World,” copyright © 1954 by Galaxy Publishing Corp. for *Galaxy* Magazine, January 1954.
 
 .revindent
@@ -238,9 +238,8 @@ ACKNOWLEDGMENTS
 
 contents
 
-# CONTENTS
+# <a id="pagevii"></a>CONTENTS
 
-.revindent
 [*Introduction*: A Variety of Excellence](a_variety_of_excellence)<br />*Lester del Rey*
 
 [The Tunnel Under the World](the_tunnel_under_the_world)
@@ -281,7 +280,6 @@ contents
 
 [The Children of Night](the_children_of_night)
 
-.revindent
 [*Afterword*: <span class="smallcaps">What the Author Has to Say About All This</span>](afterword)<br />*Frederik Pohl*
 
 ---
@@ -1267,7 +1265,7 @@ I thanked him and refused. I was flattered, though. I thought of how his fusion-
 Yet I was flattered that he would take the trouble and time, and God knows how much an hour of his time was worth, to himself offer me a job. I was flattered even though I knew that the courtesy was for his benefit, not mine. He wanted the best he chose to afford—in the way of a doctor, in my case, but the best of anything else too. If he hired a gardener he would want the man to be a very good gardener. Aware as he was of the dignities assumed by a professional man, he had budgeted the time to give me a personal invitation instead of letting his housekeeper or general manager attend to it. It was only another installment of expense he chose to afford and yet I was glad to get out of there. I was almost afraid I would reconsider and say yes, and I hated the man very much.
 
 .space
-When we got Dr. Cooperstock back and bedded and checked over I examined the records Dr. Finneman had sent. He had furnished complete tests and a politely guarded prognosis, and of course he was right; Cooperstock was sinking, but not fast; he was good for another month or two with luck. I told him as much, snappishly. <a id="page47"></a>“Don’t be angry with me, Martin,” he said, “you’d have done the same thing for Nan if she asked you.”
+When we got Dr. Cooperstock back and bedded and checked over I examined the records Dr. Finneman had sent. He had furnished complete tests and a politely guarded prognosis, and of course he was right; Cooperstock was sinking, but not fast; he was good for another month or two with luck. I told him as much, snappishly. <a id="page46"></a>“Don’t be angry with me, Martin,” he said, “you’d have done the same thing for Nan if she asked you.”
 
 “Probably, but I’m not dying.”
 
@@ -1528,8 +1526,8 @@ I looked. It was wrong, all right. Heinemann’s new wrinkle that year was a spe
 The very Merriest of Season’s Greetings
 
 .space.center
-From _____________________________________
-To _______________________________________
+From ＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿
+To ＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿＿
 $8.50
 
 .space
@@ -1811,7 +1809,7 @@ It was no way for a Santa to be talking to a department head, but I overlooked i
 
 The cashier was yelling for the cash receipts so he could lock up his ledgers for the night, so I let the Santa go. But I had plenty to think about as I went back to my own department, wondering about what he had said.
 
-I didn’t have to wonder long. Just before closing, one of the office girls waved me in from where I was checking out a new Counselor, and I answered the phone call. <a id="page75"></a>It was Lilymary’s father. Mad? He was blazing. I could hardly make sense out of most of what he said. It was words like “perverting the Christian festival” and “selling out the Saviour” and a lot of stuff I just couldn’t follow at all. But the part he finished up with, that I could understand. “I want you to know, Mr. Martin,” he said in clear, crisp, emphatic tones, “that you are no longer a welcome caller at our home. It pains me to have to say this, sir. As for Lilymary, you may consider this her resignation, to be effective at once!”
+I didn’t have to wonder long. Just before closing, one of the office girls waved me in from where I was checking out a new Counselor, and I answered the phone call. <a id="page77"></a>It was Lilymary’s father. Mad? He was blazing. I could hardly make sense out of most of what he said. It was words like “perverting the Christian festival” and “selling out the Saviour” and a lot of stuff I just couldn’t follow at all. But the part he finished up with, that I could understand. “I want you to know, Mr. Martin,” he said in clear, crisp, emphatic tones, “that you are no longer a welcome caller at our home. It pains me to have to say this, sir. As for Lilymary, you may consider this her resignation, to be effective at once!”
 
 “But,” I said, “but——”
 
@@ -6850,7 +6848,7 @@ The smile was a little cracked, but Haber had been with the company a long time,
 
 “And I’m not your boy. Haber, you were a fat cat then, and you’re a fat cat now. All I want from you Is, first, a quick look around the shop here and, second, a conference of all department heads, including you, in thirty minutes. So tell your secretary to round them up, and let’s get started on the sight-seeing.”
 
-Coming in to Belport on the scatjet, 1 had made a list of things to do. The top item was:
+Coming in to Belport on the scatjet, I had made a list of things to do. The top item was:
 
 .space.center
  1. Fire Haber.
@@ -7371,9 +7369,7 @@ The door interrupted him by opening, and a man leaned through and yelled: “Pey
 
 “I see,” I said, and I did see, very clearly, because that fellow who had leaned through the door had been the Arcturan-property-sale standard bearer we had counted on, old—what had Connick called him?—old Slits-and-fits Schlitz, the man we were attempting to elect to get our proposition through.
 
-Judging by the amount of noise I’d heard from the
-
-1 citizens’ delegation, there was lynching in the atmosphere. I could understand why they would reverse them-; selves and ask for me, before things got totally out of 1 control and wound up in murder, if you call killing an . Arcturan murder—
+Judging by the amount of noise I’d heard from the citizens’ delegation, there was lynching in the atmosphere. I could understand why they would reverse themselves and ask for me, before things got totally out of control and wound up in murder, if you call killing an Arcturan murder—
 
 —although, it occurred to me, lynching Knafti might not be the worst thing that could happen; public sentiment might bounce back—
 

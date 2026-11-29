@@ -38,13 +38,13 @@ BEAUTY AND HIGH DRAMA.
 Northwest Smith was a hardened veteran of the spaceways who thought he could take on all comers . . . then he met Shambleau!
 
 .subtitle
-• [BRIGHT ILLUSION](bright_illusion)
+• [BRIGHT ILLUSION](the_bright_illusion)
 
 .smaller
 He was cast into another universe where he found fear, love—and a god who knew all the ans,wers but one!
 
 .subtitle
-• [THE BLACK GOD’S KISS](the_black_gods_kiss)
+• [THE BLACK GOD’S KISS](black_gods_kiss)
 
 .smaller
 Jirel of Joiry, maid of war, feared nothing on Earth or in her strange Hell—until she went there to seek, revenge!
@@ -113,7 +113,7 @@ other_books
 **The Best of Hal Clement**
 *Edited and with an Introduction by Lester del Rey*
 **The Best of L. Sprague de Camp**
-*Introduction by Pool Anderson*
+*Introduction by Poul Anderson*
 **The Best of Lester del Rey**
 *Introduction by Frederik Pohl*
 **The Best of Philip K. Dick**
@@ -239,19 +239,31 @@ contents
 
 # <a id="pagevii"></a>Contents
 
-.fl
-[*Introduction:* Forty Years of C. L. Moore](introduction) by Lester del Rey
+[*Introduction:* Forty Years of C. L. Moore](introduction)
+*Lester del Rey*
+
 [Shambleau](shambleau)
+
 [Black Thirst](black_thirst)
+
 [The Bright Illusion](the_bright_illusion)
+
 [Black God’s Kiss](black_gods_kiss)
+
 [Tryst in Time](tryst_in_time)
+
 [Greater Than Gods](greater_than_gods)
+
 [Fruit of Knowledge](fruit_of_knowledge)
+
 [No Woman Born](no_woman_born)
+
 [Daemon](daemon)
+
 [Vintage Season](vintage_season)
-[*Afterword:* Footnote to “Shambleau” . . . and Others](afterword) by C. L. Moore
+
+[*Afterword:* Footnote to “Shambleau” . . . and Others](afterword) 
+*C. L. Moore*
 
 ---
 
@@ -320,7 +332,7 @@ New York
 
 shambleau
 
-# <a id="page1" >Shambleau
+# <a id="page1"></a>Shambleau
 
 .thin.small.sans-serif
 *Man has conquered space before. You may be sure of that. Somewhere beyond the Egyptians, in that dimness out of which come echoes of half-mythical names—Atlantis, Mu—somewhere back of history’s first beginnings there must have been an age when mankind, like us today, built cities of steel to house its star-roving ships and knew the names of the planets in their own native tongues—heard Venus’ people call their wet world “Sha-ardol” in that soft, sweet, slurring speech and mimicked Mars’ guttural “Lakkdiz” from the harsh tongues of Mars’ dryland dwellers. You may be sure of it. Man has conquered Space before, and out of that conquest faint, faint echoes run still through a world that has forgotten the very fact of a civilization which must have been as mighty as our own. There have been too many myths and legends for us to doubt it. The myth of the Medusa, for instance, can never have had its roots in the soil of Earth. That tale of the snake-haired Gorgon whose gaze turned the gazer to stone never originated about any creature that Earth nourished. And those ancient Greeks who told the story must have remembered, dimly and half believing, a tale of antiquity about some strange being from one of the outlying planets their remotest ancestors once trod.*
@@ -885,21 +897,19 @@ The gun slid back into its sheath and he paused for a moment over her shuddering
 
 mal’s. Smith was oddly reassured by the sight of the : eunuch’s obvious panic. There was danger then—danger : of discovery, the sort of peril he knew and could fight. It was that creeping sensation of eyes watching, of unseen things slithering down dark passages, that had strained his nerves so painfully. And yet, even so, it had been too easy. . . ,
 
-The eunuch had paused at a silver door half-way down the hall and was murmuring something very soft-I ly, his mouth against the grille. A panel of green brocade was stretched across the silver door on the inside, I so they could see nothing within the room, but after a moment a voice said, “Good!” in a breathing whisper, I and the door quivered a little and swung open six inchI es. The eunuch genuflected in a swirl of scarlet robes, and Smith caught his eye swiftly, the look of terror not j yet faded, but amusement there too, and a certain re-I spect. And then the door opened wider and he stepped | inside.
+The eunuch had paused at a silver door half-way down the hall and was murmuring something very soft-I ly, his mouth against the grille. A panel of green brocade was stretched across the silver door on the inside, I so they could see nothing within the room, but after a moment a voice said, “Good!” in a breathing whisper, I and the door quivered a little and swung open six inches. The eunuch genuflected in a swirl of scarlet robes, and Smith caught his eye swiftly, the look of terror not yet faded, but amusement there too, and a certain re-I spect. And then the door opened wider and he stepped inside.
 
-He stepped into a room green as a sea-cave. The walls were paneled in green brocade, low green couches circled the room, and, in the center, the blazing bronze 1 beauty of the girl Vaudir. She wore a robe of green vel-
+He stepped into a room green as a sea-cave. The walls were paneled in green brocade, low green couches circled the room, and, in the center, the blazing bronze beauty of the girl Vaudir. She wore a robe of green vel-
 
-Ivet cut in the startling Venusian fashion to loop over one shoulder and swathe her body in tight, molten folds, and the skirt of it was slit up one side so that at every other motion the long white leg flashed bare.
+lvet cut in the startling Venusian fashion to loop over one shoulder and swathe her body in tight, molten folds, and the skirt of it was slit up one side so that at every other motion the long white leg flashed bare.
 
 He saw her for the first time in a full light, and she was lovely beyond belief with her bronze hair cloudy on her shoulders and the pale, lazy face smiling. Under deep lashes the sidelong black eyes of her race met his.
 
-She laughed with a short, metallic sound. “Safe!” she jaid ironically. “But take it off if you must. I’ve gone L do far now to stop at trifles.”
+She laughed with a short, metallic sound. “Safe!” she jaid ironically. “But take it off if you must. I’ve gone too far now to stop at trifles.”
 
-‘ And as the rich folds parted and slid away from his j leather brownness she in turn stared in quickened inter-l| est at what she had seen only in a half-light before. He 1 was almost laughably incongruous in this jewel-box room, all leather and sunburn and his scarred face keen
+‘ And as the rich folds parted and slid away from his j leather brownness she in turn stared in quickened interest at what she had seen only in a half-light before. He was almost laughably incongruous in this jewel-box room, all leather and sunburn and his scarred face keen
 
-\\
-
-He jerked impatiently at the hampering hood of the cloak. “May I take this off?” he said. “Are we safe here?”	.
+He jerked impatiently at the hampering hood of the cloak. “May I take this off?” he said. “Are we safe here?”
 
 and wary in the light of the lantern swinging from its silver chain. She looked a second time at that face, its lean, leathery keenness and the scars that ray-guns had left, and the mark of knife and talon, and the tracks of wild years along the spaceways. Wariness and resolution were instinct in that face, there was ruthlessness in every line of it, and when she met his eyes a little shock went over her. Pale, pale as bare steel, colorless in the sunburnt face. Steady and clear and no-colored, expressionless as water. Killer’s eyes.
 
@@ -971,7 +981,7 @@ Smith faced her squarely and searched the veiled dark eyes with a gaze as bleak 
 
 She drew her shoulders together and shivered a little, and her eyes were furtive as she glanced around the room.
 
-“Don’t you feel it?” she asked in that half-whisper to ! which her voice sank so caressingly. And he smiled to • himself to see how instinctively eloquent was the courtesan in her—alluring gestures though her hands trem-i bled, soft voice huskily seductive even in its terror. “—always, always!” she was saying. “The soft, hushed, | hovering menace! It haunts the whole place. Didn’t you 1 feel it as you came in?”
+“Don’t you feel it?” she asked in that half-whisper to which her voice sank so caressingly. And he smiled to himself to see how instinctively eloquent was the courtesan in her—alluring gestures though her hands trembled, soft voice huskily seductive even in its terror. “—always, always!” she was saying. “The soft, hushed, hovering menace! It haunts the whole place. Didn’t you feel it as you came in?”
 
 “I think I did,” Smith answered slowly. “Yes—that feel of something just out of sight, hiding in dark doorways . . . a sort of tensity in the air. . . .”
 
@@ -4171,7 +4181,7 @@ She lifted her head and looked at him, eyelessly, but with a piercing stare.
 
 “Why are you so sure of that?” she asked gently.
 
-“You think I could be mistaken, knowing you as 1 do? But I’m not Frankenstein . . . you say my creation’s flawless. Then what—”
+“You think I could be mistaken, knowing you as I do? But I’m not Frankenstein . . . you say my creation’s flawless. Then what—”
 
 “Could you ever duplicate this body?” she asked.
 
@@ -4275,7 +4285,7 @@ Pain was with me for many days thereafter, because of the beating and the burns,
 
 No, I am still alone. Nothing follows me as things follow other men. But here on the island I found the *ninfas*, and I was content.
 
-. 1 found them because of the Shaughnessy. I can understand him today in a way I could not do just then. He was a wise man and I am *o Bobo*, but I think I know <a id="page294"></a>some of his thoughts now, because today I, too, know I am going to die.
+I found them because of the Shaughnessy. I can understand him today in a way I could not do just then. He was a wise man and I am *o Bobo*, but I think I know <a id="page294"></a>some of his thoughts now, because today I, too, know I am going to die.
 
 The Shaughnessy lived many days with death. I do not know how long. It was weeks and months in coming to him, though it lived in his lungs and his heart as a child lives within its mother, biding its time to be born. The Shaughnessy was a passenger. He had much money, so that he could do what he willed with his last days of living. Also he came of a great family in a foreign land called Ireland. The captain hated him for many reasons. He scorned him because of his weakness, and he feared him because he was ill. Perhaps he envied him too, because his people had once been kings and because the Shaughnessy was not afraid to die. The captain, I know, feared death. He feared it most terribly. He was right to fear it. He could not know that a daemon rode upon his shoulder, smiling its sweet, secret smile, but some instinct must have warned him that it was there, biding its time like the death in the Shaughnessy’s lungs.
 

@@ -254,7 +254,7 @@ ACKNOWLEDGMENTS
 “If There Were No Benny Cemoli,” copyright © 1963 by Galaxy Publishing Corporation for *GALAXY Magazine*, February 1964.
 
 .revindent
-“Oh, to Be a Blobel!” copyright © 1964 by Galaxy Publishing Corporation for *GALAXY Magazine*, February i964.
+“Oh, to Be a Blobel!” copyright © 1964 by Galaxy Publishing Corporation for *GALAXY Magazine*, February 1964.
 
 .revindent
 “Faith of Our Fathers,” copyright © 1967 by Harlan Ellison for *Dangerous Visions*.

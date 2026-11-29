@@ -1,174 +1,283 @@
 ---
-identifier: 
+identifier: best_of_raymond_z_gallun_b000
 
-title: 
+title: The Best of Raymond Z. Gallun
 
-creator: 
+creator: Raymond Z. Gallun
 
-cover: 
+cover: raymond_z_gallun.jpg
 
-css: 
+css: classic_science_fiction.css
 
 language: en-US
 
-publisher: 
+publisher: Ballantine Books
 
-subject: 
+subject: Science Fiction / Anthology
 
 description: 
 ---
 
 rearcover
 
-The Critically Acclaimed Series of Classic Science Fiction
+.center
+RIDING THE STAR WINDS WITH RAYMOND Z. GALLUN
 
-NOW AVAILABLE:
+.fl
+**THE DRAMATIC VIGOR AND NARRATIVE EXUBERANCE OF THE GOLDEN AGE OF SCIENCE FICTON MAKE THESE STORIES A DELIGHT FOR READERS WHO CAN RELISH HIGH ADVENTURE, DAZZLING LEAPS OF THE IMAGINATION, AND VIVID PORTRAYALS OF HUMANS AND ALIENS CONFRONTING A UNIVERSE STRANGER THAN EITHER CAN IMAGINE.**
 
-The Best of Stanley G. Weinbaum
+.subtitle
+• [OLD FAITFUL](old_faithful)
 
-Introduction by Isaac Asimov The Best of Fritz Leiber Introduction by Poul Anderson The Best of Frederik Pohl Introduction by Lester de/ Rey The Best of Henry Kuttner Introduction by Ray Bradbury The Best of Cordwainer Smith Introduction by J. J. Pierce The Best of C. L. Moore Introduction by Lester de/ Rey The Best of John W. Campbell Introduction by Lester de/ Rey The Best of C. M. Kornbluth ■■ Introduction by Frederik Pohl The Best of Philip K. Dick Introduction by John Brunner The Best of Fredric Brown Introduction by Robert Bloch The Best of Edmond Hamilton Introduction by Leigh Brackett The Best of Leigh Brackett Introduction by Edmond Hamilton The Best of L. Sprague de Camp Introduction by Poul Anderson The Best of Murray Leinster Introduction by J. J. Pierce The Best of Jack Williamson Introduction by Frederik Pohl *The Best of Lester del Rey Introduction by Frederik Pohl *The Best of Hal Clement Introduction by Lester del Rey *The Best of James Blish Introduction by Lester de/ Rey
+.smaller
+If you’ve got to get to Earth, hitch a ride on a comet. One of the all-time great sf stories!
 
-*COMING SOON FROM DEL REY BOOKS
+.subtitle
+• [DAVY JONES’ AMBASSADOR](davey_jones_ambassador)
 
-THE BEST OF
+.smaller
+Only the curiosity of his undersea captors kept him alive . . . at least for the moment.
 
-"Raymond ^2.,. 4affun
+.subtitle
+• [GODSON OF ALMARLU](godson_of_almarlu)
 
-Edited and with an Introduction by J. J. PIERCE
+.smaller
+Unlimited power for all Mankind could be theirs . . . the only cost was the total destruction of Earth!
 
-DEI
+.subtitle
+• [SEEDS OF THE DUSK](seeds_of_the_dusk)
 
-RE
+.smaller
+The descendants of Man had their dreams of conquest—and so did the alien spores that saled through the void toward Earth.
 
+.subtitle
+• [THE SHADOW OF THE VEIL](the_shadow_of_the_veil)
+
+.smaller
+To the natives of the primitive planet, he was a vengeful god—but there was just one thing he didn’t know about them . . .
+
+.noindent
+-AND LOTS MORE!
+
+---
+
+blurb
+
+.heading
+<a id="pagei"></a>**NUMBER 774, OLD FAITHFUL**
+
+.space.thin
+**In forty days he would die.**
+
+.space.thin
+**The laws of Mars were strict and unquestioned, and no one had ever rebelled against them. Number 774 had live the allotted span fixed by the Rulers, and his contribution to society was not valuable enough for him to be granted an extension. Of what use was his discovery and study of intelligent life on the third planet out from the sun.**
+
+.space.thin
+**Death held no terror for Number 774—but he could not die before he fulfilled his life’s work. All he had to do was invent the concept of space flight and construct an interplanetary ship . . . within forty days!**
+
+---
+
+other_books
+
+.center
+<a id="pageii"></a>**The Critically Acclaimed Series of Classic Science Fiction**
+
+.space.center
+**NOW AVAILABLE:**
+
+.space.center
+**The Best of Stanley G. Weinbaum**
+*Introduction by Isaac Asimov*
+**The Best of Fritz Leiber**
+*Introduction by Poul Anderson*
+**The Best of Frederik Pohl**
+*Introduction by Lester del Rey*
+**The Best of Henry Kuttner**
+*Introduction by Ray Bradbury*
+**The Best of Cordwainer Smith**
+*Introduction by J. J. Pierce*
+**The Best of C. L. Moore**
+*Introduction by Lester del Rey*
+**The Best of John W. Campbell**
+*Introduction by Lester del Rey*
+**The Best of C. M. Kornbluth**
+*Introduction by Frederik Pohl*
+**The Best of Philip K. Dick**
+*Introduction by John Brunner*
+**The Best of Fredric Brown**
+*Introduction by Robert Bloch*
+**The Best of Edmond Hamilton**
+*Introduction by Leigh Brackett*
+**The Best of Leigh Brackett**
+*Introduction by Edmond Hamilton*
+**The Best of L. Sprague de Camp**
+*Introduction by Poul Anderson*
+**The Best of Murray Leinster**
+*Introduction by J. J. Pierce*
+**The Best of Jack Williamson**
+*Introduction by Frederik Pohl*
+**∗The Best of Lester del Rey**
+*Introduction by Frederik Pohl*
+**∗The Best of Hal Clement**
+*Introduction by Lester del Rey*
+**∗The Best of James Blish**
+*Introduction by Lester del Rey*
+
+.center
+***∗COMING SOON FROM DEL REY BOOKS***
+
+---
+
+titlepage
+
+# <a id="pageiii"></a>THE BEST OF<br />*Raymond Z. Gallun*
+
+.editor
+Edited and with an Introduction by
+J. J. PIERCE
+
+.big_space.center
+![DEL REY](delrey.jpg)
+
+.center
 A Del Rey Book
 
+.space.center
 BALLANTINE BOOKS • NEW YORK
 
-For all old friends . • • but especially for F. Orlin Tremaine
+---
 
-A Del Rey Book Published by Ballantine Books
+dedication
+
+.center
+<a id="pageiv"></a>For all old friends . . .
+but especially for F. Orlin Tremaine . . .
+
+---
+
+copyright
+
+A Del Rey Book
+Published by Ballantine Books
 
 Copyright © 1978 by Raymond Z. Gallun
-
-Introduction: Raymond Z. Gailun, the Quiet Revolutionary
-
+Introduction: *Raymond Z. Gailun, the Quiet Revolutionary*
 Copyright© 1978 by J. J. Pierce
 
 All rights reserved under International and Pan-American Copyright Conventions. Published in the United States by Ballantine Books, a division of Random House, Inc., New York, and simultaneously in Canada by Ballantine Books of Canada, Ltd., Toronto, Canada.
 
-Library of Congress Catalog Card Number: 78-62257 ISBN 0-345-25273-X
+Library of Congress Catalog Card Number: 78-62257
 
-Manufactured in the United States of America First Ballantine Books Edition: August 1978 Cover art by H. R. Van Dongen
+ISBN 0-345-25273-X
 
-ACKNOWLEDGMENTS
+Manufactured in the United States of America
 
-“Old Faithful,” copyright 1934. by Street & Smith Publications, Inc., for Astounding Stories, December 1934.
+First Ballantine Books Edition: August 1978
 
-“Derelict,” copyright 1935 by Street & Smith Publications, Inc., for Astounding Stories, October 1935.
+Cover art by H. R. Van Dongen
 
-“Davey Jones’ Ambassador,” copyright 1935 by Street & Smith Publica,. tions, Inc., for Astounding Stories, December 1935.
+---
 
-“Godson of Almarlu,” copyright 1936 by Street & Smith Publications, Inc., for Astounding Stories, October 1936.
+acknowledgments
 
-“A Menace in Miniature,” copyright 1937 by Street & Smith Publications, Inc., for Astounding Stories, October 1937.
+.center
+<a id="pagev"></a>ACKNOWLEDGMENTS
 
-“Seeds of the Dusk,” copyright 1938 by Street & Smith Publications, Inc., for Astounding Science Fiction, June 1938.
+.space.revindent
+“Old Faithful,” copyright 1934. by Street & Smith Publications, Inc., for *Astounding Stories*, December 1934.
 
-“Hotel Cosmos,” copyright 1938 by Street & Smith Publications, Inc., for Astounding Science Fiction, July 1938.
+.revindent
+“Derelict,” copyright 1935 by Street & Smith Publications, Inc., for *Astounding Stories*, October 1935.
 
-“Magician of Dream Valley,” copyright 1938 by Street & Smith Publican tions, Inc., for Astounding Science Fiction, October 1938.
+.revindent
+“Davey Jones’ Ambassador,” copyright 1935 by Street & Smith Publications, Inc., for *Astounding Stories*, December 1935.
 
-“The Shadow of the Veil,” copyright 1939 by Street & Smith Publications, Inc., for Astounding Science Fiction, February 1939.
+.revindent
+“Godson of Almarlu,” copyright 1936 by Street & Smith Publications, Inc., for *Astounding Stories*, October 1936.
 
-“The Lotus-Engine,” copyright 1940 by Fictioneers, Inc., for Super Science Stories, March 1940.
+.revindent
+“A Menace in Miniature,” copyright 1937 by Street & Smith Publications, Inc., for *Astounding Stories*, October 1937.
 
-“Prodigal’s Aura,” copyright 1951 by Street & Smith Publications, Inc., for Astounding Science Fiction, April 1951.
+.revindent
+“Seeds of the Dusk,” copyright 1938 by Street & Smith Publications, Inc., for *Astounding Science Fiction*, June 1938.
 
-“The Restless Tide,” copyright 1951 by Stadium Publishing Corporation, for Marvel Science Fiction, November 1951.
+.revindent
+“Hotel Cosmos,” copyright 1938 by Street & Smith Publications, Inc., for *Astounding Science Fiction*, July 1938.
 
-“Return of a Legend,” copyright 1954 by Love Romances Pub^^^ Company, Inc., for Planet Stories, March 1952.
+.revindent
+“Magician of Dream Valley,” copyright 1938 by Street & Smith Publican tions, Inc., for *Astounding Science Fiction*, October 1938.
 
+.revindent
+“The Shadow of the Veil,” copyright 1939 by Street & Smith Publications, Inc., for *Astounding Science Fiction*, February 1939.
 
+.revindent
+“The Lotus-Engine,” copyright 1940 by Fictioneers, Inc., for *Super Science Stories*, March 1940.
 
-■
+.revindent
+“Prodigal’s Aura,” copyright 1951 by Street & Smith Publications, Inc., for *Astounding Science Fiction*, April 1951.
 
-I ■
+.revindent
+“The Restless Tide,” copyright 1951 by Stadium Publishing Corporation, for *Marvel Science Fiction*, November 1951.
 
--
+.revindent
+“Return of a Legend,” copyright 1954 by Love Romances Pub^^^ Company, Inc., for *Planet Stories*, March 1952.
 
-.
+---
 
-Hm
+contents
 
-Mi H i
+# <a id="pagevii"></a>Contents
 
-l J jl.r .
+[*Introduction*: Raymond Z. Gallun, the Quiet Revolutionary](introduction)
+*J. J. Pierce*
 
+[Old Faithful](old_faithful)
 
+[Derelict](derelict)
 
-Contents
+[Davey Jones’ Ambassador](davey_jones_ambassador)
 
-Revolutionary J. J. Pierce	ix
+[Godson of Almarlu](godson_of_almarlu)
 
-Old Faithful	1
+[A Menace in Miniature](a_menace_in_miniature)
 
-Derelict	42
+[Seeds of the Dusk](seeds_of_the_dusk)
 
-Davey Jones’ Ambassador	58
+[Hotel Cosmos](hotel_cosmos)
 
-Godson of Almarlu	94
+[Magician of Dream Valley](magician_of_dream_valley)
 
-A Menace in Miniature	148
+[The Shadow of the Veil](the_shadow_of_the_veil)
 
-Seeds of the Dusk	167
+[The Lotus-Engine](the_lotus-engine)
 
-Hotel Cosmos	198
+[Prodigal’s Aura](prodigals_aura)
 
-Magician of Dream Valley	215
+[The Restless Tide](the_restless_tide)
 
-The Shadow of the Veil	231
+[Return of a Legend](return_of_a_legend)
 
-The Lotus-Engine	244
+[*Afterword*](afterword)
+*Raymond Z. Gallun*
 
-Prodigal’s Aura	263
+---
 
-The Restless Tide	291
+introduction
 
-Return of a Legend	309
+# <a id="pageix"></a>Raymond Z. Gallun, the Quiet Revolutionary
 
-Afterword Raymond Z. Gallun	326
+.fl
+<span class="smallcaps">Lost classics</span> are rare in science fiction, and neglected authors still rarer. In some fields, it is hard to gain literary recognition; in sf, hard to escape it—for any author whose achievements are truly worthy of recognition.
 
-Introduction: Raymond Z. Gallun, the Quiet
-
-
-
-
-
-*
-
-" • .
-
-■
-
-*
-
-*
-
-
-
-Raymond Z. Gallun, the Quiet Revolutionary
-
-Lost classics are rare in science fiction, and neglected authors still rarer. In some fields, it is hard to gain literary recognition; in sf, hard to escape it—for any author whose achievements are truly worthy of recognition.
-
-Raymond Z. Gallun is at least a partial exception. One can’t really say he has been forgotten—some of his stories have appeared in recent anthologies, and a few years ago Ballantine published his latest novel, The Eden Cycle.
+Raymond Z. Gallun is at least a partial exception. One can’t really say he has been forgotten—some of his stories have appeared in recent anthologies, and a few years ago Ballantine published his latest novel, *The Eden Cycle*.
 
 But few today appreciate the importance of his role in the creation of modern science fiction. Few realize he was one of the three men—along with John W. Campbell and Stanley G. Weinbaum—who did most to set in motion the evolution of sf from crude pulp fiction to a form increasingly imaginative and literate.
 
-Campbell, of course, achieved lasting fame for his moody stories of time and space like “Twilight,” written mder the pseudonym Don A. Stuart—and even greater fame as ^itor of Astounding-Analog for more than thirty years. Weinbaum won instant recognition for “A Martian Odyssey,” and his early death after a brilliant fifteen-month career help^ make him a legend. Both have been honored in previous “best” collections from Ballantine and in the Science Fiction HaU of Fame series.
+Campbell, of course, achieved lasting fame for his moody stories of time and space like “Twilight,” written mder the pseudonym Don A. Stuart—and even greater fame as ^itor of *Astounding*–*Analog* for more than thirty years. Weinbaum won instant recognition for “A Martian Odyssey,” and his early death after a brilliant fifteen-month career help^ make him a legend. Both have been honored in previous “best” collections from Ballantine and in the Science Fiction HaU of Fame series.
 
-Gallun was as much a “revolutionary” as either of them, and just as good a writer. Yet his lesser recognition is indicated by a mere four-inch entry in an authoritative encyclopedia of science fiction, and by scant mention of his stories in an informal history of Astounding that waxes nostalgic about the 1930s and 1940s.
+Gallun was as much a “revolutionary” as either of them, and just as good a writer. Yet his lesser recognition is indicated by a mere four-inch entry in an authoritative encyclopedia of science fiction, and by scant mention of his stories in an informal history of *Astounding* that waxes nostalgic about the 1930s and 1940s.
 
-Perhaps he had too much exposure in those early days—more than eighty of his stories were published then, far more than by Weinbaum and “Stuart” combined, and readers couldn’t always see him at his best. But those who did never forgot him, and they include such as Isaac Asimov, Lester del Rey, and Frederik Pohl.
+<a id="pagex"></a>Perhaps he had too much exposure in those early days—more than eighty of his stories were published then, far more than by Weinbaum and “Stuart” combined, and readers couldn’t always see him at his best. But those who did never forgot him, and they include such as Isaac Asimov, Lester del Rey, and Frederik Pohl.
 
 Gallun was a quiet revolutionary. He never bothered with self-promotion. He never even tried very hard to make people pronounce his name right (it rhymes with “balloon,” being an old Dutch name, so don’t say “gallon”). He let his science fiction speak for itself.
 
@@ -180,79 +289,87 @@ Gallun’s career in science fiction began in 1929, but attracted little attenti
 
 “Old Faithful” shares the credit with “A Martian Odyssey” for driving the BEM (“Bug-eyed Monster”) from science fiction in favor of a sympathetic treatment of aliens and a sense of the brotherhood of intelligent life. Yet at the time, Gallun didn’t think of himself as making a revolution.
 
-To him, it was a matter of plausibility. The monsters which had for years attacked innocent Earthmen (and, improbably, even carried off Earthwomen) in the pages of pulp magazines simply didn’t make any sense. Nor, however wish-fulfilling, did the Burroughsian vision of
+To him, it was a matter of plausibility. The monsters which had for years attacked innocent Earthmen (and, improbably, even carried off Earthwomen) in the pages of pulp magazines simply didn’t make any *sense*. Nor, however wish-fulfilling, did the Burroughsian vision of <a id="pagexi"></a>Barsoom, with its half-clad princesses and Ruritanian swordplay.
 
-Barsoom, with its half-clad princesses and Ruritanian swordplay.
+Gallun was among the fast to try to imagine what sort of intelligent life and civilization might *really* be supported by Mars, given the conditions believed to exist there at the time he wrote.
 
-Gallun was among the fast to try to imagine what sort of intelligent life and civilization might really be supported by Mars, given the conditions believed to exist there at the time he wrote.
+Although he enjoyed Weinbaum’s stories, Gallun considered his approach to the portrayal of alien life and ecology quite different. He faulted “The Lotus Eaters,” for example, arguing that Weinbaum didn’t give any reason for intelligence to evolve in his passive vegetable being. Later, in “Seeds of the Dusk” (1938), a story honored in *Adventures in Time and Space*, the first major sf anthology, Gallun methodically worked out the details of what an intelligent plant might *really* be like and how it might *really* evolve.
 
-Although he enjoyed Weinbaum’s stories, Gallun considered his approach to the portrayal of alien life and ecology quite different. He faulted “The Lotus Eaters,” for example, arguing that Weinbaum didn’t give any reason for intelligence to evolve in his passive vegetable being. Later, in “Seeds of the Dusk” (1938), a story honored in Adventures in Time and Space, the first major sf anthology, Gallun methodically worked out the details of what an intelligent plant might really be like and how it might really evolve.
-
-“Davey Jones’ Ambassador” ( 1935) was another revolutionary story, compared to previous tales of monsters from the Deep. But once again, Gallun’s revolution lay in his method, in the plausibility he strove for: Could an advanced civilization develop without fire, and if so, what might it be like?
+“Davey Jones’ Ambassador” ( 1935) was another revolutionary story, compared to previous tales of monsters from the Deep. But once again, Gallun’s revolution lay in his method, in the plausibility he strove for: Could an advanced civilization develop *without* fire, and if so, what might it be like?
 
 Yet there was more than method to Gallun’s science fiction. Sensitivity and compassion were there too, elements we take for panted today in authors like Ursula LeGuin or James Tiptree, Jr., but rare and precious in a time when most writers stressed action to the near or total exclusion of emotion.
 
-Number 774, the Martian who puts curiosity ahead of survival, is a person whom readers can care about as much as or more than the h^an protagonists of “Old Faithful.” And the latter respect and admire him even when they pickle his remains—after all, one remarks, it would be an honor if she died on Mars and were treated the same way.
+Number 774, the Martian who puts curiosity ahead of survival, is a *person* whom readers can care about as much as or more than the human protagonists of “Old Faithful.” And the latter respect and admire him even when they pickle his remains—after all, one remarks, it would be an honor if she died on Mars and were treated the same way.
 
 “Morally trivial,” a blanket condemnation recently used against all science fiction of other-than-recent vintage, hardly applies to a story like “Seeds of the Dusk,” in which the whole plot hinges on morality. Gallun’s degenerate humans of the far future are doomed because they have lost the moral capacity and sense of empathy that alone could have saved them.
 
-Even on social issues, Gallun seems far ahead of his time. In “Magician of Dream Valley” (1938), the extinction of unique life forms on the Moon is the result of “manufacture of radioactive rocket fuel at Imbrium City.” Earth won’t subject itself to the plant and its noxious wastes for reasons obvious to us today, but less a^ parent when the story appeared in 1938.
+<a id="pagexii"></a>Even on social issues, Gallun seems far ahead of his time. In “Magician of Dream Valley” (1938), the extinction of unique life forms on the Moon is the result of “manufacture of radioactive rocket fuel at Imbrium City.” Earth won’t subject itself to the plant and its noxious wastes for reasons obvious to us today, but less a^ parent when the story appeared in 1938.
 
-“Derelict” (1935) was one of the very first stories to freat a robot as something other than a clanking monstrosity bent on reenacting the revenge tragedy of Frankenstein. But Gallun’s robot is something more, even, than the positronic robots of Asimov with their three laws to safeguard humanity: a being iteelf capable of responsibility ^d compassion.	-
+“Derelict” (1935) was one of the very first stories to freat a robot as something other than a clanking monstrosity bent on reenacting the revenge tragedy of *Frankenstein*. But Gallun’s robot is something more, even, than the positronic robots of Asimov with their three laws to safeguard humanity: a being iteelf capable of responsibility and compassion.
 
-On occasion, Gallun could make a moral twist part of the methodical logic he used to develop his stories. The human villain of “Shadow of fte Veil” (1939) assumes he can exploit the natives with impunity—after all, he’s safe in his orbital station and they’re all on the surface. The native, knowing noting of space ^d little of his world, seeks revenge anyway. And gets it. Here, at least, Nature is on his side.
+On occasion, Gallun could make a moral twist part of the methodical logic he used to develop his stories. The human villain of “Shadow of the Veil” (1939) assumes he can exploit the natives with impunity—after all, he’s safe in his orbital station and they’re all on the surface. The native, knowing noting of space and little of his world, seeks revenge anyway. And gets it. Here, at least, Nature is on his side.
 
-Not that Gallun, a convinced agnostic, has ever considered Nature or G^ to be on the “side” of morality in that sense. His philosophy, developed at an early age, could be called a Darwinian existentialism, although he hi^elf would balk at any such intellectual terminology.
+Not that Gallun, a convinced agnostic, has ever considered Nature or God to be on the “side” of morality in that sense. His philosophy, developed at an early age, could be called a Darwinian existentialism, although he himself would balk at any such intellectual terminology.
 
-Intelligence, in his view, is an accident: the product of chance conditions and the Darwinian struggle for existence. Intelligent beings, given no “meaning” for existence, must discover one for themselves. But they must discover it in a universe of order, not chaos; a cosmos governed by strict Law, albeit a Law made neither by nor for them. As much as the Law allows, they may create a milieu in which justice and mercy, love and compassion exist. But these are the things of life; always the universe remains indifferent to them, and its harsh Law may intrude upon them at any time. Only intelligence cares.
+Intelligence, in his view, is an accident: the product of chance conditions and the Darwinian struggle for existence. Intelligent beings, given no “meaning” for existence, must discover one for themselves. But they must discover it in a universe of order, not chaos; a cosmos governed by strict Law, albeit a Law made neither by nor for them. As much as the Law allows, they may create a milieu in which justice and mercy, love and compassion exist. But these are the things of life; always the universe remains indifferent to them, and its harsh Law may intrude upon them at any time. Only intelligence *cares*.
 
-“Godson of Almarlu” (1936), the longest work in this collection, is one of Gallun’s dramas of a caring intelligence against an uncaring umverse. Human existence is threatened by what would now be called a neutron star, a body so dense and massive its mere approach can disrupt planets. Once before, it has done so—and those who then inhabited what was the fifth planet of our solar system have been dead for eons. But before they died, they laid plans to assure the survival of a human species yet unborn—for the brotherhood of intelligence had meaning for them even in their dying.
+“Godson of Almarlu” (1936), the longest work in this collection, is one of Gallun’s dramas of a caring intelligence against an uncaring umverse. Human <a id="pagexiii"></a>existence is threatened by what would now be called a neutron star, a body so dense and massive its mere approach can disrupt planets. Once before, it has done so—and those who then inhabited what was the fifth planet of our solar system have been dead for eons. But before they died, they laid plans to assure the survival of a human species yet unborn—for the brotherhood of intelligence had meaning for them even in their dying.
 
 In “Godson of Almarlu,” the Law shows no mercy to Earth or its inhabitants: few of humanity’s billions can escape the fate of their planet, and life for those who do will be harsh indeed. Yet the story is one of the triumphs of intelligence over the Law, for those few survivors have received a gift only intelligence could give.
 
-Gallun’s philosophical imagination was the source of other themes in his stories. “The Lotus Engine” (1940) develops an idea uncommon at the time, and still powerful even today in novels like Herbert W. Franke’s The Orchid Cage: the ultimate promise and threat of technology. If struggle and effort become unnecessary, can humans remain human or will they become virtual vegetables like the Ionians and (almost) the human explorers of the story? Gallun has been wrestling with this problem for more than thirty years now, and The Eden Cycle ( 1974) was his most recent word on the subject.
+Gallun’s philosophical imagination was the source of other themes in his stories. “The Lotus Engine” (1940) develops an idea uncommon at the time, and still powerful even today in novels like Herbert W. Franke’s *The Orchid Cage*: the *ultimate* promise and threat of technology. If struggle and effort become unnecessary, can humans remain human or will they become virtual vegetables like the Ionians and (almost) the human explorers of the story? Gallun has been wrestling with this problem for more than thirty years now, and *The Eden Cycle* ( 1974) was his most recent word on the subject.
 
-What is human nature? Does humanity even have a single nature? Do men and women really want challenge and adventure, or comfort and security? Do they long for utopia, or fear it? “The Restless Tide” (1951), one of Gallun’s personal favorites, may still hold the best answers to these questions in science fiction: that humanity may never be satisfied with the fulfillment of what it imagines to be its dreams. But, given the need of a reason for living, eternal restlessness may not be such a bad thing after all.
+What is human nature? Does humanity even have a single nature? Do men and women really want challenge and adventure, or comfort and security? Do they long for utopia, or fear it? “The Restless Tide” (1951), one of Gallun’s personal favorites, may still hold the best answers to these questions in science fiction: that humanity may *never* be satisfied with the fulfillment of what it imagines to be its dreams. But, given the need of a reason for living, eternal restlessness may not be such a bad thing after all.
 
-Gallun has originated more ideas than he’s usually given credit for, even when he’s not being philosophical. “Iszt—Earthman” (1938) is a story that is not included here because of its length and because its plot is too similar to that of “Godson' of Almarlu.” But Gallun’s description of how an alien race lives is worth quoting:
+Gallun has originated more ideas than he’s usually given credit for, even when he’s not being philosophical. “Iszt—Earthman” (1938) is a story that is not included here because of its length and because its plot is too similar to that of “Godson’ of Almarlu.” But Gallun’s description of how an alien race lives is worth quoting:
 
-“Once this great, red star had mothered ten, huge, natural planets. But the eradication of the death of physical decay, combined with the prolific results of a method of extracorporeal repr^uction, had long ago expanded Iszt’s race to a. point where the planets no longer provided adequate room. And so, during a million years of time, they had been broken up, their el^ ments transmuted when necessary, and used to build the polyhedra.”
+<a id="pagexiv"></a>“Once this great, red star had mothered ten, huge, natural planets. But the eradication of the death of physical decay, combined with the prolific results of a method of extracorporeal reproduction, had long ago expanded Iszt’s race to a. point where the planets no longer provided adequate room. And so, during a million years of time, they had been broken up, their elements transmuted when necessary, and used to build the polyhedra.”
 
 The orbiting polyhedral homes of Iszt’s people form what would today be called a Dyson Ring—after Freeman Dyson, a physicist who thought of the idea. But Dyson thought of it in the 1960s—and writers like Larry Niven, Bob Shaw, and Jack Williamson have elaborated on Dyson without even knowing that science fiction anticipated science!
 
-“Hotel Cosmos” (1938), which deals with the problems of housing a variety of alien species in close quarters, in artificial environments, is remarkable for anticipating the format of James White’s popular Hospital Station series.
+“Hotel Cosmos” (1938), which deals with the problems of housing a variety of alien species in close quarters, in artificial environments, is remarkable for anticipating the format of James White’s popular *Hospital Station* series.
 
-Long before NASA worried about it (long before toere was a NASA), Gallun took a good-natured look at the problems that might be created by spacemen bringing un-Earthly organisms back to our planet, in “Prodigal’s Aura” (1951). And he was perhaps the first to notice that the problems wouldn’t necessarily be that bad—what’s “hardy” in one environment won’t always be so in another.
+Long before NASA worried about it (long before toere was a NASA), Gallun took a good-natured look at the problems that might be created by spacemen bringing un-Earthly organisms back to our planet, in “Prodigal’s Aura” (1951). And he was perhaps the first to notice that the problems wouldn’t *necessarily* be that bad—what’s “hardy” in one environment won’t always be so in another.
 
-Contrariwise, he was among the first to consider that men might or should adapt themselves to other worlds instead of their insisting on artificial aids, or adapting worlds to themselves. “Re^m of a Legend” (1952) is about toe first humans to become real Martians. We may yet see such adaptation ^ part of the future of humanity, even if not on Mars.
+Contrariwise, he was among the first to consider that men might or should adapt themselves to other worlds instead of their insisting on artificial aids, or adapting worlds to themselves. “Return of a Legend” (1952) is about toe first humans to become *real* Martians. We may yet see such adaptation as part of the future of humanity, even if not on Mars.
 
 Stories of worlds in miniature were common in early science fiction, but Gallun’s “A Menace in Miniature” (1937) was the first story to work out the problems of miniaturization convincingly. And using tiny robots to build still tinier robots—didn’t Robert A. Heinlein pick up that idea in “Waldo”?
 
-Gallun’s influence on science fiction has been enormous, if not obvious. It has gone beyond mere technical ideas—the benevolent intervention of aliens into human affairs of “Godson of Almarlu” and “Iszt—Earthman,” for example, anticipates Arthur C. Clarke’s treatment of the theme in 2001.
+<a id="pagexv"></a>Gallun’s influence on science fiction has been enormous, if not obvious. It has gone beyond mere technical ideas—the benevolent intervention of aliens into human affairs of “Godson of Almarlu” and “Iszt—Earthman,” for example, anticipates Arthur C. Clarke’s treatment of the theme in *2001*.
 
-The impact of “Old Faithful,” already mentioned, went beyond revolutio^ang science fiction’s attitude toward aliens. Gallun’s methodical development of alien life forms and alien worlds pav^ the way for classics like Hal Clement’s Mission of Gravity. For many years now, it has not been enough just to intr^uce bizarre beings—they must be logically bizarre.
+The impact of “Old Faithful,” already mentioned, went beyond revolutio^ang science fiction’s attitude toward aliens. Gallun’s methodical development of alien life forms and alien worlds paved the way for classics like Hal Clement’s *Mission of Gravity*. For many years now, it has not been enough just to introduce bizarre beings—they must be *logically* bizarre.
 
-Though not as “D^^rnan existentialism,” or by any other name, Gallun’s philosophy has influenced a number of other writers directly or indirectly. The confrontation between human emotion and the cold Law of the universe recurs in such well-known classics as Tom Godwin’s “The Cold Equations,” Lester del Rey’s The Eleventh Commandment, and Algis Budrys’s “Between the Dark and the Daylight” and Rogue Moon.
+Though not as “Darwinian existentialism,” or by any other name, Gallun’s philosophy has influenced a number of other writers directly or indirectly. The confrontation between human emotion and the cold Law of the universe recurs in such well-known classics as Tom Godwin’s “The Cold Equations,” Lester del Rey’s *The Eleventh Commandment*, and Algis Budrys’s “Between the Dark and the Daylight” and *Rogue Moon*.
 
-Not that readers should dwell overmuch on Lofty Thoughts and Significant Ideas—Gallun himself certainly doesn’t. They should be more thankful that Gallun’s stories can still create a kind of magic—there is, for ex^ple, the stiange visitor in the opening of “Godson of Almmlu”:
+Not that readers should dwell overmuch on Lofty Thoughts and Significant Ideas—Gallun himself certainly doesn’t. They should be more thankful that Gallun’s stories can still create a kind of magic—there is, for example, the stiange visitor in the opening of “Godson of Almmlu”:
 
 “Its metal antennae ^oped over the slumbering child’s forehead. The gentleness of its caress contrasted strikingly with its baroque form, glowing faintly phosphorescent in the gloom. Minute sparks like electrical discharges flickered about the ends of those fine, burnished filaments.”
 
-Or the definition of humanity in “The Restless Tide”: “. . . crude but ma^ificent, and caught between rot and fire.”
+Or the definition of humanity in “The Restless Tide”: “. . . crude but magnificent, and caught between rot and fire.”
 
 Or the intelligent crow’s reaction at the end of “Seeds of the Dusk”:
 
-“Kaw screamed out his contentment in loud, lazy cries, as he circled in the clear air. He seldom thought of the past ^ymore. If the new masters were not truly benignant, they were inherent, ^ey left him alone. Kaw, creature of Earth’s dusk, was happy,”
+“Kaw screamed out his contentment in loud, lazy cries, as he circled in the clear air. He seldom thought of the past anymore. If the new masters were not truly <a id="pagexvi"></a>benignant, they were indifferent. They left him alone. Kaw, creature of Earth’s dusk, was happy,”
 
-Or the unsettling message sent by the undersea Student to his human captive m “Davey Jones’ Ambassador”:
+Or the unsettling message sent by the undersea Student to his human captive in “Davey Jones’ Ambassador”:
 
-“I am far away, man, but I am coming. I wish to write with you. Do not die yet. Wait' until I arrive.” Gallun has always been a man who takes thought with what he writes. But he also takes care.
+“I am far away, man, but I am coming. I wish to write with you. Do not die yet. Wait until I arrive.”
 
-John J. Pierce Berkeley Heights, N.J. July 25, 1977
+Gallun has always been a man who takes thought with what he writes. But he also takes *care*.
 
-Old Faithful
+.right
+John J. Pierce
+Berkeley Heights, N.J.
+July 25, 1977
 
-If number 774 had been a human being, he might have cursed bitterly or he might have wept. Certainly he had reason to do so. But Number 774 was not a human being. His fragile form bore not the slightest resemblance to that of a man; he knew nothing of smiles or frowns or tears, and whatever emotions passed within his cool, keen mind were hidden even to members of his own race.
+---
+
+old_faithful
+
+# <a id="page1"></a>Old Faithful
+
+.fl
+<span class="smallcaps">If number 774</span> had been a human being, he might have cursed bitterly or he might have wept. Certainly he had reason to do so. But Number 774 was not a human being. His fragile form bore not the slightest resemblance to that of a man; he knew nothing of smiles or frowns or tears, and whatever emotions passed within his cool, keen mind were hidden even to members of his own race.
 
 The two messengers who had come to his workshop that afternoon had not seen into his heart, and he received their message with the absolute outward calm that was characteristic of his kind—at the end of forty days Number 774 must die. He had lived the allotted span fixed by the Rulers.
 
@@ -306,7 +423,7 @@ Edging his strange form forward, he leaned far out of the window and seemed inte
 
 If, by means of some miraculous transition, an Earth-man had suddenly found himself standing there on the desert and looking up at the wall of the workshop close above, he might not even have recognized Number 774 as a living creature in the shifting, uncertain moonlight. Amid the fantastic jumble of light and shade he would have seen only a blob of rusty brown color that might have been just the distorted shadow of one of the stone projections that jutted from the wall.
 
-If he had looked closer he might have believed that the thing he saw was a small bundle of ancient and rotten rags dangling from the window ledge, with long, loose tatters stirring idly in the faint breeze. Still, the glint of bright metal from Number 774's equipment would have puzzled him, and perhaps his flesh would have tinned slightly at fte suggestively gruesome aspect of this unknown and poorly illuminated object.
+If he had looked closer he might have believed that the thing he saw was a small bundle of ancient and rotten rags dangling from the window ledge, with long, loose tatters stirring idly in the faint breeze. Still, the glint of bright metal from Number 774’s equipment would have puzzled him, and perhaps his flesh would have tinned slightly at fte suggestively gruesome aspect of this unknown and poorly illuminated object.
 
 From his dangling position Number 774 sucked a ^eat breath of cold air into his complex breathing organs. The frigid tang of the night refreshed him and seemed to endow him with new life. One last glance he cast toward the glory of the Martian heavens. At sight of Earth and the threadlike speck of the comet, his ^eat eyes, dark and limpid and more nearly human that anything else about him, flashed briefly with a vague, slumberous suggestion of something pent up behind a barrier that was none too sfrong to hold it back. TOen Number 774 drew himself up into the window.
 
@@ -356,7 +473,7 @@ Number 774 watched a Martian version of a potentiometer. It was not like a terre
 
 First, Number 774 saw in its depths a slumberous glow of a beautiful shade, quite unknown and unseeable to human eyes. It was what is called infrared on Earth. The color, being invisible to men, was of course quite indescribable, but to Number 774 it was as common as blue or yellow, for his eyes, like the eyes of some of the lower forms of Earth, were constructed to see it.
 
-In addition, like all M^tians, he was able to distinguish the slightest' difference between one shade of color and another.
+In addition, like all M^tians, he was able to distinguish the slightest’ difference between one shade of color and another.
 
 It is upon this fact that Martians depend for the accurate reading of instruments which, among men, would ordinarily have pointers and ■ graduated scales. In any Martian meter, infrared, and of course the various shades of infrared, in their order of appearance in the spectrum, means a low reading. Red, and the shades of red, advancing toward orange, constitute somewhat higher readings. Orange, yellow, ^een, blue, and violet are progressively higher; while the shade at the extreme outer end of the ultraviolet band, which Martian eyes can also- see, represents the highest reading.
 
@@ -428,7 +545,7 @@ He had noted that there were but ten separate signals in this strange system, wh
 
 Perhaps Number 774 already had a dim notion of the terresfrial numeral system, when his friend of the light conceive the plan of sending simple problems of arithmetic. Obviously, one plus one of anything is two on the planet Mars just as certainly as it is on Earth.
 
-There was the real beginning. Number 774 had studied carefully the simple equations that had come to him, and at length he had been able to grasp what was meant. In a message like “3 and 3 are 6" he was presently able to see the relationship between the numeral signals. The last in the group was the sum of the preceding two.
+There was the real beginning. Number 774 had studied carefully the simple equations that had come to him, and at length he had been able to grasp what was meant. In a message like “3 and 3 are 6” he was presently able to see the relationship between the numeral signals. The last in the group was the sum of the preceding two.
 
 Finally he understood. Here was some quaint terrestrial method of expressing the unit quantity of anything. The first point of contact between Earth and Mars had been established.
 
@@ -488,9 +605,9 @@ If Number 774 had been a man, he might have given a sudden start. And it was not
 
 Number 774 knew what “comet” meant, and he could differentiate vaguely between “Comet coming” and “Comet going,” for one indicated that the celestial visitor was entering the solar system, ^d the other that it was leaving. For several evenings the li^ht had been telling him ffiat a comet was arriving, and he had accepted the information as nothing particularly startling or new; he had been puzzled only at the significance of the other words of the message, “toward,” for instance. So far he had not been quite able to grasp “toward.”
 
-No; it was not the message itself that was so startling to Number 774. Somehow, tonight, the flashing of the distant light on Earth, telling in its cryptic way of the arrival of the visitor, bridged a gap between two of Number 774's thoughts and f^ished him with an inspiration—a colossal inspkation which only genius, back^ up by a knowledge considerably in excess of that of mankind, and a wonder-deadening familiarity with marvelous scientific triumphs, would have dreamed possible of fulfillment.
+No; it was not the message itself that was so startling to Number 774. Somehow, tonight, the flashing of the distant light on Earth, telling in its cryptic way of the arrival of the visitor, bridged a gap between two of Number 774’s thoughts and f^ished him with an inspiration—a colossal inspkation which only genius, back^ up by a knowledge considerably in excess of that of mankind, and a wonder-deadening familiarity with marvelous scientific triumphs, would have dreamed possible of fulfillment.
 
-In one timeless instant, all of Number 774's dreams and hopes became linked together with the comet. Might he not still be guilty of revolt against the age-honored conventions of old Mars?
+In one timeless instant, all of Number 774’s dreams and hopes became linked together with the comet. Might he not still be guilty of revolt against the age-honored conventions of old Mars?
 
 Ill
 
@@ -516,7 +633,7 @@ The huge form of the comet’s head filled the vision globe, spreading brilliant
 
 Delicate instruments came into play, recording and measuring speeds, distances, and densities. But this was no mere quest for abstract scientific knowledge. His eyes smoldered with a grimly definite purpose, in which the shadow of death was very near.
 
-But toward death Number 774's reactions were hardly human. In the torrent of his thoughts one thing shone out clear—the comet would pass close to Mars, and it would dso pass close to Earth. That fact offered a slender and stupendous possibility. But in ten days the comet would pass and his chance would be gone. Unless he could cram into that brief time more work than anything human or Martin had ever before been called upon to do, his opportunity would be gone forever.
+But toward death Number 774’s reactions were hardly human. In the torrent of his thoughts one thing shone out clear—the comet would pass close to Mars, and it would dso pass close to Earth. That fact offered a slender and stupendous possibility. But in ten days the comet would pass and his chance would be gone. Unless he could cram into that brief time more work than anything human or Martin had ever before been called upon to do, his opportunity would be gone forever.
 
 He finished his measurements quickly and efficiently. Switches clicked, and ^eat mechanisms, and incredibly delicate and sensitive instruments, ceased fanc-tioning. The circular opening in the rotunda closed, hiding the stars and the comet. The observatory was at rest, for its eerie, fragile master needed it no more.
 
@@ -526,7 +643,7 @@ He came to a great wall that tumbled away in a murky, ^een-lighted haze, far ben
 
 At the bottom of the well another vast, low-ceilinged chamber spread out, its remote walls lost in the luminescent emerald murk, though which the b^ishe forms of gigantic machines gleamed elfinly.
 
-This was Number 774's workroom, and here, now, he set to work, laboring with eeol, unhurried efficiency, so characteristic of the children of dying Mars.
+This was Number 774’s workroom, and here, now, he set to work, laboring with eeol, unhurried efficiency, so characteristic of the children of dying Mars.
 
 Many times before he had struggled with the same problem which now held his attention, and he had le^ed much concerning it, yet the technical difficulties he had encountered had convinced him that the solution of that problem still lay many years in the future.
 
@@ -608,7 +725,7 @@ Professor Waters looked up from the eyepirce of the big instr^ent. The glow, com
 
 ^e young man glanced uncertainly at the girl and then back at her father. The fingers of one of his hands crept slowly through his curly red hair. With the air of a small schoolboy about to make his first public address, he was fumbling with a soiled sheet of paper he had taken from his pocket. He felt rather sheepish about that idea he had thou^t of.
 
-“Yvonne—Doc—” he said almost plaintively, in an awkw^d attempt to get thek undivided attention centered on what he was going to say. “I’m not much of a scientist, and maybe I’m a d^ed fool; but—well, this message—the final one we received the night before last—we thought it was just a jumble but, when you read it, it almost has meaning. Here, listen to it once.” Clearing his throat he proceeded to read from the sheet of paper: “Comet coming. Yes. Comet coming. Yes. Comet coming of Man of Mars. Comet Man of Mars coming toward Earth. Comet coming Man of Mars. Man of Mars. Comet. Man of' Mars. Comet. Man of Mars. Comet. Yet, yes, yes. Man of Earth. Yes, yes, yes. Signing off. Signing off.”
+“Yvonne—Doc—” he said almost plaintively, in an awkw^d attempt to get thek undivided attention centered on what he was going to say. “I’m not much of a scientist, and maybe I’m a d^ed fool; but—well, this message—the final one we received the night before last—we thought it was just a jumble but, when you read it, it almost has meaning. Here, listen to it once.” Clearing his throat he proceeded to read from the sheet of paper: “Comet coming. Yes. Comet coming. Yes. Comet coming of Man of Mars. Comet Man of Mars coming toward Earth. Comet coming Man of Mars. Man of Mars. Comet. Man of’ Mars. Comet. Man of Mars. Comet. Yet, yes, yes. Man of Earth. Yes, yes, yes. Signing off. Signing off.”
 
 Jack Cantrill’s thin cheeks were flushed when he stopped reading.
 
@@ -660,7 +777,7 @@ An hour or so slipped by. The Martian’s big eyes, keen and catlike, picked out
 
 He enters one of these passages and followed it for perhaps a mile, until he came to a vast chambra, pervaded by a moist, humid heat. The floor was covered with thousands of boxes of clear crystal; and in each box was a purple gob of somettog feeble and jellylike and alive.
 
-Aided perhaps by some Martian numeral - system, Number '774 found his way to the box he sought. At his touch the lid opened. He had dismounted from his automaton, and now, creeping forward, he ^^st a slender appendage into the crystal case.
+Aided perhaps by some Martian numeral - system, Number ‘774 found his way to the box he sought. At his touch the lid opened. He had dismounted from his automaton, and now, creeping forward, he ^^st a slender appendage into the crystal case.
 
 A score of nerve filaments, fine, almost, as human hair, darted out from the chitinous shell that protected them and roved caressingly over the lump of protoplasm. Immediately it respond^ to the gentle touch of the strange creature that had sired it. Its delicate integument quivered, and a thin pseudopod ooz^ up from its jellylike form and enveloped the nerve filaments of Number 774. For minutes the two remained thus, perfectly motionless.
 
@@ -844,7 +961,11 @@ Something of the same rugged spirit seemed suddenly to have infused itself into 
 
 At the door Yvonne kiss^ her father good-bye. “Just a little run up to Seattle, Dad,” she explained cheerily, “two or three weeks, maybe. Then both of us back with you—to work.”
 
-Derelict
+---
+
+derelict
+
+# <a id="page42"></a>Derelict
 
 It drifted there in space, to the right of the Sun, its spherical hull half illumined and half in shadow. No native of the solar system could have guessed either its age or its origin. Battered, lifeless, desolate and forlorn, it betrayed a kinship both with the remote past and with the distant stars against the sharp pinpoints of which its bulk was limned.
 
@@ -1002,7 +1123,7 @@ A white collie of his childhood. A jagged mountain jutting out of the red desert
 
 The horror was blurred and distant. The blue rays saw to that. And so a will not his own, and perhaps not even Khambee’s, but belon^g to a serpentine monster dead for ages, controlled Jan Van Tyren.
 
-At' odd moments he watched space, and felt ffie yearning pull of the stars. Thus many days must have gone by. He did not bother to keep track.
+At’ odd moments he watched space, and felt ffie yearning pull of the stars. Thus many days must have gone by. He did not bother to keep track.
 
 The time came when he was aroused from slumber by a throbbing sound, soft, but eloquent of titanic forces at work. He crept out of his sleeping bag and stared at the source of the disturbance. Huge flywheels were spinning. He felt a powerful thrust as the ship’s propulsive equipment took hold for a fraction of a second.
 
@@ -1076,9 +1197,13 @@ He felt more than ever that Khambee could read his innermost thoughts. There was
 
 “Thanks, Khambee,” he said very seriously. “This might be useful. I may want to come back some time. I may need to come back.”
 
-The flier was in space. Jan Van Tyren hummed a tune that was lost in the growl of the rockets. Ahead lay Jupiter and its satellites. Beyond them 'the bright stars seemed to smile.
+The flier was in space. Jan Van Tyren hummed a tune that was lost in the growl of the rockets. Ahead lay Jupiter and its satellites. Beyond them ‘the bright stars seemed to smile.
 
-Davey Jones' Ambassador
+---
+
+davey_jones_ambassador
+
+# <a id="page58"></a>Davey Jones’ Ambassador
 
 It didn’t look like a jet of water at all. It seemed too rigid, like a rod of glass; and it spattered over the instruments with a brittle, jingling sound, for such was the effect of the pressure behind it: more than four thousand pounds per square inch—the weight of nearly two and a half miles of black ocean.
 
@@ -1154,7 +1279,7 @@ Next, he unfastened the hatch above his head and hoisted its ponderous weight. W
 
 The room was elliptical, domed, and bare of any fur-^hings. Its largest diameter was perhaps ttoty-five feet, twice the length of the submarine. Puddles dotted toe floor, and the walls were beaded with moisture which showed plainly that the place had been flooded recently. At opposite points there had been circular openings in the walls, one much larger than the other. Both were blocked now by great plugs of a translucent, amorphous material.
 
-Cliff had two immediate urges: One was to get a better idea of where he was; the other was to find, if' possible, a means of allaying his discomfort.
+Cliff had two immediate urges: One was to get a better idea of where he was; the other was to find, if’ possible, a means of allaying his discomfort.
 
 He started his investigations with the larger of the two plugs. It was held in place by a tough, Mutinous cement, still sticky to the touch. From beyond it came a distant murmur of the sea. This, then, was the way by which the submarine had entered the chamber.
 
@@ -1204,7 +1329,7 @@ Every few moments, one pair of eyes would turn away from a window, and another p
 
 Exhausted, he gave up. Probably they couldn’t help him anyway. If he only had somettog dry to keep the chill away from his shivering flesh!
 
-Hopefully he scrambled up the side of the submarine and lowered himself through the hatch. There was a lit-tie elecric heater there, but a brief examination of it confirmed his well-founded suspicions. Soaked with brine, its coils were shorted and it refused to work. He had no means of drying it out sufficiently, and so he t^ed'on the search beam. If he crouched against the lamp, he might capture a little heat.
+Hopefully he scrambled up the side of the submarine and lowered himself through the hatch. There was a lit-tie elecric heater there, but a brief examination of it confirmed his well-founded suspicions. Soaked with brine, its coils were shorted and it refused to work. He had no means of drying it out sufficiently, and so he t^ed’on the search beam. If he crouched against the lamp, he might capture a little heat.
 
 He climbed out of the dripping, disordered interior. Before dropping to the floor of the domed chamber he stood on tiptoe on the curved back of the submarine and attempted to peer throu^ one of the spy windows in the rotunda over his heed.
 
@@ -1300,7 +1425,7 @@ Out of the murk and ooze that blanketed the sea floor ahead, an emerald glow aro
 
 A broad depression in the bottoms emerged from the fog of suspended mud, gray like, tarnished silver. Above it swarmed myriads of minute luminous animals, forming an immense canopy of ^een li^ht, limned against the blackness of the depths. That canopy looked as though it had been placed there for a purpose.
 
-To paint the scene beneath would have challenged the genuis of Gustave Dore. It was as abhorrent as the visions of a mad demon; still it possessed elements of majesty and beauty.'
+To paint the scene beneath would have challenged the genuis of Gustave Dore. It was as abhorrent as the visions of a mad demon; still it possessed elements of majesty and beauty.’
 
 A city was there in ffie hollow—a city or a colony. The seven fighters were moving close above it now. The valley was pitted by countless small openings, arranged edge to edge after the fashion of the cells of a honeycomb. Into them and from them, ovoids swam, going about whatever business was therns. Here and there, queer structures of a pearly translucent material reared twisted spires that seemed to wrig^e with the motion of the water.
 
@@ -1404,7 +1529,7 @@ Cliff had followed the strange explanation keenly, and now his own quick analyti
 
 “There are entomologists who have suggested that certain insects have the power to communicate over distances like that,” Cliff answered, “the cockroach, for instance. Their antennae are supposed to be miniature wireless sets, or something.”
 
-The Student did not offer to reply to this' immediately, and so Rodney scratched one word in the sand. It was “Wait.” For a minute or two he was busy piling odds and ends of wreckage beneath- the spy window. Then, equipp^ with a piece of board, and a pencil taken from his discarded clothing, he scrambled to the top.
+The Student did not offer to reply to this’ immediately, and so Rodney scratched one word in the sand. It was “Wait.” For a minute or two he was busy piling odds and ends of wreckage beneath- the spy window. Then, equipp^ with a piece of board, and a pencil taken from his discarded clothing, he scrambled to the top.
 
 V
 
@@ -1694,7 +1819,11 @@ Young Rodney thought of many things as he looked out over the water in seanch of
 
 “The boys’ll probably call you Davey Jones’ ambassador or something,” he said banteringly, addressing the ovoid. “I hope you’re sport enough to take it, old socks!” But The Student wouldn’t have listened even if he were able. His eyes were drinking in the miracle of the approaching ship.
 
-Godson of Almarlu
+---
+
+godson_of_almarlu
+
+# <a id="page94"></a>Godson of Almarlu
 
 With almost SOUNDLESS caution it mov^ beneath the child’s window. No one saw it but the stars. They alone might harbor some knowledge of its purpose.
 
@@ -1728,7 +1857,7 @@ While the gneat war of 1978 was going on, he was busy making Brandt flame projec
 
 During the slump which followed ffie conflict, he managed, by a series of dexterous and sometimes shady maneuverings, to gain control of scores of bankrupt and near-bankrupt compmies on five continents.
 
-One of these, an embryonic German concern, interested him especially. Under the pressure of wartime shortages its chemists had' developed really practical methods of prrcessing organic substances such as straw, grass, fodder, and so forth, m such a way as to derive from them highly nutritive and not unpalatable food concentrates, quite satisfactory for human consumption. The prrcess had vast financial possibilities; but Jeff’s attention to it, for once, seemed mbre a matter of scientific curiosity.
+One of these, an embryonic German concern, interested him especially. Under the pressure of wartime shortages its chemists had’ developed really practical methods of prrcessing organic substances such as straw, grass, fodder, and so forth, m such a way as to derive from them highly nutritive and not unpalatable food concentrates, quite satisfactory for human consumption. The prrcess had vast financial possibilities; but Jeff’s attention to it, for once, seemed mbre a matter of scientific curiosity.
 
 Three years after he had taken over the companies, he had things moving smoothly and profitably once more. No other man in the world could have demonstrated the possession of resources equaling one third of his. Jeff Scanlon was financM dictator of the Earth. Perhaps he might have become its political master had he so elected.
 
@@ -1872,7 +2001,7 @@ Automatically, the communication was broken off by the receiver’s rotating sel
 
 Another voice took the place of the first: “Eastern seaboard under water. New York stations dead. No replies to calls from any coastal cities between Nova Scotia and the Florida Keys. This is Pittsburgh, Station NV-Theta—NV-Theta. Nothing from Asiatic cities for the last several minutes. Japanese islands believed disintegrating. Trouble began coincidentally with the accident at the Scanlon powerhouse an hour and nine minutes ago. Phenomenal activity of Scanlon plant still in progress.”
 
-Finally Feodor Moharleff came on the air, presenting his theories coolly from a Minneapolis station: “Our friend, Jefferson Scanlon, seems to have tampered with something too big for him to control; that is, if this is not a deliberate scheme to bring the nations of the world to their knees that he may dictate his terms. What has happened is perfectly clear. His plant is drawing far more energy from the rotation of the Earth than' was intended. It is acting as a brake, slowing our planet’s rate of axial rotation to such an extent that its internal balance has been disrupted. The results are earthquakes, tidal waves, volcanic eruptions, and storms, all of a violence hitherto unheard of. The Scanlon Tower must be destroyed—”
+Finally Feodor Moharleff came on the air, presenting his theories coolly from a Minneapolis station: “Our friend, Jefferson Scanlon, seems to have tampered with something too big for him to control; that is, if this is not a deliberate scheme to bring the nations of the world to their knees that he may dictate his terms. What has happened is perfectly clear. His plant is drawing far more energy from the rotation of the Earth than’ was intended. It is acting as a brake, slowing our planet’s rate of axial rotation to such an extent that its internal balance has been disrupted. The results are earthquakes, tidal waves, volcanic eruptions, and storms, all of a violence hitherto unheard of. The Scanlon Tower must be destroyed—”
 
 The communication ended, and more reports of death and destruction roared from the diaphragm.
 
@@ -1952,11 +2081,11 @@ Radio, developed and refined to a point where static no longer interfered with t
 
 Conforming to the dictates of his nature, Dave Scanlon was in a nightclub at the time. The city was London, and Ws companion was a blonde. They had just arrived; but, true to his nature, Dave Scanlon was already bored. He wasn’t worried- about this circumstance, however. The music was sweet, and ^ soon as he got tight he’d feel better.
 
-When the diaphragm of the news-disseminator began to rasp, he wheeled' around lazily and listened to what the thing had to say. The information it conveyed produced no startling result in the youth. The left shoulder of his tall, angular form, sagged a bit more truculently. With a reflective air he pulled at an earlobe, and the sour expression on his face changed to a rueful, onesided grin. That was all.
+When the diaphragm of the news-disseminator began to rasp, he wheeled’ around lazily and listened to what the thing had to say. The information it conveyed produced no startling result in the youth. The left shoulder of his tall, angular form, sagged a bit more truculently. With a reflective air he pulled at an earlobe, and the sour expression on his face changed to a rueful, onesided grin. That was all.
 
 He turned to the girl. “Looks as though I’ve got a job, Evelyn,” he remarked mildly. “I’ll be seeing you some other time, maybe.”
 
-Evelyn made heated protests, to which no response was offered. Without haste, young Scanlon slouched his way to a phone booth. Once latched behind its soundproof door, he communicated with the local offices of the International News-disseminator Co., and discovered that in the past twelve hours, no message had been received from Jefferson Scanlon, alone on the arctic island of the tower. Ordinarily, this information would have been no special cause for worry; but, under existing circumstances, it looked a bit suspicious. '
+Evelyn made heated protests, to which no response was offered. Without haste, young Scanlon slouched his way to a phone booth. Once latched behind its soundproof door, he communicated with the local offices of the International News-disseminator Co., and discovered that in the past twelve hours, no message had been received from Jefferson Scanlon, alone on the arctic island of the tower. Ordinarily, this information would have been no special cause for worry; but, under existing circumstances, it looked a bit suspicious. ‘
 
 Even Dave Scanlon had his loyalties. His Uncle Jeff was the object of one of them. He was ready to make any sacrifice for him, providing that conditions involved the conceited little man in real danger, and not merely in exasperating inconvenience. Dave didn’t care whether Jeff Scanlon had inconvenience or not. In fact he had frequently been the cause for such inconvenience. But now things were different; they looked serious. Dave Scanlon was ready to respond to duty.
 
@@ -2118,7 +2247,7 @@ Except for a few scattered drops which could do no damage, no moisture entered t
 
 Jeff tried to make his mind a blank, so that he would not be conscious of the dreadful risks he was about to take. Then, drawing a deep breath through the smelly texture of the smock over his face, he got down on all fours and crept through the window.
 
-It was not even necessary for him' to leap; in fact, no such opportunity was given him. Before he was fairly at the outer lip of the circular opening, he was caught up and torn from his perch as if some aerial henchman of Eolus had seized him. His iniured shoulder was pumped severelv against the metal sash of the window, and his legs collided with painful force against the same obstacle; then he was free in that phantasmal hell of icy spray, and slumberous, cold livid fire.
+It was not even necessary for him’ to leap; in fact, no such opportunity was given him. Before he was fairly at the outer lip of the circular opening, he was caught up and torn from his perch as if some aerial henchman of Eolus had seized him. His iniured shoulder was pumped severelv against the metal sash of the window, and his legs collided with painful force against the same obstacle; then he was free in that phantasmal hell of icy spray, and slumberous, cold livid fire.
 
 No, he was not free, for he was shooting upward along the slanting path of energy as helplessly as a bit of steel sped through the loops of a helix by the magnetic force of the current passing through its spiral coils. The comparison was apt, for the power that propelled him at ever-mounting speed would not be derived solely from the blast of wet air that rose around him. It was another enigma, entwined with the many mysteries of the lavender flame.
 
@@ -2130,7 +2259,7 @@ He could look about now, sanely, through slitted lids, almost closed to keep the
 
 It was perhaps odd that any part of his mind could think of Bessie, under existhig circumstances. But he found that he could picture her now very clearly—tall, angular, austere, handsome in a majestic sort of way, and—caustic. She had laughed at his shortness, his fatness, and his Napoleonic pomposities. Always there had been in her gibes a hint of rancorless benignancy that made them all the more irritating, because it seemed somehow to emphasize the impression that she regarded him as being nothing more than a dandy little moneymaker, trivial and ridiculous and a bit pathetic in every other respect.
 
-But now, for Jeff, there was a homely sweetness about the thought of her that gave his throat the tightness of a sob. He had called her "a darned old battle-ax” on more than one occasion; but now, with feath threatening from every angle, he found that she meant more to him than anything else in life.
+But now, for Jeff, there was a homely sweetness about the thought of her that gave his throat the tightness of a sob. He had called her “a darned old battle-ax” on more than one occasion; but now, with feath threatening from every angle, he found that she meant more to him than anything else in life.
 
 But while his mind rambled thus, Jeff kept his attention centered, as well as he could, along that vast Jacob’s Ladder of un-Earthly magic that climbed into the void. Scarce daring to hope, he kept watch for Dave’s plane. Thus many seconds went by. It was colder now, for he was nearer to the emptiness of space, and most of the flying water about him had changed to finely divided ice ctystals. He did not know whether he could remain conscious much longer.
 
@@ -2142,7 +2271,7 @@ As in a dream, Jeff saw Dave’s ship edge toward his line of flight. He wasn’
 
 The financier saw the craft’s stubby wing tip slip inch by inch toward him, guided by the skillful manipulations of the pilot. The wing was within reach now, and Jeff grabbed at it automatically with freezing fingers. Then he began to edge his way inward toward the cabin.
 
-It was easier to do this than one might have expected; for Jeff was, in effect, quite weightless, with the force that propelled both him and the ship, supporting his body. Nevertheless, in fulfilling his aim, he expended almost the 'ast dregs of his expiring energy. But the door of the cabin opened in time; a pair of muscular young arms clutched him and drew him inside.
+It was easier to do this than one might have expected; for Jeff was, in effect, quite weightless, with the force that propelled both him and the ship, supporting his body. Nevertheless, in fulfilling his aim, he expended almost the ‘ast dregs of his expiring energy. But the door of the cabin opened in time; a pair of muscular young arms clutched him and drew him inside.
 
 For several minutes after that, impressions were vague and fuzzy. He knew that he was panting heavily, and that Dave was rubbing h>s limbs in an effort to restore retarded circulation. He felt under him the reassuring reality of the plush upholstery of the plane’s interior.
 
@@ -2208,11 +2337,11 @@ Franz, elderly laboratory assistant aboard the FMZ, a small, scientific air crui
 
 “It is so, sir,” he replied. “But it is fortunate that we were able to rescue you from the crumbling wreckage of Minneapolis. You should be. glad, sir, because if it hadn’t been—”
 
-“Glad?” Moharleff echoed, his bushy eyebrows arching upward. “If you had seen cracks open in the ground that engulfed streets and whole crowds of people, and if you had seen those cracks closing again like monster maws, and if you had heard the screams of the dying and had smelled the volcanic fumes and the odor of burned human flesh, you would never be glad again,, Franz."
+“Glad?” Moharleff echoed, his bushy eyebrows arching upward. “If you had seen cracks open in the ground that engulfed streets and whole crowds of people, and if you had seen those cracks closing again like monster maws, and if you had heard the screams of the dying and had smelled the volcanic fumes and the odor of burned human flesh, you would never be glad again,, Franz.”
 
 The great scientist leaned wearily against a workbench that extended along one wall of the cruiser’s laboratory. The craft was climbing swiftly through the chaotic atmosphere, after its daring swoop to the tiny landing area that was, or rather, had been, part of Mo-harleff’s suburban property.
 
-“I am sorry, Franz," he said after a moment. “I am afraid that I have shown poor self-control. No one should allow himself to become so excited, even when he has as good a cause for anger as I have. But you will forgive me, I know. What new developments have you to report?”
+“I am sorry, Franz,” he said after a moment. “I am afraid that I have shown poor self-control. No one should allow himself to become so excited, even when he has as good a cause for anger as I have. But you will forgive me, I know. What new developments have you to report?”
 
 “Several,” the assistant responded. “First, the Earth has slowed still further on its axis. The day is now a full five minutes longer than normal. Observations of the Sun’s motion prove this.”
 
@@ -2286,7 +2415,7 @@ But Franz had an Old World loyalty to his superior, as had all of Moharleff’s 
 
 “My place is with you, sir,” he said. “And I think I can speak for Gregory and Vladimir as well.”
 
-The little cruiser swept on above the boiling clouds, golden and sulfurous' under the Sun. Red volcanic flames h^ begun to dye their chaotic depths.
+The little cruiser swept on above the boiling clouds, golden and sulfurous’ under the Sun. Red volcanic flames h^ begun to dye their chaotic depths.
 
 VI
 
@@ -2380,7 +2509,7 @@ And then several news-disseminator diaphragms, belonging to receivers that were 
 
 “We are in space now, in the energy beam. We have just left the Earth. But we can never reach our destination, for the beam can last but a few seconds or minutes more. Only the tremendously stout construction of the Scanlon Tower has enable it to remain active until now.
 
-“The Earth is exploding. The action is still chiefly along the equator. It is all happening with apparent slowness and great majesty. In a way it is a beautiful spectacle. Our old Earth looks now like a huge', rosy ball of cloud, gradually expanding around its middle. Molten rocks, like sparks of fire, are hurtling up through its cloudy atmosphere. Now a large ch^^ is drifting away into space.
+“The Earth is exploding. The action is still chiefly along the equator. It is all happening with apparent slowness and great majesty. In a way it is a beautiful spectacle. Our old Earth looks now like a huge’, rosy ball of cloud, gradually expanding around its middle. Molten rocks, like sparks of fire, are hurtling up through its cloudy atmosphere. Now a large ch^^ is drifting away into space.
 
 “Neither Scanlon nor his invention is responsible for what is happening; though the latter, by retarding the Earth’s rotation and imposing a certain strain on its structure, was guilty of a guiltless fault—that of aggravating an already hopeless situation. A small cometlike body, with a tremendous force of gravity, is the real cause of Earth’s misfortune. It caused Titan, moon of Saturn, to explode, too, as some of you may remember. It contains^ a large quantity of neutronium. There was also neutronium at the center of the Earth. There is little time to explain further, but there are scientists among you who can work out a theory.
 
@@ -2414,9 +2543,13 @@ Jeff looked at the femlike lunar sprouts in the damp soil; he thought of food an
 
 Dave seemed pleased, too, for he smiled grimly. Harsh fact had made a man of an aimless trifler.
 
-And the long-dead people of another sphere might have been pleased also, had they seen the successful termination of the thing they had planned—the survival of the ' folk who were, in a sense, their children.
+And the long-dead people of another sphere might have been pleased also, had they seen the successful termination of the thing they had planned—the survival of the ‘ folk who were, in a sense, their children.
 
-A Menace in Miniature
+---
+
+a_menace_in_miniature
+
+# <a id="page148"></a>A Menace in Miniature
 
 MAcDown looked as though he was about ready to crack. His face was like molded chalk behind the transparent curve of his oxygen helmet. The pupils of his eyes were dilated with fear that was close to hysteria, as he gazed from a port of the conning tower and out across the desolate expanse where the spaceship was grounded.
 
@@ -2492,7 +2625,7 @@ From a small box inside the chest—carefully lined with felt, like a jewel cask
 
 The device was a microrobot, or, if the frade name was to be used, a Scarab. The t^k of constructing such a tiny and incredibly mtricate fabrication was a matter involving ignite skill, patience, and precision. The most powerful microscopes had to be used, and the most delicate of tools. The nervous waver of a finger, during the process, was enough to ruin much of the fragile workmanship that had so far been completed.
 
-However, in spite of all the difficulties of their manufacture, Scarabs, or microrobots, had proved very useful since their mvention. First, because they could go almost anywhere and spy on almost any activity; they had been employed in det^tive work. But their utffity had since broadened mto other fields. Mechanics inspected the not easily accessible interiors of great engines with them, and they were of value in scores of other ways. No expedition to a strange place would have felt itself adequately equipped, unless it possessed a microrobot. Al Kemy held the tiny miracle where Dr. Kurt Rolf could see it. “Maybe I’m crazy, Doc," he said hesitantly. “But I’m a kind of optimist.”
+However, in spite of all the difficulties of their manufacture, Scarabs, or microrobots, had proved very useful since their mvention. First, because they could go almost anywhere and spy on almost any activity; they had been employed in det^tive work. But their utffity had since broadened mto other fields. Mechanics inspected the not easily accessible interiors of great engines with them, and they were of value in scores of other ways. No expedition to a strange place would have felt itself adequately equipped, unless it possessed a microrobot. Al Kemy held the tiny miracle where Dr. Kurt Rolf could see it. “Maybe I’m crazy, Doc,” he said hesitantly. “But I’m a kind of optimist.”
 
 “I do not grasp at all what you mean,” Rolf stated in puzzlement. “We have used the Scarab to explore the deep crevices of Paxtonia. Professor Montridge worked its controls on the first day, before he was killed. Then there were others—Ted Rose, Boris Andriev—both dead now—and myself. We le^ed nothing of what it is that makes Paxtonia dangerous. ^e Scarab, smaU though it is, is not small enough to deal with the unknown.”
 
@@ -2642,7 +2775,11 @@ Rolf smiled. “I was almost sure you would have a change of heart, my friend,�
 
 Through the tiny hole in the wall of the conning tower flew a pinprick of hot, white light. . . •
 
-Seeds of the Dusk
+---
+
+seeds_of_the_dusk
+
+# <a id="page167"></a>Seeds of the Dusk
 
 It was a spore, microscopic in size. Its hard shell—resistant to the utter dryness of interplanetary space—harbored a tiny bit of plant protoplasm. That protoplasm, chilled almost to absolute zero, possessed no vital pulsation now—only a grim potentiality, a savage capacity for revival, that was a challenge to Fate itself.
 
@@ -2706,7 +2843,7 @@ Men. Or rather, the cold, cruel, cunning little beings who were the children of 
 
 The ltorloo, however, inhabiting their vast underground cities, had no knowledge that their planet had received an alien visitation—one which might have deadly potentialities. And in this failure to know, the little spore plant, hidden in a gully where no ltorloo foot had been set in a thousand years, was safe.
 
-Now there was nothing for it to do but grow and prepare to reproduce its kind, to be watchful for lesser enemies, and ' to develop its own peculiar powers.
+Now there was nothing for it to do but grow and prepare to reproduce its kind, to be watchful for lesser enemies, and ‘ to develop its own peculiar powers.
 
 It is not to be supposed that it must always lack, by its very nature, an understanding of physics and chemistry and biological science. It possessed no test tubes, or delicate instruments, as such things were understood by men. But it was gifted with something—call it an introspective sense—which enabled it to study in minute detail every, single chemical and physical process that went on within its own substance. It could feel not only the juices coursing sluggishly through its tissues, but it could feel, too, in a kind of atomic pattern, the change of water and carbon dioxide into starch and free oxygen.
 
@@ -2762,7 +2899,7 @@ He could guess, then, or imagine—or even know, perhaps—that here was an intr
 
 Kaw would not have been so troubled, were it not for those crumpled thousands of ant bodies, and the enigma of their death. It was clear that the ants had come to feed on the invader—but they had perished. How? By some virulent plant poison, perhaps?
 
-The conclusions which intelligence provides can produce fear where fear would otherwise be impossible. Kaw’s impulse was to seek safety in instant departure, but horror and curiosity fascinated him. Another deeper, more reasoned urge commanded him. 'When a man smells smoke in his house at night, he does not run awav; he investigates. And so it was with Kaw.
+The conclusions which intelligence provides can produce fear where fear would otherwise be impossible. Kaw’s impulse was to seek safety in instant departure, but horror and curiosity fascinated him. Another deeper, more reasoned urge commanded him. ‘When a man smells smoke in his house at night, he does not run awav; he investigates. And so it was with Kaw.
 
 He hopped forward cautiouslv toward the invader. A foot from its rough, curving side he halted. There, warily, as if about to attack a poisonous lizard, he steeled himself. Lightly and swiftlv his beak shot forward. It touched the tip of a sham snine.
 
@@ -2822,7 +2959,7 @@ Ill
 
 Zar felt irritable. He did not like the lonely surface vigil and the routine astronomical checkings that constituted his duty. All night he’d sat there at his desk with signal lights ^^^g around him, helping surface watchers at the other stations check the position of a new meteor swarm by means of crossing beams of probe rays.
 
-Angles, distances, numbers! Zar was disgusted. Why didn’t the construction crews hurry? The whole race. could have been moved to Venus long ago, and might just as well have been. For as far as Zar could see, there was no real reason to retain a hold on the burnt-out Earth. The native Venusians should have been crushed a' century back. There wasn’t any reason why this pleasant task shouldn’t have been accomplished then—no reason except stupid, official inertial
+Angles, distances, numbers! Zar was disgusted. Why didn’t the construction crews hurry? The whole race. could have been moved to Venus long ago, and might just as well have been. For as far as Zar could see, there was no real reason to retain a hold on the burnt-out Earth. The native Venusians should have been crushed a’ century back. There wasn’t any reason why this pleasant task shouldn’t have been accomplished then—no reason except stupid, official inertial
 
 The sound of a shrill bird cry, throbbing from the pickup diaphragm on the wall, did not add any sweetening potion to Zar’s humor. At first he paid no attention; but the insistent screaming of the name of his kind—“Itorlool Itorlool”—at length aroused him to angry action.
 
@@ -2834,7 +2971,7 @@ his weapon, no thought of compassion in his mind.
 
 But Kaw screamed again: “Itorloo! Loaaahl”
 
-In Zar’s language, “Loaaahl” meant “Danger!” very emphatically. Zar’s hand, bent on execution, was stayed for the moment at least. His shrewd little eyes narrowed, and from his lips there issued yammering sounds' which constituted an understandable travesty of the speech of Kaw’s kind.
+In Zar’s language, “Loaaahl” meant “Danger!” very emphatically. Zar’s hand, bent on execution, was stayed for the moment at least. His shrewd little eyes narrowed, and from his lips there issued yammering sounds’ which constituted an understandable travesty of the speech of Kaw’s kind.
 
 “Speak your own tongue, creature!” he ordered sharply. “I can understand!”
 
@@ -2846,7 +2983,7 @@ Zar might have forgotten his inherent ruthlessness where his feathered informer 
 
 Irritated, Zar raised his weapon. Kaw swept away at once, but there was no chance for him to get out of range. Invisible energy shot toward him. Black feathers were torn loose, and floated aflame in the morning breeze. Kaw gave a shrill shriek of agony and reproach. Erratically he wavered to the ground.
 
-' Zar did not even glance toward him, but retraced his way leisurely into the surface dome. An hour later, however, having received permission from his superiors, he had journeyed across those hundreds of miles to the gully beside the blue porcelain tower. And there he bent over the form of the invader. Zar was somewhat awed. Hs had never been to Mars. For two' hundred thousand years or more, no creature from Earth had ever visited that planet. The Itorloo were too practical to attempt such a useless venture, and their more recent predecessors had lacked some of the adventurous incentive required for so great and hazardous a journey.
+‘ Zar did not even glance toward him, but retraced his way leisurely into the surface dome. An hour later, however, having received permission from his superiors, he had journeyed across those hundreds of miles to the gully beside the blue porcelain tower. And there he bent over the form of the invader. Zar was somewhat awed. Hs had never been to Mars. For two’ hundred thousand years or more, no creature from Earth had ever visited that planet. The Itorloo were too practical to attempt such a useless venture, and their more recent predecessors had lacked some of the adventurous incentive required for so great and hazardous a journey.
 
 But Zar had perused old records, belonging to an era half a million years gone by. He knew that this gray-green thing was at least like the flora of ancient Mars. Into his mind, matter-of-fact for the most part, came the glimmerings of mighty romance, accentuating within him a consciousness of nameless dread, and of grand interplanetary distances.
 
@@ -3064,7 +3201,11 @@ The great surface dome where Zar, the Itorloo, had once kept watch, was already 
 
 But who knew? Out of the void to Ganymede the invaders had come. Across space to Mars. Riding light to Earth. Perhaps when the time came—when Venus was growing old . • .
 
-Hotel Cosmos
+---
+
+hotel_cosmos
+
+# <a id="page198"></a>Hotel Cosmos
 
 VIEWED casually, THE building wasn’t very remarkable. Just a beautiful, skyward sweep of glittering chromium, like many of the. other structures of twenty-third century Chicago.
 
@@ -3116,7 +3257,7 @@ Now that he was delivered to his room without slipup, Dave had no further duty w
 
 After that, nothing special happened for about an hour. Nothing special, that is, that you could really put your finger on and say, “Here’s trouble.” But ab-ruptly—so abruptly that the be^^nfig of the phenomenon might have been time almost to the second, had he glanced at his watch—old Dave felt a wave of definite uneasiness sweep over him. It was about half past eleven o’clock then.
 
-Dave ^^knck had thought himself to be one person ' without nerves; it was annoying now to find himself the victim of an unfathomable worry. He had no faith in the idea that anyone could really sense danger approaching, unless there was tangible though perhaps not easily discoverable evidence of it working on him from some quarter.
+Dave ^^knck had thought himself to be one person ‘ without nerves; it was annoying now to find himself the victim of an unfathomable worry. He had no faith in the idea that anyone could really sense danger approaching, unless there was tangible though perhaps not easily discoverable evidence of it working on him from some quarter.
 
 Checking up on himself, Dave found no such evidence, except the brooding quiet of green-lit halls, which was quite the normal thing here. The youthful attendants he met in his rounds looked strained and worried. When he greeted them they returned only surly nods, heavy with the spell of alien things. But Dave passed this off as something to be expected. And so, quite in line with his nickname of Easy Goin’, he shrugged and grinned deprecatingly.
 
@@ -3162,7 +3303,7 @@ Dave reached into his coat to tap out a brief phrase of acknowledgment. Further 
 
 He was cool enough to remember his duty first. As an officer of the Jaw it was his duty to attack trouble and try—at least try—to control it!
 
-There seemed to be many scenes of trouble here in the "hostelry, but the one far down the corridor of the Venusian section was the nearest. Four white-clad youths were down, screaming on the floor, while proxy robots wheeled and darted over them like angry hornets of gigantic size. No weapons were in evidence here, but the proxies, by hurling their own bulks swiftly, could strike furious blows against their human adversaries.
+There seemed to be many scenes of trouble here in the “hostelry, but the one far down the corridor of the Venusian section was the nearest. Four white-clad youths were down, screaming on the floor, while proxy robots wheeled and darted over them like angry hornets of gigantic size. No weapons were in evidence here, but the proxies, by hurling their own bulks swiftly, could strike furious blows against their human adversaries.
 
 Old Dave—Easy Goin’—Ledrack, rushed forward, the pistol-like device in his hand flaming vengefully. Ragged bolts of energy lanced from it blindingly, and with each blast a proxy robot clattered to the floor in glowing, superheated fragments. At least Dave couldn’t cause any real interworld complications here. These were only robots. The entities -that ruled them couldn’t be injured by their destruction.
 
@@ -3208,7 +3349,7 @@ Old Dave saw things then in his mind’s eye—things to which what was taking p
 
 Dave began to run toward the corridor where 4-2-5’s quarters were located. As he approached the room, a dim intimation of how the Antarean was. protecting himself from possible attack came to him, and with it a clearer belief in 4-2-5’s guilt. For Dave’s nerves grew more and more taut and strained as he advanced closer to where the Antarean lay concealed. It was as though old Ledrack was pushing his way deeper and deeper into a subtle aura of evil; unseen, yet no less powerful because of that. The invisible radiations beat stronger and stronger upon his nerves and brain until the murderous fury within seemed to destroy most of the coordination of his bodily movements, and to sear his brain with the fire of insanity. Whatever it was that 4-2-5 was using to stir up hell in Hotel Cosmos was also, by its disruptive effect on nerve tissue, an excellent safeguard against attack by living creatures when it was sufficiently strong.
 
-John Holman’s code buzzed once more in Dave’s ether phone. It was blurred and scratchy with static—some sort of short-range radio-barrage, doubtless, to' keep inimical proxy robots away from 4-2-5’s refuge.
+John Holman’s code buzzed once more in Dave’s ether phone. It was blurred and scratchy with static—some sort of short-range radio-barrage, doubtless, to’ keep inimical proxy robots away from 4-2-5’s refuge.
 
 Dave was scarcely able to make out the message. “In the—Lord, what’s the matter, Ledrack? We’ve got the hotel surrounded with men. I’ll be with you—minute!”
 
@@ -3234,7 +3375,7 @@ The inner door of the air lock, light in construction, shattered and crumpled at
 
 But the small globe, supported on a tripod in the center of the room, still blazed out the invisible radiations of madness, as Dave knew from his own feelings. Otherwise there was only a flicker of sparks about the tripod to betray the activity of the apparatus.
 
-With a final surge of willpower, Dave scrambled and staggered into the metal chamber, from which was pouring a reeking, hot wave of cyanogen and fluorine gases. But his vacuum armor protected him' from these poisons. His hands clutched a lever to which shreds of gray, alien flesh still clung—grasping organs which had been untouched by the destroying blast from his weapon. They were the grasping organs of a creature born in the region of another star, but in whose fathomless mind unholy ambitions, like those which come to some men, had surged restlessly, provoking sinister action.
+With a final surge of willpower, Dave scrambled and staggered into the metal chamber, from which was pouring a reeking, hot wave of cyanogen and fluorine gases. But his vacuum armor protected him’ from these poisons. His hands clutched a lever to which shreds of gray, alien flesh still clung—grasping organs which had been untouched by the destroying blast from his weapon. They were the grasping organs of a creature born in the region of another star, but in whose fathomless mind unholy ambitions, like those which come to some men, had surged restlessly, provoking sinister action.
 
 Dave pulled the lever. The activity of the apparatus died out. And the veteran guardian of Hotel Cosmos crumpled to the floor, relaxed at last, that awful straining tension gone from his body. Slimy, murky, dim-lit—this place was more repellent from the human viewpoint than a crocodile’s Stygian, fetid den. But Dave Ledrack was too utterly spent to care. Weariness and relaxation made him feel almost—well, luxurious. It was almost as though he could understand Antarean conceptions of luxury at last.
 
@@ -3256,7 +3397,11 @@ Dave knew that he had accomplished a task for which he was eminently suited. Had
 
 “Easy Goin’,” he muttered happily. “Easy Goin’ Led-rack . . .”
 
-Magician of Dream Valley
+---
+
+magician_of_dream_valley
+
+# <a id="page215"></a>Magician of Dream Valley
 
 Jack Vickers felt a twinge of dread sweep through him as he reached the top of the pass and looked down into Dream Valley. Cupped in the mountains just beyond the western rim of Mare Imbrium, the Lunar “sea”, the valley swarmed with Hexagon Lights, ancient and now vanishing miracles of the Moon. Tenuous as the fabric of an aurora, they winked and throbbed and changed their forms and their gorgeous colors like the ghosts of gigantic snowflakes.
 
@@ -3400,7 +3545,7 @@ The Sun was setting when the phosphorescent green sky-glow over Imbrium City hov
 
 By then, Jack Vickers, after a month of unnatural, driving effort, was almost dead on his feet. And Dr. Athelstane seemed to be in an even worse condition. His voice, coming through the connecting phone line, had faded away to a thin thread of insistence and determination.
 
-“Just a little farther we must go for the best and quickest results!” he was saying. “The Hexagon Lights will repeople the Moon swiftly, once the men are destroyed and the functioning of the plant gradually dies out. Then let human colonists try to rebuild their interests at Imbrium City! The Hexagon Lights had no adequate means of defense before—they had not developed, by a cryptic science of' their own, the means to fight their enemies. But now they lack only numbers!
+“Just a little farther we must go for the best and quickest results!” he was saying. “The Hexagon Lights will repeople the Moon swiftly, once the men are destroyed and the functioning of the plant gradually dies out. Then let human colonists try to rebuild their interests at Imbrium City! The Hexagon Lights had no adequate means of defense before—they had not developed, by a cryptic science of’ their own, the means to fight their enemies. But now they lack only numbers!
 
 Madness is in the emanations of their forms—madness to men! You know that, don’t you? You know that they are sentient beings, don’t you? I have tricked you, my young friend! I have tricked you! On! On—”
 
@@ -3474,7 +3619,11 @@ There was no evidence of human intrusion here, except for the ageless footprints
 
 Suddenly, though, Jack Vickers felt somehow a trifle sad. A unique and wonderful people had fought a valiant battle to live, and—had lost.
 
-The Shadow of the Veil
+---
+
+the_shadow_of_the_veil
+
+# <a id="page231"></a>The Shadow of the Veil
 
 Grid lifted ^mself out of the waves. His ponderous bulk stood there in the surf, its massive, horn-plated head hunched down suddenly, its sloping, walruslike shoulders dripping brine. In the acrid volcanic murk that floated out to sea from beyond the crags of the coast, Grud looked like some legendary demon come to life.
 
@@ -3514,7 +3663,7 @@ Grud felt a sort of thrill at sight of that reckless, insensate audacity. But he
 
 Grud gave a brief start. His huge muscles trembled. Fear was in him, but he longed to hurl himself along the same path of fury that the shattered giant had followed. At least such action would express defiance; at least it would be an attempt, however futile.
 
-But Grud could not let this impulse rule him. Not when there was perhaps another, better chance. He forced his fangs and great molars to relax their gritted pressure. He tried not to remember the odor of carrion, most of which had once formed the bodies of his comrades. Cautiously, almost cringingly, he advanced into the "lade, aware that in the next moment it was possible that he might be stricken down. But probably the god wouW at 'east converse with him first.
+But Grud could not let this impulse rule him. Not when there was perhaps another, better chance. He forced his fangs and great molars to relax their gritted pressure. He tried not to remember the odor of carrion, most of which had once formed the bodies of his comrades. Cautiously, almost cringingly, he advanced into the “lade, aware that in the next moment it was possible that he might be stricken down. But probably the god wouW at ‘east converse with him first.
 
 Humblv, before the idol, he raised his paws in submission. Still, in spite of his attitude, pride showed in him. That way, he looked like some outlandish Vercin-getorix, facing the throne of a conquering Caesar.
 
@@ -3562,7 +3711,7 @@ Muggsie gasped. “Gosh, boss!” he said. “That’s crust, ain’t it? But af
 
 Envers seemed to consider briefly, glancing at the brerch of the neutronic cannon nearby. “No,” he said at last. “Not yet anyway. We’ll just play dumb, as though we didn’t smell anything fishy. Maybe we can figure out something real impressive to do with the corpse of our visitor. Meanwhile, though, we can’t neglect the usual dose of devil-medicine. Savage psychology, you understand. Helps keep the beasts in line. Fear is the only thing that will ever soak through their thick skulls.”
 
-Whereat, Richard Envers peered into a sighting device which was part of the radiovision apparatus before him. He jabbed buttons on the instrument panel, with no more show of emotion than if he were digging a hill of potatoes. From the speaker he heard the crash of a small atomic explosion. The idol had spat death again. Three Surf Men were killed. Their comrades were howling “Re'e-Jaar-Env!” in hoarse, submissive terror.
+Whereat, Richard Envers peered into a sighting device which was part of the radiovision apparatus before him. He jabbed buttons on the instrument panel, with no more show of emotion than if he were digging a hill of potatoes. From the speaker he heard the crash of a small atomic explosion. The idol had spat death again. Three Surf Men were killed. Their comrades were howling “Re’e-Jaar-Env!” in hoarse, submissive terror.
 
 But Envers reacted only in terms of commercial satisfaction. From time immemorial, on Earth, there had been men like him, neither cruel nor kindly. They had helped to build and to wreck empires.
 
@@ -3606,7 +3755,7 @@ Now, however, he understood something previously unguessed. The Veil, and the pl
 
 Richard Envers died with a bubbling gasp that followed a dull, ghoulish thud.
 
-His killer staggered from the room. He was dizzy from his recent exposure in space. His muscles ached from the effects of expansion in the voidal vacuum, and from the freezing and thawing of his flesh. But he did not' think his revival wonderful. To him it was the natural thing. The great, coarse cells of his cold-blooded flesh were made to endure such treatment. Life is a stubborn wonder, that struggles, always, to adapt itself to environment, however unfavorable the latter may be. The condition of sudden airlessness had been new to Grud, in a way—but not . too new. For when winter came to his tropic world, it was a winter of terrible dark—and cold that froze even much of the atmosphere. There was only volcanic heat to combat that cold, and it was far from sufficient.
+His killer staggered from the room. He was dizzy from his recent exposure in space. His muscles ached from the effects of expansion in the voidal vacuum, and from the freezing and thawing of his flesh. But he did not’ think his revival wonderful. To him it was the natural thing. The great, coarse cells of his cold-blooded flesh were made to endure such treatment. Life is a stubborn wonder, that struggles, always, to adapt itself to environment, however unfavorable the latter may be. The condition of sudden airlessness had been new to Grud, in a way—but not . too new. For when winter came to his tropic world, it was a winter of terrible dark—and cold that froze even much of the atmosphere. There was only volcanic heat to combat that cold, and it was far from sufficient.
 
 “Loodah!” Grud roared in the corridor. “Loodah!” Freedom! And the sound echoed in ringing, eerie triumph through the chambers of that suspended, manmade vessel.
 
@@ -3622,9 +3771,15 @@ Yet the lives of Surf People are long, and Grud was not too young to remember th
 
 “Leedaav!” Grud growled reverently. “Leedaav!”
 
-The orbits of the Veil, and of Karud, the planet, were in the same plane. Their annual periods were not far from identical, and they moved in the same direction. Usually the two were far removed from each other, but at intervals they traveled side by side, like horses running neck to neck on a racetrack. Then the world of the Surf Men was in the dense shadow of an eclipse that did not pass away for more than one protracted year. . •
+The orbits of the Veil, and of Karud, the planet, were in the same plane. Their annual periods were not far from identical, and they moved in the same direction. Usually the two were far removed from each other, but at intervals they traveled side by side, like horses running neck to neck on a racetrack. Then the world of the Surf Men was in the dense shadow of an eclipse that did not pass away for more than one protracted year . . .
 
-The Lotus-Engine “We’ve got it started, Milt! The sun-engine’s running, after a billion years! Look! Dam it, look, Milt! . . .”
+---
+
+the_lotus-engine
+
+# <a id="page244"></a>The Lotus-Engine
+
+“We’ve got it started, Milt! The sun-engine’s running, after a billion years! Look! Dam it, look, Milt! . . .”
 
 My pal, old Russ Abfall, was dancing up and down there, in that dusty valley on the surface of Io, first large moon of the planet Jupiter. I could hear his high, cracked voice through the helmet radiophones of my spacesuit. His normally small eyes seemed very big through the window of his own headgear, as he looked back at me along the cold, arid trail.
 
@@ -3728,7 +3883,7 @@ I knew then, at least, what the mirage, or whatever you care to call it. renrese
 
 “Russ,” I gasoed. “Russ—I see a citv—like the ruins of the most ancient cities here on Io. The ones whose foundations you can hardlv trace! Down there on the plain at the end of the gorge!”
 
-I nointed with an extended arm. while T b"hh1ed on, describing what I seemed to see. I was too bewildered to think of danger.
+I nointed with an extended arm. while T b”hh1ed on, describing what I seemed to see. I was too bewildered to think of danger.
 
 Russ, beside me, gave a nervous grunt. Then he stammered: “No, I can’t make out—anything—Milt. But I feel damned—funny! . . .”
 
@@ -3740,7 +3895,7 @@ I was in a kind of drunken fuddle. The lake there, fascinated me. I saw goblin-f
 
 “Russ,” I mumbled. “The lake . . . Let’s go swimming. It’s been so damned long. Out here on Io we never could—before. Dust, and skeletons, and cold stars. That’s all we’ve been living with—for a month . . .”
 
-Well, right then Russ Abfall began to swear at me. “You loony nut!” he shrilled at last in his cracked voice. “Don’t you realize this is all a fake—a mental phantasmagoria of some kind? It's one of the enigmas of a dying race—something they must have employed in desperation! You don’t want to get mixed up any more than you are with something like that, do you? . . . That damned sun-plant—and whatever its underground wires are attached to! Visions! Hallucinations! Somehow that hidden apparatus causes them! And we can’t even guess what kind of a hellish end this thing we’ve tangled with, can have! It must be like a drug—opium or hashish! It can’t work like them of course—but . . .”
+Well, right then Russ Abfall began to swear at me. “You loony nut!” he shrilled at last in his cracked voice. “Don’t you realize this is all a fake—a mental phantasmagoria of some kind? It’s one of the enigmas of a dying race—something they must have employed in desperation! You don’t want to get mixed up any more than you are with something like that, do you? . . . That damned sun-plant—and whatever its underground wires are attached to! Visions! Hallucinations! Somehow that hidden apparatus causes them! And we can’t even guess what kind of a hellish end this thing we’ve tangled with, can have! It must be like a drug—opium or hashish! It can’t work like them of course—but . . .”
 
 He stopped and stared at me. His tone was changed utterly, when he spoke again. “Milt,” he said in wondering simplicity. “You’ve got a swimsuit on.”
 
@@ -3752,7 +3907,7 @@ His confusion was almost humorous when he looked down at himself. He swore rathe
 
 Russ’ voice was a bit odd, and far away, when he spoke: but I was sure that it, at least, was still real. Sure because of the worry in it, and the momentary groping for fact.
 
-“It isn’t there, Milt!” he was stammering. “The sun-plant. I mean . . . At least I can't see it. Can you?”
+“It isn’t there, Milt!” he was stammering. “The sun-plant. I mean . . . At least I can’t see it. Can you?”
 
 “No!” I shouted, straining, so that I would be sure to reach him. “T see iust trees . . .”
 
@@ -3776,7 +3931,7 @@ It made me feel a little silly. This wasn’t the real Chet Robbins at all. Pett
 
 But it’s easy to see what I’d started for myself. Anything was possible in niy imaginary environment. I could imagine myself Caesar or Alexander the Great, if I wanted to, and my fancies would seem perfectly real around me. Historical accuracy would depend on my limited knowledge in each case, if history hannened to be involved. For instance, I don’t know much about how Caesar’s Roman legions were organized, and their equipment is hazy to me—but still I could construct for myself a vivid living picture.
 
-I didn’t ever try Roman times more than briefly, but I tried countless other things. Pulled by a strong nostalgia, I relived fragments of my own life. I'd played football for California Tech, and I did so again, now. Saturday afternoons. Yelling crowds. Coach McKay giving us his hardboiled lectures. Fun and fight all over again. And then the training school at Vananis, Mars, where I’d learned to fly rockets. We’d had some nice blowouts—our class—in that quaint old city, which twenty-five thousand Earth people had colonized, renlacing the Martian race, dead in some ancient plague. Dances. Parties. The faces of friends.
+I didn’t ever try Roman times more than briefly, but I tried countless other things. Pulled by a strong nostalgia, I relived fragments of my own life. I’d played football for California Tech, and I did so again, now. Saturday afternoons. Yelling crowds. Coach McKay giving us his hardboiled lectures. Fun and fight all over again. And then the training school at Vananis, Mars, where I’d learned to fly rockets. We’d had some nice blowouts—our class—in that quaint old city, which twenty-five thousand Earth people had colonized, renlacing the Martian race, dead in some ancient plague. Dances. Parties. The faces of friends.
 
 Maybe it was all sort of silly. But it was relief from that lonely stay on Io, where not a real thing grew anymore, except some rock lichens. And I could enjoy luxuries I’d never had before.
 
@@ -3806,7 +3961,7 @@ Naturally I looked to Russ for explanations—because he’s smart, figuring thi
 
 Russ Abfall, probably because of his age, was in even worse shape than I was. His face, in his oxygen helmet, looked like the face of a corpse in a coffin. But he came through with the answers. He was too tired to be excited anymore. But he spoke, swiftly, tensely, in his cracked and now hoarse voice, aware that we couldn’t hold onto real things for long.
 
-“You know what reverie,' or daydreaming is, Milt?” he asked. “Naturally you do, but let me give my own definition: It’s a mental mechanism which enables one to escape from something unpleasant. If you’ve a routine kind of job that you don’t like, you generally do it while thinking about something nice.
+“You know what reverie,’ or daydreaming is, Milt?” he asked. “Naturally you do, but let me give my own definition: It’s a mental mechanism which enables one to escape from something unpleasant. If you’ve a routine kind of job that you don’t like, you generally do it while thinking about something nice.
 
 “The phenomenon that has tricked us is just a kind of reverie, enormously improved by artificial means. To understand its purpose here, you’ve got to understand the position of those last Ionians. The climate was bitterly cold. They had little food or water. The future prospect was hopeless. But still they wanted to keep going as long as they could—getting as much out of life as they could.
 
@@ -3832,7 +3987,7 @@ I saw the walls of that deep well around me, gray and stark. Tools—blast excav
 
 Russ raised his right arm. I could see, even with the spacesuit sleeve around it, that it was badly swelled. “A falling rock dropped on my wrist,” he told me. “And the pain was strong enough to get through to me. It almost woke me up, so to speak—showed me how things were. And I was scared enough to use every bit of will I had, to go the rest of the way. . . .”
 
-Well, what were we to do now? Starvation and death in that pit were staring us in the face, if we couldn’t climb out of that hole. We tried doing just this, using that crude ladder of chinks. But we could do only a few steps before dizziness and the weakness in our muscles overcame us, and we had to drop back. Then, impelled by a forlorn idea, we staggered around, half awake, searching for some sign of that Ionian reverie machine. We blasted into the walls with our excavators, but we found nothing tangible to smash—to fight. But in the dust under our booted feet, we stumbled on more mummified Ionian corpses, each elfin face smiling a happy smile which we understood now. Maybe we’d be like that soon—mummies. The tools of those Ionians were' beside them—complicated, sharp-ended rods, which may have employed some powerful principle. But they were useless now.
+Well, what were we to do now? Starvation and death in that pit were staring us in the face, if we couldn’t climb out of that hole. We tried doing just this, using that crude ladder of chinks. But we could do only a few steps before dizziness and the weakness in our muscles overcame us, and we had to drop back. Then, impelled by a forlorn idea, we staggered around, half awake, searching for some sign of that Ionian reverie machine. We blasted into the walls with our excavators, but we found nothing tangible to smash—to fight. But in the dust under our booted feet, we stumbled on more mummified Ionian corpses, each elfin face smiling a happy smile which we understood now. Maybe we’d be like that soon—mummies. The tools of those Ionians were’ beside them—complicated, sharp-ended rods, which may have employed some powerful principle. But they were useless now.
 
 And as we plied the disintegrating flame of our excavators, our wills grew tired.
 
@@ -3888,15 +4043,19 @@ It wasn’t quite over even yet—for there was that unknown thing underground, 
 
 Russ gave one look down into the hole. Then he sagged to his knees and rolled over on the rocky ground. When I tried to rouse him, he grumbled sleepily: “All over, Milt. Beat it. Nuts!” In the next instant the plucky old devil was snoring, and I had to drag him back to the ship as best I could. I was sleepy as hell. Maybe we’d slept on our feet before, but it couldn’t have been quite natural sleep.
 
-I guess that’s about all. Our trade in Ionian relics was a financial success. We’re back on earth. Russ has the lab he wanted all these years—testing new spacecraft principles. And I’m negotiating to buy some ships for my interplanetary tourist line. . . •
+I guess that’s about all. Our trade in Ionian relics was a financial success. We’re back on earth. Russ has the lab he wanted all these years—testing new spacecraft principles. And I’m negotiating to buy some ships for my interplanetary tourist line. . . .
 
-Prodigal's Aura
+---
+
+prodigals_aura
+
+# <a id="page263"></a>Prodigal’s Aura
 
 At the Jorgensen farm, it had been present for quite a while. The gnome on the parlor bookcase—molded in clay by a Venusian native—held some of it in his sly grimace. The translucent blue vase, made fifty million years ago on Mars, gracing the dining-room table, added a haunting reminder of its existence.
 
 But now, on this twentieth of December 1983, it leaped back into full life. Mattie Jorgensen—Mrs. David Jorgensen, that is—brought a letter in from the mailbox by the road. From the paper of the envelope itself, coarse in texture, and made, certainly, in a new factory on Mars—from the fiber of great lichens that thin dry winds had once blown against—the aura expressed itself as a faint pungence.
 
-The odor was smoky' and bitter. Directly or indirectly, it caused Mattie’s motherly eyes to water, when she had got back into her kitchen after a brief tussle with the Minnesota winter.
+The odor was smoky’ and bitter. Directly or indirectly, it caused Mattie’s motherly eyes to water, when she had got back into her kitchen after a brief tussle with the Minnesota winter.
 
 She looked again at the exotic stamp—blue with a white rocket on it, and with a five-dollar value and the legend, Interworld Mail, printed across its top. And out of this bit of cellulose, ink, and distant reality, there seemed to ooze more of an intangible and restless essence. No less was this true of the postmark: Belt Center, Vesta, Asteroids.
 
@@ -3998,7 +4157,7 @@ He stared at Dave with big, utterly awed eyes, and he said solemnly: “He’ll 
 
 Maxene was at the telephone—equipped with a visi-attachment over which, for feminine reasons, she did not always allow herself to be seen. And she spoke, now, with as much casualness as if today belonged to last year. She was talking to Clyde Winters, who was usually her favorite beau. Perhaps her father may have thought that her casualness showed real disinterest in what had happened at home. Or would such an idea on his part, be only the thinking of a tattered wish?
 
-“Nothing much new around here, Clyde,” she said musically. “It's really dull. Though my Uncle August is coming. Yes—from Vesta. You know—in space. Of course he’s ancient. Almost thirty. A roughneck, I suppose. Would you like to meet him? Maybe we could save him an evening, and try to find him a similar roughneck friend from our own set. Barney Coombs, for instance—the lug who plays football, and is always talking about dull things like other worlds. We could bring him out here some night. Maybe we could duck out, ourselves. But it might be better to stay—for politeness, Clyde.”
+“Nothing much new around here, Clyde,” she said musically. “It’s really dull. Though my Uncle August is coming. Yes—from Vesta. You know—in space. Of course he’s ancient. Almost thirty. A roughneck, I suppose. Would you like to meet him? Maybe we could save him an evening, and try to find him a similar roughneck friend from our own set. Barney Coombs, for instance—the lug who plays football, and is always talking about dull things like other worlds. We could bring him out here some night. Maybe we could duck out, ourselves. But it might be better to stay—for politeness, Clyde.”
 
 And David Jorgensen thought, with a certain admiration, of the deviousness of the methods of a woman—even when she was very young. Manipulating her beaux, feigning disinterest in things which were uppermost in her mind—to arouse interest. Jorgensen knew now that Maxene was in Augie’s camp, too. She was fascinated by the glamour of interplanetary distance. Almost like Bob.
 
@@ -4112,7 +4271,7 @@ David Jorgensen made contact with first-class trouble on the morning before Chri
 
 David Jorgensen winced with mental pain, with fright, and with fury. He plucked the second capsule from the snow as if it were a monstrous thing that infected the whole Earth—which might well be the case.
 
-He thought of what everyone had heard about the' plant life of Mars: Adapted, by countless ages of evolution, to an extreme climate; possessing thick skin, full of dead-air cells, as a protection against the noct^al cold; and generating its own tissue heat, as warmblooded animals do. Such things could thrive even in a Minnesota winter.
+He thought of what everyone had heard about the’ plant life of Mars: Adapted, by countless ages of evolution, to an extreme climate; possessing thick skin, full of dead-air cells, as a protection against the noct^al cold; and generating its own tissue heat, as warmblooded animals do. Such things could thrive even in a Minnesota winter.
 
 Dave got a tin can from the garage. He put the two tiny alien growths in it. Then he scouted across the windswept front yard. He found a clump of the plants at the edge of a spot of dry grass blown clear of snow. But this was only the beginning—farther on there were more clumps, and isolated growths. Beyond the highway was the whole open field. Dave, working with the same feverish haste with which he might have attacked. a fire in his barns, soon had the can full of Martian plants.
 
@@ -4122,11 +4281,11 @@ The scrape of footsteps behind him caused him to tum about like a startled cat. 
 
 David Jorgensen didn’t say a word. Circumstances had got to be too much for just talk—even very loud talk. His big fist lashed out like a hammer. Augie didn’t move quite fast enough to keep the blow from grazing his cheek. Dave’s knuckles left red welts. For a second the setup looked as though there was going to be one of those special fights—big Viking against big Viking. Dave had topped fifty some years ago; but he was all tough beef and bone.
 
-Augie’s expression was a curious mixture. His pale eyes sfiowed surprise and sadness; then the battle-light flickered in them joyfully. But it was pushed aside with regret, as his massive arms clinched with Dave’s. Something amused' took its place. Something peace-seeking, and assured. Dave did not, in his fury, see all of these swift and slight transitions; but he sensed some of them, and he saw that final look. It made him feel like a child, or like a cranky old woman, throwing a tantrum.
+Augie’s expression was a curious mixture. His pale eyes sfiowed surprise and sadness; then the battle-light flickered in them joyfully. But it was pushed aside with regret, as his massive arms clinched with Dave’s. Something amused’ took its place. Something peace-seeking, and assured. Dave did not, in his fury, see all of these swift and slight transitions; but he sensed some of them, and he saw that final look. It made him feel like a child, or like a cranky old woman, throwing a tantrum.
 
 “Hey—Dave!” Augie half-crooned and half-chuckled. “Simmer down, will you!”
 
-“Simmer down!” David Jorgensen stormed. “Simmer down when, because of your complete nincompoopish lack of responsibility, I’m in a jam with the whole Department of Agriculture? When it could mean more than fines and jail, with crops all over the world ruined? You don’t care if you’re wrecking civilization, do you? Don’t you know that all Martian plant life is carefully banned on Earth? That growing so fast, and being so-hardy, it would become a weed pest the like of which has never been seen before? That' it could bring terrible plant diseases? By goby—you’ve got cheese for brains!”
+“Simmer down!” David Jorgensen stormed. “Simmer down when, because of your complete nincompoopish lack of responsibility, I’m in a jam with the whole Department of Agriculture? When it could mean more than fines and jail, with crops all over the world ruined? You don’t care if you’re wrecking civilization, do you? Don’t you know that all Martian plant life is carefully banned on Earth? That growing so fast, and being so-hardy, it would become a weed pest the like of which has never been seen before? That’ it could bring terrible plant diseases? By goby—you’ve got cheese for brains!”
 
 You had to give Augie Larsen credit—he looked guilty for a moment. Then he brightened. “I know, I know, Dave,” he said, “but I’ll fix things—somehow. Dopey laws! Well, it’s almost Christmas Eve, Dave. It should be nice, for the kids and Mattie. Can’t we let the whole matter drop till the day after tomorrow?”
 
@@ -4210,7 +4369,7 @@ George Munz snickered at him, his withered features derisive. It was as if he we
 
 A slow, aching pang of comprehension spread through David Jorgensen’s brain. His soul, in its time of indignity, as he struggled to repair the effects of another’s callous blunders, felt naked and shamed before his enemy.
 
-“My brother-in-law!” he said. And no profane adjectives could have added one iota to the bitterness and loathing expressed by his tone. “What'll he do next?
+“My brother-in-law!” he said. And no profane adjectives could have added one iota to the bitterness and loathing expressed by his tone. “What’ll he do next?
 
 Get out of here, Raisin Face! Leave me alone! Just leave me alone—”
 
@@ -4306,7 +4465,11 @@ David Jorgensen chuckled deep in his barrel chest.
 
 “According to an old story, Mattie,” he said, “you’d still be rated as a little slow—for a woman. Tasting that apple, I mean.”
 
-The Restless Tide
+---
+
+the_restless_tide
+
+# <a id="page291"></a>The Restless Tide
 
 OuTsroE, it was two below zero by his antique Fahrenheit thermometer. He had just looked. Frost made lace-work on the plastic windowpanes, the way some people • would always think it should on New Year’s Eve. But he remembered that some had liked the thought of Florida winters better. So, fifty years ago it had been different.
 
@@ -4318,7 +4481,7 @@ She sat there on the divan, looking up at him. She reminded him somehow of cryst
 
 Her smile probed and mocked him. Yet it was gentle.
 
-“It’s like counting off before an explosion, isn’t it, Ben?" she said. “Four—three—two—one—zero/ It’s twenty-three hundred a.d. now, Benny-boy! On and on we go. Whither?”
+“It’s like counting off before an explosion, isn’t it, Ben?” she said. “Four—three—two—one—zero/ It’s twenty-three hundred a.d. now, Benny-boy! On and on we go. Whither?”
 
 Then he heard the New Year’s bells. Iron pounding iron. Bronze beating bronze. From what shaggy progenitor did the thrill of clanging metal spring? Or had it been tom-toms hewn from hollow logs and headed with rawhide first? And could the tingling reaction be any less now, with all the refined comfort, safety, and diversion which a crescendoing technology could provide? Did the chromium towers of the cities, miles high, make any difference? Or the United World, having turned war into a myth? Or the laboratories that had mastered the mysteries of youth and age? Or the space liners going to the colonial planets? Or the culture? Or, perhaps most important of all, the deeper understanding of the human psyche—its side of gentleness, its fury, and the points where its ye^arnings touched crude soil, in spite of itself?
 
@@ -4382,7 +4545,7 @@ In her outburst, Brenda looked savage, herself. Strange, wasn’t it? Her pale e
 
 Pictures crossed his mind. His sons as children, playing a tough game with toy pistols. That was an ancient part of boyhood, beyond criticism and irrepressible. Then there were the gatherings of his oldest friends. They loved peace; yet many of their most vivid reminiscences, gleefully told, were about The War. So there were paradoxes in human nature. While under streamlined living, and by the same technology that made it possible, planets could now be ripped apart and half turned to incandescent gas in a moment. If someone became sick enough of an existence that could seem pampered, tawdry, and monotonous. That was why there had to be an outlet for restlessness.
 
-Yet the recognized means confused him, too. For did you tear a woman loose from her quiet mundane moorings, without concern, and drag her into the harsh distance? Even if it had happened before? A keen edge of experience and readiness could be lost completely in a quarter-century. So to take such a course was still ' a cruelty.
+Yet the recognized means confused him, too. For did you tear a woman loose from her quiet mundane moorings, without concern, and drag her into the harsh distance? Even if it had happened before? A keen edge of experience and readiness could be lost completely in a quarter-century. So to take such a course was still ‘ a cruelty.
 
 Feeling hemmed in and bitter, he gulped the remainder of his drink. More in experiment than in earnest, he said:
 
@@ -4414,11 +4577,11 @@ He tasted the brass of panic. Its essence again were his memories of Brenda, coo
 
 “Shut up, sweetheart,” he growled. “We’re Ben and Brenda—remember? A pair.”
 
-Her startlement at this pulled her mask away, and showed that she had been frightened -and pleading. “You want to tell me that you'll not run off, Ben?” she challenged with some cynicism.
+Her startlement at this pulled her mask away, and showed that she had been frightened -and pleading. “You want to tell me that you’ll not run off, Ben?” she challenged with some cynicism.
 
 “Maybe,” he said. Thus he hedged and half yielded, still clinging to the fringe of good judgment.
 
-The sweethess of emotion blurred her reason, too; and seeing an opening, she went gladly into his arms.' For a few minutes they were like teenaged lovers once more, and it was beautiful. But had he truly expected it to last? He also had had centuries of acquiring alleged wisdom.
+The sweethess of emotion blurred her reason, too; and seeing an opening, she went gladly into his arms.’ For a few minutes they were like teenaged lovers once more, and it was beautiful. But had he truly expected it to last? He also had had centuries of acquiring alleged wisdom.
 
 Her grateful look gave way to something vaguely pleased with herself, and yet puzzled. “You’re a nice boy, Benny,” she said once with a possessive chuckle. So the pretty bubble broke. How many men in all history had had that much recompense for being too soft and civilized in love? And how primitive and subconscious was Brenda’s reaction of disinterest and petulance? It seemed to well up from inside her until what did her husband see but a spoiled, dissatisfied woman whose vigor had faded away? Here, again, decadence loomed, barring solutions in the direction of appeasement and gentleness.
 
@@ -4436,7 +4599,7 @@ Something claustrophobic urged him out under the cold stars. Around him were a f
 
 . To the southeast was the glow of New York, seventy kilometers away. It had been radiation-tainted rubbish once. But the phoenix story was no longer adequate to describe its new rise to magnificence.
 
-Fresh from hardship in some far place, he knew that his blood would have thrilled to the spectacle of its corona of light. But now his feeling was all the other way. To his present soured view, here were fifty million human grubs^-'-Critical, overstuffed, demanding, served by all the gifts of the ages, yet full of neuroses. Many years back, squalor and disease had been wiped out. Now there were not those things to fight, either. These people had only their confusions to struggle with.
+Fresh from hardship in some far place, he knew that his blood would have thrilled to the spectacle of its corona of light. But now his feeling was all the other way. To his present soured view, here were fifty million human grubs^-’-Critical, overstuffed, demanding, served by all the gifts of the ages, yet full of neuroses. Many years back, squalor and disease had been wiped out. Now there were not those things to fight, either. These people had only their confusions to struggle with.
 
 Hating them now was like hating himself. In his wild unreason he wished that he could stamp his boot heels down on all of their silly faces. He wished that atomic fire would take them, force them back to vigor and courage, or blast them into the timeless silence.
 
@@ -4548,7 +4711,7 @@ He grinned. Women were deep. More than ever he suspected that—subconsciously�
 
 It seemed that for now they had won a vast reward. Newness was all around them, and they were together again as pals and equals. They did not even have to talk to understand each other. They had the present, but they had rich memories as well. They had known contentment, luxury, pain, struggle, beauty, achievement. Life in past ages had never been so complete. It made a balanced and colorful mosaic, with a barbaric tone. Mystery, curiosity, and recklessness were in it.
 
-For a while, with both the incandescent orbiter and the real Sun beneath the horizon, it was night. Clouds obscured part of huge Saturn. In the atmosphere, expanded and thin because'of the low gravity, but rich in oxygen, lightning flashed and thunder rolled. Warm rain pelted down. But in the far third of the sky stars still blazed in the fearsome distance.
+For a while, with both the incandescent orbiter and the real Sun beneath the horizon, it was night. Clouds obscured part of huge Saturn. In the atmosphere, expanded and thin because’of the low gravity, but rich in oxygen, lightning flashed and thunder rolled. Warm rain pelted down. But in the far third of the sky stars still blazed in the fearsome distance.
 
 Lying in the darkness, Brenda spoke whimsically: “Ben . . . Will people always be half-wild nomads? Will they ever change?”
 
@@ -4564,7 +4727,11 @@ Somberness entered his mood. It thrilled and scared him. His throat tightened.
 
 “I guess folks will have to reach the stars sometime,” he said. “Or die.”
 
-Return of a Legend
+---
+
+return_of_a_legend
+
+# <a id="page309"></a>Return of a Legend
 
 Port Lambee wth its score of Nisson huts, sealed against the lifeless atmosphere, the red dust and the cold, was a shabby piece of Earth dropped onto Mars.
 
@@ -4660,7 +4827,7 @@ For the last half of the long summer the search went on; many visitors took brie
 
 Dolph Terry was dogged, but clumsy and irritable. His sister’s rugged cheerfulness and interest in her surroundings pleased Dayton.
 
-Still, at the end—due as much as anything to sheer luck—-it was Joe Dayton who captured Will Terry single-handed. It was almost autumn again. Joe flushed the scampering figure from a thicket. The boy’s limp was to Dayton’s advantage. He made a flying tackle, and the savage, grimy thing that was an 'nine-year-old human, was fighting in his grasp.
+Still, at the end—due as much as anything to sheer luck—-it was Joe Dayton who captured Will Terry single-handed. It was almost autumn again. Joe flushed the scampering figure from a thicket. The boy’s limp was to Dayton’s advantage. He made a flying tackle, and the savage, grimy thing that was an ‘nine-year-old human, was fighting in his grasp.
 
 His crooned words, finding their way through the thin texture of two air-hoods and the tenuous atmosphere between, did not soften the ferocity of those pale eyes. Such eyes can be like a blank mask anyway—not unintelligent, but expressive of a different thought plane.
 
@@ -4688,7 +4855,7 @@ The complaint of Lorring’s own tomboy eight-year-old completed the picture: �
 
 That day the savage wind moaned and the dust trains across the sky were tawny. Danny Bryant’s folks were near hysteria. In ail the foolishness of boys, there seemed nothing to equal this. Dolph Terry seemed to wonder blankly what sort of wily thing his brother had sired and trained. The visitors who had been charmed by Mars were sullen and tense. The remaining kids were scared and solemn.
 
-Doran’s eyes were big with guilt and worry. “My idea caused the trouble, Joe,” she told Dayton. “I’ve got to do something. Fve got to follow Will and bring those boys back. I can live out there if Will can."
+Doran’s eyes were big with guilt and worry. “My idea caused the trouble, Joe,” she told Dayton. “I’ve got to do something. Fve got to follow Will and bring those boys back. I can live out there if Will can.”
 
 Dayton eyed her thoughtfully. It did not seem like such a tragedy to him, except of course, for the Bryants. He could understand this love for the wild Martian desert.
 
@@ -4830,7 +4997,7 @@ Yet when old friends were recognized, in spite of the deep changes, Joe Dayton f
 
 Dr. Lorring’s tomboy daughter, a bit younger than Will,, showed a grinning dirty face through a battered air-hood and said, “Hi.”
 
-“We were' trying to follow you most of the time, Dayton,” Lorring stammered. “We hoped to find you and Doran, and maybe the Terry boy. But our tractor broke down, and we had to live off the land. While we still had the vehicle there didn’t seem much reason why Til-lie shouldn’t come along. We’d begun to give up hope of finding any of you alive.”
+“We were’ trying to follow you most of the time, Dayton,” Lorring stammered. “We hoped to find you and Doran, and maybe the Terry boy. But our tractor broke down, and we had to live off the land. While we still had the vehicle there didn’t seem much reason why Til-lie shouldn’t come along. We’d begun to give up hope of finding any of you alive.”
 
 Minutes were spent questioning and explaining. They all went into the sealed hothouse. Kettrich, the biologist, had even saved a little coffee.
 
@@ -4860,59 +5027,60 @@ Joe Dayton looked forward, gladly now, to the birth of his child on the Red Plan
 
 Joe nodded as his arm crept around her waist. To him legendary history and present fact had merged. The wind’s rustle was no longer the whisper of the dead past.
 
-Afterword
+---
 
-FROM this distance of dwindling 1977, let me first look back to the simple, rural world of the 1920s in which I grew up. There were no TV programs for entertainment or instruction. None. Such a condition may even seem inconceivable to some people now. What could folks ever do to keep spare evenings from being blank? Television still belonged definitely to science fiction. Its re^tration—if it ever took place at all!—still lay an unknown distance of long decades in the uncertain future. Radio, too, was somewhat limited; I never succeeded in building a really workable receiver myself.
+afterword
+
+# <a id="page326"></a>Afterword
+
+.fl
+<span class="smallcaps">From this distance</span> of dwindling 1977, let me first look back to the simple, rural world of the 1920s in which I grew up. There were no TV programs for entertainment or instruction. None. Such a condition may even seem inconceivable to some people now. What could folks ever do to keep spare evenings from being blank? Television still belonged definitely to science fiction. Its re^tration—if it ever took place at all!—still lay an unknown distance of long decades in the uncertain future. Radio, too, was somewhat limited; I never succeeded in building a really workable receiver myself.
 
 It was a world of chugging Model-T Fords and other primitive motor vehicles. More horses than tractors were still used for farm work. There was electricity, of course, but many country houses still used kerosene lamps for illumination; ours did. Had there been any television anywhere to look at, I think I would have run a hundred miles in sheer, unbreathing eagerness, just to behold the marvel of it.
 
 Space travel? Come on! A few people were aware, though, that there was, for instance, an eccentric rocket experimenter named Robert H. Goddard. Some believed in such activities in varying degrees. I did—fully. To me, the only difficulty was that there seemed no way to arouse enough public interest so that the obviously terrific cost necessary to bring such tiny beginnings to their most logical outcome might be met. I had no means of foreseeing that a German war effort, directed primarily for a different and destructive purpose, and later a not-entirely-sensible competition between the two superpowers, would eventually meet the bill, and thus accomplish a solid first step for outward human journeying. But in those early days, the whole subject of space travel, to most persons, was about as reasonable and productive as making mud pies.
 
-That world of then was calmer. Yet, as in the present one, there were serious menaces, and they were ancient, real, and grim. Schoolmates of mine had died smother-
+That world of then was calmer. Yet, as in the present one, there were serious menaces, and they were ancient, real, and grim. Schoolmates of mine had died <a id="page327"></a>smothering deaths from diphtheria. Tuberculosis was still a major killer; it was in my own family, and in 1931 I lost my mother to it.
 
-ing deaths from diphtheria. Tuberculosis was still a major killer; it was in my own family, and in 1931 I lost my mother to it.
+Shall I call this original environment and time of mine primitive, narrow, and barren? Often, wanting to get out of it, I felt furiously that it was. Actually, it was not nearly as bad as it could seem. I had to concede this even then. Beyond sufficient work to do, there was no dull, unfilled time. There was the quiet though never quite lonely pleasure of reading. Books from a limited, small-town library. But among them were encyclopedias which covered just about every known subject with a fair thoroughness. Astronomy, chemistry, physics, geology, history . . . Also there were special books which I acquired on my own, notably those relating to Egyptology, which has since continued to be a major interest of mine, along with world travel. And there were magazines, among them *Weird Tales* and *Amazing Stories*, for special inspiration and dreaming. While around me was an abundance of countryside, with all of its shifting moods of season, growth, dying, and renewal, for interest and study. The air smelled of such things, beyond any chance of missing them. Wind, rain, new-cut hay, manure, blizzard snow, sunshine, grain, earth, woods. In the spring, the nearby marshes swarmed with migrating redwinged blackbirds. Yes, I can wax nostalgic. Many nights, summer and winter, blazed with stars through a clear, country atmosphere. There was the whole universe, splendid and just beginning to be better understood by science. Very early I located the red spark of Mars, which, to this day, holds a particular importance to me. Just enough of its nature was known then, and theorized and romanticized about, to make me itch with longing to reach beyond all that distance to what was hidden.
 
-Shall I call this original environment and time of mine primitive, narrow, and barren? Often, wanting to get out of it, I felt furiously that it was. Actually, it was not nearly as bad as it could seem. I had to concede this even then. Beyond sufficient work to do, there was no dull, unfilled time. There was the quiet though never quite lonely pleasure of reading. Books from a limited, small-town library. But among them were encyclopedias which covered just about every known subject with a fair thoroughness. Astronomy, chemistry, physics, geology, history . . . Also there were special books which I acquired on my own, notably those relating to Egyptology, which has since continued to be a major interest of mine, along with world travel. And there were magazines, among them Weird Tales and Amazing Stories, for special inspiration and dreaming. While around me was an abundance of countryside, with all of its shifting moods of season, growth, dying, and renewal, for interest and study. The air smelled of such things, beyond any chance of missing them. Wind, rain, new-cut hay, manure, blizzard snow, sunshine, grain, earth, woods. In the spring, the nearby marshes swarmed with migrating redwinged blackbirds. Yes, I can wax nostalgic. Many nights, summer and winter, blazed with stars through a clear, country atmosphere. There was the whole universe, splendid and just beginning to be better understood by science. Very early I located the red spark of Mars, which, to this day, holds a particular importance to me. Just enough of its nature was known then, and theorized and romanticized about, to make me itch with longing to reach beyond all that distance to what was hidden.
-
-So I think that my interest in reading and writing science fiction sprang from the need to fill all that was yet unknown and fascinating with some interim substitute for reality. I rated facts higher than any imagining. Yet when facts were missing, there had to be something plausible to take their place and relieve a stress. There was ample room for such filling-in. On other planets as well as Mars. And in other ages. What would life be like on Earth, in a hundred—or a million—years? So, in due course, following and among other persons, I was compelled to try to do science fiction.
+So I think that my interest in reading and writing science fiction sprang from the need to fill all that was yet unknown and fascinating with some interim substitute for reality. I rated facts higher than any imagining. Yet when facts were missing, there had to be something plausible to take their place and relieve a stress. There was ample room for such filling-in. On other planets <a id="page328"></a>as well as Mars. And in other ages. What would life be like on Earth, in a hundred—or a million—years? So, in due course, following and among other persons, I was compelled to try to do science fiction.
 
 That early stuff of the 1930s, though perhaps crude, conveyed a certain consistent feeling. In those days there were so many things that, though speculated about as future developments, were still generally considered impossible. So, to read of and imagine doing what can’t be done, seeing what has never been seen, touching the perhaps eternally too distant and strange, had an inevitable enchantment. Therein, I think, we reach the central keynote of the science fiction of then. It has been pointed out often by others.
 
-The word for it is Wonder. This was frequently backed up by an optimism about outcomes.
+The word for it is *Wonder*. This was frequently backed up by an optimism about outcomes.
 
 I felt the wonder then. I stiff do. I continue to get a charge out of knowing that humans have actually walked on the Moon, that electronic devices are on Mars, relaying environmental data and close-up pictures; that little radio transmitters of a few watts’ power—not much more than the energy equivalent of a candle flame—transmit complex signals successfally across hundreds of mfflions of miles; that a small robot device, having accomplished its main purpose of a probing flyby past Jupiter, is now drifting on through distance and the ages to the stars. I was conditioned to that wonder in a time when such things were almost unthinkable. The effect stuck. I think I am lucky in this. It is like retaining some elusive element of poetry.
 
-But how is it for other people who came on the scene much later than I did? It is not entirely easy to grasp the viewpoint of those with so different a starting point. Some, I suppose, accept the remarkable developments that they were born to with a so-what shrug. Which is unfortunate. But there are surely many who find a . deeper appreciation, in their own way.
+But how is it for other people who came on the scene much later than I did? It is not entirely easy to grasp the viewpoint of those with so different a starting point. Some, I suppose, accept the remarkable developments that they were born to with a so-what shrug. Which is unfortunate. But there are surely many who find a deeper appreciation, in their own way.
 
-Wonder has of course declined with familiarity. Moreover, innocent op^nism seems to have all but vanished, as perhaps it should. Yet once the world spoke to itself with a quieter voice, its news having been largely by way of printed words, in newspapers. Now
-
-there is a stridency; conflicting attitudes are shrilled out and dramatized audiovisuully in a steady stream. No report or opinion allowed to cool for a few hours; there must be immediate and perhaps overvivid communication, followed often enough by howls and protest gatherings of one kind or another. Belief in the future is shaken. There is solid reason for this, surely; we have lived for a long time with the nuclear threat. Other related points of complaint also have very real substance and importance: ecology protection, pollution, carcinogenic food additives, disposal or reprocessing of nuclear wastes, population control, dwindling of natural resources . . . All of these conditions and problems should have reasonable solutions, if approached calmly. Too often there is a kind of unreasoned hysteria—without a full and balanced^ assessment of the facts involved. Certainly, for instance, with so many suns blazing for billions of years with fusion power, there is no shortage of energy in the universe. Wonder has, to a large extent, been eclipsed and replaced by fear, which often seems to become phobia. Our present world seems truly to suffer from Future Shock, having perhaps arrived too fast to where it now is for many of its inhabitants to adjust easily. But one thing is certain; there never was anything like a fully safe world; it is unlikely that there ever will be. Nor are we, I hope, made of gutless and fragile fluff, unable to meet our problems. Perhaps science fiction will help show us the way. I think we do live in a potentially wonderful, exciting, forward-looking, constructive era; it would be better if there were less complaint and demand directed only at others, and more active, calm, and thoughtful participation in the substantive things to . be done.
+Wonder has of course declined with familiarity. Moreover, innocent optimism seems to have all but vanished, as perhaps it should. Yet once the world spoke to itself with a quieter voice, its news having been largely by way of printed words, in newspapers. Now <a id="page329"></a>there is a stridency; conflicting attitudes are shrilled out and dramatized audiovisuully in a steady stream. No report or opinion allowed to cool for a few hours; there must be immediate and perhaps overvivid communication, followed often enough by howls and protest gatherings of one kind or another. Belief in the future is shaken. There is solid reason for this, surely; we have lived for a long time with the nuclear threat. Other related points of complaint also have very real substance and importance: ecology protection, pollution, carcinogenic food additives, disposal or reprocessing of nuclear wastes, population control, dwindling of natural resources . . . All of these conditions and problems should have reasonable solutions, if approached calmly. Too often there is a kind of unreasoned hysteria—without a full and balanced^ assessment of the facts involved. Certainly, for instance, with so many suns blazing for billions of years with fusion power, there is no shortage of energy in the universe. Wonder has, to a large extent, been eclipsed and replaced by fear, which often seems to become phobia. Our present world seems truly to suffer from Future Shock, having perhaps arrived too fast to where it now is for many of its inhabitants to adjust easily. But one thing is certain; there never was anything like a fully safe world; it is unlikely that there ever will be. Nor are we, I hope, made of gutless and fragile fluff, unable to meet our problems. Perhaps science fiction will help show us the way. I think we do live in a potentially wonderful, exciting, forward-looking, constructive era; it would be better if there were less complaint and demand directed only at others, and more active, calm, and thoughtful participation in the substantive things to . be done.
 
 Maybe I shouldn’t have gotten into this harangue. But I will let it stand.
 
-Now let me go back to that age of innocence and unknowingness, and try to reconstruct how it was for me as an active writer, proceeding story by story as they appear in this collection. Most of these stories lie so far back in my memory, that I can read them now almost as if they were written by somebody else—which, if one ponders the changes and modifications of the identity factors of any person over many years of time, may be nearly true.
+Now let me go back to that age of innocence and unknowingness, and try to reconstruct how it was for me as an active writer, proceeding story by story as they appear in this collection. Most of these stories lie so far back in my memory, that I can read them now almost as if they were written by somebody else—which, if one <a id="page330"></a>ponders the changes and modifications of the identity factors of any person over many years of time, may be nearly true.
 
-“Old Faithful” was written just outside of Beaver Dam, Wisconsin, early in 1932, during the deepest part of the Great Depression. I remember the time and circumstances quite well in this instance. For the winter I had gotten a job in the hemp mill, across the fields from where I lived. It was one of the rottenest jobs I’ve ever had. The mill was a corrugated-iron structure, freezing cold near the outer walls, where steel rollers spun to crush the hemp stalks and extract the fiber, and torrid-hot near the dry kiln, where the sheaves of hemp were brought from the stacks outside, to melt out the frost and dry them for processing. One trotted back and forth from kiln to rollers to feed in the stalks. The air was full of black dust. Like everyone, I was coughing and spitting. I will make no point of socioeconomic unfairness, of the fact that the pay was 17^ cents an hour, first since the purchasing power of the dollar in te^us of groceries was then far superior to that of the present, and secondly because the little company, operating at best under the marginal chance of a small profit in those times, quite likely couldn’t have paid much more. And I was lucky to have the employment.
+“Old Faithful” was written just outside of Beaver Dam, Wisconsin, early in 1932, during the deepest part of the Great Depression. I remember the time and circumstances quite well in this instance. For the winter I had gotten a job in the hemp mill, across the fields from where I lived. It was one of the rottenest jobs I’ve ever had. The mill was a corrugated-iron structure, freezing cold near the outer walls, where steel rollers spun to crush the hemp stalks and extract the fiber, and torrid-hot near the dry kiln, where the sheaves of hemp were brought from the stacks outside, to melt out the frost and dry them for processing. One trotted back and forth from kiln to rollers to feed in the stalks. The air was full of black dust. Like everyone, I was coughing and spitting. I will make no point of socioeconomic unfairness, of the fact that the pay was 17½ cents an hour, first since the purchasing power of the dollar in terms of groceries was then far superior to that of the present, and secondly because the little company, operating at best under the marginal chance of a small profit in those times, quite likely couldn’t have paid much more. And I was lucky to have the employment.
 
-The pertinent fact, however, was that it was a miserable, uncomfortable, struggling existence, from which, for me, escape into dreams was compulsive. Mars was then my favorite place for this, and certain real factors heightened this inclination and the effect. At a ten-hour workday’s end, I would slog home across the darkened fields. Was the grimy snow, extending away in shallow drifts in my flashlight beam, a polar part of that other world? It is interesting how longing to know more about something can translate ambient realities into dream elements that fit. . . . Half in fun, I might now, at this much later date, suggest another factor for my illusion. Yes, hemp—the large variety grown for its fiber—still is cannabis. Same leaf structure, same pungence, and no doubt it contains considerable of the same chemical agents as the smaller marijuana. At the mill, the extracted straw was used to fire the engine boiler. From the smokestack issued an aroma like that of buffing pot. So was I perhaps, in part, inadvertently hallucinating? . . .
+The pertinent fact, however, was that it was a miserable, uncomfortable, struggling existence, from which, for me, escape into dreams was compulsive. Mars was then my favorite place for this, and certain real factors heightened this inclination and the effect. At a ten-hour workday’s end, I would slog home across the darkened fields. Was the grimy snow, extending away in shallow drifts in my flashlight beam, a polar part of that other world? It is interesting how longing to know more about something can translate ambient realities into dream elements that fit. . . . Half in fun, I might now, at this much later date, suggest another factor for my illusion. Yes, hemp—the large variety grown for its fiber—still is cannabis. Same leaf structure, same pungence, and no doubt it contains considerable of the same chemical agents as the smaller marijuana. At the mill, the extracted straw was used to fire the engine boiler. From <a id="page331"></a>the smokestack issued an aroma like that of buffing pot. So was I perhaps, in part, inadvertently hallucinating? . . .
 
 Anyway, I needed my faithful Martian. I wanted him and his planet to be as real and possible as I could make them, according to what information and supposition were then current about Mars. Also I felt that he had to be a friend, not an enemy. And just as I longed to know about his world so he would long to know about Earth.
 
 So, evenings at home, on the dining-room table—yes, by the light of a kerosene lamp—does this seem today a curious incongruity?—“Old Faithful” was painfully written out and typed.
 
-Being by then a little doubtful of the shaky Gems-back publications, I sent the manuscript to Amazing Stories, which was also struggling to survive. I think it was well over a year before T. O’Connor Sloane, the editor, sent the story back with no comment that I remember. So I thought I had a dud, too much my own thing, and too much out of formula to interest any editor. It was only after I had sold several other yearns to the revived Astounding Stories, that I reread “Old Faithful,” and, for the heck of it, sent it to F. Orlin Tremaine, who was then the editor. It was over a month before I heard—via correspondence with somebody outside of Street and Smith Publications—that Desmond Hall, then associate editor of Astounding, had said that the story was much liked. My check arrived shortly thereafter.
+Being by then a little doubtful of the shaky Gems-back publications, I sent the manuscript to *Amazing Stories*, which was also struggling to survive. I think it was well over a year before T. O’Connor Sloane, the editor, sent the story back with no comment that I remember. So I thought I had a dud, too much my own thing, and too much out of formula to interest any editor. It was only after I had sold several other yarns to the revived *Astounding Stories*, that I reread “Old Faithful,” and, for the heck of it, sent it to F. Orlin Tremaine, who was then the editor. It was over a month before I heard—via correspondence with somebody outside of Street and Smith Publications—that Desmond Hall, then associate editor of *Astounding*, had said that the story was much liked. My check arrived shortly thereafter.
 
-So such were the uncertainties about what has since become my best-remembered yam.
+So such were the uncertainties about what has since become my best-remembered yarn.
 
-“Derelict,” done in 1935, the story of a troubled man, alone in space, and in grief, who finds a great, lonely, alien ship, deserted for unnumbered ages, I think springs in part from my losing a small Boston terrier, which was hit by a car and killed. The mood of stillness, lonesomeness, pain and readjustment are there. I was largely a loner in those days in Beaver Dam, and particularly so as regards science fiction. I was not then personally acquainted with anybody else who wrote it, or even read it more than casually. This separation from any other colleagues was to continue for quite a number of years.
+“Derelict,” done in 1935, the story of a troubled man, alone in space, and in grief, who finds a great, lonely, alien ship, deserted for unnumbered ages, I think springs in part from my losing a small Boston terrier, which was hit by a car and killed. The mood of stillness, lonesomeness, pain and readjustment are there. I was largely a loner in those days in Beaver Dam, and particularly so as regards science fiction. I was not then personally acquainted with anybody else who wrote it, or even read it more than casually. This separation from <a id="page332"></a>any other colleagues was to continue for quite a number of years.
 
 “Davey Jones’ Ambassador” was done under pleasanter circumstances than “Derelict.” I don’t remember anything particularly mentionable from the time of writing it, except that I enjoyed doing it. Also I had wanted to try something other than a space story. When it was finished I went to Mexico for the summer?
 
 As for “Godson of Almarlu”—any writer, competing to be among those whose stories are bought, of course looks for novelty that will grab the interest of the reader. can include the particular nature of a menace to be used as a basis for danger and suspense. It would have been trite just to have some ordinary, intruding sphere come crashing into the Earth. So I wanted something different. Something invisible, perhaps, yet powerful enough, gravitywise, to pull even the orbits of great planets out of shape . . . How? Well, in 1936, nobody had mentioned neutron stars that I knew of. However, there was already a theoretical substance, Neutronium, which, in pure form was supposed to weigh sixty millions tons to the cubic inch, A small bulk of that stuff, difficult to see at any distance, would still have tremendous gravity. So there it was. Did I inadvertently discover the first neutron star, before anybody else? And shall I feel proud? . . . Other than this, I had become rather tired of big, brawny, competent, utterly virtuous hero-types. So let the hero be, not that, but merely somebody to get a necessary job of humanity-saving done, unpleasant though he might be in some of his personal traits. Let the virtue lie with the dead race that had prearranged this rescue operation ages in advance. There was a haunting quality in this notion that intrigued me very much.
 
-About “A Menace in Miniature”: I suppose that everybody, at one time or another, fantasizes about becoming very small, enjoying this point of observation and experience, and perhaps re^alizing certain advantages, while also becoming aware of the changes in effect that natural laws show in regard to very small objects. For instance, a human of dust-grain size could float in the air. I did a much more complete visualization of such things as part of a novel, People Minus X, which was finally published in 1957 by Simon and Schuster.
+About “A Menace in Miniature”: I suppose that everybody, at one time or another, fantasizes about becoming very small, enjoying this point of observation and experience, and perhaps realizing certain advantages, while also becoming aware of the changes in effect that natural laws show in regard to very small objects. For instance, a human of dust-grain size could float in the air. I did a much more complete <a id="page333"></a>visualization of such things as part of a novel, *People Minus X*, which was finally published in 1957 by Simon and Schuster.
 
-Then, “Seeds of the Dusk”: I had been fooling around with the idea of a plausible vegetable-culture that, in its rather passive way, could win, perhaps after other cultures had defaulted. I had also the thought that there must be cultures in the universe that were quite different and incomparable with our own in most outward aspects; concepts such as cities, machines, or moving about in any ordinary way would not apply to these beings. Their cultural exchanges with each other would be invisible and inaudible outwardly, being along direct physical channels that would convey thoughts and images in their totality, and without the clumsy incompleteness of gesture signals or vocal speech. They would not work with hands, but by manipulating life, inventing what devices they needed, and growing them under control as parts of themselves. To make up for their own deficiencies in activity and movement otherwise, they would have an introspective sense, quite unknown to humans, by which they would observe and understand every process going on within themselves—physical, chemical, and biological; thus they would have a tool for experimentation and study quite superior to any means of our own. In this story, idea and mood—Earth in its final age—developed together. I liked the blend. Evidently others have liked it too, since “Seeds of the Dusk” is my most anthologized y^. Incidentally, it was written at 1003 Bourbon Street, New Orleans, very early in 1938. I mention this whimsically, because no doubt this old house will continue its long existence, since I am fairly sure that its pre.-Civil War origin subjects it to landmarks preservation, particularly since it is in the Vieux Carre, the old French Quarter. (I hope I am not wrong about this outcome, though I have not seen the place since!) I occupied the huge room on the lower floor, front. There were seven mirrors in it, an ornate fireplace, and a pair of double doors, which, if both fully opened—which they may never have been since 1860!—might have allowed the passage of a full load of hay without even scraping the sides. Often at night I dreamed of passing tornadoes, because the streetcar whined and growled its way past in the narrow street just outside my windows. May some shadow of my one-time presence and visionings continue to haunt that ancient Creole mansion, along with its other, more romantic memories of antebellum balls, elegant gentlemen, and beautiful ladies in hoopskirts, incongruous though my part may be!
+Then, “Seeds of the Dusk”: I had been fooling around with the idea of a plausible vegetable-culture that, in its rather passive way, could win, perhaps after other cultures had defaulted. I had also the thought that there must be cultures in the universe that were quite different and incomparable with our own in most outward aspects; concepts such as cities, machines, or moving about in any ordinary way would not apply to these beings. Their cultural exchanges with each other would be invisible and inaudible outwardly, being along direct physical channels that would convey thoughts and images in their totality, and without the clumsy incompleteness of gesture signals or vocal speech. They would not work with hands, but by manipulating life, inventing what devices they needed, and growing them under control as parts of themselves. To make up for their own deficiencies in activity and movement otherwise, they would have an introspective sense, quite unknown to humans, by which they would observe and understand every process going on within themselves—physical, chemical, and biological; thus they would have a tool for experimentation and study quite superior to any means of our own. In this story, idea and mood—Earth in its final age—developed together. I liked the blend. Evidently others have liked it too, since “Seeds of the Dusk” is my most anthologized yarn. Incidentally, it was written at 1003 Bourbon Street, New Orleans, very early in 1938. I mention this whimsically, because no doubt this old house will continue its long existence, since I am fairly sure that its pre-Civil War origin subjects it to landmarks preservation, particularly since it is in the Vieux Carré, the old French Quarter. (I hope I am not wrong about this outcome, though I have not seen the place since!) I occupied the huge room on the lower floor, front. There were seven mirrors in it, an ornate fireplace, and a pair of double doors, which, if both fully opened—which they may never have been since 1860!—might have allowed the passage of a full load of hay without even scraping the sides. Often at <a id="page334"></a>night I dreamed of passing tornadoes, because the streetcar whined and growled its way past in the narrow street just outside my windows. May some shadow of my one-time presence and visionings continue to haunt that ancient Creole mansion, along with its other, more romantic memories of antebellum balls, elegant gentlemen, and beautiful ladies in hoopskirts, incongruous though my part may be!
 
 I have only the vaguest recollection of writing “Hotel Cosmos”—perhaps I was still in Beaver Dam. Again, as always, there was an attempt at novelty of idea. And if you imagine contact and commerce among many diverse, interstellar peoples, wouldn’t such a lodging place be a logical requirement?
 
@@ -4920,17 +5088,17 @@ I have only the vaguest recollection of writing “Hotel Cosmos”—perhaps I w
 
 “The Shadow of the Veil” was done in Paris, after my wanderings had begun. Searching, as always for new ideas, I had been fooling with novel arrangements in the format of other solar systems. So why not a mass of cosmic dust in a planetary orbit, one which, periodically, at long intervals, would shadow the surface of another planet, plunging it into semidarkness and deep cold? The inhabitants would have to adapt to this cycle, giving them an advantage over intruding humans. Being generally sympathetic to the different and oppressed—in such cases where this is a valid condition—the side I took was automatic.
 
-“The Lotus-Engine” was finally assembled in Paris, too, from scribbled notes and fragments I’d jotted down and stuffed in my rucksack, during a summer of youth-hosteling around in France, Switzerland, Italy, and Hitler’s Germany. The connection with this experience may be bard to find. Actually, I wearied of trying to join up a scattering of ideas, and the story became much simpler than I had originally intended. I think the seed notion of the y^ was my rather symbolic mind image of this strange, primitive solar engine, put into operation anachronistically, after ages. There it worked again, for its ominous, mysterious purpose. So the balance of the story was a figuring out of the intent and its soothing effects. Perhaps even a terrible and pointless struggle of a people can be made to seem beautiful, if a bright dream is used as an inducement—though the dream may be false.
+“The Lotus-Engine” was finally assembled in Paris, too, from scribbled notes and fragments I’d jotted down and stuffed in my rucksack, during a summer of youth-hosteling around in France, Switzerland, Italy, and Hitler’s Germany. The connection with this experience may <a id="page335"></a>be hard to find. Actually, I wearied of trying to join up a scattering of ideas, and the story became much simpler than I had originally intended. I think the seed notion of the yarn was my rather symbolic mind image of this strange, primitive solar engine, put into operation anachronistically, after ages. There it worked again, for its ominous, mysterious purpose. So the balance of the story was a figuring out of the intent and its soothing effects. Perhaps even a terrible and pointless struggle of a people can be made to seem beautiful, if a bright dream is used as an inducement—though the dream may be false.
 
-“Prodigal’s Aura,” written in 1951, belongs to my spotty ret^ to science fiction, after a long hiatus which started with the American part of World War II. I spent most of those war years in the. Pacific, first digging storage tunnels in the mountains as a civilian employee of the U.S. Corps of Engineers, and subsequently as a marine blacksmith at Pearl Harbor Navy Yard, since my carcass had been adjudged too damaged for military service. Though I had, then, a strong preference for physical rather than desk work. “Prodigal’s Aura” came, I guess, from some very humanistic memories of distant Christmases, plus, perhaps, a remote recollection of an uncle who had gone around the world with the Fleet, after the Spanish-American War. The brief visits of this adventurer could, during my childhood, throw the household into a tizzy. By the time I did this story, my writing intentions had become much more human and intimate. I liked the change.
+“Prodigal’s Aura,” written in 1951, belongs to my spotty return to science fiction, after a long hiatus which started with the American part of World War II. I spent most of those war years in the. Pacific, first digging storage tunnels in the mountains as a civilian employee of the U.S. Corps of Engineers, and subsequently as a marine blacksmith at Pearl Harbor Navy Yard, since my carcass had been adjudged too damaged for military service. Though I had, then, a strong preference for physical rather than desk work. “Prodigal’s Aura” came, I guess, from some very humanistic memories of distant Christmases, plus, perhaps, a remote recollection of an uncle who had gone around the world with the Fleet, after the Spanish-American War. The brief visits of this adventurer could, during my childhood, throw the household into a tizzy. By the time I did this story, my writing intentions had become much more human and intimate. I liked the change.
 
-“The Restless Tide” is, in many ways, my favorite short story. To me it presents a basic, fundamental quality of mankind, cyclic in nature. There is first an enthusiasm for something, which endures for some time after its objectives have been attained. But then familiarity brings boredom and restlessness, even hatred of the thing or view once favored. Till there must be change. It scarcely matters if the reasons for the original favoring remain valid; arguments will be found to rationalize them away convincingly. It may be that primitive biology recognizes periodic change as a progressive force. Though perhaps we are truly caught between rot and fire. In this story, civilization has recognized the enduring primitiveness of the human soul, in spite of every smoothing, gentling influence. So a means has been contrived for achieving a periodic balancing of forces and impulses in a workable and humbly sensible manner.
+“The Restless Tide” is, in many ways, my favorite short story. To me it presents a basic, fundamental quality of mankind, cyclic in nature. There is first an enthusiasm for something, which endures for some time after its objectives have been attained. But then familiarity brings boredom and restlessness, even hatred of the thing or view once favored. Till there must be change. It scarcely matters if the reasons for the original favoring remain valid; arguments will be found to rationalize them away convincingly. It may be that primitive biology recognizes periodic change as a progressive force. Though perhaps we are truly caught between rot and <a id="page336"></a>fire. In this story, civilization has recognized the enduring primitiveness of the human soul, in spite of every smoothing, gentling influence. So a means has been contrived for achieving a periodic balancing of forces and impulses in a workable and humbly sensible manner.
 
-“Return of a Legend,” done in 1952, involves yet another of my versions of Mars. A little y^ of somewhat misfitting persons seeking a new place in a harsh but intriguing scene, it is one of my last stories before I closed down shop on science fiction. Like the man in “The Restless Tide,” I had been too long at something, and needed a radical change. Steadier employment, with a regular paycheck, had become a glamorous concept to me. I wanted to be a more ordinary citizen. So I became involved in technical writing.
+“Return of a Legend,” done in 1952, involves yet another of my versions of Mars. A little yarn of somewhat misfitting persons seeking a new place in a harsh but intriguing scene, it is one of my last stories before I closed down shop on science fiction. Like the man in “The Restless Tide,” I had been too long at something, and needed a radical change. Steadier employment, with a regular paycheck, had become a glamorous concept to me. I wanted to be a more ordinary citizen. So I became involved in technical writing.
 
-Except for one faltering—in 1958 when I spent three months in the island of Ibiza, off Spain, and wrote a novel, The Planet Strappers, which Pyramid published in 1961—1 stayed away from science fiction for years.
+Except for one faltering—in 1958 when I spent three months in the island of Ibiza, off Spain, and wrote a novel, *The Planet Strappers*, which Pyramid published in 1961—1 stayed away from science fiction for years.
 
-Then in 1973, while my late wife, Frieda, was ill with cancer, an impulse came to me again. So in spare time I wrote Eden - Cycle, a novel. I think it is the best I have ever done, though others may, disagree.
+Then in 1973, while my late wife, Frieda, was ill with cancer, an impulse came to me again. So in spare time I wrote *Eden Cycle*, a novel. I think it is the best I have ever done, though others may, disagree.
 
 Now retired from formal employment—at the last, I was eleven years with a manufacturer of sonar equipment for submarine detection and tracking—I find myself in a new phase. I look back a little. All in all it has been a pretty good life. Lots of contrast and changes. Not very well structured or planned on a personal level. But perhaps better, in outcomes, even, than a restless individualist deserves. Upsy-downsy. With no way of having foreseen the present, or for that matter, foreseeing tomorrow or next year. I still like to travel—I’ve just now returned from a 7000-kilometer overland reacquaintance with South America. So far I’ve not gotten to Antarctica. Who knows?—maybe I’ll make it, yet!
 
@@ -4938,36 +5106,7 @@ And I find myself refreshed for my First Interest. I’m trying to write science
 
 Wish me luck?
 
-Raymond Z. Gallun August 11, 1977
+.space.right
+Raymond Z. Gallun
+August 11, 1977
 
-RIDING THE STAR WINDS
-
-WITH
-
-■RAYMOND Z. GALLUN
-
-THE DRAMATIC VIGOR AND NARRATIVE EXUBERANCE OF THE GOLDEN AGE OF SCIENCE FICTION MAKE THESE STORIES A DELIGHT FOR READERS WHO CAN RELISH HIGH ADVENTURE, DAZZLING LEAPS OF THE IMAGINATION, AND VIVID PORTRAYALS OF HUMANS AND ALIENS CONFRONTING A UNIVERSE STRANGER THAN EITHER CAN IMAGINE.
-
-•	OLD FAITHFUL
-
-If you've got to get to Earth, hitch a ride on a comet. One of the all-time great sf stories!
-
-•	DAVY JONES’ AMBASSADOR
-
-Only the curiosity of his undersea captors kept him alive.. .at least for the moment.
-
-•	GODSON OF ALMARLU
-
-Unlimited power for all Mankind could be theirs. . . the only cost was the total destruction of Earth!
-
-•	SEEDS OFTHE DUSK
-
-The descendants of Man had their dreams of conquest-and so did the alien spores that sailed through the void toward Earth.
-
-•THE SHADOW OF THE VEIL
-
-To the natives of the primitive planet, he was a vengeful god—but there was just one thing he didn't know about them. . .
-
-Cover printed in USA
-
--AND LOTS MORE!

@@ -1,248 +1,348 @@
 ---
-identifier: 
+identifier: best_of_leigh_brackett_b000
 
-title: 
+title: The Best of Leigh Brackett
 
-creator: 
+creator: Leigh Brackett
 
-cover: 
+cover: leigh_brackett.jpg
 
-css: 
+css: classic_science_fiction.css
 
 language: en-US
 
-publisher: 
+publisher: Ballantine Books
 
-subject: 
+subject: Science Fiction / Anthology
 
 description: 
 ---
 
 rearcover
 
+.center
+THE SPLENDOR OF LEIGH BRACKETT
 
+.fl
+**HERE IN ONE EXTRAORDINARY VOLUME ARE TEN OF THE MOST DAZZLING STORIES BY THE CREATOR OF THE ONE AND ONLY ERIC JOHN STARK . . . AND OF SOME OF THE MOST EXOTIC WORLDS AND SPECTACULAR ADVENTURES IN SCIENCE FICTION.**
+
+.subtitle
+• [THE JEWEL OF BAS](the_jewel_of_bas)
+
+.smaller
+A shortcut had led two young Martian lovers to an immortal god, an android army, a gem of life—and almost certain death!
+
+.subtitle
+• [THE VEIL OF ASTELLAR](the_veil_of_astellar)
+
+.smaller
+It was the crushing terror of the Alien Beyond—a light that swallowed ships, a light that came from a world outlawed from space and time—into which one man would lead the innocents!
+
+.subtitle
+• [THE MOON THAT VANISHED](the_moon_that_vanished)
+
+.smaller
+It was a fallen Venusian satellite. Few men had ever reached it, but it had somehow drawn three tormented beings to a special madness and to an island of smiling death!
+
+.subtitle
+• [THE WOMAN FROM ALTAIR](the_woman_from_altair)
+
+.smaller
+She was David’s beautiful bride from another world—but more than love had forged her vow that not until death would they part!
+
+.smaller
+Plus <span class="subtitle">ENCHANTRESS OF VENUS,</span> one of the greatest Eric John Stark adventures of all time.
+
+.noindent
+—AND LOTS MORE!
 
 ---
 
 blurb
 
-UNGODLY REWARD
+.heading
+<a id="pagei"></a>**UNGODLY REWARD**
 
-The stranger spoke. "It is said that you found the Moonfire. It is said that you are David Heath the Earthman, captain of the Ethne."
+.space.thin
+**The stranger spoke. “It is said that you found the Moonfire. It is said that you are David Heath the Earthman, captain of the Ethne.”**
 
-Heath did not answer.
+.space.thin
+**Heath did not answer.**
 
-"Few men have ever reached the Moonfire," the Venusian said. "They were the strong ones, the men without fear."
+.space.thin
+**“Few men have ever reached the Moonfire,” the Venusian said. “They were the strong ones, the men without fear.”**
 
-f/1 / ■
+.space.thin
+**After a long while Heath whispered: “They were fools.” He was not speaking to the stranger. He had forgotten him. His dark mad gaze was fixed on something only he could see.**
 
-After a long while Heath whispered: "They were fools." He was not speaking to the stranger. He had forgotten him. His dark mad gaze was fixed on something only he could see.
+.space.thin
+**“Their ships are rotting in the weed beds of the Upper Seas. The little dragons have picked their bones. The gods know where they are now, the strong brave men who went through the Moonfire. The gods know what they are now. Not human if they live at all.” He stopped, dropped his head. “I was only in the fringe of it.”**
 
-' FOILED, OBSm r*r	—'—■
+.space.thin
+**The Venusian leaned over him. “You’re like the others, the few who have come back. But they never lived a season out. They died or killed themselves. How long have you lived?”**
 
-"Their ships are rotting in the weed beds of the Upper Seas. The little dragons have picked their bones. The gods know where they are now, the strong brave men who went through the Moonfire. The gods know what they are now. Not human if they live at all." He stopped, dropped his head. "I was only in the fringe of it."
-
-The Venusian leaned over him. "You're like the others, the few who have come back. But they never lived a season out. They died or killed themselves. How long have you lived?"
-
-Heath moaned. "Through all hell," he whispered. "Forever . . ."
-
-Watch for all the volumes in our Classic Library of Science Fiction—big, definitive collections by the true masters in the field. Each book is introduced by a well-known science-fiction writer or by a distinguished critic.
-
-NOW AVAILABLE:
-
-The Best of Stanley G. Weinbaum Introduction by Isaac Asimov The Best of Fritz Leiber Introduction by Poul Anderson The Best of Frederik Pohl Introduction by Lester del Rey The Best of Henry Kuttner Introduction by Ray Bradbury The Best of Cordwainer Smith Introduction by J. J. Pierce The Best of C. L. Moore Introduction by Lester del Rey The Best of John W. Campbell Introduction by Lester del Rey The Best of C. M. Kornbluth Introduction by Frederik Pohl The Best of Philip K. Dick Introduction by John Brunner The Best of Fredric Brown Introduction by Robert Bloch The Best of Edmond Hamilton Introduction by Leigh Brackett
-
-VOLUMES IN PREPARATION:
-
-The Best of Robert Bloch
-
-Introduction by Lester del Rey The Best of L. Sprague de Camp Introduction by Poul Anderson The Best of Raymond Z. Gallun Introduction by Frederik Pohl The Best of Murray Leinster Introduction by J. J. Pierce The Best of Hal Clement Introduction by Ben Bova The Best of James Blish Introduction by Lester del Rey
-
-COMING SOON FROM DEL REY BOOKS
-
-THE BEST OF
-
-JLai$k TS
-
-Edited and with an Introduction by
-
-EDMOND HAMILTON
-
-DEL
-
-REY
-
-A Del Rey Book
-
-BALLANTINE BOOKS • NEW YORK
-
-A Del Rey Book Published by Ballantine Books
-
-Copyright © 1977 by Leigh Brackett
-
-Introduction: “Story-teller of Many Worlds” copyright © 1977 by Edmond Hamilton
-
-All rights reserved under International and Pan-American Copyright Conventions. Published in the United States by Ballantine Books, a division of Random House, Inc., New York, and simultaneously in Canada by Ballantine Books of Canada, Ltd., Toronto, Canada.
-
-Library of Congress Catalog Card Number: 77-772 ISBN 0-345-25954-8
-
-Manufactured in the United States of America Book Club Edition: June 1977 First Edition: September 1977 Cover art by Boris Vallejo
-
-“The Jewel of Bas,” copyright © 1944 by Love Romances Publishing Company, Inc., for Planet Stories, spring 1944.
-
-“The Vanishing Venusians,” copyright © 1944 by Love Romances Publishing Company, lac., for Planet Stories, spring 1944.
-
-“The Veil of Astellar,” copyright © 1944 by Standard Magazines, Inc., for Thrilling Wonder Stories, spring 1944.
-
-“The Moon that Vanished,” copyright © 1948 by Standard Magazines, Inc., for Thrilling Wonder Stories, October 1948.
-
-“Enchantress of Venus,” copyright © 1949 by Love Romances Publishing Company, Inc., for Planet Stories, fall 1949.
-
-“The Woman from Altair,” copyright © 1951 by Better Publications, Inc., for Startling Stories, July 1951.
-
-“The Last Days of Shandakor,” copyright © 1952 by Better Publications, Inc., for Startling Stories, April 1952.
-
-“Shannach—the Last,” copyright © 1952 by Love Romances Publishing Company, Inc., for Planet Stories, November 1952.
-
-“The Tweener,” copyright © 1954 by Fantasy House, Inc., for The Magazine of Fantasy and Science Fiction, February 1955.
-
-“The Queer Ones,” copyright © 1956 by Fantasy House, Inc., for Venture Science Fiction, March 1957.
-
-
-
-
-
-To the memory of Henry Kuttner
-
-	
-
-
-
-Contents
-
-Introduction: Story-teller of Many Worlds
-
-Edmond Hamilton
-
-The Jewel of Bas
-
-The Vanishing Venusians
-
-The Veil of Astellar
-
-The Moon that Vanished
-
-Enchantress of Venus
-
-The Woman from Altair
-
-The Last Days of Shandakor
-
-Shannach—The Last
-
-The Tweener
-
-The Queer Ones
-
-Afterword	
-
-Leigh Brackett
-
-
+.space.thin
+**Heath moaned. “Through all hell,” he whispered. “Forever . . .”**
 
 ---
 
-# Story-teller of Many Worlds
+other_books
 
-The author of these stories was once, a good many years ago, a sunburned, muscular, small girl roaming the California beach in front of her grandfather’s old house and playing at being a pirate. From what her family told me, I believe she was a hardy, adventurous little tomboy. But then something happened that wafted her away to realms more fascinating than the shores of Santa Monica Bay and imagined piracy.
+<a id="pageii"></a>Watch for all the volumes in our Classic Library of Science Fiction—big, definitive collections by the true masters in the field. Each book is introduced by a well-known science-fiction writer or by a distinguished critic.
 
-The something was a chance gift to her of a copy of Edgar Rice Burroughs’ The of Mars. In that classic of wild adventure on a haunted, dying Mars, Leigh found a basis on which to build new and vaster dreams. The book was an inspiration on which, in later years, she slowly built up her own colorful Mars, the planet of the wicked Low-Canal cities and desert tribesmen and lost secrets, the world of an ancient history full of magic and mystery.
+.space.center
+**NOW AVAILABLE:**
+
+.fl
+**The Best of Stanley G. Weinbaum**
+*Introduction by Isaac Asimov*
+**The Best of Fritz Leiber**
+*Introduction by Poul Anderson*
+**The Best of Frederik Pohl**
+*Introduction by Lester del Rey*
+**The Best of Henry Kuttner**
+*Introduction by Ray Bradbury*
+**The Best of Cordwainer Smith**
+*Introduction by J. J. Pierce*
+**The Best of C. L. Moore**
+*Introduction by Lester del Rey*
+**The Best of John W. Campbell**
+*Introduction by Lester del Rey*
+**The Best of C. M. Kornbluth**
+*Introduction by Frederik Pohl*
+**The Best of Philip K. Dick**
+*Introduction by John Brunner*
+**The Best of Fredric Brown**
+*Introduction by Robert Bloch*
+**The Best of Edmond Hamilton**
+*Introduction by Leigh Brackett*
+
+.space.centert
+**VOLUMES IN PREPARATION:**
+
+**The Best of Robert Bloch**
+*Introduction by Lester del Rey*
+**The Best of L. Sprague de Camp**
+*Introduction by Poul Anderson*
+**The Best of Raymond Z. Gallun**
+*Introduction by Frederik Pohl*
+**The Best of Murray Leinster**
+*Introduction by J. J. Pierce*
+**The Best of Hal Clement**
+*Introduction by Ben Bova*
+**The Best of James Blish**
+*Introduction by Lester del Rey*
+
+.space.center
+***COMING SOON FROM DEL REY BOOKS***
+
+---
+
+titlepage
+
+# <a id="pageiii"></a>THE BEST OF<br />*Leigh Brackett*
+
+.editor
+Edited and with an Introduction by
+EDMOND HAMILTON
+
+.big_space.center
+![DEL REY](delrey.jpg)
+
+.space.center
+A Del Rey Book
+
+.center
+BALLANTINE BOOKS • NEW YORK
+
+---
+
+copyright
+
+<a id="pageiv"></a>A Del Rey Book
+Published by Ballantine Books
+
+Copyright © 1977 by Leigh Brackett
+
+Introduction: *“Story-teller of Many Worlds”* copyright © 1977 by Edmond Hamilton
+
+All rights reserved under International and Pan-American Copyright Conventions. Published in the United States by Ballantine Books, a division of Random House, Inc., New York, and simultaneously in Canada by Ballantine Books of Canada, Ltd., Toronto, Canada.
+
+Library of Congress Catalog Card Number: 77-772
+
+ISBN 0-345-25954-8
+
+Manufactured in the United States of America
+
+Book Club Edition: June 1977
+
+First Edition: September 1977
+
+Cover art by Boris Vallejo
+
+---
+
+acknowledgments
+
+.center
+<a id="pagev"></a>ACKNOWLEDGMENTS
+
+.space.revindent
+“The Jewel of Bas,” copyright © 1944 by Love Romances Publishing Company, Inc., for *Planet Stories*, spring 1944.
+
+.revindent
+“The Vanishing Venusians,” copyright © 1944 by Love Romances Publishing Company, lac., for *Planet Stories*, spring 1944.
+
+.revindent
+“The Veil of Astellar,” copyright © 1944 by Standard Magazines, Inc., for *Thrilling Wonder Stories*, spring 1944.
+
+.revindent
+“The Moon that Vanished,” copyright © 1948 by Standard Magazines, Inc., for *Thrilling Wonder Stories*, October 1948.
+
+.revindent
+“Enchantress of Venus,” copyright © 1949 by Love Romances Publishing Company, Inc., for *Planet Stories*, fall 1949.
+
+.revindent
+“The Woman from Altair,” copyright © 1951 by Better Publications, Inc., for *Startling Stories*, July 1951.
+
+.revindent
+“The Last Days of Shandakor,” copyright © 1952 by Better Publications, Inc., for *Startling Stories*, April 1952.
+
+.revindent
+“Shannach—the Last,” copyright © 1952 by Love Romances Publishing Company, Inc., for *Planet Stories*, November 1952.
+
+.revindent
+“The Tweener,” copyright © 1954 by Fantasy House, Inc., for *The Magazine of Fantasy and Science Fiction*, February 1955.
+
+.revindent
+“The Queer Ones,” copyright © 1956 by Fantasy House, Inc., for *Venture Science Fiction*, March 1957.
+
+---
+
+dedication
+
+.big_space.center
+<a id="pagevii"></a>To the memory of Henry Kuttner
+
+---
+
+contents
+
+# <a id="pageix"></a>Contents
+
+[*Introduction*: Story-teller of Many Worlds]()
+*Edmond Hamilton*
+
+.space
+[The Jewel of Bas](the_jewel_of_bas)
+
+[The Vanishing Venusians](the_vanishing_venusians)
+
+[The Veil of Astellar](the_veil_of_astellar)
+
+[The Moon that Vanished](the_moon_that_vanished)
+
+[Enchantress of Venus](enchantress_of_venus)
+
+[The Woman from Altair](the_woman_from_altair)
+
+[The Last Days of Shandakor](the_last_days_of_shandakor)
+
+[Shannach—The Last](shannach_the_last)
+
+[The Tweener](the_tweener)
+
+[The Queer Ones](the_queer_ones)
+
+[*Afterword*](afterword)
+Leigh Brackett
+
+---
+
+introduction
+
+# <a id="pagexi"></a>Story-teller of Many Worlds
+
+.fl
+<span class="smallcaps">The author of</span> these stories was once, a good many years ago, a sunburned, muscular, small girl roaming the California beach in front of her grandfather’s old house and playing at being a pirate. From what her family told me, I believe she was a hardy, adventurous little tomboy. But then something happened that wafted her away to realms more fascinating than the shores of Santa Monica Bay and imagined piracy.
+
+The something was a chance gift to her of a copy of Edgar Rice Burroughs’ *The Gods of Mars*. In that classic of wild adventure on a haunted, dying Mars, Leigh found a basis on which to build new and vaster dreams. The book was an inspiration on which, in later years, she slowly built up her own colorful Mars, the planet of the wicked Low-Canal cities and desert tribesmen and lost secrets, the world of an ancient history full of magic and mystery.
 
 After her first stories about Mars, she began to create her own Venus. This was her very own planet, with such glamorous features as the Sea of Morning Opals and the Mountains of White Cloud. She was soon writing many adventure stories about it, progressing to wholly imaginary worlds.
 
 Here I intrude a personal note. I had met and become good friends with Leigh in the summers of 1940 and 1941, which I spent in California, and when I returned to Pennsylvania I read her earliest adventure stories with great interest. I thought they were fine, swinging action stories.
 
-In a magazine a couple of years later, I read the longest of her stories thus far, “The Jewel of Bas.” Here was something that made me sit up and take notice. It
-
-was basically a thrilling adventure tale, but there had j been some changes made. In the first place, the conven- f-tional hero and heroine of such stories were gone. Instead as the chief protagonists we had Mouse and Ciaran, two wholly believable and earthy (if the term may be permitted) people. The alien landscapes were sharply realized. And, as an old writer about androids myself, I was struck by the eeriness and power of the androids she had created. I well remember that when I’d finished this story I shook my head in surprise and said, “Hey, this gal can writel”
+In a magazine a couple of years later, I read the longest of her stories thus far, “The Jewel of Bas.” Here was something that made me sit up and take notice. It <a id="pagexii"></a>was basically a thrilling adventure tale, but there had been some changes made. In the first place, the conventional hero and heroine of such stories were gone. Instead as the chief protagonists we had Mouse and Ciaran, two wholly believable and earthy (if the term may be permitted) people. The alien landscapes were sharply realized. And, as an old writer about androids myself, I was struck by the eeriness and power of the androids she had created. I well remember that when I’d finished this story I shook my head in surprise and said, “Hey, this gal can *write*!”
 
 Soon after that I read “The Veil of Astellar” and was equally impressed by that. This dark, haunting story of a man who betrayed his own people for love of an alien seemed to me—and still does—to have great power. I have always thought that the main character was modeled after Humphrey Bogart. Leigh refuses to confirm this, but I know that she was a great admirer of Bogart at that time. And each time I read this story I seem to hear the somber, unforgettable Bogart voice, as a sort of voice-over.
 
-By coincidence, soon after writing “Astellar,” Leigh was hired by Hollywood film producer Howard Hawks to work on the script of the now-classic Bogart-Bacall film, The Big Sleep . . . collaborating with the august William Faulkner, no less. From that she went on to other Hollywood film script jobs for a couple of years.
+By coincidence, soon after writing “Astellar,” Leigh was hired by Hollywood film producer Howard Hawks to work on the script of the now-classic Bogart-Bacall film, *The Big Sleep* . . . collaborating with the august William Faulkner, no less. From that she went on to other Hollywood film script jobs for a couple of years.
 
 But when I returned to California in the summer of 1946, the whole movie business had been closed down by a craft-union strike. And so by the end of 1946, when Leigh and I were married, she went back to her first love, science-fiction . . . back to Mars and Venus. And this time she created her most famous character, a great, half-wild, formidable son of Earth reared on savage Mercury—Eric John Stark, whose adventures she was to follow in later years in “The Ginger Star” series and others.
 
-One of her first stories about Stark took him to the Brackett Venus. I believe that “Enchantress of Venus” is one of the best of the Stark stories; it’s the story of a half-wild man’s struggle with the demoniac oligarchs of the Lhari, played out against that gorgeous Venusian
+One of her first stories about Stark took him to the Brackett Venus. I believe that “Enchantress of Venus” is one of the best of the Stark stories; it’s the story of a half-wild man’s struggle with the demoniac oligarchs of the Lhari, played out against that gorgeous Venusian <a id="pagexiii"></a>background. The scenes in the strange depths of the gaseous Red Sea lead inexorably toward a final struggle . . . and a final failure.
 
-background. The scenes in the strange depths of the gaseous Red Sea lead inexorably toward a final struggle . . . and a final failure.
-
-And indeed, this is a favorite and recurring theme of the Leigh Brackett stories—the theme of a strong man’s quest for a dream and of his final failure when it turns to smoke and ashes in his hands. From the hero of her early “Astellar” story, to the Jim Beckwourth of her splendid historical novel Follow the Free Wind, her heroes seek something that they can never quite attain, yet their failure is not really defeat. “The Moon That Vanished,” with its foredoomed quest for the mysterious Moonfire across the alien seas of Venus, is just such a story. And so is “Shannach—The Last,” which works up a strange sympathy for the unhuman alien whose final defeat is also victory.
+And indeed, this is a favorite and recurring theme of the Leigh Brackett stories—the theme of a strong man’s quest for a dream and of his final failure when it turns to smoke and ashes in his hands. From the hero of her early “Astellar” story, to the Jim Beckwourth of her splendid historical novel *Follow the Free Wind*, her heroes seek something that they can never quite attain, yet their failure is not really defeat. “The Moon That Vanished,” with its foredoomed quest for the mysterious Moonfire across the alien seas of Venus, is just such a story. And so is “Shannach—The Last,” which works up a strange sympathy for the unhuman alien whose final defeat is also victory.
 
 The Brackett Mercury, lacking the glamor of Venus and the haunting sadness of ancient Mars—there is no history here, and no beauty—has a certain harsh authority even so. Nature is the chief villain, and a convincingly nasty one. Those were the days when we were all writing, in accordance with the latest guesses of astronomers and scientists, about a Mercury that kept one face always to the sun and the other to space and had a Twilight Belt between these extremes of savage heat and bitter cold, where there were alternate sunsets and sunrises due to the rocking of the planet, and where life might conceivably exist. Today those concepts have been shot down by better data from probes and more advanced scientific methods. But in those days they were valid, and Leigh’s concept of a world where tremendous mountains went up literally beyond the sky, where the cliff-locked valleys were racked by violent storms and sudden rockfalls, and life was a precarious thing beset by heat and cold, thirst and starvation, is a nice little view of Hell. It was this world that molded Eric John Stark, but she used it in a number of other stories, of which “Shannach” is the best.
 
-Before leaving the other planets to return, fictionally, to Earth, Leigh wrote the last, finest, and saddest of all her Mars stories. “The Last Days of Shandakor” is a
-
-summing-up, a valedictory, of the Brackett Mars. The old glories of Mars are faded and lost, and the dreamers of Shandakor, summoning up as shadows the magnificence of the old legends, doubtless mirror the mood of the author taking leave of the wonderful world she had built up in her imagination since the time a little girl had read Burroughs on a California beach.
+Before leaving the other planets to return, fictionally, to Earth, Leigh wrote the last, finest, and saddest of all her Mars stories. “The Last Days of Shandakor” is a <a id="pagexiv"></a>summing-up, a valedictory, of the Brackett Mars. The old glories of Mars are faded and lost, and the dreamers of Shandakor, summoning up as shadows the magnificence of the old legends, doubtless mirror the mood of the author taking leave of the wonderful world she had built up in her imagination since the time a little girl had read Burroughs on a California beach.
 
 The two stories, “The Woman From Altair” and “The Queer Ones,” both take place on Earth, but with the outer universe as background. In both stories, visitants from other worlds are the key characters. Yet the two stories are done from exactly opposite viewpoints: one from the standpoint of strong sympathy with the strange visitant, the other from the viewpoint of the ordinary Earth folk who regard the visitant with fear and wonder.
 
-It was during this fictional return to Earth that Leigh wrote the most impressive of her full-length science-fiction novels. This was The Long	, a prophet-
+It was during this fictional return to Earth that Leigh wrote the most impressive of her full-length science-fiction novels. This was *The Long Tomorrow*, a prophetic tale of the world after an atomic war that has become a near classic. It originated from her interest in the Ohio village background that is now her home for half the year (the other half being spent in the California desert). When she first came to Ohio, she was greatly intrigued by the Amish folk here who continue their old, simple way of life in the midst of the modem world. This led her to remark that if modem civilization disappeared, the Amish would be perfectly fitted to live in a nonmechanical world—and that remark grew into a novel.
 
-ic tale of the world after an atomic war that has become a near classic. It originated from her interest in the Ohio village background that is now her home for half the year (the other half being spent in the California desert). When she first came to Ohio, she was greatly intrigued by the Amish folk here who continue their old, simple way of life in the midst of the modem world. This led her to remark that if modem civilization disappeared, the Amish would be perfectly fitted to live in a nonmechanical world—and that remark grew into a novel.
+I have always admired the ease with which Leigh can move from one kind of fiction to a completely different kind. In eighteen months, in 1956-57, she wrote not only *The Long Tomorrow* but also two novels of crime and suspense, *The Tiger among Us* which became an Alan Ladd movie, and *An Eye for an Eye*, which formed the pilot for the “Markham” series on television.
 
-I have always admired the ease with which Leigh can move from one kind of fiction to a completely different kind. In eighteen months, in 1956-57, she wrote not only The Long Tomorrow but also two novels of crime and suspense, The Tiger among which became an Alan Ladd movie, and An Eye for an Eye, which formed the pilot for the “Markham” series on television.
+At the end of that period, she returned to Hollywood and to her old producer, Howard Hawks, to write *Rio Bravo*, the first of a series of John Wayne action-epics <a id="pagexv"></a>she has done. The other three were *Hatari!*, an African jungle story, and *El Dorado* and *Rio Lobo*, two more big Westerns. I well remember that when she was writing *El Dorado*, there was a difference of opinion between Leigh on one side and the producer and star on the other. They wanted to repeat a scene that had been used in *Rio Bravo*, and Leigh doesn’t like to repeat. When I asked her how the argument came out, she said, “I told them it was too close to the scene in the earlier picture and that we couldn’t use it, and Howard asked surprisedly, ‘Why can’t we?’ and Duke Wayne said, ‘If it was good once, it’ll be just as good again.’ ” Leigh added, “I knew when I was outgunned . . . so I shut up and wrote the scene.”
 
-At the end of that period, she returned to Hollywood and to her old producer, Howard Hawks, to write Rio Bravo, the first of a series of John Wayne action-epics
+Through the years, Leigh has continued to work for Hollywood in feature films and television. One of her most recent feature scripts was for the Raymond Chandler novel *The Long Goodbye*. The producer had read the script of *The Big Sleep*, done decades before, and decided that Leigh Brackett could write a Chandler film better than anyone else. So she flew twice to London for conferences, and did the script here in our Ohio farmhouse.
 
-she has done. The other three were	an African
+But during all these years, she has continued to write science-fiction in between the film jobs. A film-writers strike, which gave her an unexpected vacation from Hollywood work, provided the opportunity to return to her favorite hero, Eric John Stark, in a series of novels set in a wider sphere than the old Stark stories. *The Ginger Star* and its sequels, *The Hounds of Skaith* and *The Reavers of Skaith*, launch Stark out of this little solar system into the starry universe, and the old Brackett Mars and Venus are laid aside for the gorgeous star-world of Skaith.
 
-jungle story, and El Dorado and Lobo, two more big Westerns. I well remember that when she was writing El Dorado, there was a difference of opinion between Leigh on one side and the producer and star on the other. They wanted to repeat a scene that had been used in Rio Bravo, and Leigh doesn’t like to repeat. When I asked her how the argument came out, she said, “I told them it was too close to the scene in the earlier picture and that we couldn’t use it, and Howard asked surprisedly, ‘Why can’t we?’ and Duke Wayne said, ‘If it was good once, it’ll be just as good again.’ ” Leigh added, “I knew when I was outgunned . . . so I shut up and wrote the scene.”
+I might mention that Leigh is talented in many fields other than writing. When she graduated from her girls’ school in California, she immediately got a job in another school, teaching swimming and dramatics. Each subject came easily to her. She is to this day an expert swimmer. I regret to add that also to this day she is a frustrated ham-actress.
 
-Through the years, Leigh has continued to work for Hollywood in feature films and television. One of her most recent feature scripts was for the Raymond Chandler novel The Long Goodbye. The producer had read the script of The Big Sleep, done decades before, and decided that Leigh Brackett could write a Chandler film better than anyone else. So she flew twice to London for conferences, and did the script here in our Ohio farmhouse.
-
-But during all these years, she has continued to write science-fiction in between the film jobs. A film-writers strike, which gave her an unexpected vacation from Hollywood work, provided the opportunity to return to her favorite hero, Eric John Stark, in a series of novels set in a wider sphere than the old Stark stories. The Ginger Star and its sequels, The Hounds of Skaith and The Reavers of Skaith, launch Stark out of this little solar system into the starry universe, and the old Brackett Mars and Venus are laid aside for the gorgeous star-world of Skaith.
-
-I might mention that Leigh is talented in many fields other than writing. When she graduated from her girls* school in California, she immediately got a job in another school, teaching swimming and dramatics. Each subject came easily to her. She is to this day an expert swimmer. I regret to add that also to this day she is a frustrated ham-actress.
-
-But her talents withstood a severer test when we i moved to the Middle West. We had driven east in the summer of 1949 with Henry Kuttner and C. L. Moore—two of our oldest friends, and an even earlier married-science-fiction-writing couple than ourselves. That was a trip we still treasure in memory. It contained that unforgettable moment when Henry encountered, all unaware, an elephant in darkest Iowa. . . .
+<a id="pagexvi"></a>But her talents withstood a severer test when we moved to the Middle West. We had driven east in the summer of 1949 with Henry Kuttner and C. L. Moore—two of our oldest friends, and an even earlier married-science-fiction-writing couple than ourselves. That was a trip we still treasure in memory. It contained that unforgettable moment when Henry encountered, all unaware, an elephant in darkest Iowa. . . .
 
 Once back east, in 1950, we bought a home in the country. It was an ancient little Ohio farmhouse, built in 1819, a mile outside of the quiet, New England-like village of Kinsman. We did not realize that we were i buying trouble . . . the house had been vacant and abandoned for years, it had never had electricity, and its water supply was a stone-lined well dug out sometime before the Civil War.
 
-Just as so many of today’s youngsters are doing, we set in to restore the old wreck and return to life in the woods. I remember that the grass in the front yard was a yard high. Looking out from work inside one day, I saw Leigh out there sturdily dealing with the grass. She had bought an old-fashioned scythe up in the village \ and was swinging it with abandon. By some miracle, since she had never used a scythe before, she avoided cutting off her own ankles.
+Just as so many of today’s youngsters are doing, we set in to restore the old wreck and return to life in the woods. I remember that the grass in the front yard was a yard high. Looking out from work inside one day, I saw Leigh out there sturdily dealing with the grass. She had bought an old-fashioned scythe up in the village and was swinging it with abandon. By some miracle, since she had never used a scythe before, she avoided cutting off her own ankles.
 
 That was only the beginning. In the succeeding few r years, as we strove to make a habitable dwelling out of our Early American relic, Leigh helped me roll big stones out of the yard, lay down new floors, tack up wall paneling, and on at least one occasion, she was up on the roof helping tack shingles. In between times, for fun, we roamed the old woods, gathering blackberries and wild strawberries. In the evenings, she would “put up” jars of delicious jam and other delicacies . . . and next day return early to the typewriter and her current work.
 
-I recall that in the early winter of 1966 we had returned from Hollywood, where she had been working on the film script of El Dorado. We were, in a few weeks, leaving for a long-planned trip to Egypt, Persia and the Middle East. But in the past spring we had planted parsnips and now they had to he dug out of the freezing ground before we left. As we labored with forks and spades in the half-frozen mud of the garden to dig up those blasted parsnips—which seemed to be immovable, the more we tried to lever them up, the more we levered ourselves down into the mud—I chaffed her by saying, “This is a strange interlude between Hollywood and Egypt.” She merely answered, “They’re good parsnips and they to be stored properly before we leave,” and kept right on digging.
+I recall that in the early winter of 1966 we had returned from Hollywood, where she had been working on the film script of *El Dorado*. We were, in a few weeks, leaving for a long-planned trip to Egypt, Persia and the Middle East. But in the past spring we had <a id="pagexvii"></a>planted parsnips and now they had to he dug out of the freezing ground before we left. As we labored with forks and spades in the half-frozen mud of the garden to dig up those blasted parsnips—which seemed to be immovable, the more we tried to lever them up, the more we levered ourselves down into the mud—I chaffed her by saying, “This is a strange interlude between Hollywood and Egypt.” She merely answered, “They’re good parsnips and they *have* to be stored properly before we leave,” and kept right on digging.
 
-The only outdoor activity Leigh would never engage in was hunting. I had bought a fine Sako .222 caliber rifle, ideal for potting the woodchucks that kept digging holes around the edge of our meadow. But when the time came to use it, Leigh made strong objections. She had got used to watching the woodchucks from her window, when she looked up from her typewriter, and had sort of made pets of them, and did we have to kill them? Needless to say, my fine high-powered rifle with its beautiful variable telescopic sight has never been used.
+The only outdoor activity Leigh would never engage in was hunting. I had bought a fine Sako .222 caliber rifle, ideal for potting the woodchucks that kept digging holes around the edge of our meadow. But when the time came to use it, Leigh made strong objections. She had got used to watching the woodchucks from her window, when she looked up from her typewriter, and had sort of made pets of them, and did we *have* to kill them? Needless to say, my fine high-powered rifle with its beautiful variable telescopic sight has never been used.
 
 It might seem that for two full-time professional writers to marry and set up housekeeping together would create problems. But it never did. As we both knew how hard it is to write a story, we respected each other’s work-habits from the first. When one of us goes to a workroom and to a typewriter, everything else is ignored and we don’t interrupt one another.
 
-I have sometimes been asked why we never collaborated on a story. Well, of course, during all these years we have done a good bit of what I might call unofficial collaboration. And quite recently we did our first full-dress collaboration on a story for Harlan Ellison’s Last Dangerous Visions anthology. We decided to write a stoiy that would feature our respective favorite heroes. Leigh’s favorite, of course, is Eric John Stark. My own were the Star Kings, a gaudy bunch of far-future adventurers whom I wrote about years ago. So the story came out “Stark and the Star Kings,” and will appear next year.
+I have sometimes been asked why we never collaborated on a story. Well, of course, during all these years we have done a good bit of what I might call unofficial collaboration. And quite recently we did our first full-dress collaboration on a story for Harlan Ellison’s *Last Dangerous Visions* anthology. We decided to write a story that would feature our respective favorite heroes. Leigh’s favorite, of course, is Eric John Stark. My own were the Star Kings, a gaudy bunch of far-future adventurers whom I wrote about years ago. So the story came out “Stark and the Star Kings,” and will appear next year.
 
-We found, when we first began working together,
-
-that we had quite different ways of doing a story. I was used to writing a synopsis of the plot first, and then working from that. To my astonishment, when Leigh was working on a story and I asked her, “Where is your plot?” she answered, “There isn’t any . . . I just start writing the first page and let it grow.” I exclaimed, “That is a devil of a way to write a story!” But for her, it seemed to work fine.
+We found, when we first began working together, <a id="pagexviii"></a>that we had quite different ways of doing a story. I was used to writing a synopsis of the plot first, and then working from that. To my astonishment, when Leigh was working on a story and I asked her, “Where is your plot?” she answered, “There isn’t any . . . I just start writing the first page and let it grow.” I exclaimed, “That is a devil of a way to write a story!” But for her, it seemed to work fine.
 
 We never read each other’s stories until they’re finished. The trouble is that you can get thrown off your own ideas by suggestions, however good, from the other party. Pretty soon you’re all confused and your story vanishes in a haze of contradictory elements. So we nearly always wait until we’re finished.
 
-There was one exception. When Leigh wrote Follow the Free Wind, she was a little uneasy about my reactions to it. She knew that Jim Beckwourth, the valiant mulatto who went west in the old days and became one of the great mountain-men and pathbreakers of the West, was one of my heroes. She was afraid that I’d take umbrage at something she had written about Jim. So after she finished each section of the book, she had me read that section. Each time I was able to say, “That’s perfect. . . just keep going.”
+There was one exception. When Leigh wrote *Follow the Free Wind*, she was a little uneasy about my reactions to it. She knew that Jim Beckwourth, the valiant mulatto who went west in the old days and became one of the great mountain-men and pathbreakers of the West, was one of my heroes. She was afraid that I’d take umbrage at something she had written about Jim. So after she finished each section of the book, she had me read that section. Each time I was able to say, “That’s perfect. . . just keep going.”
 
 Although I had been writing professionally a dozen years earlier than Leigh, I learned a great deal from her. My own work was usually done at high speed, and often contained hasty pages. But I soon found that having a built-in critic right in the house pulled me up short when I did something too hurried and careless.
 
 She was, and is, the kindest of critics. When I would give her my finished story to read, if it was good she was enthusiastic in her comments. But if it was less than good, she never said, “This is faulty.” Instead, she would unconsciously get a little wrinkled frown and would choose her words very carefully. She would say, “This or that minor character is very well done.” Not a word about the fact that the whole rest of the story was unsatisfactory. But I very soon got the message. And so, when I got some kindly, cautious reaction like that from her, I would simply go and write the story over again.
 
-That was very good for my writing, after all those years of high-speed production for pulp magazines. And I think, and other people have told me, that my writing improved rapidly because of it. For that—and for at least a million other things—I’m grateful to her.
+<a id="pagexix"></a>That was very good for my writing, after all those years of high-speed production for pulp magazines. And I think, and other people have told me, that my writing improved rapidly because of it. For that—and for at least a million other things—I’m grateful to her.
 
-Edmond Hamilton Kinsman, Ohio July 7,1976
-
-
+.right
+Edmond Hamilton
+Kinsman, Ohio
+July 7,1976
 
 ---
 
-# The Jewel of Bas
+the_jewel_of_bas
 
-Mouse stirred the stew in the small iron pot. There wasn’t much of it. She sniffed and said:
+# <a id="page1"></a>The Jewel of Bas
+
+.fl
+<span class="smallcaps">Mouse stirred the</span> stew in the small iron pot. There wasn’t much of it. She sniffed and said:
 
 “You could have stolen a bigger joint. We’ll go hungry before the next town.”
 
@@ -332,7 +432,7 @@ There was a shadow spreading out in the sky over Ben Beatha. It grew and widened
 
 They crouched, clinging together, not speaking, not breathing. An uneasy breeze sighed over them, moving out. Then, after a long time, the sunballs sparkled and burned again, and the shadow was gone.
 
-Ciaran dragged down an unsteady breath. He was j sweating, but where his hands and Mouse’s touched, locked together, they were cold as death.	|
+Ciaran dragged down an unsteady breath. He was j sweating, but where his hands and Mouse’s touched, locked together, they were cold as death.
 
 “What was it, Kiri?”
 
@@ -344,7 +444,7 @@ This time it was Ciaran that stopped, with the stew-pot in his hands, looking at
 
 He dropped it and jumped in front of her, pulling the wicked knife he carried from his girdle. The last thing he heard was her wild scream.
 
-But he had time enough to see. To see the creatures 1 climbing up over the crest of the ridge beside them, fast and silent and grinning, to ring them in with wands tipped at the point with opals like tiny sunballs.
+But he had time enough to see. To see the creatures climbing up over the crest of the ridge beside them, fast and silent and grinning, to ring them in with wands tipped at the point with opals like tiny sunballs.
 
 They were no taller than Mouse, but thick and muscular, built like men. Gray animal fur grew on them like
 
@@ -380,13 +480,13 @@ She looked at him. “You and your short cuts! So all that talk in the border to
 
 The Kalds warned them with their wands to stand. One of the gray brutes seemed to be listening to something that Ciaran couldn’t hear. Presently it gestured
 
-and the party started off again in a slightly different di-'
+and the party started off again in a slightly different di-’
 
 
 
 rection.
 
-After a minute or two a gully appeared out of nowhere at their feet. From up on the ridge the Forbidden ; Plains had looked perfectly flat, but the gully was fairly ' wide and cut in clean like a sword gash, hidden by a slight roll of the land. They scrambled down the steep bank and went along the bottom.
+After a minute or two a gully appeared out of nowhere at their feet. From up on the ridge the Forbidden ; Plains had looked perfectly flat, but the gully was fairly ‘ wide and cut in clean like a sword gash, hidden by a slight roll of the land. They scrambled down the steep bank and went along the bottom.
 
 Again with an uneasy qualm, Ciaran realized they were headed in the general direction of Ben Beatha.
 
@@ -534,11 +634,11 @@ Under cover of the music he explained his plan to the big red hunter, who nodded
 
 He gave them a lament, one of the wild dark things the Cimmerians sing at the bier of a chief and very appropriate to the occasion. The Kalds lounged, enjoying the rest. They weren’t watching for it, so they didn’t see, c as Ciaran did, the breathing of the word of hope around the circle.
 
-Civilized people would have given the show away. But these were bordermen, as wary and self-contained as animals. It was only in their eyes that you could see 1 anything. They got busy, under cover of their huddled r bodies and long-haired, bowed-over heads, with every buckle and pin they could muster.
+Civilized people would have given the show away. But these were bordermen, as wary and self-contained as animals. It was only in their eyes that you could see anything. They got busy, under cover of their huddled r bodies and long-haired, bowed-over heads, with every buckle and pin they could muster.
 
-Mouse and the hermit passed instructions along the 1 line, and since they were people who were used to using their hands with skill, it seemed as though a fair number of locks might get picked. The collars were left carefully in place.
+Mouse and the hermit passed instructions along the line, and since they were people who were used to using their hands with skill, it seemed as though a fair number of locks might get picked. The collars were left carefully in place.
 
-Ciaran finished his lament and was half way through ' another when the Kalds decided it was time to go.
+Ciaran finished his lament and was half way through ‘ another when the Kalds decided it was time to go.
 
 They moved in to goad the line back into position. Ciaran’s harp crashed out suddenly in angry challenge, and the close-packed circle split into a furious confusion.
 
@@ -730,7 +830,7 @@ The hermit hadn’t spoken a word, or moved a hand \ to help.
 
 It was fairly dark there underground, but not cold. In fact, it was hotter than outside, and got worse as they went down. Ciaran could hear a sound like a hundred armorers beating on shields. Only louder. There was a feeling of a lot of people moving around but not talking much, and an occasional crash or metallic screaming that Ciaran didn’t have any explanation for. He found himself not liking it.
 
-They went a fairish way on an easy down-slope, and then the light got brighter. The hunter whispered, “Careful!” and slowed down. They drifted like four ' ghosts through an archway into a glow of clear bluish light.
+They went a fairish way on an easy down-slope, and then the light got brighter. The hunter whispered, “Careful!” and slowed down. They drifted like four ‘ ghosts through an archway into a glow of clear bluish light.
 
 They stood on a narrow ledge. Just here it was hand-smoothed, but on both sides it ran in nature-eroded roughness into a jumble of stalactites and wind-galleries. Above the ledge, in near darkness, was the high roof arch, and straight ahead, there was just space. Eventually, a long way off, Ciaran made out a wall of rock.
 
@@ -902,7 +1002,7 @@ Ciaran went after her. The rubble slipped and slid, and she was already out of r
 
 Ciaran flung himself bodily over the rubbish. Out on the floor, the nearest Kalds were shaking off their daze of worship. The hermit was scrambling on all fours, like a huge gray cat.
 
-Mouse’s crimson tunic stayed just out of' reach. Ciaran threw a handful of metal fragments at her back. She turned her head and snarled at him. She didn’t see him. Almost as an automatic reflex she hurled some stuff at his face, but she didn’t even slow down. The hermit cried out, a high, eerie scream.
+Mouse’s crimson tunic stayed just out of’ reach. Ciaran threw a handful of metal fragments at her back. She turned her head and snarled at him. She didn’t see him. Almost as an automatic reflex she hurled some stuff at his face, but she didn’t even slow down. The hermit cried out, a high, eerie scream.
 
 A huge hand closed on Ciaran’s ankle and hauled him back. He fought it, jabbing with the wand he still carried. A second remorseless hand imprisoned his wrist.
 
@@ -1120,7 +1220,7 @@ At first there was only darkness. It seemed to fill a large space; Ciaran had an
 
 He was a thief and a gypsy. He made no more sound than a wisp of cloud, drifting toward it. His feet touched a broad, shallow step, and then another. He climbed, and the pearly glow grew stronger and became a curving wall of radiance.
 
-He stopped just short of touching it, on a level platform high above the floor. He squinted against its curdled, milky 'thickness, trying to see through.
+He stopped just short of touching it, on a level platform high above the floor. He squinted against its curdled, milky ‘thickness, trying to see through.
 
 Wrapped in the light, cradled and protected by it like a bird in the heart of a shining cloud, a boy slept on a couch made soft with furs and colored • silks. He was quite naked, his limbs flung out carelessly with the slim angular grace of his youth. His skin was white as milk, catching a pale warmth from the light.
 
@@ -1196,7 +1296,7 @@ Then, faint and distant, like the echo of words spoken in another world, another
 
 Don’t draw the veil. Marsali—don’t . . . / Ciaran looked up, stiffening. The boy’s lips moved. His face, the eyes still closed, was twisted in an agonv of pleading. His hands were raised, reaching, trying to hold something that slipped through his fingers like mist.
 
-Dark mist. The mist of dreams. It was still in his eyes when he opened them. Gray eyes, clouded and veiled, and then with the dream-m'St thickening into tears . . .
+Dark mist. The mist of dreams. It was still in his eyes when he opened them. Gray eyes, clouded and veiled, and then with the dream-m’St thickening into tears . . .
 
 He cried out, “Marsali!” as though his heart was ripped out of him with the breath that said it. Then he lay still on the couch, his eyes staring unfocused at the milky light, with the tears running out of them.
 
@@ -1352,7 +1452,7 @@ Ciaran’s hand struck a terrible chord from the harp, and fell away.
 
 Bas said heavily, “They’ll draw power from the grav-itic force of the planet and broadcast it the same way. It will never stop as long as the planet spins. If they finish it in time, the world will live. If they don’t . . He shrugged. “What difference does it make?”
 
-“So,” whispered Ciaran, “we have a choice of a quick death, or a lingering one. We can die free, on our own feet, or we can die slaves.” His voice rose to a full-throated shout. “God! You're no god! You’re a selfish brat sulking in a corner. All right, go back to your Marsali! And I’ll play god for a minute.”
+“So,” whispered Ciaran, “we have a choice of a quick death, or a lingering one. We can die free, on our own feet, or we can die slaves.” His voice rose to a full-throated shout. “God! You’re no god! You’re a selfish brat sulking in a corner. All right, go back to your Marsali! And I’ll play god for a minute.”
 
 He raised the harp.
 
@@ -1522,7 +1622,7 @@ Silence. And then in the pitch darkness a coal began to glow.
 
 It came closer. It grew brighter, and a smudged reflection behind and above it became the head and shoulders of Bas the Immortal.
 
-The android whispered, “Stronger! Hurry!"
+The android whispered, “Stronger! Hurry!”
 
 A yellowish hand made a quick adjustment. The Stone of Destiny burned brighter. It burst with light. It was like a sunball, stabbing its hot fury into the darkness.
 
@@ -1584,8 +1684,13 @@ Rough, tight arms on living flesh, lips that bruised and breaths that mingled, h
 
 And Ciaran didn’t envy the dark-haired boy, dreaming on the stone cross.
 
-The Vanishing Venusians
+---
 
+the_vanishing_venusians
+
+# <a id="page53"></a>The Vanishing Venusians
+
+.fl
 The breeze was steady enough, but it was not in ; hurry. It filled the lug sail just hard enough to push thi dirty weed-grown hull through the water, and no har der. Matt Harker lay alongside the tiller and counte< the trickles of sweat crawling over his nakedness, an< stared with sullen, opaque eyes into the indigo night. An ger, leashed and impotent, rose in his throat like bitte vomit.
 
 The sea—Rory McLaren’s Venusian wife called i the Sea of Morning Opals—lay unstirring, black streaked with phosphorescence. The sky hung low ove it, the thick cloud blanket of Venus that had made th Sun a half-remembered legend to the exiles from Earth Riding lights burned in the blue gloom, strung out h line. Twelve ships, thirty-eight hundred people, goin no place, trapped in the interval between birth ani death and not knowing what to do about it.
@@ -1650,7 +1755,7 @@ Ahead there was a long low hummock of muddy ground fading into tangled swamp. Be
 
 carpment that stood like a wall against the hopeful gaze of the exiles.
 
-Harker found Rory McLaren standing beside him, his arm around Viki, his wife. T'iki was one of several Venusians who had married into the Earth colony. Her skin was clear white, her hair a glowing silver, her lips vividly red! Her eyes were like the sea, changeable, full of hidden life. Just now they had that special look that the eyes of women get when they’re thinking abotrt creation. Harker looked away.
+Harker found Rory McLaren standing beside him, his arm around Viki, his wife. T’iki was one of several Venusians who had married into the Earth colony. Her skin was clear white, her hair a glowing silver, her lips vividly red! Her eyes were like the sea, changeable, full of hidden life. Just now they had that special look that the eyes of women get when they’re thinking abotrt creation. Harker looked away.
 
 McLaren said, “It’s land.”
 
@@ -1802,13 +1907,13 @@ They were not very large, the largest about the size of twelve-year-old child. T
 
 “They look more like fish,” the black man said.
 
-Harker laughed. “I’ll bet they’re both. I’ll bet they’re lannies that grew where they had to be amphibious.” 'he colonists had shortened plant-animal to planimal, nd then just planny. “I’ve seen gimmicks in the wamps that weren’t so far away from these. But jeez, et the eyes on ’em! They look human.”
+Harker laughed. “I’ll bet they’re both. I’ll bet they’re lannies that grew where they had to be amphibious.” ‘he colonists had shortened plant-animal to planimal, nd then just planny. “I’ve seen gimmicks in the wamps that weren’t so far away from these. But jeez, et the eyes on ’em! They look human.”
 
 “The shape’s human, too, almost.” McLaren shiv-red. “I wish they wouldn’t look at us that way.”
 
 Sim said, “As long as they just look. I’m not gonna /orry. . . .”
 
-They didn’t. They started to close in below the men, wimming effortlessly against the current. Some of them egan to clamber out on the low ledge behind them, 'hey were agile and graceful. There was something un-leasantly child-like about them. There were fifteen or wenty of them, and they reminded Harker of a gang of lischievous kids—only the mischief had a queer soul-;ss quality of malevolence.
+They didn’t. They started to close in below the men, wimming effortlessly against the current. Some of them egan to clamber out on the low ledge behind them, ‘hey were agile and graceful. There was something un-leasantly child-like about them. There were fifteen or wenty of them, and they reminded Harker of a gang of lischievous kids—only the mischief had a queer soul-;ss quality of malevolence.
 
 Harker led the way faster along the ledge. His knife /as drawn and he carried a short spear in his right and.
 
@@ -1854,13 +1959,7 @@ For the first time since childhood Harker was cold.
 
 The fields of burning flowers were swirled together at the base of the cliff. The golden giants cried out suddenly, a sonorous belling note, and the water was churned to blazing foam as thousands of flower-like bodies broke away and started up the cliff on suckered, spidery legs.
 
-
-
----
-
-# VANISHING VENUSIANS
-
-tflfetfi look as though it was worth trying, but Har-ker said, “Let’s get the hell on!” There was a faint light now, from the'army below. He began to run along the ledge, the others close on his heels. The flower-hounds coursed swiftly upward, and their masters swam easily below, watching.
+tflfetfi look as though it was worth trying, but Har-ker said, “Let’s get the hell on!” There was a faint light now, from the’army below. He began to run along the ledge, the others close on his heels. The flower-hounds coursed swiftly upward, and their masters swam easily below, watching.
 
 *■ The ledge dropped. Harker shot along it like a deer. Beyond the lowest dip it plunged into the tunnel whence the river came. A short tunnel, and at the far end . . .
 
@@ -2058,7 +2157,7 @@ Harker drew his knife. The forest was quiet now. Quiet but not at rest. The skin
 
 It was dawn again. He lay by the spring in the cool grass, the ashes of his fire grey and dead beside the dark stains. He felt rested, relaxed, and the fever seenaad to have gone out of him. The air was like wine.
 
-He rolled over on his back. There was a wind blow-' ing. It was a live, strong wind, with a certain smell to it. The trees were rollicking, almost shouting with pleasure. Harker breathed deeply. The smell, the pure clean edge . . .
+He rolled over on his back. There was a wind blow-’ ing. It was a live, strong wind, with a certain smell to it. The trees were rollicking, almost shouting with pleasure. Harker breathed deeply. The smell, the pure clean edge . . .
 
 Suddenly he realized that the clouds were high, higher than he had ever known them to be. The wind swept them up, and the daylight was bright, so bright that. . .
 
@@ -2130,7 +2229,7 @@ The white down dropped away from them. Their bodies were covered with countless 
 
 Button’s spoken thought cut across the image. “I have seen your thoughts, some of them, since the mo-
 
-ment you came out of the caves. I can’t understand them, but I can see our plains gashed to the raw earth "and our trees cut down and everything made ugly. If your kind came here, we would have to go. And the valley belongs to us.”
+ment you came out of the caves. I can’t understand them, but I can see our plains gashed to the raw earth “and our trees cut down and everything made ugly. If your kind came here, we would have to go. And the valley belongs to us.”
 
 Matt Harker’s brain lay still in the darkness of his skull, wary, drawn in upon itself. “It belonged to the Swimmers first.”
 
@@ -2292,15 +2391,16 @@ McLaren turned away. He waited, resting, until, as Harker had predicted, the blo
 
 He looked back toward the caves where Sim had died, and the cliffs above where he had buried what remained of Matt Harker. It seemed to him that he should say something, but no words came, only that his chest was so full he could hardly breathe. He turned mutely down the rocky pass, toward the Sea of Morning Opals and the thirty-eight hundred wanderers who had found a home.
 
-
-
 ---
 
-# The Veil of Astellar
+the_veil_of_astellar
 
-FOREWORD
+# <a id="page84"></a>The Veil of Astellar
 
-A little over a year ago, Solar Arbitrary Time, a message rocket dropped into the receiving chute at the Interworld Space Authority headquarters on Mars.
+## FOREWORD
+
+.fl
+<span class="smallcaps">A little over</span> a year ago, Solar Arbitrary Time, a message rocket dropped into the receiving chute at the Interworld Space Authority headquarters on Mars.
 
 In it was a manuscript, telling a story so strange and terrible that it was difficult to believe that any sane human being could have been guilty of such crimes.
 
@@ -2312,10 +2412,9 @@ We know its full name now—the Veil of Astellar.
 
 We know the place of its origin; a world outlawed from space and time. We know the reason for its being. Through this story, written in the agony of one man’s soul, we know these things—and we know the manner of the Veil’s destruction.
 
-I
+## I<br />CORPSE AT THE CANAL
 
-CORPSE AT THE CANAL
-
+.space
 There had been a brawl at Madam Kan’s, on the Jek-kara Low-Canal. Some little Martian glory-holer had got too high on thil, and pretty soon the spiked knuckledusters they use around there began to flash, and the little Martian had pulled his last feed-valve.
 
 They threw what was left of him out onto the stones of the embankment almost at my feet. I suppose that was why I stopped—because I had to, or trip over him. And then I stared.
@@ -2526,10 +2625,9 @@ Not often, and you learn to kick them shut, fast. But even so, Flack is the only
 
 Well, I kicked the door shut on Gallery and his crosses, and half an hour later the Queen of Jupiter blasted off for the Jovian colonies, and a landing she was never going to make.
 
-n
+## II<br />VOYAGE INTO DOOM
 
-VOYAGE INTO DOOM
-
+.space
 Nothing happened until we hit the outer fringe of the Asteroid Belt. I’d kept watch on the minds of my crew-mates, and I knew Gallery hadn’t mentioned me to anyone else. You don’t go around telling people that the guy in the next bunk gives off a yellow glow and isn’t human, unless you want to wind up in a straitjacket. Especially when such things are something you sense but can’t see, like electricity.
 
 When we came into the danger zone inside the Belt, they set the precautionary watches at the emergency locks on the passenger decks, and I was assigned to one of them. I went up to take my station.
@@ -2718,10 +2816,9 @@ I shook him off. He smiled and stepped in front of me. A big man, as big as Gall
 
 He stared at me a minute, slack-jawed, and then he began to laugh. I hit him.
 
-in
+## III<br />WAGES OF EVIL
 
-WAGES OF EVIL
-
+.space
 Flack went sprawling backward onto the lucent stone. I went by him up the curve of the ramp. I went fast, but it was already too late.
 
 The airlocks of the Queen of Jupiter opened behind me.
@@ -2780,7 +2877,7 @@ Her mind touched mine gently, with an intimate sweetness and Comfort far beyond 
 
 I don’t know how to describe Shirina. Physically she
 
-'—twTi*--..L£.L:dJ-UCC I lorUM..
+‘—twTi*--..L£.L:dJ-UCC I lorUM..
 
 was close enough to humanity. The differences in structure were more subtle than mere shape. They were—well, they were right, and exotic, and beautiful in a way there aren’t any words for.
 
@@ -2888,10 +2985,9 @@ I brought her bird-soft body into my arms and kissed her, brushing my lips acros
 
 I pulled the chain and locket from around my neck and dropped them on the floor, and we went out together, to the Cloud.
 
-IV
+## IV<br />CURTAIN OF DARKNESS
 
-CURTAIN OF DARKNESS
-
+.space
 We walked through the halls of Astellar, like people in the heart of a many-colored jewel. Halls of amber and amethyst and cinnabar, of dragon-green and gray the color of morning mist, and colors there are no names for in this dimension.
 
 The others joined us, coming from the crystal cells where they spent their time. Shirina’s people, velveteyed and gentle, with their crowns of fire-tipped antennae. They were like a living rainbow in the jewel-light of the halls.
@@ -2984,7 +3080,7 @@ I don’t know yet why they couldn’t. I guess it was because of a lot of thing
 
 Sometimes I wish they had broken me. Sometimes I wish Flack had burned me down on the purple stone.
 
-I shook off their thought-blows. I took the pounding of Flack’s big fist and the savaging of his feet and knees, and put all my strength into bending his arm. I yanked it away from me, and up and around where 1 wanted it.
+I shook off their thought-blows. I took the pounding of Flack’s big fist and the savaging of his feet and knees, and put all my strength into bending his arm. I yanked it away from me, and up and around where I wanted it.
 
 I got it there. He made his last play. He broke his heart on it, and it didn’t do him any good. I saw his eyes, stretched wide in his dark face. I can still see them.
 
@@ -3094,17 +3190,16 @@ Why did I remember? Why did I care? Why did I do what I did?
 
 Why was I ever born?
 
-
-
 ---
+
+the_moon_that_vanished
 
 # The Moon that Vanished
 
-I
+## I<br />DOWN TO THE DARKLING SEA
 
-DOWN TO THE DARKLING SEA
-
-The stranger was talking about him—the tall stranger who was a long way from his native uplands, who wore plain leather and did not belong in this swamp-coast village. He was asking questions, talking, watching.
+.fl
+<span class="smallcaps">The stranger was</span> talking about him—the tall stranger who was a long way from his native uplands, who wore plain leather and did not belong in this swamp-coast village. He was asking questions, talking, watching.
 
 David Heath knew that, in the same detached way in which he realized that he was in Kalruna’s dingy Palace of All Possible Delights, that he was very drunk but not nearly drunk enough, that he would never be drunk enough and that presently, when he passed out, he would be tossed over the back railing into the mud, where he might drown or sleep it off as he pleased.
 
@@ -3120,13 +3215,13 @@ No one came near him except the emerald-skinned girl from the deep swamps who re
 
 Except, of course, the stranger.
 
-Heath let his gaze wander. Past the long low bar where the common seamen lay on cushions of moss and skins, drinking the cheap fiery thul. Past the tables, where the captains and the mates sat, playing their endless and complicated dice games. Past the Nahali girl who danced naked in the torchlight, her body glimmering with tiny scales and as sinuous and silent in motion as the body of a snake.
+Heath let his gaze wander. Past the long low bar where the common seamen lay on cushions of moss and skins, drinking the cheap fiery *thul*. Past the tables, where the captains and the mates sat, playing their endless and complicated dice games. Past the Nahali girl who danced naked in the torchlight, her body glimmering with tiny scales and as sinuous and silent in motion as the body of a snake.
 
 The single huge room was open on three sides to the steaming night. It was there that Heath’s gaze went at last. Outside, to the darkness and the sea, because they had been his life and he loved them.
 
 Darkness on Venus is not like the darkness of Earth or Mars. The planet is hungry for light and will not let it go. The face of Venus never sees the sun but even at night the hope and the memory of it are there, trapped in the eternal clouds.
 
-The air is the colour of indigo and it carries its own pale glow. Heath lay watching how the slow hot wind made drifts of light among the trees, touched the muddy harbor beaches with a wavering gleam and blended into the restless phosphorescence of the Sea of Morning Opals. Half a mile south the river Omaz
+The air is the colour of indigo and it carries its own pale glow. Heath lay watching how the slow hot wind made drifts of light among the *liha-*trees, touched the muddy harbor beaches with a wavering gleam and blended into the restless phosphorescence of the Sea of Morning Opals. Half a mile south the river Omaz
 
 flowed silently down, still tainted with the reek of the „ Deep Swamps.
 
@@ -3144,7 +3239,7 @@ Heath’s body, half naked in a native kilt, began to twitch, then to move in sp
 
 Suddenly the little dragon raised its wings and voiced a hissing scream.
 
-Heath’s nightmare world rocked around him, riven with loud sounds. He was mad with fear, he was dying, vast striding shapes thronged toward him out of a shining mist. His body was shaken, cracking, frail bones bursting into powder, his heart tearing out of him, his brain a part of the mist, shining, burning. He tore the mask from his face and cried out a name, Ethnef, and sat up—and his eyes were wide open, blind and deep.
+Heath’s nightmare world rocked around him, riven with loud sounds. He was mad with fear, he was dying, vast striding shapes thronged toward him out of a shining mist. His body was shaken, cracking, frail bones bursting into powder, his heart tearing out of him, his brain a part of the mist, shining, burning. He tore the mask from his face and cried out a name, *Ethne!*, and sat up—and his eyes were wide open, blind and deep.
 
 Somewhere, far off, he heard thunder. The thunder spoke. It called his name. A new face pushed in past the phantoms of his dream. It swelled and blotted out the others. The face of the stranger from the High Plateaus. He saw every line of it, painted in fire upon his brain.
 
@@ -3162,7 +3257,7 @@ The stranger spoke. “It is said that you found the Moonfire.”
 
 Heath stared at him with his dazed, drugged eyes and did not answer.
 
-“It is said that you are David Heath the Earthman, captain of the Ethne.”
+“It is said that you are David Heath the Earthman, captain of the *Ethne*.”
 
 Still Heath did not answer. The rusty torchlight flickered over him, painting highlight and shadow. He had always been a lean, wiry man. Now he was emaciated, the bones of his face showing terribly ridged and curved under the drawn skin. His black hair and unkempt beard were shot through with white.
 
@@ -3198,7 +3293,7 @@ Heath moaned. “Through all hell,” he whispered. “Forever.”
 
 “Three seasons,” said the Venusian. “Three seasons, and part of a fourth.” He took his hand away from Heath and stepped back. “You never saw the Moonfire. You knew the custom, how the men who break the taboo must be treated until the punishment of the gods is finished.”
 
-He kicked the bowl, breaking it, and the bubbling golden fluid spilled out across the floor in a pool of heady fragrance. “You wanted that, and you knew how to get it, for the rest of your sodden life.”
+He kicked the bowl, breaking it, and the bubbling golden fluid spilled out across the floor in a pool of heady fragrance. “You wanted *that*, and you knew how to get it, for the rest of your sodden life.”
 
 A low growl of anger rose in the Palace of All Possible Delights.
 
@@ -3232,7 +3327,7 @@ Almost imperceptibly, a change came over him. The
 
 weakness, the look of the sodden wreck, left him. He stood firm and straight, and the muscles rose coiled and ~ beautiful on the long lean frame of his bones, alive with the tension of strength.
 
-His face had altered even more. There was a look of power on it. The dark eyes burned with deep fires, glowing with a light that was more than human, until it' seemed that his whole head was crowned with a strange nimbus.
+His face had altered even more. There was a look of power on it. The dark eyes burned with deep fires, glowing with a light that was more than human, until it’ seemed that his whole head was crowned with a strange nimbus.
 
 For one short moment, the face of David Heath was the face of a god.
 
@@ -3242,7 +3337,7 @@ And she came.
 
 Out of the blue darkness, out of the mist, drifting tenuous and lovely toward the Earthman. Her body was made from the glowing air, the soft drops of the mist, shaped and colored by the force that was in Heath. She was young, not more than nineteen, with the rosy tint of Earth’s sun still in her cheeks, her eyes wide and bright as a child’s, her body slim with the sweet angularity of youth.
 
-The first time 1 saw her, when she stepped down the loading ramp for her first look at Venus and the wind took her hair and played with it and she walked light and eager as a colt on a spring morning. Light and merry always, even walking to her death.
+*The first time I saw her, when she stepped down the loading ramp for her first look at Venus and the wind took her hair and played with it and she walked light and eager as a colt on a spring morning. Light and merry always, even walking to her death.*
 
 The shadowy figure smiled and held out her arms. Her face was the face of a woman who has found love and all the world along with it.
 
@@ -3264,15 +3359,14 @@ He turned, down the side path that led to the anchorage. His feet slipped into t
 
 He did not know it when the tall stranger from the High Plateaus picked him out of the mud a few seconds later, dragon and all, and carried him away, down to the darkling sea.
 
-ii
+## II<br />THE EMERALD SAIL
 
-THE EMERALD SAIL
-
+.space
 A woman’s voice said, “Give me the cup.”
 
 Heath felt his head being lifted, and then the black, stinging taste of Venusian coffee slid like liquid fire down his throat. He made his usual waking fight against fear and reality, gasped and opened his eyes.
 
-He lay in his own bunk, in his own cabin, aboard the Ethne. Across from him, crouched on a carven chest, the tall Venusian sat, his head bowed under the low scarlet arch of the deck above. Beside Heath, looking down at him, was a woman.
+He lay in his own bunk, in his own cabin, aboard the *Ethne*. Across from him, crouched on a carven chest, the tall Venusian sat, his head bowed under the low scarlet arch of the deck above. Beside Heath, looking down at him, was a woman.
 
 It was still night. The mud that clung to Heath’s body was still wet. They must have worked hard, he thought, to bring him to.
 
@@ -3281,6 +3375,12 @@ The little dragon flopped down to its perch on Heath’s shoulder. He stroked it
 The man said, “Can you talk now?”
 
 Heath shrugged. His eyes were on the woman. She was tall but not too tall, young but not too young. Her body was everything a woman’s body ought to be, of its type, which was wide shouldered and leggy, and she had a fine free way of moving it. She wore a short tunic of
+
+---
+
+missing
+
+Missing pages 122 and 123
 
 to warn me. I think they lie. I think the priests are after them.”
 
@@ -3318,7 +3418,7 @@ Venusian hours before Heath came to. He did that slowly as always—progressing 
 
 He could not understand why he should have wakened. The drug alone should have been good for hours of heavy sleep. The sky beyond the cabin port had changed. The night was almost over. He lay for a moment, wondering whether or not he was going to be sick, and then suddenly he realized what had wakened him in spite of everything.
 
-The Ethne was under way.
+The *Ethne* was under way.
 
 His anger choked him so that he could not even swear. He dragged himself to his feet and crossed the cabin, feeling even then that she was not going right, that the dawn wind was strong and she was rolling to it, yawing.
 
@@ -3330,7 +3430,7 @@ The woman Alor stood at the rail, staring at the low land that lay behind them.
 
 Broca made no protest as Heath knocked him aside and took the sweep. Alor turned and watched but did not speak.
 
-The Ethne was small and the simple rig was such that one man could handle it. Heath trimmed the sail and in a few seconds she was stepping light and dainty as her namesake, her wake straight as a ruled line.
+The *Ethne* was small and the simple rig was such that one man could handle it. Heath trimmed the sail and in a few seconds she was stepping light and dainty as her namesake, her wake straight as a ruled line.
 
 When that was done Heath turned upon them and cursed them in a fury greater than that of a woman whose child has been stolen.
 
@@ -3338,7 +3438,7 @@ Broca ignored him. He stood watching the land and the lightening sky. When Heath
 
 Heath didn’t say anything more. There weren’t any words. He swung the helm hard over.
 
-Broca was beside him in one step, his hand raised and then suddenly Alor cried out, “Wait!”
+Broca was beside him in one step, his hand raised and then suddenly Alor cried out, *“Wait!”*
 
 Something in her voice brought both men around to look at her. She stood at the rail, facing into the wind, her hair flying, the short skirt of her tunic whipped back against her thighs. Her arm was raised in a pointing gesture.
 
@@ -3356,7 +3456,7 @@ Then he saw that Broca had caught up a bow from under the taffrail. Heath realiz
 
 A ship was coming toward them, a slender shape of pearl flying through the softly burning veils of mist. Her sail was emerald green. She was a long way off but she had the wind behind her and she was coming down with it like a swooping dragon.
 
-“That’s the Lahalsaid Heath. “What does Johor think he’s doing?”
+“That’s the *Lahal*,” said Heath. “What does Johor think he’s doing?”
 
 Then he saw, with a start of incredulous horror, that on the prow of the oncoming ship the great spiked ram had been lowered into place.
 
@@ -3364,17 +3464,17 @@ During the moment when Heath’s brain struggled to understand why Johor, ordina
 
 “The Children of the Moon.”
 
-Now, on the Lahal’s foredeck, Heath could distinguish four tiny figures dressed in black.
+Now, on the *Lahal’s* foredeck, Heath could distinguish four tiny figures dressed in black.
 
 The long shining ram dipped and glittered in the dawn.
 
-Heath flung himself against the stern sweep. The Ethne’s golden sail cracked taut. She headed up into the wind. Heath measured his distance grimly and settled down.
+Heath flung himself against the stern sweep. The *Ethne’s* golden sail cracked taut. She headed up into the wind. Heath measured his distance grimly and settled down.
 
 Broca turned on him furiously. “Are you mad? They’ll run us down! Go the other way.”
 
 Heath said, “There is no other way. They’ve got me pinned on a lee shore.” He was suddenly full of a blind rage against Johor and the four black-clad priests.
 
-There was nothing to do but wait—wait and sail the heart out of his ship and hope that enough of David Heath still lived to get them through. And if not, Heath thought, I’ll take the Lahal down with me!
+There was nothing to do but wait—wait and sail the heart out of his ship and hope that enough of David Heath still lived to get them through. *And if not,* Heath thought, *I’ll take the Lahal down with me!*
 
 Broca and Alor stood by the rail together, watching the racing green sail. They did not speak. There was nothing to say. Heath saw that now and again the woman turned to study him.
 
@@ -3398,7 +3498,7 @@ Close, very close. The rayed symbols blazed fire on the breasts of the Children 
 
 The woman Alor lifted her head high into the wind and cried out—a long harsh ringing cry like the scream of an eagle. It ended in a name, and she spoke it like a curse.
 
-“Vakor!”
+*“Vakor!”*
 
 One of the priests wore the jeweled fillet that marked him leader. He flung up his arms, and the words of his malediction came hot and bitter down the wind.
 
@@ -3408,31 +3508,33 @@ The priests went aft to be safe from buckling timbers and the faces of the seame
 
 Heath cried out a warning. He saw Alor and Broca drop flat to the deck. He saw their faces. They were the faces of a man and a woman who were on the point of death and did not like it but were not afraid. Broca reached out and braced the woman’s body with his own.
 
-Heath shoved Ethnos nose fair into the wind and let her jibe.
+Heath shoved *Ethne’s* nose fair into the wind and let her jibe.
 
-The Lahal went thundering by not three yards away, helpless to do anything about it.
+The *Lahal* went thundering by not three yards away, helpless to do anything about it.
 
-The kicking sweep had knocked Heath into the scuppers, half dazed. He heard the booming sail slat over, felt the wrenching shudder that shook the Ethne down to her last spike and prayed that the mast would stay in her. As he dragged himself back he saw that the priest Vakor had leaped onto the Lahal’s high stem. He was close enough for Heath to see his face.
+The kicking sweep had knocked Heath into the scuppers, half dazed. He heard the booming sail slat over, 
+
+felt the wrenching shudder that shook the *Ethne* down to her last spike and prayed that the mast would stay in her. As he dragged himself back he saw that the priest Vakor had leaped onto the *Lahal’s* high stern. He was close enough for Heath to see his face.
 
 They looked into each other’s eyes and the eyes of Vakor were brilliant and wild, the eyes of a fanatic. He was not old. His body was virile and strong, his face cut in fine sweeping lines, the mouth full and sensuous and proud. He was tense with cheated fury and his voice rang against the wind like the howling of a beast.
 
 “We will follow! We will follow, and the gods will slay!”
 
-As the rush of the Lahal carried him away, Heath heard the last echo of his cry.
+As the rush of the *Lahal* carried him away, Heath heard the last echo of his cry.
 
-“Alor!”
+*“Alor!”*
 
 With all the strength he had left Heath quieted his outraged ship and let her fill away on the starboard tack. Broca and Alor got slowly to their feet. Broca said, “I thought you’d wrecked her.”
 
 “They had the wind of me,” Heath said. “I couldn’t come about like a Christian.”
 
-Alor walked to the stem and watched where the Lahal wallowed and staggered as she tried to stop her headlong rush. “Vakor!” she whispered, and spat into the sea.
+Alor walked to the stem and watched where the *Lahal* wallowed and staggered as she tried to stop her headlong rush. “Vakor!” she whispered, and spat into the sea.
 
 Broca said, “They will follow us. Alor told me—they have a chart, the only one, that shows the way to the Moonfire.”
 
 Heath shrugged. He was too weary now to care. He pointed off to the right.
 
-“There’s a strong ocean current runs there, like a river in the sea. Most skippers are afraid of it but their ships aren’t like the Ethne. We’ll ride it. After that we’ll have to trust to luck.”
+“There’s a strong ocean current runs there, like a river in the sea. Most skippers are afraid of it but their ships aren’t like the *Ethne*. We’ll ride it. After that we’ll have to trust to luck.”
 
 Alor swung around sharply. “Then you will go to the Moonfire.”
 
@@ -3446,7 +3548,7 @@ She looked a moment steadily into his eyes and oddly enough there was no mockery
 
 “You won’t die,” she said and went away.
 
-In a few moments the current took the Ethne and swept her away northward. The Lahal vanished into the mists behind them. She was cranky in close handling and Heath knew that Johor would not dare the swirling current.
+In a few moments the current took the *Ethne* and swept her away northward. The *Lahal* vanished into the mists behind them. She was cranky in close handling and Heath knew that Johor would not dare the swirling current.
 
 For nearly three hours he stayed at his post and took the ship through. When the ocean stream curved east he rode out of it into still water. Then he fell down on the deck and slept.
 
@@ -3476,17 +3578,14 @@ Heath said one word.
 
 “Wait.”
 
-in
+## III<br />OVER THE BAR
 
-OVER THE BAR
+.space
+The days and the nights went by, and the *Ethne* fled north across the Sea of Morning Opals, north toward the equator. They were far out of the trade lanes. All these vast upper reaches were wilderness. There were not even fishing villages along the coast. The great cliffs rose sheer from the water and nothing could find a foothold there. And beyond, past the Dragon’s Throat, lay only the barren death-trap of the Upper Seas.
 
-The days and the nights went by, and the Ethne fled north across the Sea of Morning Opals, north toward the equator. They were far out of the trade lanes. All these vast upper reaches were wilderness. There were not even fishing villages along the coast. The great cliffs rose sheer from the water and nothing could find a foothold there. And beyond, past the Dragon’s Throat, lay only the barren death-trap of the Upper Seas.
+The *Ethne* ran as sweetly as though she joyed to be free again, free of the muddy harbor and the chains. And a change came over Heath. He was a man again. He stood shaved and clean and erect on his own deck and there was no decision to be made anymore, no doubt. The long dread, the long delay, were over and he too, in his own bitter way, was happy.
 
-The Ethne ran as sweetly as though she joyed to be free again, free of the muddy harbor and the chains. And a change came over Heath. He was a man again;
-
-—He stood shaved and clean and erect on his own deck and there was no decision to be made anymore, no doubt. The long dread, the long delay, were over and he too, in his own bitter way, was happy.
-
-They had seen nothing more of the Lahal but Heath knew quite well that she was there somewhere, following. She was not as fleet as the Ethne but she was sound and Johor was a good sailor. Moreover, the priest Vakor was there and he would drive the Lahal over the Mountains of White Cloud if he had to—to catch them.
+They had seen nothing more of the *Lahal* but Heath knew quite well that she was there somewhere, following. She was not as fleet as the *Ethne* but she was sound and Johor was a good sailor. Moreover, the priest Vakor was there and he would drive the *Lahal* over the Mountains of White Cloud if he had to—to catch them.
 
 He said once to Alor, “Vakor seems to have a special hatred for you.”
 
@@ -3516,7 +3615,7 @@ She glanced at the ivory figurehead on the high curving bow, the image of a woma
 
 She had left him and gone down into the cabin before he could gather words, before he could take her white neck between his hands and break it.
 
-Ethne—Ethnel
+*Ethne—Ethne!*
 
 He cursed the woman of the temple gardens.
 
@@ -3562,7 +3661,7 @@ The storm brewed over the hours and at last it broke.
 
 Heath had known that the Sea of Morning Opals would not let him go without a struggle. It had tried him with shallows, with shifting reefs, with dead calms and booming solar tides and all the devices of current, fog and drifting weed. He had beaten all of them. Now he was almost within sight of the Dragon’s Throat, the gateway to the Upper Seas and it was a murderous moment for a storm out of the south.
 
-The night had turned black. The sea burned with white phosphorescence, a boiling cauldron of witch-fire. The wind was frightening. The Ethne plunged and staggered, driving under a bare pole, and for once Heath was glad of Broca’s strength as they fought the sweep together.
+The night had turned black. The sea burned with white phosphorescence, a boiling cauldron of witch-fire. The wind was frightening. The *Ethne* plunged and staggered, driving under a bare pole, and for once Heath was glad of Broca’s strength as they fought the sweep together.
 
 He became aware that someone was beside him and knew that it was Alor.
 
@@ -3586,7 +3685,7 @@ The storm began again.
 
 Dawn came, hardly lighter than the night. Through the flying wrack Heath could see cliffs on either side where the mountain ranges narrowed in, funneling the Sea of Morning Opals into the strait of the Dragon’s Throat. The driven sea ran high between them, bursting white against the black rock.
 
-The Ethne was carried headlong, a leaf in a millrace.
+The *Ethne* was carried headlong, a leaf in a millrace.
 
 The cliffs drew in and in until there was a gap of no more than a mile between them. Black brooding titans and the space below a fury of white water, tom and shredded by fang-like rocks.
 
@@ -3594,31 +3693,30 @@ The Dragon’s Throat.
 
 When he had made the passage before Heath had had fair weather and men for the oars. Even then it had not been easy. Now he tried to remember where the channel lay, tried to force the ship toward what seemed to be an open lane among the rocks.
 
-The Ethne gathered speed and shot forward into the Dragon’s Throat.
+The *Ethne* gathered speed and shot forward into the Dragon’s Throat.
 
-She fled through a blind insanity of spray and wind and sound. Time and again Heath saw the loom of a towering rock before him and wrenched the ship aside or fought to keep away from death that was hidden just under the boiling surface. Twice, three times, the Ethne gave a grating shudder and he thought she was gone.
+She fled through a blind insanity of spray and wind and sound. Time and again Heath saw the loom of a towering rock before him and wrenched the ship aside or fought to keep away from death that was hidden just under the boiling surface. Twice, three times, the *Ethne* gave a grating shudder and he thought she was gone.
 
 Once, toward the last, when it seemed that there was no hope, he felt Alor’s hand close over his.
 
-The high water saved them, catching them in its own rush down the channel, carrying them over the rocks and finally over the bar at the end of the gut. The Ethne came staggering out into the relative quiet of the Upper Seas, where the pounding waves seemed gentle and it was all done so quickly, over so soon. For a long time the three of them stood sagging over the sweep, not able to realize that it was over and they still lived.
+The high water saved them, catching them in its own rush down the channel, carrying them over the rocks and finally over the bar at the end of the gut. The *Ethne* came staggering out into the relative quiet of the Upper Seas, where the pounding waves seemed gentle and it was all done so quickly, over so soon. For a long time the three of them stood sagging over the sweep, not able to realize that it was over and they still lived.
 
-The storm spent itself. The wind settled to a steady blow. Heath got a rag of sail up. Then he sat down by the tiller and bowed his head over his knees and thought about how Alor had caught his hand when she believed she was going to die.
+<a id="page136"></a>The storm spent itself. The wind settled to a steady blow. Heath got a rag of sail up. Then he sat down by the tiller and bowed his head over his knees and thought about how Alor had caught his hand when she believed she was going to die.
 
-IV
+## IV<br />“I WILL WAIT!”
 
-"I WILL WAITI"
-
+.space
 Even this early it was hot. The Upper Seas sprawled along the equator, shallow landlocked waters choked with weed and fouled with shifting reefs of mud, cut into a maze of lakes and blind channels by the jutting headlands of the mountains.
 
 The wind dropped to a flat calm. They left the open water behind them, where it was swept clean by the tides from the Sea of Morning Opals. The floating weed thickened around them, a blotched ochre plain that stirred with its own dim mindless life. The air smelled rotten.
 
-Under Heath’s direction they swung the weed-knife into place, the great braced blade that fitted over the prow. Then, using the heavy sweep as a sculling oar, they began to push the Ethne forward by the strength of their sweating backs.
+Under Heath’s direction they swung the weed-knife into place, the great braced blade that fitted over the prow. Then, using the heavy sweep as a sculling oar, they began to push the *Ethne* forward by the strength of their sweating backs.
 
 Clouds of the little bright-scaled dragons rose with hissing screams, disturbed by the ship. This was their breeding ground. They fought and nested in the weed and the steaming air was full of the sound of their wings. They perched on the rail and in the rigging, watching with their red eyes. The creature that rode Heath’s shoulder emitted harsh cries of excitement. Heath tossed him into the air and he flew away to join his mates.
 
-There was life under the weed, spawning in the hot stagnant waters, multiform and formless, swarming, endlessly hungry. Small reptilian creatures flopped and slithered through the weed, eating the dragon’s eggs, and here and there a flat dark head would break through with a snap and a crunch, and it would watch the Ethne with incurious eyes while it chewed and swallowed.
+There was life under the weed, spawning in the hot stagnant waters, multiform and formless, swarming, endlessly hungry. Small reptilian creatures flopped and slithered through the weed, eating the dragon’s eggs, and here and there a flat dark head would break through with a snap and a crunch, and it would watch the *Ethne* with incurious eyes while it chewed and swallowed.
 
-Constantly Heath kept watch.
+<a id="page137"></a>Constantly Heath kept watch.
 
 The sun rose high above the eternal clouds. The heat seeped down and gathered. The scull moved back and forth, the knife bit, the weed dragged against the hull and behind them the cut closed slowly as the stuff wrapped and coiled upon itself.
 
@@ -3638,9 +3736,7 @@ Broca laughed. “God and goddess. Two of a kind as we are now. We’ll build ou
 
 She thrust him away. “Don’t,” she said angrily. “It’s too hot and I’m too tired.” She got up and walked to the side, standing with her back to Broca.
 
-Broca looked at her. Then he turned and looked at Heath. A dark flush reddened his skin. He said slowly,
-
-“Too hot and too tired—and besides, the Earthman is „ watching.”
+Broca looked at her. Then he turned and looked at Heath. A dark flush reddened his skin. He said slowly, <a id="page138"></a>“Too hot and too tired—and besides, the Earthman is watching.”
 
 He sprang up and caught Alor and swung her around, one huge hand tangled in her hair, holding her.
 
@@ -3662,15 +3758,13 @@ Broca paused, trapped for one moment between his passion and his dream. He was f
 
 Far behind them, vague in the steaming air, was an emerald sail.
 
-The Lahal must have come through the Dragon’s Throat as soon as the storm was over. With men to man the rowing benches she had gained on the Ethne during the calm. Now she too was in the weed, and the oars were useless but there were men to scull her. She would move faster than the Ethne and without pause.
+The *Lahal* must have come through the Dragon’s Throat as soon as the storm was over. With men to man the rowing benches she had gained on the *Ethne* during the calm. Now she too was in the weed, and the oars were useless but there were men to scull her. She would move faster than the *Ethne* and without pause.
 
 There would be little rest for Heath and Broca and the woman.
 
 They swayed at the sculling oar all the stifling afternoon and all the breathless night, falling into the dull, half-hypnotized rhythm of beasts who walk forever around a water-wheel. Two of them working always, while the third slept, and Broca never took his eyes from Alor. With his tremendous vitality it seemed that he never slept and during the periods when Heath and Alor were alone at the oar together they exchanged neither words nor glances.
 	 
-	 1 I
-
-At dawn they saw that the Lahal was closer.
+<a id="page139"></a>At dawn they saw that the *Lahal* was closer.
 
 Broca crouched on the deck. He lifted his head and looked at the green sail. Heath saw that his eyes were very bright and that he shivered in spite of the brooding heat.
 
@@ -3690,7 +3784,7 @@ Broca said, “The Moonfire?”
 
 “We will keep ahead.”
 
-He bent his back to the scull and the Ethne crept forward through the weed. Her golden sail hung from the yard with a terrible stillness. The heat pressed down upon the Upper Seas as though the sun itself were falling through the haze. Astern the Lahal moved steadily on.
+He bent his back to the scull and the *Ethne* crept forward through the weed. Her golden sail hung from the yard with a terrible stillness. The heat pressed down upon the Upper Seas as though the sun itself were falling through the haze. Astern the *Lahal* moved steadily on.
 
 Broca’s fever mounted. He turned from time to time to curse Vakor, shouting at the emerald sail.
 
@@ -3700,7 +3794,7 @@ Then he would turn to Alor, his eyes shining. “You know the legends, Alor! The
 
 Alor answered, “It is true.”
 
-“A new world, Alor. A world of our own.”
+<a id="page140"></a>“A new world, Alor. A world of our own.”
 
 He made the great sweep swing in a frenzy of strength and once again the mystery of the Moonfire swept over Heath. Why, since the priests knew the way there, did they not themselves become gods. Why had no man ever come out of it with godhead—only a few, a handful like himself, who had not had the valor to go all the way in.
 
@@ -3724,15 +3818,13 @@ The ripple began again. It swerved and sped toward where the harpoon had fallen.
 
 “They’ll attack anything that moves,” said Heath. “It lost us because we stopped. Watch.”
 
-The weed heaved and burst open, its meshes snapping across a scaled and titanic back. There seemed to be no shape to the creature, no distinguishable head. It was simply a vast and hungry blackness that spread upward and outward and the luckless brutes that cowered
-
-near it hissed and thrashed in their efforts to escape, and were engulfed and vanished.
+The weed heaved and burst open, its meshes snapping across a scaled and titanic back. There seemed to be no shape to the creature, no distinguishable head. It was simply a vast and hungry blackness that spread upward and outward and the luckless brutes that cowered <a id="page141"></a>near it hissed and thrashed in their efforts to escape, and were engulfed and vanished.
 
 Again Alor whispered, “What is it?”
 
 “One of the Guardians,” Heath answered. “The Guardians of the Upper Seas. They will crush a moving ship to splinters and eat the crew.”
 
-He glanced back at the Lahal. She, too, had come to a dead stop. The canny Vakor had scented the danger also.
+He glanced back at the *Lahal*. She, too, had come to a dead stop. The canny Vakor had scented the danger also.
 
 “We’ll have to wait,” said Heath, “until it goes away.”
 
@@ -3750,13 +3842,11 @@ Heath got up. “Broca!” he said. “Alor is there beside you. She hasn’t go
 
 Broca did not hear. He did not stop.
 
-Alor cried out, “Broca!”
+Alor cried out, *“Broca!”*
 
 “No,” said Broca. “You love him. You’re not mine anymore. When you look at me I am nothing. Your lips have no warmth in them.” He reached out toward David Heath and he was blind and deaf to everything but the life that was in him to be tom out and trampled upon and destroyed.
 
-In the cramped space of the afterdeck there was not much room to move. Heath did not want to fight. He tried to dodge the sick giant but Broca pinned him against the rail. Fever or no fever, Heath had to fight
-
-him and it was not much use. Broca was beyond feeling pain.
+In the cramped space of the afterdeck there was not much room to move. Heath did not want to fight. He tried to dodge the sick giant but Broca pinned him against the rail. Fever or no fever, Heath had to fight <a id="page142"></a>him and it was not much use. Broca was beyond feeling pain.
 
 His sheer weight crushed Heath against the rail, bent his spine almost to breaking and his hands found Heath’s throat. Heath struck and struck again and wondered if he had come all this way to die in a senseless quarrel over a woman.
 
@@ -3772,61 +3862,56 @@ Heath did not answer. He started to turn, away and she caught him, forcing him t
 
 Her eyes searched his face, as though she wanted to remember every line and plane of it. Then she kissed him and her mouth was tender and very sweet.
 
-She stepped back and said quietly, “I think the Guardian has gone. The Lahal is under way again.”
+She stepped back and said quietly, “I think the Guardian has gone. The *Lahal* is under way again.”
 
 Heath followed her without a word to the sweep. Her kiss burned in him like sweet fire. He was shaken and utterly confused.
 
-• They toiled together while Broca slept. They dared not pause. Heath could distinguish the men now aboard the Lahal, little bent figures sculling, sculling, and there were always fresh ones. He could see the black tunics of the Children of the Moon who stood upon the foredeck and waited.
+• They toiled together while Broca slept. They dared not pause. Heath could distinguish the men now aboard the *Lahal*, little bent figures sculling, sculling, and there were always fresh ones. He could see the black tunics of the Children of the Moon who stood upon the foredeck and waited.
 
-The Ethne moved more and more slowly as the hours passed and the gap between the two ships grew steadily smaller. Night came and through the darkness they could hear the voice of Vakor howling after them.
+The *Ethne* moved more and more slowly as the hours passed and the gap between the two ships grew steadily smaller. Night came and through the darkness they could hear the voice of Vakor howling after them.
 
-J
-
-Toward midnight Broca roused. The fever had left him but he was morose and silent. He thrust Alor roughly aside and took the sweep and the Ethne gathered speed.
+<a id="page143"></a>Toward midnight Broca roused. The fever had left him but he was morose and silent. He thrust Alor roughly aside and took the sweep and the *Ethne* gathered speed.
 
 “How much farther?” he asked. And Heath panted, “Not far now.”
 
-Dawn came and still they were not clear of the weed. The Lahal was so near them now that Heath could see the jeweled fillet on Vakor’s brow. He stood alone, high on the upper brace of the weed-knife, and he watched them, laughing.
+Dawn came and still they were not clear of the weed. The *Lahal* was so near them now that Heath could see the jeweled fillet on Vakor’s brow. He stood alone, high on the upper brace of the weed-knife, and he watched them, laughing.
 
-“Work!” he shouted at them. “Toil and sweat! You, Alor—woman of the gardens! This is better than the Temple. Broca—thief and breaker of the Law—strain your muscles there! And you, Earthman. For the second time you defy the gods!” He leaned out over the weed as though he would reach ahead and grasp the Ethne in his bare hands and drag her back.
+“Work!” he shouted at them. “Toil and sweat! You, Alor—woman of the gardens! This is better than the Temple. Broca—thief and breaker of the Law—strain your muscles there! And you, Earthman. For the second time you defy the gods!” He leaned out over the weed as though he would reach ahead and grasp the *Ethne* in his bare hands and drag her back.
 
 “Sweat and strain, you dogs! You can’t escape!”
 
-And they did sweat and strain and fresh relays of men worked at the sweep of the Lahal, breaking their hearts to go faster and ever faster. Vakor laughed from his high perch and it seemed futile for the Ethne to go on any longer with this lost race.
+And they did sweat and strain and fresh relays of men worked at the sweep of the *Lahal*, breaking their hearts to go faster and ever faster. Vakor laughed from his high perch and it seemed futile for the *Ethne* to go on any longer with this lost race.
 
 But Heath looked ahead with burning sunken eyes. He saw how the mists rose and gathered to the north, how the color of the weed changed, and he urged the others on. There was a fury in him now. It blazed brighter and harder than Broca’s, this iron fury that would not, by the gods themselves, be balked of the Moonfire.
 
-They kept ahead—so little ahead that the Lahal was almost within arrow-shot of them. Then the weed thinned and the Ethne began to gain a little and suddenly, before they realized it, they were in open water.
+They kept ahead—so little ahead that the *Lahal* was almost within arrow-shot of them. Then the weed thinned and the *Ethne* began to gain a little and suddenly, before they realized it, they were in open water.
 
-Like mad creatures they worked the scull and Heath steered the Ethne where he remembered the northern current ran, drawn by the Ocean-That-Is-Not-Water. After the terrible labor of the weed it seemed that they were flying. But as the mists began to wreath about them the Lahal too had freed herself and was racing toward them with every man on the rowing benches.
+Like mad creatures they worked the scull and Heath steered the *Ethne* where he remembered the northern current ran, drawn by the Ocean-That-Is-Not-Water. After the terrible labor of the weed it seemed that they were flying. But as the mists began to wreath about them the *Lahal* too had freed herself and was racing toward them with every man on the rowing benches.
 
-The mists thickened around them. The black water
-
-began to have a rare occasional hint of gold, like shooting sparks beneath the surface. There began to be islands, low and small, rank with queer vegetation. The flying dragons did not come here nor the Guardians nor the little reptiles. It was very hot and very still.
+The mists thickened around them. The black water <a id="page144"></a>began to have a rare occasional hint of gold, like shooting sparks beneath the surface. There began to be islands, low and small, rank with queer vegetation. The flying dragons did not come here nor the Guardians nor the little reptiles. It was very hot and very still.
 
 Through the stillness the voice of Vakor rose in a harsh wild screaming as he cursed the rowers on.
 
-The current grew more swift and the dancing flecks of gold brightened in the water. Heath’s face bore a strange unhuman look. The oars of the Lahal beat and churned and bowmen stood now on the foredeck, ready to shoot when they came within range.
+The current grew more swift and the dancing flecks of gold brightened in the water. Heath’s face bore a strange unhuman look. The oars of the *Lahal* beat and churned and bowmen stood now on the foredeck, ready to shoot when they came within range.
 
 Then, incredibly, Vakor gave one long high scream i and flung up his hand and the oars stopped. Vakor stretched both arms above his head, his fists clenched, and he hurled after them one terrible word of malediction.
 
 “I will wait, blasphemers! If so be you live I will be here—waiting!”
 
-The emerald sail dwindled in the Ethne’s wake, faded and was lost in the mist.
+The emerald sail dwindled in the *Ethne’s* wake, faded and was lost in the mist.
 
-Broca said, “They had us. Why did they" stop?”
+Broca said, “They had us. Why did they” stop?”
 
 Heath pointed. Up ahead the whole misty north was touched with a breath of burning gold.
 
 “The Moonfire!”
 
-v
+## V<br />INTO THE MOONFIRE
 
-INTO THE MOONFIRE
-
+.space
 This was the dream that had driven Heath to madness, the nightmare that had haunted him, the memory that had drawn him back in spite of terror and the certainty of destruction. Now it was reality and he could not separate it from the dream.
 
-Once again he watched the sea change until the Ethne drifted not on water but on a golden liquid that lapped her hull with soft rippling fire. Once again the mist enwrapped him, shining, glowing.
+Once again he watched the sea change until the *Ethne* drifted not on water but on a golden liquid that lapped her hull with soft rippling fire. Once again the mist enwrapped him, shining, glowing.
 
 The first faint tingling thrill moved in his blood and he knew how it would be—the lying pleasure that mounted through ecstasy to unendurable pain. He saw
 
@@ -3860,9 +3945,7 @@ Heath said, “Are you afraid, breaking the taboo?”
 
 Alor shrugged. “You have seen the Moonfire. The priests have not.”
 
-“I didn’t get to the heart of it,” Heath said. “I only
-
-saw the edge of the crater and the light that comes up out of it, the lovely hellish light.”
+“I didn’t get to the heart of it,” Heath said. “I only <a id="page146"></a>saw the edge of the crater and the light that comes up out of it, the lovely hellish light.”
 
 He stopped, shuddering, and brooded as he had so many times before on the truth behind the mystery of the Moonfire. Presently he said slowly. “There was a moon, of course, or there could be no conception of one in folklore. I believe it was radioactive, some element that hasn!t been found yet or doesn’t exist at all on Earth or Mars.”
 
@@ -3884,15 +3967,13 @@ Broca said, “It is worth bearing pain to become a god. You had no strength.”
 
 Heath smiled crookedly. “How many gods have come out of the Moonfire?”
 
-Broca answered, “There will be one soon.” Then he caught Alor by the shoulders and pulled her to him,
-
-looking down into her face. “No,” he said. “Not one. Two.”
+Broca answered, “There will be one soon.” Then he caught Alor by the shoulders and pulled her to him, <a id="page147"></a>looking down into her face. “No,” he said. “Not one. Two.”
 
 “Perhaps,” said Heath, “there will be three.”
 
 Broca turned and gave him a chill and level look. “I do not think,” he said, “that your strength is any greater now.”
 
-After that, for a long while, they did not speak. The Ethne drifted on, gliding on the slow currents that moved between the islands. Sometimes they sculled, the great blade of the sweep hidden in a froth of flame. The golden glow brightened and grew and with it grew the singing fire in their blood.
+After that, for a long while, they did not speak. The *Ethne* drifted on, gliding on the slow currents that moved between the islands. Sometimes they sculled, the great blade of the sweep hidden in a froth of flame. The golden glow brightened and grew and with it grew the singing fire in their blood.
 
 Heath stood erect and strong at the helm, the old Heath who had sailed the Straits of Lhiva in the teeth of a summer gale and laughed about it. All weariness, all pain, all weakness, were swept away. It was the same with the others. Alor’s head was high and Broca leaped up beside the figurehead and gave a great ringing shout, a challenge to all the gods there were to stop him.
 
@@ -3902,15 +3983,15 @@ Heath found himself looking into Alor’s eyes. She smiled, an aching thing of t
 
 Then Broca had turned toward them once more and the moment was gone.
 
-Within the veil of the Moonfire there was no day nor night nor time. Heath had no idea how long the Ethne’s purple hull rode the golden current. The tingling force spread through his whole body and pulsed and strengthened until he was drunk with the pleasure of it and the islands slipped by, and there was no sound or movement but their own in all that solemn sea.
+Within the veil of the Moonfire there was no day nor night nor time. Heath had no idea how long the *Ethne’s* purple hull rode the golden current. The tingling force spread through his whole body and pulsed and strengthened until he was drunk with the pleasure of it and the islands slipped by, and there was no sound or movement but their own in all that solemn sea.
 
 And at last he saw ahead of him the supernal brightness that poured from the heart of the Moonfire, the living core of all the brightness of the mist. He saw the land, lifting dark and vague, drowned in the burning haze, and he steered toward it along the remembered way. There was no fear in him now. He was beyond fear.
 
 Broca cried out suddenly, “A ship!”
 
-Heath nodded. “It was there before. It will be there when the next man finds his way here.”
+<a id="page148"></a>Heath nodded. “It was there before. It will be there when the next man finds his way here.”
 
-Two long arms of the island reached out to form a ragged bay. The Ethne entered it. They passed the derelict, floating patiently, untouched here by wind or tide or ocean rot. Her blue sail was furled, her rigging all neat and ready. She waited to begin the voyage home. She would wait a long, long time.
+Two long arms of the island reached out to form a ragged bay. The *Ethne* entered it. They passed the derelict, floating patiently, untouched here by wind or tide or ocean rot. Her blue sail was furled, her rigging all neat and ready. She waited to begin the voyage home. She would wait a long, long time.
 
 As they neared the land they sighted other ships. They had not moved nor changed since Heath had seen them last, three years ago.
 
@@ -3918,7 +3999,7 @@ A scant few they were, that had lived to find the Dragon’s Throat and pass it,
 
 Others lay on their sides on the beach, as though in sleep. There were strange old keels that had not been seen on the seas of Venus for a thousand years. The golden mist preserved them and they waited like a pack of faithful dogs for their masters to return.
 
-Heath brought the Ethne into shore at the same spot where he had beached her before. She grounded gently and he led the way over the side. He remembered the queer crumbling texture of the dark earth under his feet. He was shaken with the force that throbbed in his flesh. As before it hovered now on the edge of pain.
+Heath brought the *Ethne* into shore at the same spot where he had beached her before. She grounded gently and he led the way over the side. He remembered the queer crumbling texture of the dark earth under his feet. He was shaken with the force that throbbed in his flesh. As before it hovered now on the edge of pain.
 
 He led the way inland and no one spoke.
 
@@ -3928,11 +4009,9 @@ They came upon a dead man.
 
 He lay upon his face, his arms stretched out toward the mystery that lay beyond, his hands still yearning toward the glory he had never reached. They did not disturb him.
 
-Mist, heavier, the glow brightening, the golden motes whirling and flickering in a madder dance. Heath lis-
+Mist, heavier, the glow brightening, the golden motes whirling and flickering in a madder dance. Heath <a id="page149"></a>listened to the voice of pain that spoke within him, rising with every step he took toward a soundless scream.
 
-tened to the voice of pain that spoke within him, rising with every step he took toward a soundless scream.
-
-1 remember, l remember!The bones, the flesh, the brain, each atom of them a separate flame, bursting, tearing to be free. I cannot go on, I cannot bear Soon I shall waken, safe in the mud behind Kalrurufs.
+*I remember, I remember! The bones, the flesh, the brain, each atom of them a separate flame, bursting, tearing to be free. I cannot go on, I cannot bear it! Soon I shall waken, safe in the mud behind Kalruna’s.*
 
 But he did not wake and the ground rose steadily under his feet and there was a madness on him, a passion and a suffering that were beyond man’s strength to endure. Yet he endured.
 
@@ -3946,15 +4025,14 @@ The eyes of the barbarian were dazed and wild, fixed on the dark dim line of the
 
 “It beats,” he whispered, “like the beating of a heart.”
 
-Alor drew back, away from him, staring at the light. “I am afraid,” she said. “I will not go.” Heath saw that her face was agonized, her body shaken like his own. Her voice rose in a wail. “I can’t go! I can’t stand it. I’m dying!” Suddenly she caught Heath’s hands. “David, take me back. Take me back!”
+Alor drew back, away from him, staring at the light. “I am afraid,” she said. “I will not go.” Heath saw that her face was agonized, her body shaken like his own. Her voice rose in a wail. “I can’t go! I can’t stand it. I’m dying!” Suddenly she caught Heath’s hands. “David, take me back. *Take me back!*”
 
 Before he could think or speak Broca had tom Alor away from him and struck him a great swinging blow. Heath fell to the ground and the last thing he heard was Alor’s voice crying his name.
 
-vi
+## VI<br />END OF THE DREAM
 
-END OF THE DREAM
-
-Heath was not unconscious long, for when he lifted his head again he could still see the others in the distance. Broca was running like a madman up the slope of the crater, carrying Alor in his arms. Ghostly and indistinct, he stood for an instant on the edge. Then he leaped over and was gone.
+.space
+Heath was not unconscious long, for when he lifted his head again he could still see the others in the distance. Broca was running like a madman up the slope of the crater, carrying Alor in his arms. Ghostly and <a id="page150"></a>indistinct, he stood for an instant on the edge. Then he leaped over and was gone.
 
 Heath was alone.
 
@@ -3976,11 +4054,9 @@ He said her name over and over again as he crawled. He tried to think of nothing
 
 He reached the edge of the crater and looked down upon the heart of the Moonfire.
 
-The whole vast crater was a sea of glowing vapor, so dense that it moved in little rippling waves, tipped with
+The whole vast crater was a sea of glowing vapor, so dense that it moved in little rippling waves, tipped with <a id="page151"></a>a sparkling froth. There was an island in that sea, a shape like a fallen mountain that burned with a blinding intensity, so great that only the eyes of a god could bear to look at it.
 
-a sparkling froth. There was an island in that sea, a shape like a fallen mountain that burned with a blinding intensity, so great that only the eyes of a god could bear to look at it.
-
-It rode in the clouds like a disc of fire.
+*It rode in the clouds like a disc of fire.*
 
 Heath knew that his guess was right. It did not matter. Body of a sleeping god or scrap of a fallen moon—it would bring Ethne back to him and for that was all he cared.
 
@@ -3998,7 +4074,7 @@ It would have to be here. He was sure of that. He had only been into the fringe 
 
 Probably, even in the outer mists of the Moonfire, there were not enough free electrons. But here, close to the source, the air was raging with them. Raw stuff of matter, to be shaped and formed.
 
-David Heath rose to his feet. He lifted his head and his arms reached out longingly. Straight and shining and strong he stood in the living light and his dark face was the face of a happy god.
+<a id="page152"></a>David Heath rose to his feet. He lifted his head and his arms reached out longingly. Straight and shining and strong he stood in the living light and his dark face was the face of a happy god.
 
 “Ethne,” he whispered. “Ethne. This is not the end of the dream, but the beginning!”
 
@@ -4024,7 +4100,7 @@ He sat down and bent his head over his knees and wept, because he knew now that 
 
 And already Alor might be dead.
 
-That thought cut short his grieving for what was gone. He leaped up, filled with dread. He stood for a moment, looking wildly about, and the vapor was like golden water so that he could see only a few feet away. Then he began to run, shouting her name.
+That thought cut short his grieving for what was gone. He leaped up, filled with dread. He stood for a <a id="page153"></a>moment, looking wildly about, and the vapor was like golden water so that he could see only a few feet away. Then he began to run, shouting her name.
 
 For what might have been centuries in that timeless place he ran, searching for her. There was no answer to his cries. Sometimes he would see a dim figure crouching in the mist, and he would think that he had found her but each time it was the body of a man, dead for God knew how long. They were all alike. They were emaciated, as though they had died of starvation and they were all smiling. There seemed to be lost visions still in their open eyes.
 
@@ -4252,13 +4328,14 @@ Alor touched him gently. He turned and took her in his arms, and they walked awa
 
 thought how the light of the sun they never saw was more beautiful and full of promise than all the naked wonder of the Moonfire that they had held within their hands.
 
-
-
 ---
 
-# Enchantress of Venus
+enchantress_of_venus
 
-The ship moved slowly across the Red Sea, through the shrouding veils of mist, her sail barely filled by the languid thrust of the wind. Her hull, of a thin light metal, floated without sound, the surface of the strange ocean parting before her prow in silent rippling streamers of flame.
+# <a id="page162"></a>Enchantress of Venus
+
+.fl
+<span class="smallcaps">The ship moved</span> slowly across the Red Sea, through the shrouding veils of mist, her sail barely filled by the languid thrust of the wind. Her hull, of a thin light metal, floated without sound, the surface of the strange ocean parting before her prow in silent rippling streamers of flame.
 
 Night deepened toward the ship, a river of indigo flowing out of the west. The man known as Stark stood alone by the after rail and watched its coming. He was full of impatience and a gathering sense of danger, so that it seemed to him that even the hot wind smelled of it.
 
@@ -5828,25 +5905,24 @@ All on board heard it. They listened, utterly silent, their eyes wide, and somew
 
 Stark shook himself. “It’s only the wind,” he said roughly, “in the rocks by the strait.”
 
-The sound rose and fell, weary, infinitely mournful, and the part of Stark that was N’Chaka said that he lied. It was not the wind that keened so sadly through the mists. It was the voices of the Lost Ones who were forever lost—Zareth, sleeping in the hall of kings, and all the others who would never leave the dreaming city and the forest, never find the light again.
+<a id="page232"></a>The sound rose and fell, weary, infinitely mournful, and the part of Stark that was N’Chaka said that he lied. It was not the wind that keened so sadly through the mists. It was the voices of the Lost Ones who were forever lost—Zareth, sleeping in the hall of kings, and all the others who would never leave the dreaming city and the forest, never find the light again.
 
 Stark shivered, and turned away, watching the leaping fires of the strait sweep toward them.
 
-
-
 ---
+
+the_woman_from_altair
 
 # The Woman from Altair
 
-i
+## I<br />AHRIAN
 
-AHRIAN
+.fl
+<span class="smallcaps">What a great</span> day it was for everybody, when David came home from deep space. It was a day that will remain for a long while on the calendar of the McQuarrie family, marked heavily in red.
 
-What a great day it was for everybody, when David came home from deep space. It was a day that will remain for a long while on the calendar of the McQuarrie family, marked heavily in red.
+We had driven down to the spaceport to meet him—myself, and Bet, who was David’s and my sister, just out of college, and David’s fiancée, a Miss Lewisham. The Miss Lewisham had family but no money, and David had both, and that was as far as it went. She was one of these handsome, shallow-eyed babes as perfectly machined as a chunk of bakelite, and just as human. Bet thought she was terrific. She had spent hours getting herself up to be as like her as possible, but it was all in vain. Bet’s hair still behaved like hair, and blew.
 
-We had driven down to the spaceport to meet him—myself, and Bet, who was David’s and my sister, just out of college, and David’s fiancee, a Miss Lewisham. The Miss Lewisham had family but no money, and David had both, and that was as far as it went. She was one of these handsome, shallow-eyed babes as perfectly machined as a chunk of bakelite, and just as human. Bet thought she was terrific. She had spent hours getting herself up to be as like her as possible, but it was all in vain. Bet’s hair still behaved like hair, and blew.
-
-The spaceport was swarming. Interplanetary flight had long ago ceased to be a thing of breathless wonder to the populace, but star-ships were still new and rare, and the men who flew them were still heroic. Word had gone out that the Anson McQuarrie was due in from somewhere beyond the Pleiades, and there were thousands of people backed up behind the barricades. I remember that there were flags, and somebody had prepared a speech.
+The spaceport was swarming. Interplanetary flight had long ago ceased to be a thing of breathless wonder to the populace, but star-ships were still new and rare, and the men who flew them were still heroic. Word had gone out that the *Anson McQuarrie* was due in from somewhere beyond the Pleiades, and there were thousands of people backed up behind the barricades. I remember that there were flags, and somebody had prepared a speech.
 
 “Isn’t it wonderful!” said Bet, around a lump in her throat. “And all for David.”
 
@@ -5946,10 +6022,9 @@ nose. “A woman from Altair,” she whispered. “This isn’t a story, it’s 
 
 Up on the platform, the focus of the excitement, the new Mrs. David McQuarrie trembled against her husband and stared with those purple enigmatic eyes at the alien hosts of a world that was not her own.
 
+## II<br />STRANGER ON EARTH
 
-
-STRANGER ON EARTH
-
+.space
 Grimly we set off on the ride home. I had managed to get Bet on one side and threaten her with bodily injury if she didn’t keep her mouth shut. David himself, what with the exultation of homecoming and the sensation he had created with his dramatic announcement of marriage, was flying too high to notice any of us too much. He held Ahrian in the circle of his arm as if she had been a child, and talked to her, and soothed her, and pointed out this and that interesting thing along the road.
 
 As she looked at the houses and trees, the hills and valleys, the sun and sky, I couldn’t help being sorry for her. In my younger days I had gone, as supercargo in my father’s ships, to Venus and Mars and beyond the Belt to Jupiter. I knew what it was like to walk on alien soil. And she was so far away from home that even her familiar sun was gone.
@@ -5972,7 +6047,7 @@ We all piled out of the car, and Marthe hesitated. She had been so completely ab
 
 “I think maybe I better go back now,” she said. “I’ve imposed enough, and I’ve got a lot to go on. I’d like to really interview them both, but this is hardly the time for it.”
 
-“Oh, no,” I told her emphatically. “You’re''staying. Bet’s got to have somebody to yak to, and it isn’t going to be me. You’re her old school chum, remember?”
+“Oh, no,” I told her emphatically. “You’re’’staying. Bet’s got to have somebody to yak to, and it isn’t going to be me. You’re her old school chum, remember?”
 
 Marthe took a good look at Bet’s furious countenance and muttered, “I have a feeling Fm going to hold this against you, Mr. McQuarrie.”
 
@@ -6012,7 +6087,7 @@ That dinner may not have been delightful, but it certainly was not dull. The dra
 
 The women didn’t know how to deal with her, and
 
-the men were fascinated, and all in all it was not a successful social occasion. Late in the evening David made "her sing. She had a curious stringed instrument from which she drew soft wandering music, and she sang songs of her own world that were sweet and very strange. Some of them didn’t have any words. They told of the things that lie hid beyond mountains, and of the secrets oceans know, and of the long, still thoughts of deserts. But they were not the mountains or the deserts or the seas of Earth. Toward the end there came into her eyes two great crystal tears.
+the men were fascinated, and all in all it was not a successful social occasion. Late in the evening David made “her sing. She had a curious stringed instrument from which she drew soft wandering music, and she sang songs of her own world that were sweet and very strange. Some of them didn’t have any words. They told of the things that lie hid beyond mountains, and of the secrets oceans know, and of the long, still thoughts of deserts. But they were not the mountains or the deserts or the seas of Earth. Toward the end there came into her eyes two great crystal tears.
 
 Soon after that I noticed that she had disappeared. David was holding the center of the stage with some thrilling recital of events beyond the stars, and it seemed to be up to me to look for her.
 
@@ -6084,10 +6159,9 @@ After dinner I got Bet alone and asked her how she was making out with Ahrian.
 
 “She wanted to come,” said Bet, without pity. I left her, and went off to keep a date with Marthe. . . .
 
-III
+## III<br />GIFTS OF-LOVE
 
-GIFTS OF-LOVE
-
+.space
 David fixed up a wonderful workshop for Ahrian, where she could make pretty trinkets to her heart’s content. She would remain there for hours, humming softly to herself, letting no one, not even David, in to see what she was doing. She worked for weeks, and then one evening she came in to dinner with the pleased air of a child who has done a nice thing. I saw that she was carrying some light burden in a fold of her gown.
 
 She was wearing a kind of tiara that went very well with her masses of amethystine hair and her curious little face. It was a delicate thing, exquisitely wrought of mingled wires of platinum and gold woven into a strange design of flowers and set with a flawless crystal that she had cut herself in a way that I had never seen a crystal cut before.
@@ -6158,10 +6232,9 @@ David was going down and shoot every horse in the place. When I stopped him, he 
 
 We buried Bet, and no one wept more bitterly than Ahrian. She was David’s loving comforter, and for the first time I was genuinely glad she was there.
 
-IV
+## IV<br />STAR DREAMS
 
-STAR DREAMS
-
+.space
 On the night after the funeral I began to dream.
 
 At first the dreams were brief and vague. But they got longer and clearer, until my days became nightmares and my nights an unbearable hell. Sleep became a torture. I dreamed of space.
@@ -6282,7 +6355,7 @@ For some reason, this talk was disturbing me deeply. It oppressed me, in that op
 
 “That’s ail nonsense,” I said roughly. “People can’t send dreams on each other, or make people do things, or-—or kill by remote control.”
 
-“People like us—no. But Ahrian isn’t—people. I'm afraid of her, Rafe. She’s strange, inside. Bet said the same thing.”
+“People like us—no. But Ahrian isn’t—people. I’m afraid of her, Rafe. She’s strange, inside. Bet said the same thing.”
 
 “Woman talk.”
 
@@ -6332,10 +6405,9 @@ Marthe’s car was in the drive. Ahrian called to us from the terrace, looking v
 
 I yawned and went to sleep. I slept like a baby and never dreamed of anything. I was still asleep when Marthe stopped at the address in the city I had given her and only woke when she shook me half out of the car.
 
-v
+## V<br />ABOUT ALTAIR
 
-ABOUT ALTAIR
-
+.space
 Griffith was home. Spacemen are usually home between voyages, with their shoes off and their feet up, getting acquainted with their wives and kids. He seemed glad to see me, but not too glad. He asked how everything was, and I said, “Fine,” and he said he’d been meaning to come up but he’d been too busy, and we both knew that neither statement was true. Then he said awkwardly that he was sorry about Bet, and I thanked him. When he couldn’t think of any more ways to stall, he asked me what he could do for me.
 
 “Well,” I said, “my fiancee is wild to see the pictures you shot on the last voyage. New worlds, and all that.” I explained to him who she was. “She’s thinking of doing an article—how a special observer works, how the records are turned over to the government and the scientific bodies, and so on. I thought, as a special favor, you might be willing to show her the reels.”
@@ -6434,10 +6506,9 @@ These gifts must be fashioned with a meaning from the heart . ..
 
 Marthe sighed, and we drove on in gloomy silence.
 
-VI
+## VI<br />THE LAST MAGIC
 
-THE LAST MAGIC
-
+.space
 It was dark when we reached the house. Ahrian welcomed us with little cries of delight.
 
 “I am so happy you have brought Marthe back with you. It has been too long since we have seen her.”
@@ -6556,6 +6627,7 @@ Someone sped by me, off to one side and going like the wind. Someone in a plaid 
 
 There was a scream, I don’t know whose, Maybe mine. The gun let off, both barrels, right above my shoulder, and the hot metal seared my hand where I shoved the thing up at the last second so that it hit nothing but the tree tops. David groaned and let it drop, and so did 1.1 reeled around, and there was Marthe leaning over the stone balustrade, shivering, sobbing, triumphant, holding in one hand the crystal tiara.
 
+.space
 I carried Ahrian into the house. Her body, light and frail as a bird’s, was broken. It was a long fall into the garden, and she had hit hard. Her hair had come loose and hung over my arm in a long thick pall, dark purple in the moonlight.
 
 I laid her on the couch, as gently as I could. She looked up at me and said quite clearly, “The beasts I could force against their will. The human mind is stronger. With all my skill and care—a little too strong.”
@@ -6578,15 +6650,16 @@ Fm glad. What did it gain the McQuarries? What has it ever gained men? Have men 
 
 Well, it’s too late now to wonder about that. It’s been too late, ever since the first skin-clad barbarian stared up at the moon and lusted for it. If Marthe and I have sons, I am afraid that McQuarries will go to space again.
 
-
-
 ---
+
+the_last_days_of_shandakor
 
 # The Last Days of Shandakor
 
-i
+## I
 
-He came alone into the wineshop, wrapped in a dark red cloak, with the cowl drawn over his head. He stood for a moment by the doorway and one of the slim dark predatory women who live in those places went to him, with a silvery chiming from the little bells that were almost all she wore.
+.fl
+<span class="smallcaps">He came alone</span> into the wineshop, wrapped in a dark red cloak, with the cowl drawn over his head. He stood for a moment by the doorway and one of the slim dark predatory women who live in those places went to him, with a silvery chiming from the little bells that were almost all she wore.
 
 I saw her smile up at him. And then, suddenly, the smile became fixed and something happened to her eyes. She was no longer looking at the cloaked man but through him. In the oddest fashion—it was as though he had become invisible.
 
@@ -6688,8 +6761,9 @@ A long long silence. Then he said, “So be it.”
 
 I knew what he was thinking as plainly as though he had spoken the words. He was thinking that I was only an Earthman and that he would kill me when we came in sight of Shandakor.
 
-H
+## II
 
+.space
 The caravan tracks branch off at the Wells of Karthedon. One goes westward into Shun and one goes north through the passes of Outer Kesh. But there is a third one, more ancient than the others. It goes toward the east and it is never used. The deep rock wells are dry and the stone-built shelters have vanished under the rolling dimes. It is not until the track begins to climb the mountains that there are even memories.
 
 Kardak refused politely to go beyond the Wells. He would wait for me, he said, a certain length of time, and if I came back we would go on into Shun. If I didn’t—well, his full pay was left in charge of the local headman. He would collect it and go home. He had not liked having the stranger with us. He had doubled his price.
@@ -6822,8 +6896,9 @@ You know how necessity can force a man against his judgment and against his will
 
 I entered Shandakor.
 
-in
+## III
 
+.space
 There was an open space beyond the gate, a square large enough to hold an army. Around its edges were the stalls of merchants. Their canopies were of rich woven stuffs and the wares they sold were such things as have not been seen on Mars for more centuries than men can remember.
 
 There were fruits and rare furs, the long-lost dyes that never fade, furnishings carved from vanished woods. There were spices and wines and exquisite cloths. In one place a merchant from the far south offered a ceremonial rug woven from the long bright hair of virgins. And it was new.
@@ -6890,17 +6965,18 @@ I went on through the gate that was forbidden to the human race.
 
 The avenues were wide. There were trees and flowers, wide parks and garden villas, great buildings as graceful as they were tall. A wise proud city, ancient in culture but not decayed, as beautiful as Athens but rich and strange, with a touch of the alien in every line of it. Can you think what it was like to walk in that city, among the silent throngs that were not human—to see the glory of it, that was not human either?
 
-The towers of fade and cinnabar, the golden minarets, the lights and the colored silks, the enjoyment and the strength. And the people of Shandakor! No matter how far their souls have gone they will never forgive me.
+*The towers of jade and cinnabar, the golden minarets, the lights and the colored silks, the enjoyment and the strength. And the people of Shandakor! No matter how far their souls have gone they will never forgive me.*
 
 How long I wandered I don’t know. I had almost lost my fear in wonder at what I saw. And then, all at once in that deathly stillness, I heard a sound—the quick, soft scuffing of sandaled feet.
 
-IV
+## IV
 
+.space
 I stopped where I was, in the middle of a plaza. The tall silver-crested ones drank wine under canopies of dusky blooms and in the center a score of winged girls as lovely as swans danced a slow strange measure that was more like flight than dancing. I looked all around. There were many people. How could you tell which one had made a noise?
 
 Silence.
 
-I turned and ran across the marble paving. I ran hard and then suddenly I stopped again, listening. Scuff-scuff—no more than a whisper, very light and swift. I spun around but it was gone. The soundless people
+I turned and ran across the marble paving. I ran hard and then suddenly I stopped again, listening. *Scuff-scuff*—no more than a whisper, very light and swift. I spun around but it was gone. The soundless people
 
 walked and the dancers wove and shifted, spreading their white wings.
 
@@ -6928,7 +7004,7 @@ head. Another stung my body. I sprang away from the pillar. There was laughter a
 
 There were infinities of streets, all glowing with color. There were many faces, strange faces, and robes blown out on a night wind, litters with scarlet curtains and beautiful cars like chariots drawn by beasts. They flowed past me like smoke, without sound, without substance, and the laughter pursued me, and I ran.
 
-Four men of Shandakor came toward me. I plunged through them but their bodies opposed mine, their hands caught me and I could see their eyes, their black shining eyes, looking at me. . . .
+Four men of Shandakor came toward me. I plunged through them *but their bodies opposed mine, their hands caught me and I could see their eyes, their black shining eyes, looking at me. . . .*
 
 I struggled briefly and then it was suddenly very dark.
 
@@ -6982,10 +7058,11 @@ Angrily, because I was afraid, I said, “I can’t see what difference that wou
 
 “But in our own way, Earthman, and in our own time. Perhaps, being human, you can’t understand that. It is a question of pride. The oldest race of Mars will end well, as it began.”
 
-He turned away with a small nod of the head that said kill him—as easily as that. And I saw the ugly little weapons rise.
+He turned away with a small nod of the head that said *kill him*—as easily as that. And I saw the ugly little weapons rise.
 
-v
+## V
 
+.space
 There was a split second then that seemed like a year. I thought of many things but none of them were any good. It was a devil of a place to die without even a
 
 human hand to help me under. And then Duani flung her arms around me.
@@ -7084,8 +7161,9 @@ The old man went away. Duani leaned herself against a girder and studied me with
 
 “JonRoss,” she repeated and smiled. She began to walk around me, touching my hair, inspecting my arms and chest, taking a child’s delight in discovering all the differences there were between herself and what we call a human. And that was the beginning of my captivity.
 
-VI
+## VI
 
+.space
 There were days and nights, scant food and scanter water. There was Duani. And there was Shandakor. I lost my fear. And whether I lived to occupy the Chair or not, this was something to have seen.
 
 Duani was my guide. I was tender of my duties because my neck depended on them but there was time to wander in the streets, to watch the crowded pageant that was not and sense the stillness and the desolation that were so cruelly real.
@@ -7222,7 +7300,7 @@ The lights of many colors that had burned there were burning still but they were
 
 Duani let out one small voiceless cry. And as though in answer to it, suddenly from the darkness of the valley and the slopes beyond there rose a thin fierce howling as of wolves.
 
-“Why?” she whispered. “Why?" She turned to me. Her face was pitiful. I caught her to me.
+“Why?” she whispered. “Why?” She turned to me. Her face was pitiful. I caught her to me.
 
 “I couldn’t let you die! Not for dreams and visions, nothing. Look, Duani. Look at Shandakor.” I wanted to force her to understand. “Shandakor is broken and ugly and forlorn. It is a dead city—but you’re alive. There are many cities but only one life for you.”
 
@@ -7266,13 +7344,14 @@ I sit in the Chair that I craved at the University and my name is written on the
 
 Why didn’t I go after Duani into the Place of Sleep? I could have crawled! I could have dragged myself across those stones. And I wish to God I had. I wish that I had died with Shandakor!
 
-
-
 ---
+
+shannach_the_last
 
 # Shannach—The Last
 
-It was dark in the caves under Mercury. It was hot, and there was no sound in them but the slow plodding of Trevor’s heavy boots.
+.fl
+<span class="smallcaps">It was dark</span> in the caves under Mercury. It was hot, and there was no sound in them but the slow plodding of Trevor’s heavy boots.
 
 Trevor had been wandering for a long time, lost in this labyrinth where no human being had ever gone before. And Trevor was an angry man. Through no fault or will of his own he was about to die, and he was not ready to die. Moreover, it seemed a wicked thing to come to his final moment here in the stifling dark, buried under alien mountains high as Everest.
 
@@ -7328,7 +7407,7 @@ Around its neck the lizard-thing wore a golden collar. And set into the scaly fl
 
 There was no mistaking that small vicious flash of radiance. Trevor had dreamed of sun-stones too long to be misled. He watched the creature rise again into the steamy sky and shivered, wondering who, or what, had set that ^priceless thing into the skull of a flying lizard—and why.
 
-It was the why that bothered him the most. Sun-stones are not mere adornments for wealthy ladies. They are rare, radioactive crystals, having a half-life one third greater than radium, and are used exclusively in the construction of delicate electronic devices dealing' with frequencies above the first octave.
+It was the why that bothered him the most. Sun-stones are not mere adornments for wealthy ladies. They are rare, radioactive crystals, having a half-life one third greater than radium, and are used exclusively in the construction of delicate electronic devices dealing’ with frequencies above the first octave.
 
 Most of that relatively unexplored superspectrum was still a mystery. And the strangely jeweled and collared creature circling above him filled Trevor with a vast unease.
 
@@ -7392,14 +7471,15 @@ Every dictate of prudence told Trevor to stay out of this. Whatever was going on
 
 But prudence was swept away in the fury that rose in him as he saw the hawk swoop down again, with its claws outspread and hungry for the girl’s tormented flesh. He sprang up, shouting to her to fight, to hang on, and went running full speed down the slope toward her.
 
-She turned upon him a face of such wild, fierce beauty as he had never seen, the eyes dark and startled and full of a terrible determination. Then she screamed at him, in his own tongue, “ out!”
+She turned upon him a face of such wild, fierce beauty as he had never seen, the eyes dark and startled and full of a terrible determination. Then she screamed at him, in his own tongue, *“Look out!”*
 
 He had forgotten his own nemesis. Black wings, claws, the lash of a scaly tail striking like a whip, and Trevor went down, rolling over and staining the turf red as he rolled.
 
 From far off he heard the voices of the huntsmen, shrill and strident, lifted in a wild halloo.
 
-II
+## II
 
+.space
 For some reason the assault steadied Trevor. He got to his feet and took the club out of the girl’s hands, regretting the gun that was buried under a ton of rock on the other side of the mountains.
 
 “Keep behind me,” he said. “Watch my back.”
@@ -7606,7 +7686,7 @@ They kept close watch on Trevor as he slipped and clambered and sprawled along w
 
 Above him, on both sides, the mountain tops went up ? and still up, beyond the shallow atmosphere. Their half- f seen summits leaned and quivered like things glimpsed < from under water, lit like torches by the naked blaze of the sun. There were ledges, lower down. Trevor saw ; men crouched upon them, among heaps of piled stones. > They shouted, and Saul answered them. In this narrow 1 throat no man could get through alive if they chose to stop him.
 
-After a while they left the floor of the ravine and i climbed a path, partly natural and partly so roughly ( hewn that it seemed natural. It angled steeply up the ' cliff face, and at its end was a narrow hole. Saul led the i way through it. In single file the others followed, and : Trevor heard Jen’s voice echoing in some great hollow 1 space beyond, calling Hugh.
+After a while they left the floor of the ravine and i climbed a path, partly natural and partly so roughly ( hewn that it seemed natural. It angled steeply up the ‘ cliff face, and at its end was a narrow hole. Saul led the i way through it. In single file the others followed, and : Trevor heard Jen’s voice echoing in some great hollow 1 space beyond, calling Hugh.
 
 There was a cave inside, a very large cave with dim i nooks and crannies around its edges. Shafts of sunlight ! pierced it here and there from cracks in the cliff-face high above, and far at the back of it, where the floor tipped sharply down, a flame burned. Trevor had seen
 
@@ -7664,8 +7744,9 @@ She studied him a moment before she spoke. “You’re a stranger. You don’t b
 
 From outside came a cry. “Hawks! Take cover, hawks!”
 
-in
+## III
 
+.space
 Instantly everyone in the cave fell silent. They watched the places in the cave wall where the sunlight came in, the little cracks in the cliff-face. Trevor thought of the hawk-creatures, and how they would be wheeling and slipping along the ravine, searching.
 
 Outside, the rough rock looked all alike. He thought that in that immensity of erosions and crevices they would have a hard time finding the few tiny chinks that led into the cave. But he watched, too, tense with a feeling of danger.
@@ -7842,8 +7923,9 @@ It was too late. When his sight cleared, Jen was staring in a strange wild way a
 
 There might be a chance. The black hawks were driving the humans down the canyon a little below them now, and if they could make the tumbled rocks below the cliff, there was a chance.
 
-IV
+## IV
 
+.space
 He had to drag Jen. Her face had gone utterly blank.
 
 In the next minute he realized that they would never reach the rocks, and that there was no chance, none at all. Back from the winged whirl that was driving the humans, two of the hawks came darting at them.
@@ -7910,7 +7992,7 @@ There were no walls or gateways, no roads leading in. One minute the beasts padd
 
 It was the window embrasures, the doors, and the steps that led up to them that made Trevor understand suddenly what was wrong. And the latent fear that had been in him sprang to full growth. The city, and the buildings in it, the steps and the doors and the height of the windows, were perfectly in proportion, perfectly normal—if the people who lived there were twenty feet high.
 
-He turned to the Korins. "You never built this place. Who built it?”
+He turned to the Korins. “You never built this place. Who built it?”
 
 The one called Galt, who was nearest him, snarled, “Quiet, slave!”
 
@@ -8020,8 +8102,9 @@ Trevor struck out at them. He had a fleeting thought of how weird this battle of
 
 But even as he had that thought, the moment of struggle ended. An imperious command hit his brain, and black oblivion closed down upon him like the sudden clenching of a fist.
 
-V
+## V
 
+.space
 Darkness. He was lost in it, and he was not himself any more. He fled through the darkness, groping, crying out for something that was gone. And a voice answered him, a voice that he did not want to hear. . . .
 
 Darkness. Dreams.
@@ -8192,8 +8275,9 @@ In the lower holds that had taken the worst of the impact were quantities of min
 
 He found the fuel bunkers. The main supply was used to the last grain of fissionable dust, but the emergency bunkers still showed some content on the mechanical gauges. Not much, but enough.
 
-VI
+## VI
 
+.space
 A hard excitement began to stir in Trevor, too big to be hidden in that secret corner of his mind. He didn’t try. He let it loose, and Shannach murmured.
 
 “You are pleased. The ship will fly, and you are thinking that when you reach that other valley and are among your own people again, you will find means to destroy me. Perhaps, but we shall see.”
@@ -8230,7 +8314,7 @@ Trevor grunted. “I thought you controlled me so well I couldn’t spit if you 
 
 Trevor heard Shannach’s silent laughter.
 
-“Treachery is implicit in your mind, Trevor. But I’ll have time. Impulses come swiftly and cannot be read beforehand. But there is an interval between the impulse and' the realization of it. Only a fraction of a second, perhaps, but I’ll have time to stop you.”
+“Treachery is implicit in your mind, Trevor. But I’ll have time. Impulses come swiftly and cannot be read beforehand. But there is an interval between the impulse and’ the realization of it. Only a fraction of a second, perhaps, but I’ll have time to stop you.”
 
 Trevor did not argue. He was shaking a little with the effort of not giving up his last pitiful individuality, of fixing his thoughts firmly on the next step toward what Shannach wanted and looking neither to the right nor to the left of it He ran a grimy hand over his face, shrinking from the touch of the alien disfigurement in his forehead, and said sullenly.
 
@@ -8354,8 +8438,9 @@ And Saul suddenly cried, out of the depths of fear this time and not of hate, �
 
 “We can get out,” said Trevor.
 
-VII
+## VII
 
+.space
 Saul stared at him sickly. “There’s no way over the mountains. There isn’t even air up there.”
 
 “There’s a way. I found it in the ship.”
@@ -8474,8 +8559,9 @@ And then he felt the anger of Shannach ebb away into a terrible hopelessness. Tr
 
 “I am old—too old . . . ”
 
-VIII
+## VIII
 
+.space
 Trevor awakened slowly, rising above the dark sea of oblivion only to sink again, conscious in those brief intervals that he lay in a bed and that his head ached.
 
 There came a time when he rose, not to sink again. After a while his eyes opened, and he saw a metal ceiling.
@@ -8490,7 +8576,7 @@ A sun-stone.
 
 His hand started to rise weakly to his face. The doctor forestalled him.
 
-“Don’t bother. It’s out. And a delicate j'ob getting it out, it was. You’ll have a headache for a while, but anyone would take a headache for a sun-stone!”
+“Don’t bother. It’s out. And a delicate job getting it out, it was. You’ll have a headache for a while, but anyone would take a headache for a sun-stone!”
 
 Trevor didn’t answer that He said suddenly, “Jen—and Saul . . . ?”
 
@@ -8560,59 +8646,16 @@ In that moment he felt the mind of Shannach crying out as in a vast, mingled mus
 
 The receding city below erupted flame and rock around die catacomb mouth as the key was pressed.
 
-n
-
-a
-
-h
-
-ti
-
-i
-
-n
-
-ii
-
-a
-
-ll
-
-n
-
-In
-
-It
-
-l
-
-Jt
-
-fo
-
-ft
-
-l
-
-fo
-
-if
-
-b;
-
-%
-
-pe
-
 And the song of Shannach ebbed into silence, as the last of the children of mountains went forever into night.
-
-
 
 ---
 
+the_tweener
+
 # The Tweener
 
-A taxicab turned the corner and came slowly down the street.
+.fl
+<span class="smallcaps">A taxicab turned</span> the corner and came slowly down the street.
 
 “Here he is!” shrieked the children, tearing open the white gate. “Mother! Dad! He’s here, Uncle Fred’s here!”
 
@@ -8628,7 +8671,7 @@ Fred got out of the cab, trim and soldierly in his uniform with the caduceus on 
 
 “Be careful,” Fred said. “That one there, with the handle on it—let me.” He lifted it out, a smallish box made from pieces of packing case that still showed Army serial numbers. It had little round holes bored in its top and sides. Fred waved the children back. “Don’t joggle it, it’s a rare Martian vase I brought back for your mother, and I don’t want it broken. Presents for you? Now what do you think of that—I clean forgot! Oh well, there wasn’t much out there you’d have wanted, anyway.”
 
-“Not even a rock?" cried Josh, and Fred shook his head solemnly. “Not a pebble.” Barbie was staring at the holes in the box. Matt picked up Fred’s suitcase. “He hasn’t changed,” he thought “Lost some weight and got some new lines in his face, but with the kids he hasn’t changed. He still acts like one himself.” He, too, looked at the holes in the box, but with apprehension. “This is going to be good,” he thought. “Something special.”
+“Not even a rock?” cried Josh, and Fred shook his head solemnly. “Not a pebble.” Barbie was staring at the holes in the box. Matt picked up Fred’s suitcase. “He hasn’t changed,” he thought “Lost some weight and got some new lines in his face, but with the kids he hasn’t changed. He still acts like one himself.” He, too, looked at the holes in the box, but with apprehension. “This is going to be good,” he thought. “Something special.”
 
 “God, it’s hot,” said Fred, screwing up his eyes as though die sunlight hurt them. “Ten months on Mars is no way to train up for an eastern summer. Barbie, don’t hang on your old uncle, he’s having trouble enough.” He glanced at Matt and Lucille, grinning ruefully, and made a pantomime of giving at the knees. “I feel as though Fm wading in glue.”
 
@@ -8660,9 +8703,7 @@ Along the fence small boys and girls impaled their meager bellies on the pickets
 
 “What on earth is it?” asked Lucille.
 
-“Nothing,” said Fred, “on Earth. On Mars, he’s the dominant form of life—or was, until we came. In fact, he’s the sole surviving mammal, and almost the sole surviving vertebrate. He doesn’t have an official name yet. It’ll be years before the zoologists can decide on their classifications. But the boys out there call him
-
-fn/ppnpt* w
+“Nothing,” said Fred, “on Earth. On Mars, he’s the dominant form of life—or was, until we came. In fact, he’s the sole surviving mammal, and almost the sole surviving vertebrate. He doesn’t have an official name yet. It’ll be years before the zoologists can decide on their classifications. But the boys out there call him tweener.”
 
 “What?” said Lucille.
 
@@ -8774,6 +8815,7 @@ Matt put a hand up to his head, aware that it had begun to ache. “My sinus is 
 
 Matt took two aspirin on top of his beer, which made him feel no better, and retired into a heavy sleep, through which stalked dark and unfamiliar dreams that would not show their faces.
 
+.space
 The next day was Sunday. It did not rain, but Matt’s head went on aching.
 
 “Are you sure it’s your sinus?” Lucille asked.
@@ -8800,6 +8842,7 @@ Working slowly, resting often, John Carter had begun the construction of an elab
 
 The heat wave broke that night in a burst of savage line-squalls. “That’s what my head was complaining about,” thought Matt, rousing up to blink at the lightning. And then he slept again, and dreamed, dim sad dreams of loss and yearning. In the morning his head still ached.
 
+.space
 Fred went down to New York for his conference. Matt went to the office and stewed, finding it hard to keep his mind on his work with the nagging pain in the side of his skull. He began to worry. He had never had a bout go on this long. He fidgeted more and more as the day wore on, and then hurried home oppressed by a vague unease that he could find no foundation for.
 
 “All right?” Lucille echoed. “Of course everything’s all right. Why?”
@@ -8910,7 +8953,7 @@ Then again, fiercely, Matt said, “No. I won’t believe that, it’s too—it�
 
 But were they only games?
 
-He started at the sound of Lucille’s voice calling him in. He knew by the sound of it she was worried. He went back toward the house. She came part way to meet him, demanding to know what he was doing out in the rain. He let her chivvy him into the house and into dry clothes, and he kept telling her there was nothing wrong, but she was alarmed now and would not listen. '‘You lie down,” she said and covered him with a quilt, and then he heard her go downstairs and get on the telephone. He lay quiet for a few minutes, trying to get himself in hand, frightened and half ashamed of the state of his nerves. Sweat began to roll off him. He kicked the quilt away. The air inside the room was thick with moisture, heavy, stale. He found himself panting like—
+He started at the sound of Lucille’s voice calling him in. He knew by the sound of it she was worried. He went back toward the house. She came part way to meet him, demanding to know what he was doing out in the rain. He let her chivvy him into the house and into dry clothes, and he kept telling her there was nothing wrong, but she was alarmed now and would not listen. ‘‘You lie down,” she said and covered him with a quilt, and then he heard her go downstairs and get on the telephone. He lay quiet for a few minutes, trying to get himself in hand, frightened and half ashamed of the state of his nerves. Sweat began to roll off him. He kicked the quilt away. The air inside the room was thick with moisture, heavy, stale. He found himself panting like—
 
 Hell, it was no different from any summer heat wave, the bedroom was always hot and suffocating. It was always hard to breathe.
 
@@ -8936,6 +8979,7 @@ Lucille was calling the children for supper. “Oh lord, they’re down in that 
 
 Matt put his head between his hands. It hurt.
 
+.space
 He slept downstairs that night, on the living-room couch. He had done that before during heat waves. It
 
 gave the illusion of being cooler. He dosed himself heavily with aspirin, and for a time he lapsed into a drugged slumber full of dark shapes that pursued him over a landscape he could not quite see but which he knew was alien and hateful. Then in the silent hours between midnight and dawn he started up in panic. He could not breathe. The air was as thick as water, and a weight as of mountain ranges lay along his chest, his thighs, his shoulders.
@@ -8966,6 +9010,7 @@ It was only a short distance to the north corner, and the half-open door.
 
 John Carter made a sound, the only one Matt had ever heard him make. A small thin shriek, purely animal and quite, quite brainless.
 
+.space
 It was the next morning, and Fred had come on the early train. They were standing, all of them, grouped together on the lawn near the back fence, looking down. The children were crying.
 
 “A dog must have got him,” Matt said. He had said that before, but his voice still lacked the solid conviction of a statement known and believed. He wanted to look up and away from what lay on the ground by his feet, but he did not. Fred was facing him.
@@ -9018,13 +9063,14 @@ He went to meet them.
 
 He kneeled down and put an arm around each of them. “Don’t feel bad,” he said desperately. “Look I’ll tell you what we’ll do. We’ll go and find the best place in the country to buy a pup. Wouldn’t you like that a fine new puppy, all your own?”
 
-
-
 ---
+
+the_queer_ones
 
 # The Queer Ones
 
-I ran down Buckhom Mountain in the cloud and rain, carrying the boy in my arms. The green lightning flashed among the trees. Buckhom is no stranger to lightning, but this was different. It did not come from the clouds, and there was no thunder with it. It ran low, searching the thickets, the brush-choked gullies, the wet hollows full of brambles and poison ivy. Thick green hungry snakes looking for something. Looking for me.
+.fl
+<span class="smallcaps">I ran down</span> Buckhom Mountain in the cloud and rain, carrying the boy in my arms. The green lightning flashed among the trees. Buckhom is no stranger to lightning, but this was different. It did not come from the clouds, and there was no thunder with it. It ran low, searching the thickets, the brush-choked gullies, the wet hollows full of brambles and poison ivy. Thick green hungry snakes looking for something. Looking for me.
 
 Looking for the boy who had started it all.
 
@@ -9264,8 +9310,6 @@ Mrs. Tate didn’t give her time to finish. “Yes, indeed,” she said. “You 
 
 He gave a last baffled glance at the woods where the boy had disappeared, and then we said goodbye and got into the station wagon and drove away. The sky was dark overhead now, and the air was heavy with the smell of rain.
 
-f
-
 “What do you think?” I said finally.
 
 Doc shook his head. “I’m damned if I know. Apparently the external characteristics bred true. If the others did—”
@@ -9290,7 +9334,7 @@ It swallowed the station wagon and the trees and Doc in a ball of green fire, an
 
 The rain came down on Doc in heavy sheets, and put the smoldering fire out.
 
-' Jim Bossert had just come from posting Doc Callen-dar’s body. For the first time I found myself almost liking him, he looked so sick and beat-out. I pushed the bottle toward him, and he drank out of it and then lighted a cigarette and just sat there shaking.
+‘ Jim Bossert had just come from posting Doc Callen-dar’s body. For the first time I found myself almost liking him, he looked so sick and beat-out. I pushed the bottle toward him, and he drank out of it and then lighted a cigarette and just sat there shaking.
 
 “It was lightning,” he said. “No doubt at all.”
 
@@ -9342,7 +9386,7 @@ I drove after the sirens up Goat Hill, through the clear cool night with half a 
 
 The south wing of the hospital burned brightly, a very pretty orange color against the night.
 
-I pulled off the road and parked well below the cen- ' ter of activity and started to walk the rest of the way. Patients were being evacuated from the main building. People ran with things in their hands. Firemen yelled and wrestled with hoses and streams of water arced over the flames. I didn’t think they were going to save the south wing. I thought they would be doing well to save the hospital.
+I pulled off the road and parked well below the cen- ‘ ter of activity and started to walk the rest of the way. Patients were being evacuated from the main building. People ran with things in their hands. Firemen yelled and wrestled with hoses and streams of water arced over the flames. I didn’t think they were going to save the south wing. I thought they would be doing well to save the hospital.
 
 Another unit of the fire department came hooting and clanging up the road behind me. I stepped off the shoulder and as I did so I looked down to be sure of my footing. A flicker of movement on the slope about ten
 
@@ -9958,7 +10002,7 @@ Like the boy.
 
 Sally Tate’s family obviously didn’t want him back. So I had myself appointed his legal guardian, and we get on fine together. He’s a bright kid. His father may have been a failure in his own world, but on ours the half-bred child has an I.Q. that would frighten you. He’s also a good youngster. I think he takes after his aunt.
 
-I’ve thought of getting married since then, just to make a better home for the boy, and to fill up a void in my own life I’m beginning to feel. But I haven’t quite done it yet. I keep thinking maybe Vadi will come back some day, walking with swift grace down the side of Buckhom Mountain. I do not think it is likely, but I can’t quite put it out of my mind. I remember the cold revulsion that there was between us, and then I wonder if that feeling would go on, or whether you couldn’t get used to that idea of differentness in time.
+I’ve thought of getting married since then, just to make a better home for the boy, and to fill up a void in <a id="page414"></a>my own life I’m beginning to feel. But I haven’t quite done it yet. I keep thinking maybe Vadi will come back some day, walking with swift grace down the side of Buckhom Mountain. I do not think it is likely, but I can’t quite put it out of my mind. I remember the cold revulsion that there was between us, and then I wonder if that feeling would go on, or whether you couldn’t get used to that idea of differentness in time.
 
 The trouble is, I guess, that Vadi kind of spoiled me for the general run of women.
 
@@ -9966,17 +10010,16 @@ I wonder what her life is like in Hrylliannu, and where it is. Sometimes on the 
 
 But, as Amek said, there are plenty of mountains.
 
-
-
 ---
+
+afterword
 
 # Afterword
 
-Two writers living and working together, even if 1 they do not collaborate, will inevitably influence each other’s work, in one way or another. Writing is a uniquely personal and solitary endeavor; you do it the only way you know how. But when you’re being con-standy exposed to another way of doing it, a bit of that will mb off.
+.fl
+<span class="smallcaps">Two writers living</span> and working together, even if they do not collaborate, will inevitably influence each other’s work, in one way or another. Writing is a uniquely personal and solitary endeavor; you do it the only way you know how. But when you’re being constantly exposed to another way of doing it, a bit of that will rub off.
 
-Ed always knew the last line of a story before he wrote the first one, and every line he wrote aimed I straight at that target. I used the opposite method—write an opening and let it grow. Outlining a plot seemed to kill it for me. Ed says that this method
-
-seemed to work fine for me, and so it did—when everything went well and the story wrote itself. When it did not, I found myself in a box canyon with no way up the walls, and another beautiful idea went into the files to gather dust.
+Ed always knew the last line of a story before he wrote the first one, and every line he wrote aimed I straight at that target. I used the opposite method—write an opening and let it grow. Outlining a plot seemed to kill it for me. Ed says that this method <a id="page415"></a>seemed to work fine for me, and so it did—when everything went well and the story wrote itself. When it did not, I found myself in a box canyon with no way up the walls, and another beautiful idea went into the files to gather dust.
 
 I began to realize that this method was not in any sense an artistic virtue; all it meant was that I didn’t know how to construct a story. A lot of this was sheer impatience. I was in such a hurry to get to the wonderful adventures thronging in my mind that I couldn’t be bothered with the bones of the thing. Like trying to take a trip with no map. After we were married, with both of us working like demons, I began to understand how Ed put a story together, and found myself doing the same thing. So if he learned a little bit about style from me, I learned a whole lot about structure from him.
 
@@ -9984,7 +10027,7 @@ When I think about it, it’s an odd thing; I never had any trouble at all const
 
 Ed’s mention of our “Benedict-Amold-slept-here” adventures in rehabilitating our ancient wreck in the woods brings back many memories. Like the day on which the house became officially “ours.” We were looking around it with fond and foolish pride, and Ed said, “That old paper on the ceiling will have to come off.” He reached up to tear away a strip, and the whole ceiling fell on his head. I think my own low point was reached one miserable November day, with a mean wind blowing and a nasty little spit of snow, when I was trying to gather up some of the more unsightly debris left by the carpenters, who had simply pitched everything out the windows. There had been a thaw and then a freeze, and every rotten little stick and board-end was permanently imbedded in the icy mud. I remember wishing the entire assembly were in a warmer place!
 
-That scythe, now . . . I have a great admiration for those old-timers who could scythe a lawn as smooth as velvet. The stuff always looked as if the moths had been at it when I got through. Swinging a bushhook, on the other hand, I rather enjoyed. But don’t talk to me about the evils of technology! When we were able to afford a powerful little garden tractor with a sickle-bar and a mower, life became a whole lot easier and the efficiency of the work done took a quantum jump.
+<a id="page416"></a>That scythe, now . . . I have a great admiration for those old-timers who could scythe a lawn as smooth as velvet. The stuff always looked as if the moths had been at it when I got through. Swinging a bushhook, on the other hand, I rather enjoyed. But don’t talk to me about the evils of technology! When we were able to afford a powerful little garden tractor with a sickle-bar and a mower, life became a whole lot easier and the efficiency of the work done took a quantum jump.
 
 Nowadays, when people admire our house, our old orchard—we set out the tiny whips ourselves—and our several acres of smooth meadow, we always feel like telling them that they should have seen it when . . . when two families of skunks had to be evicted from the house before we could move in ourselves; when our carpenter quit for the day after a five-foot blacksnake who was living in the rafters bespoke him in a friendly fashion, tapping the back of his neck; when Hamilton and Brackett might have been seen almost any day doing battle with burdocks the size of oaks (we felt we were surrounded by Triffids) or ripping four by eight sheets of three-quarter-inch plywood the long way with a handsaw, and hammering far into the night. It only took us twenty-six years to get where we are!
 
@@ -9992,11 +10035,9 @@ Actually, we owe the basic reconstruction of the house to two wonderful old men,
 
 Regarding that Sako .222—Old Shatterhand wasn’t all that much hell on woodchucks himself. Watching a litter of them romping like kittens on a sunny bank, all I heard from him was, “Aw-w. . . aren’t they cute!”
 
-The one thing I’ve missed here in this green and fertile Midwest, which has many things we lack in California—spring blossoms, autumn leaves, and water, to name a few—is the sea. It was the dominant factor in my environment for so many years when I was growing up. And the beach where we lived was a wonderful place to grow up in. Not so now; the sand is about to sink under the weight of wall-to-wall apartment houses, and I never go there any more. But in those days there
+The one thing I’ve missed here in this green and fertile Midwest, which has many things we lack in California—spring blossoms, autumn leaves, and water, to name a few—is the sea. It was the dominant factor in my environment for so many years when I was growing up. And the beach where we lived was a wonderful place to grow up in. Not so now; the sand is about to sink under the weight of wall-to-wall apartment houses, and I never go there any more. But in those days there <a id="page417"></a>was a handful of little houses, an overarching sky, wind and sun and seagulls, and I loved it. There were winter gales that never seem to blow any more, and beautiful fogs so thick you could bite them and taste the salt. It was a place where I could be alone. I used to walk out to the end of a long jettv and sit on the stringer with my feet in the ocean, feeling it breathe, looking out to where the Pacific ran over the edge of the world and dreaming great dreams . . . but most of all I was learning what it felt like to be *me*. I have never understood people who cry that they don’t know who they are. Maybe they just never sat down with themselves long enough to find out.
 
-was a handful of little houses, an overarching sky, wind and sun and seagulls, and I loved it. There were winter gales that never seem to blow any more, and beautiful fogs so thick you could bite them and taste the salt. It was a place where I could be alone. I used to walk out to the end of a long jettv and sit on the stringer with my feet in the ocean, feeling it breathe, looking out to where the Pacific ran over the edge of the world and dreaming great dreams . . . but most of all I was learning what it felt like to be I have never understood people who cry that they don’t know who they are. Maybe they just never sat down with themselves long enough to find out.
-
-My long in-and-out affair with Hollywood is perhaps rather an odd one. I don’t know. When the job on The Big Sleep fell into my lap, out of the blue, and I was signed to a seven-year contract, everybody told me I had it made. I guess because I’m half Scots and inclined to c<? canny, I kept looking at the option clauses as much as I looked at the salary hikes that would have made me a junior-grade Croesus at the end of seven years. After two-and-a-half years the independent company which had signed me was dissolved for tax purposes, and I was dissolved with it, still somewhat short of my first million. My next job was on the B-lot at Columbia, where I did two scripts. The first one was a success, the second they washed out, and again, me with it. I don’t think it was a bad script. But it was an offbeat story, and off-beat stories they did not want. So I had to go back to work, as it were. I hoped for another film job, but when it reached the point where the Guild was pleading with its members to write something, anything, even greeting-card verse, because there were no jobs to be had, I simply forgot about it. Since 1957 I’ve worked quite a lot in films and television, but I’ve never forgotten that early lesson: don’t count on it. The bad thing about film or TV work is that you have to wait for someone to ask you to do it, whereas you can sit down and write a novel when and as you wish, and if you have a reasonable degree of competence you can be fairly sure of selling it somewhere. For that reason I have never felt like giving up my freedom of choice and relying entirely on Hollywood. Fairy gold is lovely when it comes, but if it doesn’t, I’ve got my workroom here in Kinsman, and no mortgages.
+My long in-and-out affair with Hollywood is perhaps rather an odd one. I don’t know. When the job on *The Big Sleep* fell into my lap, out of the blue, and I was signed to a seven-year contract, everybody told me I had it made. I guess because I’m half Scots and inclined to *ca’ canny*, I kept looking at the option clauses as much as I looked at the salary hikes that would have made me a junior-grade Croesus at the end of seven years. After two-and-a-half years the independent company which had signed me was dissolved for tax purposes, and I was dissolved with it, still somewhat short of my first million. My next job was on the B-lot at Columbia, where I did two scripts. The first one was a success, the second they washed out, and again, me with it. I don’t think it was a bad script. But it was an offbeat story, and off-beat stories they did not want. So I had to go back to work, as it were. I hoped for another film job, but when it reached the point where the Guild was pleading with its members to write something, anything, even greeting-card verse, because there were no jobs to be had, I simply forgot about it. Since 1957 I’ve worked quite a lot in films and television, but I’ve never forgotten that early lesson: *don’t count on it*. The bad thing about film or TV work is that you have to wait for someone to ask you to do it, whereas you can sit down and write a novel when and as you wish, and if you have a reasonable degree of competence you can be fairly sure of selling it somewhere. For that reason I have never felt like giving up my freedom of choice and <a id="page418"></a>relying entirely on Hollywood. Fairy gold is lovely when it comes, but if it doesn’t, I’ve got my workroom here in Kinsman, and no mortgages.
 
 Besides, I like writing science fiction.
 
@@ -10004,9 +10045,12 @@ Aside from the pleasure of congenial work and the making of a living, science fi
 
 Even fairy gold won’t buy all that!
 
-Leigh Brackett Kinsman, Ohio July 8, 1976
+.space.right
+Leigh Brackett
+Kinsman, Ohio
+July 8, 1976
 
-Addendum
+## Addendum
 
 About the maps of Mars.
 
@@ -10016,7 +10060,7 @@ The lady’s name was Margaret Howes, and later on I had the pleasure of meeting
 
 Far from minding, I was delighted. And in due course, the maps arrived, a pure labor of love, together with keys and several closely-reasoned pages concerning the reasons for placement of the cities, canals, etc. She knows my stories, and the geography (or, as she says, Areography) implied therein, much better than I do.
 
-I thought the maps were beautiful. So did my editors, who decided to include them in this collection. And here you may find Jekkara and the Low Canals (I think the first mention of these was in “The Veil of Astel-lar”), and Valkis, and Barrakesh where John Ross met the man from Shandakor, and Shandakor itself, and that other lost city of Sinharat, beautiful derelicts in those haunted seas of drifting sand, of which Viking Lander is presently taking such incredible photographs.
+I thought the maps were beautiful. So did my editors, who decided to include them in this collection. And here you may find Jekkara and the Low Canals (I think the first mention of these was in “The Veil of <a id="page419"></a>Astellar”), and Valkis, and Barrakesh where John Ross met the man from Shandakor, and Shandakor itself, and that other lost city of Sinharat, beautiful derelicts in those haunted seas of drifting sand, of which Viking Lander is presently taking such incredible photographs.
 
 The cities and canals, of course, are fantasy. But the maps themselves . . . not so. Listen to the Cartographer.
 
@@ -10028,68 +10072,30 @@ She adds, “What made the Mars maps exceptionally fun to do was the challenge o
 
 Where else but in the wonderful world of science-fiction would you meet wonderful people like Margaret Howes?
 
+.space.right
 LB
-
 August 21,1976
 
-MARS By The
+.space.center
+<a id="page420"></a>MARS
+By The
+Survey Commission Office, Kahora, Mars
 
-Survey Commission Office, Kahora, Mars Central Terran Administration
+.space.center.smallcaps
+Central Terran Administration
 
+.fl
 Note: major canals and gross topography are accurately reproduced from high-level aerial surveys. Details of surface areography are still largely unknown, because of difficult conditions and local hostility to both ground expeditions and/or low-level surveys. Many sites are reported but not confirmed, as will be seen in the key.
 
 Earthmen are warned to obtain permission from the Survey Office and to secure warranted guides through the Office, before travelling beyond the immediate vicinity of Kahora. The Administration assumes no responsibility for persons engaging in unauthorized travel.
 
 The sea-level indicated on these maps, including that defined by the dashed and dotted line, indicates the extent of the ancient Martian ocean basins, excluding the continental shelves. It appears that the waters retreated rather gradually down the shelves, which remained fertile, and that it was at this time that Jekkara and other sea-port cities were built, at the very edge of the abyssal basins. Scholars believe that the sea levels then remained fairly stable for some period ranging anywhere from several centuries to several millenia; there is much dispute on this point.
 
-However, there is general agreement that when the last dry-up began, it progressed continuously and rather rapidly to its final end. Again, there is much dispute as to how long this process took. Efforts have been made to work out a chronology by studying the degree of erosion that has taken place on even the largest, main canals, once laid out in perfect arcs or straight lines, and now much eroded and irregular (as will be seen from
+However, there is general agreement that when the last dry-up began, it progressed continuously and rather rapidly to its final end. Again, there is much dispute as to how long this process took. Efforts have been made to work out a chronology by studying the degree of erosion that has taken place on even the largest, main canals, once laid out in perfect arcs or straight lines, and now much eroded and irregular (as will be seen from <a id="page421"></a>the map) or even wholly overwhelmed by sand. So far these studies have produced no definite conclusions.
 
-the map) or even wholly overwhelmed by sand. So far these studies have produced no definite conclusions.
+.space.right
+Margaret M. Howes, Secretary
+Areographical Division
+Survey Commission Office
+Kahora, Mars
 
-
-
-Margaret M. Howes, Secretary Areographical Division Survey Commission Office Kahora, Mars
-
-MARS
-
-80 N 80
-
-Eastern
-
-Hemisphere
-
-MARS
-
-
-
-s°ulh Polar
-		
-		,		 70
-
-80 g	80
-
-Western Hemisphere
-
-Cities	▲	A
-
-Wells'	•	O
-
-Ruin9		ss«
-
-Villages	X	
-
-Canals		
-
-Confirmed Reported
-
-Limit of
-
-Old Sea Basin	x
-
-5 23
-
-& O23
-
-I
-
-I
