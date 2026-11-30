@@ -3,7 +3,7 @@
 	src: url("gothic720-bt-bold.ttf");
 }
 
-body { widows: 1; orphans: 1; }
+body { font-family: Serif; font-size: 1em; widows: 1; orphans: 1; }
 
 .contents h1 { margin-top: 2em; }
 .titlepage h1 { font-size: 2em; line-height: 1; }
