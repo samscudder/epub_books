@@ -155,7 +155,7 @@ contents
 .fl
 With a strange groaning sound, the blue police box appeared from nowhere. A very small, very pretty fair-haired girl came out, and looked cautiously around. She was in a dimly-lit, metal-walled enclosure, and the air was full of strange smells . . .
 
-A tall white-haired man, elegant in velvet smoking jacket and ruffled shirt, followed her out of the police box locking the door behind him. ‘I tell you there’s no need to be suspicious, Jo. I’ve been here before and the air’s perfectly . . .’ he sniffed, ‘. . .fresh!’ he concluded, on a rather less certain note.
+A tall white-haired man, elegant in velvet smoking jacket and ruffled shirt, followed her out of the police box locking the door behind him. ‘I tell you there’s no need to be suspicious, Jo. I’ve been here before and the air’s perfectly . . .’ he sniffed, ‘. . . fresh!’ he concluded, on a rather less certain note.
 
 Jo Grant looked indignantly at the Doctor. Really she’d only herself to blame. After the terrifying adventure of the Three Doctors,[^1] the Time Lords, the Doctor’s mysterious and all-powerful superiors, had rewarded him by restoring his ability to travel in Time and space in the TARDIS. As eager as a child with a new toy, the Doctor had persuaded Jo to accompany him on what he called ‘a little test flight’ to a very attractive-sounding planet named Metebelis Three.
 
@@ -513,7 +513,7 @@ Andrews raised the rifle. ‘Get in that cabin!’ he ordered sharply. They went
 
 Major Daly’s cabin was small but comfortable with the usual brass and mahogany ship’s furnishings. Bunk, wash-stand, writing desk, armchair, clothes locker. Everything seemed utterly normal.
 
-Andrews stood in the doorway. ‘I don’t know what you two are up to. But I’ve a crew of lascars who try <a id="page28"></a>to make a fool of me every trip. They haven’t succeeded yet, and neither will you!
+Andrews stood in the doorway. ‘I don’t know what you two are up to. But I’ve a crew of lascars who try <a id="page28"></a>to make a fool of me every trip. They haven’t succeeded yet, and neither will you!’
 
 Jo gave a cheeky grin. ‘Don’t underestimate us!’
 
@@ -971,7 +971,7 @@ Abandoned by their former pursuers, Jo and the Doctor stared at each other unbel
 .fl
 Vorg looked up from the controls of the Scope. ‘I’ve turned the Aggrometer right down,’ he explained. ‘Can’t keep it on for long or the specimens start damaging each other.’ Almost disappointedly, the Minorans looked up from the Scope. They moved aside again, and began a whispered conference among themselves.
 
-Shirna sidled up to Vorg. ‘Hey, I was watching that <a id="page50"></a>last bit, when they were all running round. Those two they were chasing—have you ever seen them before?
+Shirna sidled up to Vorg. ‘Hey, I was watching that <a id="page50"></a>last bit, when they were all running round. Those two they were chasing—have you ever seen them before?’
 
 ‘Really, Shirna, how do I know. They all look alike to me,’ muttered Vorg irritably. He was looking at the Minorans, wondering if there was any chance of them changing their minds. No doubt about it, they’d been pretty impressed by the Scope.
 
@@ -1002,7 +1002,7 @@ Jo found herself sliding down a long, smooth, metal tube. Luckily the pipe was t
 
 Stretching above and below and on every side were coils, circuits, wires as thick as cables, moving wheels, pistons and cogs. Some of the machinery hummed and throbbed. Valves and circuits gave off an eerie flickering glow. Jo felt like an ant that had wandered inside the back of a television set—very small, very vulnerable and very much out of place.
 
-She looked up at the Doctor. Hands on hips, head thrown back, he was gazing absorbedly around him. On his face was an expression of pure rapture. ‘Just look at that filter circuit, Jo,’ he said delightedly. ‘What a beautiful piece of work. Now then—this must be the return system, so that will be the power-feed over there . . . The Doctor crawled into a narrow space between two circuits, and his muffled voice echoed out. ‘Yes, yes, it is! Come and look at this, Jo. Magnificent!’
+She looked up at the Doctor. Hands on hips, head thrown back, he was gazing absorbedly around him. On his face was an expression of pure rapture. ‘Just look at that filter circuit, Jo,’ he said delightedly. ‘What a beautiful piece of work. Now then—this must be the return system, so that will be the power-feed over there . . .’ The Doctor crawled into a narrow space between two circuits, and his muffled voice echoed out. ‘Yes, yes, it is! Come and look at this, Jo. Magnificent!’
 
 Jo tugged hard on one of his projecting legs and he came reluctantly out. ‘Doctor, where are we?’ she demanded. ‘What is this thing?’
 
@@ -1349,23 +1349,24 @@ Pletrac looked up, shaken by what he had seen. ‘How many of these—Drashigs a
 
 ‘Nothing more was heard of them, so a spy-orbiter was sent to scan the planet. The pictures showed almost nothing left of the battle-thruster. It had been eaten. And as for the crew . . .’
 
-Even Kalik was impressed. ‘Eaten? They ate a spaceship?’
+Even Kalik was impressed. ‘Eaten? They *ate* a spaceship?’
 
 ‘Apart from a few scraps of the reactor ventricle. The Drashigs are omnivores, you see. Their digestions can cope with anything. Mind you,’ added Vorg, ‘they prefer flesh when they can get it.’
 
+.fl
 Jo and the Doctor were running through the swamp. The bellowing of the Drashigs came from all around, and it was getting closer. They were being encircled . . .
 
 A roaring Drashig burst out of the swamp ahead of them. Then another . . . and another!
 
-Jo and the Doctor stood quite still. The Drashigs
+Jo and the Doctor stood quite still. The Drashigs <a id="page69"></a>waved their heads to and fro, searching, peering with their little eyes, sniffing with their huge nostrils.
 
-68
+‘Doctor, they’ll see us in a minute,’ whispered Jo. ‘That or pick up our scent. If they all charge at once . . .’
 
-waved their heads to and fro, searching, peering with their little eyes, sniffing with their huge nostrils. ‘Doctor, they’ll see us in a minute,’ whispered Jo. ‘That or pick up our scent. If they all charge at once . . .’ The Doctor knew she was right. They might hope to dodge one of the short-sighted monsters, but never three . . .
+The Doctor knew she was right. They might hope to dodge *one* of the short-sighted monsters, but never three . . .
 
 The Doctor felt the weight of the flare-pistol in his hand. A puny weapon against three such terrors—and yet . . .
 
-There was another eruption beneath the swamp, another whiff of stinking marsh-gas. The Doctor sniffed,analysing the contents of that smell. ‘Mostly hydrogen,’ he muttered. ‘Should be highly flammable . . .’
+There was another eruption beneath the swamp, another whiff of stinking marsh-gas. The Doctor sniffed, analysing the contents of that smell. ‘Mostly hydrogen,’ he muttered. ‘Should be highly flammable . . .’
 
 Then everything happened at once. The three Drashigs caught their scent together. All three bellowed and charged.
 
@@ -1377,16 +1378,16 @@ The Doctor threw aside the empty flare pistol. They turned and ran for the cave.
 
 It came in sight at last. Just as they began a stumbling run for its entrance, another Drashig burst from the mud, barring their way. And this monster did see them. It opened its mouth, roared terrifyingly and charged. This time there was no marsh-gas and no flare-pistol to save them.
 
-69
-
-Kalik looked accusingly at Vorg. ‘It is your duty to help the Terrans.’
+.fl
+<a id="page70"></a>Kalik looked accusingly at Vorg. ‘It is your duty to help the Terrans.’
 
 ‘Me, your worship?’ Vorg backed away. ‘Put my hand inside—with the Drashigs?’
 
 ‘You are in charge of the machine. It is your responsibility.’
 
-‘Oh, go on,’ urged Shirna. ‘We can’t let them be torn to pieces.’
+‘Oh, go *on*,’ urged Shirna. ‘We can’t let them be torn to pieces.’
 
+.fl
 The Drashig was opening its mouth to swallow the Doctor and Jo when a giant hand appeared from the sky and batted it away. The Drashig flew through the air, to land splashing and roaring some distance away. The hand hurriedly withdrew, and the Doctor and Jo sprinted for the cave.
 
 Once they were safely inside, Jo gasped. ‘That hand, Doctor . . .’
@@ -1401,9 +1402,7 @@ Jo yawned. ‘That swamp we were in? It wasn’t the real outside, was it?’
 
 ‘No. It was another simulated environment. Just like the ship.’
 
-70
-
-‘Isn’t it about time you told me where we are, Doctor?’
+<a id="page71"></a>‘Isn’t it about time you told me where we are, Doctor?’
 
 The Doctor sighed. He’d have to break it to her sooner or later. ‘We’re inside a MiniScope, Jo—Scope, for short.’
 
@@ -1427,9 +1426,7 @@ Jo gave him a horrified look. ‘You mean Major Daly and all those people on the
 
 The Doctor chuckled. ‘They don’t usually. I refused to shut up until they agreed to have Scopes outlawed by Intergalactic Convention. Officially they were all called in and shut down.’
 
-71
-
-‘So how come we’re inside one?’
+<a id="page72"></a>‘So how come we’re inside one?’
 
 ‘Somehow this must have been missed. And unfortunately the TARDIS materialised inside its compression-field.’
 
@@ -1439,8 +1436,10 @@ The Doctor clapped her on the shoulder. ‘Cheer up Jo. We’ll get out of here.
 
 An echoing roar in the distance brought them both to their feet. They hurried on their way.
 
+.fl
 Outside the cave in the swamplands, about half-a-dozen Drashigs were milling savagely about. Fighting and clawing each other, they poured into the cave. Struggling in the confined space, they made for the open hatchway in the rear.
 
+.fl
 Shirna glanced up from the Scope. ‘Vorg, come and look. Some of the Drashigs are trying to follow the Terrans.’
 
 Vorg looked and shuddered. ‘I should have known. Drashigs never leave a scent—not with any kind of meal at the end of it.’
@@ -1449,9 +1448,8 @@ Vorg looked and shuddered. ‘I should have known. Drashigs never leave a scent�
 
 Vorg looked round uneasily. ‘You keep your thoughts to yourself, my girl. We’re in quite enough trouble already!’
 
-72
-
-The first Drashig found the hatchway at the end of the cave too small. Seizing the edge of the metal in its mighty jaws, it ripped at it like someone opening a sardine can. Slavering ferociously it enlarged the hole, tearing off great chunks of the heavy metal. When the space was big enough, it squeezed through, roaring triumphantly. More Drashigs followed. The terrifying chorus of their howls reached Jo and the Doctor as they staggered ant-like through the interior of the machine, desperately looking for a way out. Behind them they could hear the monsters coming even closer. They broke into a tired run.
+.fl
+<a id="page73"></a>The first Drashig found the hatchway at the end of the cave too small. Seizing the edge of the metal in its mighty jaws, it ripped at it like someone opening a sardine can. Slavering ferociously it enlarged the hole, tearing off great chunks of the heavy metal. When the space was big enough, it squeezed through, roaring triumphantly. More Drashigs followed. The terrifying chorus of their howls reached Jo and the Doctor as they staggered ant-like through the interior of the machine, desperately looking for a way out. Behind them they could hear the monsters coming even closer. They broke into a tired run.
 
 ‘We’ve got one advantage, Jo,’ said the Doctor encouragingly, as they squeezed past a piston. ‘We’re smaller than they are.’
 
@@ -1463,15 +1461,11 @@ Just as the Doctor spoke they came to a dead end. A Drashig bellowed behind them
 
 The Doctor swung himself on to the top of a valve casing, and pulled Jo after him. From below came echoing roars as the ferociously determined Drashigs ranged round seeking their prey.
 
-‘They’ll find a way up here soon,’ said Jo hopelessly. Those things never give up.’
+‘They’ll find a way up here soon,’ said Jo hopelessly. ‘Those things never give up.’
 
 ‘Then neither shall we,’ said the Doctor. ‘Come on, Jo. We’re not done for yet.’
 
-After ages of twisting and turning and clambering through the cramped spaces between the machinery,
-
-73
-
-they seemed to leave the Drashigs behind for at least a while. They came to a horizontal shaft, stretching beneath them like a great canyon. ‘Logically, there’s an extractor at the bottom of that shaft,’ said the Doctor. ‘That really will lead to the outside.’
+After ages of twisting and turning and clambering through the cramped spaces between the machinery, <a id="page74"></a>they seemed to leave the Drashigs behind for at least a while. They came to a horizontal shaft, stretching beneath them like a great canyon. ‘Logically, there’s an extractor at the bottom of that shaft,’ said the Doctor. ‘That really will lead to the outside.’
 
 Jo peered over the edge. ‘Too far to jump, too smooth to climb. Now what?’
 
@@ -1495,11 +1489,7 @@ More shattering roars, nearer this time, made it unnecessary for him to finish.
 
 Jo grinned. ‘Lateral thinking—when in doubt, go sideways!’
 
-Clambering across the circuits and squeezing in and out of narrow spaces, they finally came upon one
-
-74
-
-of the octagonal plates through which they’d first entered the machine:
+Clambering across the circuits and squeezing in and out of narrow spaces, they finally came upon one <a id="page75"></a>of the octagonal plates through which they’d first entered the machine:
 
 The Doctor wriggled up the access shaft and opened it with the core-extractor. He slid the hatch back and peered through. To his surprise and delight, he had come up not outside Daly’s cabin but in the hold itself. ‘Here’s a piece of luck, Jo,’ he called. ‘We’ve arrived in just the right place.’ He helped her through the hatch and they made their way over to the coils of rope.
 
@@ -1521,11 +1511,7 @@ Major Daly’s voice said, ‘Heard it plainly, I tell you. Sounded just like th
 
 ‘Maybe some of the cargo’s shifted,’ suggested Andrews. ‘Made some kind of groaning as it rolled . . .’ He glanced round the hold, looking for anything out of place. Then he spotted something. A projecting foot.
 
-‘Oh well, best forget it,’ said Daly. ‘Must be hearin’ things, what? Too long at sea. Thank goodness it’s Bombay tomorrow. Gad, I look forward to a tub of
-
-75
-
-fresh water. The old briny might be all right for fish . . .’
+‘Oh well, best forget it,’ said Daly. ‘Must be hearin’ things, what? Too long at sea. Thank goodness it’s Bombay tomorrow. Gad, I look forward to a tub of <a id="page76"></a>fresh water. The old briny might be all right for fish . . .’
 
 Using Daly’s chatter as cover, Andrews crept forward until he was close enough to leap on Jo and drag her from her hiding place.
 
@@ -1543,13 +1529,9 @@ Jo was taken to the saloon, allowed to sit down and given a glass of orange squa
 
 Clare Daly poured her another glass of squash. ‘Why don’t you tell John how you got on board?’ she said. ‘He’s really quite nice, you know.’
 
-‘I’m sure he is,’ said Jo. ‘But I’m afraid he’d never believe me.’ She looked curiously at Clare. ‘How long
+‘I’m sure he is,’ said Jo. ‘But I’m afraid he’d never believe me.’ She looked curiously at Clare. ‘How long <a id="page77"></a>have you been on this ship?’
 
-76
-
-have you been on this ship?
-
-‘Nearly four weeks, why?
+‘Nearly four weeks, why?’
 
 Jo leaned forward. ‘Doesn’t it ever seem like ages? Don’t you ever feel you’ve been doing the same things time and time again?’
 
@@ -1567,13 +1549,11 @@ Andrews was puzzled by her attitude. ‘He’s certain to put you under arrest,�
 
 Andrews too stared curiously at her, as if haunted by some fugitive memory. ‘Last time?’
 
-A Drashig roar, now terrifyingly close, interrupted them. Daly turned to Andrews. ‘You see, my boy, I was right. There was something in the hold!’ The two men ran from the room.
+A Drashig roar, now terrifyingly close, interrupted them. Daly turned to Andrews. ‘You see, my boy, I was right. There *was* something in the hold!’ The two men ran from the room.
 
 His rope in a coil over his shoulder, the Doctor was about to leave by the octagonal hatch when he also heard the roar. It was no more than a few feet away.
 
 The roar came again, and then again. A Drashig thrust its head through the steel wall of the hull, like a circus animal bursting through a paper hoop.
-
-77
 
 ---
 
@@ -1598,11 +1578,7 @@ Andrews ignored her. ‘You stay here, Major,’ he called. ‘Look after the la
 
 Andrews ran out on deck. The Drashig had made its way forward and was rampaging across the decks. The Captain and a grim-faced group of seamen stood by with rifles, waiting for a shot at it.
 
-As Andrews arrived, a seaman came running up with
-
-78
-
-a heavy Thompson sub-machine gun. The Captain took it. ‘Now we should be able to settle it,’ he said. ‘This thing’ll stop anything!’
+As Andrews arrived, a seaman came running up with <a id="page79"></a>a heavy Thompson sub-machine gun. The Captain took it. ‘Now we should be able to settle it,’ he said. ‘This thing’ll stop anything!’
 
 ‘I know where there’s something even more useful, sir,’ called Andrews. ‘Dynamite, in the aft hold.’
 
@@ -1614,11 +1590,7 @@ The Captain ran into the saloon with the machine gun. Daly already had the saloo
 
 The Captain nodded and ran out. Daly waited grim-faced as the Drashig’s roars came nearer. Suddenly the monster’s slavering head appeared at the saloon window. Clare screamed. Daly fired a long raking burst with the sub-machine gun, pouring the entire magazine of .45 calibre bullets into the Drashig’s body. At the same time the Captain and crew were firing their rifles into its flanks.
 
-Not even a Drashig could stand up to such a hail of bullets. Torn almost to pieces the monster lurched back roaring, and collapsed on the edge of the deck. The weight of the body smashed through the deck-
-
-79
-
-rails, and the dying monster slithered slowly into the sea. Everyone stopped shooting, and an uncanny silence fell. Only the blood-stained bullet-torn deck showed that a battle had just taken place.
+Not even a Drashig could stand up to such a hail of bullets. Torn almost to pieces the monster lurched back roaring, and collapsed on the edge of the deck. The weight of the body smashed through the <a id="page80"></a>deck-rails, and the dying monster slithered slowly into the sea. Everyone stopped shooting, and an uncanny silence fell. Only the blood-stained bullet-torn deck showed that a battle had just taken place.
 
 In the hold, the Doctor, half-stunned, was struggling from beneath his pile of crates. He saw a kneeling figure crouched over a wooden box, breaking the wire binding round the lid. It was Andrews.
 
@@ -1632,9 +1604,7 @@ He wondered again about going back for Jo, but decided against it. Judging from 
 
 Jo was just about to slip out of the saloon and look for the Doctor when Daly came back from his inspection of the deck.
 
-80
-
-‘Sorry about all the fuss, my dear,’ he said calmly. ‘I’m sure the Captain won’t keep you very long. By Jove, that beast took a bit of stopping, eh? Think we all deserve a chota peg, what?’ Suiting the action to the word, Daly poured himself a stiff drink.
+<a id="page81"></a>‘Sorry about all the fuss, my dear,’ he said calmly. ‘I’m sure the Captain won’t keep you very long. By Jove, that beast took a bit of stopping, eh? Think we all deserve a chota peg, what?’ Suiting the action to the word, Daly poured himself a stiff drink.
 
 Clare looked up shuddering. ‘What a terrible beast. I’ve never seen anything like it, have you?’
 
@@ -1648,7 +1618,7 @@ Jo suddenly became impatient with the banal conversation. She tried to slip past
 
 ‘Feeling a bit umpty,’ said Daly sympathetically. ‘Not surprising after all you’ve been through. We’ll get the ship’s Doctor to take a look at you soon.’
 
-‘Not the ship’s Doctor,’ said Jo. ‘My Doctor—oh, never mind!’
+‘Not the ship’s Doctor,’ said Jo. ‘*My* Doctor—oh, never mind!’
 
 Andrews came into the saloon. He had changed into a fresh uniform, and was his old immaculate self. Daly looked up. ‘Hullo, old chap, sundowner?’
 
@@ -1656,13 +1626,9 @@ Clare looked up, her face calm and composed again. ‘Daddy, John and I are goin
 
 Andrews smiled. ‘That’s right. Twenty times round the deck is a mile. Coming, Clare?’
 
-Jo stared at them with a mixture of amusement and horror. They were settling calmly back into their old grooves again. Things weren’t exactly the same, but
+Jo stared at them with a mixture of amusement and horror. They were settling calmly back into their old grooves again. Things weren’t exactly the same, but <a id="page82"></a>near enough. No doubt everything would soon be back to its unvarying normal. ‘You’ve forgotten everything, haven’t you?’ she burst out.
 
-81
-
-near enough. No doubt everything would soon be back to its unvarying normal. ‘You’ve forgotten everything, haven’t you?’ she burst out.
-
-Daly turned and stared at her, whisky-glass in hand. ‘Pon my soul!’
+Daly turned and stared at her, whisky-glass in hand. ‘’Pon my soul!’
 
 ‘And who might you be?’ demanded Andrews sternly.
 
@@ -1682,14 +1648,12 @@ As he walked from the saloon, Daly called. ‘Look out for the monster, old chap
 
 Clare smiled to herself. Monsters! Of all the absurd ideas.
 
-Pletrac, Kalik and Orum were engaged in yet another
-82
-
-of their unending conferences on the subject of Vorg and Shirna and their Scope. Kalik, as usual, was being awkward. ‘According to law, the Lurmans should be deported and their specimens destroyed.’
+.fl
+Pletrac, Kalik and Orum were engaged in yet another <a id="page83"></a>of their unending conferences on the subject of Vorg and Shirna and their Scope. Kalik, as usual, was being awkward. ‘According to law, the Lurmans should be deported and their specimens destroyed.’
 
 It was Orum who asked the unanswerable question. ‘How?’
 
-‘How indeed,’ agreed Pletrac. ‘Since the Eradicator has no effect, we should deport both Lurmans and machine.’
+‘How indeed,’ agreed Pletrac. ‘Since the Eradicator has no effect, we should deport both Lurmans *and* machine.’
 
 ‘That is not within the authority of this Tribunal,’ objected Kalik. ‘To do that you must obtain special powers from President Zarb.’
 
@@ -1709,9 +1673,7 @@ Vorg shrugged. ‘A minor blockage in one of the feed lines. It’ll correct its
 
 ‘You know what they’re like, Vorg. They mill around for hours after a kill. Some of those Drashigs are loose inside the Scope. They’re roaming around out of their circuit!’
 
-83
-
-A cold voice spoke from behind them. ‘The machine has become dangerous in some way?’ It was Kalik. Orum, as ever, at his side, both had slipped up quietly.
+<a id="page84"></a>A cold voice spoke from behind them. ‘The machine has become dangerous in some way?’ It was Kalik. Orum, as ever, at his side, both had slipped up quietly.
 
 Vorg waved a dismissive hand. ‘Oh no, your worship, not at all.’
 
@@ -1737,11 +1699,7 @@ Orum and Kalik strolled up to one of the Official ramps, and stood viewing the b
 
 ‘What is to be gained by that?’
 
-‘Possibly the world.’ Kalik’s voice was low and fanatical. ‘Ever since the great Space Plague, we have
-
-84
-
-stood alone and been strong. Now Zarb is changing our ways.’
+‘Possibly the world.’ Kalik’s voice was low and fanatical. ‘Ever since the great Space Plague, we have <a id="page85"></a>stood alone and been strong. Now Zarb is changing our ways.’
 
 Orum protested. ‘But the Functionaries are restless. Perhaps we need change.’
 
@@ -1750,8 +1708,6 @@ Orum protested. ‘But the Functionaries are restless. Perhaps we need change.�
 ‘And who will give us all this?’
 
 ‘I will,’ said Kalik quietly. ‘By leading a rebellion against my brother Zarb.’
-
-85
 
 ---
 
@@ -1766,7 +1722,7 @@ Although there was no one near by, Orum looked anxiously about him. ‘Zarb’s 
 
 ‘No doubt ill feeling would spring up—with a little calculated encouragement. But you forget the Eradicator. Once they leave the Scope’s protective force-field, the Eradicator can destroy the Drashigs with ease.’
 
-Kalik nodded. ‘True, Orum. If it is in working order. Come!’
+Kalik nodded. ‘True, Orum. *If* it is in working order. Come!’
 
 Kalik led the way down the ramp. He strolled up to the Eradicator Functionaries and dismissed them. Since they were mere Functionaries, and he was an Official, they obeyed without question.
 
@@ -1774,11 +1730,7 @@ He turned to Orum. ‘You have technical knowledge. Remove some small but vital 
 
 Nervously Orum slipped behind the Eradicator, returning moments later with a serrated crystal strip. ‘This is the Tryizon Focuser. The Eradicator is useless without it.’
 
-They had achieved their piece of sabotage just in time. Pletrac came bustling back across the Spaceport.
-
-86
-
-‘President Zarb has granted our tribunal the special powers,’ he announced importantly. ‘The two Lurmans and their Scope are to be deported. A special Transporter is being arranged.’
+They had achieved their piece of sabotage just in time. Pletrac came bustling back across the Spaceport. <a id="page87"></a>‘President Zarb has granted our tribunal the special powers,’ he announced importantly. ‘The two Lurmans and their Scope are to be deported. A special Transporter is being arranged.’
 
 Kalik pointed to the TARDIS. ‘And the Terran container?’
 
@@ -1800,9 +1752,7 @@ Then Vorg’s voice. ‘What about them?’
 
 Vorg stared at the dials, shaking his head unbelievingly. ‘The generators were built by the old Eternity Perpetuity company. Designed to last for ever—that’s why the company went bankrupt!’ He bent over the dials, adjusting the controls. ‘Something pretty drastic must have happened in there,’ he grumbled. ‘It’d take an explosion to do this much damage . . .’
 
-87
-
-Shirna watched him. ‘Those dials are still dropping. They’ll soon be down to critical point.’
+<a id="page88"></a>Shirna watched him. ‘Those dials are still dropping. They’ll soon be down to critical point.’
 
 Vorg looked up. ‘There should be enough power in the circuits to keep them ticking over for a while.’
 
@@ -1818,13 +1768,10 @@ Vorg gave a guilty start. ‘Oh, just routine maintenance, your worship.’
 
 ‘A minor fault, your worship, nothing more. I shall repair it at once.’ Vorg leaped towards the tool-bag.
 
+.fl
 But the damage to the Scope was far beyond repair—as the Doctor could have witnessed. Picking his way through the complex machine’s interior, he was appalled at the amount of destruction. The explosion of Andrews’s dynamite seemed to have set off a chain reaction. All around him, the great metal shapes were twisted and warped. The steady pulsing glow of the valves had become an erratic flickering, and the low hum of power an agonised groan.
 
-Stretched across one circuit, the Doctor found the charred body of a Drashig. The creature had bitten
-
-88
-
-through a power cable, and had paid the penalty. No doubt there were more of them roaming the works, doing incalculable damage, as their savage teeth chewed through metal and plastic.
+Stretched across one circuit, the Doctor found the charred body of a Drashig. The creature had bitten <a id="page89"></a>through a power cable, and had paid the penalty. No doubt there were more of them roaming the works, doing incalculable damage, as their savage teeth chewed through metal and plastic.
 
 The Doctor reached the steep shaft he had found with Jo. He tied the end of his rope to a cross strut, tossed the coil over the edge, and began descending hand over hand into the depths.
 
@@ -1836,9 +1783,7 @@ The Doctor took a calculated risk. According to his own estimations he must be f
 
 The fall was a surprisingly short one. He bent his legs as he hit the bottom, and rolled over on one shoulder like a parachutist. Picking himself up, he looked about. He was in a dark and empty space with metal walls, like an aircraft hangar. He guessed that he was now underneath the machinery, and in the very bottom of the Scope. He looked around and saw the gleam of light he had spotted from the shaft, and ran towards it.
 
-89
-
-The gleam came from a slight gap caused by the buckling of a metal base-plate. It was—just—wide enough to let him through. The Doctor started squeezing through the gap.
+<a id="page90"></a>The gleam came from a slight gap caused by the buckling of a metal base-plate. It was—just—wide enough to let him through. The Doctor started squeezing through the gap.
 
 He was so intent on getting out, that he gave little thought to what he might find on the other side. Not until he was through the gap did he straighten up and look around.
 
@@ -1850,11 +1795,7 @@ The appearance of the Doctor from the Scope caused an even bigger sensation than
 
 There was panic, Functionaries were fleeing in all directions . . .
 
-When the Doctor grew only to normal size, and did
-
-90
-
-nothing more threatening than lay on the floor unconscious, the panic died down.
+When the Doctor grew only to normal size, and did <a id="page91"></a>nothing more threatening than lay on the floor unconscious, the panic died down.
 
 Vorg, Shirna and the three Minoran Officials gathered round the body. The Doctor began to stir, and Pletrac jumped back in panic. ‘Eradicator, Eradicator!’ he shouted in alarm. The Eradicator Functionaries had made off, and Pletrac ran to fetch them back.
 
@@ -1872,11 +1813,7 @@ Swaying a little the Doctor now stood alone, the Eradicator trained on him at po
 
 He heard Vorg’s voice. ‘Come away, Shirna, the noble master is right. The thing must be destroyed.’
 
-91
-
-He heard Pletrac’s command. ‘Detachment! One charge at maximum intensity! Fire!’ Too weak to dodge or to run, the Doctor looked straight down the muzzle of the Eradicator.
-
-92
+<a id="page92"></a>He heard Pletrac’s command. ‘Detachment! One charge at maximum intensity! Fire!’ Too weak to dodge or to run, the Doctor looked straight down the muzzle of the Eradicator.
 
 ---
 
@@ -1899,13 +1836,11 @@ Kalik did not move. ‘This procedure is not in order. The Eradicator cannot be 
 
 ‘The function of our tribunal is to keep this planet clean. The Terran creature is from outside our Solar system and is a possible carrier of contagion. Furthermore, the creature may well be hostile.’
 
-93
-
-The Doctor was recovering fast now, and he was becoming rather tired of being discussed as though he wasn’t there. He marched up to Pletrac and said, ‘Kindly stop referring to me as “the creature”, sir, or I may well become exceedingly hostile!’
+<a id="page94"></a>The Doctor was recovering fast now, and he was becoming rather tired of being discussed as though he wasn’t there. He marched up to Pletrac and said, ‘Kindly stop referring to me as “the creature”, sir, or I may well *become* exceedingly hostile!’
 
 Pletrac jumped away from the tall figure. ‘Silence, alien. The tribunal is deliberating.’
 
-‘The tribunal is not deliberating, it is wrangling. And quite nonsensically too, if I may say so!’
+‘The tribunal is *not* deliberating, it is wrangling. And quite nonsensically too, if I may say so!’
 
 Pletrac was outraged. ‘I warn you, this tribunal will not tolerate insolent remarks from unauthorised alien life-forms!’
 
@@ -1923,9 +1858,7 @@ Pletrac and the other Officials had followed him. ‘This container is yours?’
 
 ‘It is indeed,’ said the Doctor. Standing near the TARDIS he saw another shape—a tall cylinder on legs, viewing apertures around the sides. He strode across to it. ‘Just as I thought. A MiniScope!’ He whirled round on Pletrac. ‘This is outrageous! Is this disgraceful device yours?’
 
-94
-
-So angry was the Doctor’s tone that Pletrac found himself replying defensively. ‘Certainly not. It is the property of the Lurman entertainer here. The female is his assistant.’
+<a id="page95"></a>So angry was the Doctor’s tone that Pletrac found himself replying defensively. ‘Certainly not. It is the property of the Lurman entertainer here. The female is his assistant.’
 
 The Doctor turned his stern gaze on the two entertainers in their shabby gold finery. He saw Shirna’s worried face and remembering her earlier kindness, made a courtly bow. Shirna curtsied back, suppressing a nervous giggle.
 
@@ -1941,11 +1874,7 @@ Orum shook his head. ‘One is forced to admire the creature’s audacity.’
 
 Kalik said nothing. He was weighing up the Doctor, wondering how he could best make use of him.
 
-The Doctor’s own behaviour had been calculated from the very first. As long as Jo Grant was inside the Scope, she was still in great danger. There was simply no time for all the nonsense of imprisonment and interrogation that usually followed unexplained arrival on some alien planet. He had to dominate these Minorans from the start, force them to help him.
-
-95
-
-Nothing less than Jo’s life was at stake.
+The Doctor’s own behaviour had been calculated from the very first. As long as Jo Grant was inside the Scope, she was still in great danger. There was simply no time for all the nonsense of imprisonment and interrogation that usually followed unexplained arrival on some alien planet. He had to dominate these Minorans from the start, force them to help him. <a id="page96"></a>Nothing less than Jo’s life was at stake.
 
 He gave Chairman Pletrac another unnerving frown. ‘I take it you and your Commission are representatives of authority on this planet?’
 
@@ -1955,7 +1884,7 @@ The Doctor promptly deflated him. ‘Then yours is the responsibility. You have 
 
 ‘One did not allow it,’ protested Pletrac. ‘One has already ordered the deportation of the entertainers and their machine.’
 
-The Doctor sighed wearily. His manner was that of some High Court Judge, all too used to seeing petty criminals trying to wriggle out of their responsibilities. ‘Nevertheless, the machine is here—and it is in operation. You’ll scarcely deny that?’
+The Doctor sighed wearily. His manner was that of some High Court Judge, all too used to seeing petty criminals trying to wriggle out of their responsibilities. ‘Nevertheless, the machine *is* here—and it *is* in operation. You’ll scarcely deny that?’
 
 Confused, Pletrac stammered, ‘Well . . . strictly speaking, one is forced to concede the fact that . . . in a sense . . .’
 
@@ -1963,11 +1892,7 @@ The Doctor cut ruthlessly through the waffle. ‘Precisely. As a direct result o
 
 Pletrac made an attempt to fight back. ‘One is forced to remind you, alien, that the question before this Tribunal is your own possible eradication as a menace to public health.’
 
-The Doctor went on as if Pletrac hadn’t spoken. ‘If you’ll allow me to rescue my companion, and do something for the other unfortunates imprisoned in that disgraceful device—I’m prepared to overlook the
-
-96
-
-whole unfortunate business.’
+The Doctor went on as if Pletrac hadn’t spoken. ‘If you’ll allow me to rescue my companion, and do something for the other unfortunates imprisoned in that disgraceful device—I’m prepared to overlook the <a id="page97"></a>whole unfortunate business.’
 
 ‘One is indeed overwhelmed,’ said Kalik dryly.
 
@@ -1977,17 +1902,13 @@ As the Doctor waited, Vorg and Shirna were observing him. There was an expressio
 
 ‘One of us? He’s a Terran, isn’t he?’
 
-‘The brotherhood of showmen is Intergalactic,’ said Vorg loftily. ‘He’s got to be in the carnival business, Shirna. Look at his manner, look at his clothes. I recognise the type, I tell you. I’ve worked many a Terran fairground.’
+‘The brotherhood of showmen is Intergalactic,’ said Vorg loftily. ‘He’s *got* to be in the carnival business, Shirna. Look at his manner, look at his clothes. I recognise the type, I tell you. I’ve worked many a Terran fairground.’
 
 Shirna looked wistfully at the Doctor. ‘You may be right. He’s certainly got style.’
 
 ‘I’d lay a wager on it. He’s got the measure of those grey-faced fools right enough.’ Somehow Vorg drew courage from the Doctor’s defiance of Officialdom.
 
-As usual the Official conference had ended in dis-
-
-97
-
-agreement. Pletrac was for eradicating the Doctor at once on grounds of general hygiene. Kalik was desperate to stop any attempt to use the Eradicator, and Orum, as usual, followed Kalik.
+As usual the Official conference had ended in <a id="page98"></a>disagreement. Pletrac was for eradicating the Doctor at once on grounds of general hygiene. Kalik was desperate to stop any attempt to use the Eradicator, and Orum, as usual, followed Kalik.
 
 ‘Admit it, Pletrac,’ said Kalik. ‘You are outvoted.’
 
@@ -2007,11 +1928,7 @@ Kalik was wondering the same thing himself, but he shrugged indifferently and sa
 
 Kalik gave his cold smile. ‘Out of mercy and compassion, Pletrac. Vorg will tell you.’ He strolled away, Orum at his heels. Pletrac looked after them, worried. He decide to watch and wait. He would also send a message requesting more powers from President Zarb, so as to resolve this intolerable situation.
 
-Vorg and Shirna watched from the background as the tall alien examined the Scope. Despite the fact
-
-98
-
-that the machine was their property, they lacked the courage to protest, or even to ask him what he was doing.
+Vorg and Shirna watched from the background as the tall alien examined the Scope. Despite the fact <a id="page99"></a>that the machine was their property, they lacked the courage to protest, or even to ask him what he was doing.
 
 Shirna said, ‘Go on, Vorg, offer to help him. Maybe he’ll put in a good word for us.’
 
@@ -2035,9 +1952,7 @@ The Doctor looked thoughtfully at him, taking in the rather seedy flamboyance of
 
 Vorg swept him a splendid bow. ‘Allow me to introduce myself. I am the Great Vorg, renowned Intergalactic Entertainer. This is my assistant, Shirna.’
 
-99
-
-The Doctor returned the bow. ‘Delighted to meet you. I am called the Doctor.’
+<a id="page100"></a>The Doctor returned the bow. ‘Delighted to meet you. I am called the Doctor.’
 
 ‘That’s right,’ said Vorg cheerfully. ‘Nothing like a title. Doctors, Professors, that always brings in the crowd. I knew you were a showman.’
 
@@ -2059,11 +1974,7 @@ The Doctor looked at him appalled. ‘Livestock! Are you aware that there are hu
 
 ‘That’s right. Terrans, Ogrons, Drashigs, Cybermen, Ice Warriors—marvellous collection . . .’
 
-The Doctor lifted Vorg off his feet and shook him angrily. ‘The collection of the simplest animal life-
-
-100
-
-forms is a dubious enough pursuit at best, sir,’ he thundered. He gave Vorg another shake, rattling his teeth. ‘But the collection of intelligent, civilised life-forms is a positive crime! I warn you, I intend to put an end to this disgraceful machine of yours!’ He set Vorg down with a thump.
+The Doctor lifted Vorg off his feet and shook him angrily. ‘The collection of the simplest animal <a id="page101"></a>life-forms is a dubious enough pursuit at best, sir,’ he thundered. He gave Vorg another shake, rattling his teeth. ‘But the collection of intelligent, civilised life-forms is a positive crime! I warn you, I intend to put an end to this disgraceful machine of yours!’ He set Vorg down with a thump.
 
 Vorg backed hurriedly out of reach, smoothing down his lapels. ‘No need to get excited,’ he said reproachfully. ‘Besides, you needn’t worry about the Scope. It’s putting an end to itself.’
 
@@ -2079,8 +1990,6 @@ Vorg shrugged. ‘No idea. Can’t be much longer.’
 
 The Doctor spoke, almost to himself. ‘And when power drops below critical, the artificial life-support systems will fail—and every living creature inside the Scope will die!’
 
-101
-
 ---
 
 11_return_to_peril
@@ -2088,7 +1997,7 @@ The Doctor spoke, almost to himself. ‘And when power drops below critical, the
 # <a id="page102"></a>11<br />Return to Peril
 
 .fl
-On board the S.S. Bernice, the hunt for Jo Grant went on. There was nothing very serious or dramatic about it. With the aggrometer turned off the passengers and crew had long ago reverted to their amiable selves. They weren’t too worried about one very small girl stowaway. The hunt was conducted rather like a jolly game of hide and seek, with excited shouts whenever Jo was spotted and ran to some other hiding place.
+On board the S.S. *Bernice*, the hunt for Jo Grant went on. There was nothing very serious or dramatic about it. With the aggrometer turned off the passengers and crew had long ago reverted to their amiable selves. They weren’t too worried about one very small girl stowaway. The hunt was conducted rather like a jolly game of hide and seek, with excited shouts whenever Jo was spotted and ran to some other hiding place.
 
 Neither Jo nor her pursuers knew of the danger which loomed over them all. Once the Scope power dropped below critical, their artificial world would come to a sudden end. The tropical sun would go out, there would be no light, no warmth and eventually no air. Their world, and their lives, would end in choking darkness.
 
@@ -2098,11 +2007,7 @@ She heard footsteps on the deck outside the chain-locker, then Andrews’s voice
 
 Daly’s voice answered. ‘Not a bally trace, old boy.’
 
-‘Never mind, she’s got to be somewhere. We’ll just
-
-102
-
-have to carry on looking.’
+‘Never mind, she’s got to be somewhere. We’ll just <a id="page103"></a>have to carry on looking.’
 
 The footsteps moved away.
 
@@ -2120,9 +2025,7 @@ Andrews stepped out from behind a pile of crates, grinning broadly. ‘Got you, 
 
 Sure enough, the routine was exactly the same. She was taken first to the saloon, for a little chat with Major Daly and Clare (both of whom reacted as if they were meeting her for the first time), and then to Daly’s cabin.
 
-103
-
-Andrews unlocked the door and threw it open. ‘In you go, my girl. You’ll stay here . . .’
+<a id="page104"></a>Andrews unlocked the door and threw it open. ‘In you go, my girl. You’ll stay here . . .’
 
 ‘Until the Captain can find time to see me, and it may be some time because he’s a very busy man,’ chanted Jo. ‘All right, I know.’
 
@@ -2130,6 +2033,7 @@ Andrews gave her a rather puzzled look. ‘That’s right. Just you be a sensibl
 
 Jo listened to the sound of his retreating footsteps. ‘Well, here we go again,’ she said. Producing her skeleton keys, she got to work on the door.
 
+.fl
 Lurking behind their usual pillar. Kalik and Orum watched the Doctor at work on the Scope.
 
 ‘What is the Terran doing?’ asked Orum with his usual mild curiosity.
@@ -2140,11 +2044,7 @@ The two Lurmans and the Scope were due to be taken off the planet soon. It would
 
 Orum watched fascinatedly as the Doctor, coat off and sleeves rolled up, worked feverishly. ‘The Terran is evidently concerned for its companion,’ he observed. ‘Clearly they are social creatures.’
 
-‘And harmless,’ added Kalik sourly. It would have
-
-104
-
-suited his purposes better if the Doctor had fangs and claws.
+‘And harmless,’ added Kalik sourly. It would have <a id="page105"></a>suited his purposes better if the Doctor had fangs and claws.
 
 Orum looked across to the Eradicator, where Pletrac stood obstinately on guard. ‘Pletrac is suspicious,’ he said, stating the obvious with his usual maddening calm. ‘If it occurs to him to check over the Eradicator, he will discover that one has rendered it useless.’
 
@@ -2166,11 +2066,7 @@ They began drifting closer to the Scope.
 
 Vorg was watching worriedly as the Doctor worked, head poked deep inside the Scope’s inspection-hatch. ‘He could lose that long nose of his, you know, just like that. If there’s a Drashig about . . .’ Vorg made a snapping motion with his fingers.
 
-‘Vorg, look!’ Shirna pointed downwards. One of the base panels of the Scope was vibrating regularly—as if something was pounding against if from the inside. ‘There are Drashigs about all right. Vorg. Down there. They’ve reached the outer hull of the Scope. If
-
-105
-
-they get out . . . they’ll expand to full size and . . .’
+‘Vorg, look!’ Shirna pointed downwards. One of the base panels of the Scope was vibrating regularly—as if something was pounding against if from the inside. ‘There are Drashigs about all right. Vorg. Down there. They’ve reached the outer hull of the Scope. If <a id="page106"></a>they get out . . . they’ll expand to full size and . . .’
 
 Shirna’s voice was rising hysterically. Vorg shushed her. ‘Come on, my girl, this is where we beat it.’
 
@@ -2198,9 +2094,7 @@ Vorg shuddered at the thought of being shut up with a Drashtig on a spaceship. �
 
 ‘Disinfected,’ said Shirna outraged. ‘Now you look here . . .’
 
-106
-
-Vorg was too worried to bother about minor insults. ‘We couldn’t think of putting your worships to so much trouble,’ he said ingratiatingly. ‘So if you’ll just let us pass, we’ll . . .’
+<a id="page107"></a>Vorg was too worried to bother about minor insults. ‘We couldn’t think of putting your worships to so much trouble,’ he said ingratiatingly. ‘So if you’ll just let us pass, we’ll . . .’
 
 With surprising speed for one of his years, Pletrac produced a blaster from beneath his grey robes. ‘You will wait until the Transporter arrives,’ he commanded.
 
@@ -2214,7 +2108,7 @@ Since his attempt at self-preservation had failed, Vorg decided he might as well
 
 The Doctor didn’t seem interested in Vorg’s warning. ‘There you are, old chap. Now listen. I’ve managed to patch things up a bit, but the life-support systems won’t hold for much longer—there’s simply too much damage. I need your help.’
 
-Vorg shied away again. ‘My help? What can I do?’
+Vorg shied away again. ‘*My* help? What can *I* do?’
 
 ‘I’ve got to go back inside the Scope.’
 
@@ -2224,15 +2118,13 @@ Vorg shied away again. ‘My help? What can I do?’
 
 Vorg tugged agitatedly at his moustache. ‘Trigger the what?’ he repeated blankly.
 
-107
-
-The Doctor stared at him. ‘This is your machine, isn’t it? I presume you do know how it works?’
+<a id="page108"></a>The Doctor stared at him. ‘This is your machine, isn’t it? I presume you do know how it works?’
 
 Dumbly, Vorg shook his head.
 
 The Doctor looked from Vorg to Shirna appalled. Shirna said, ‘He won it, Doctor.’
 
-‘He won the Scope?’
+‘He *won* the Scope?’
 
 ‘That’s right,’ confirmed Vorg. ‘It was at the Great Wallarian Exhibition. You know what crazy gamblers those Wallarians are? Well, I had the magum pod concession.’
 
@@ -2246,11 +2138,7 @@ Vorg smiled reminiscently. ‘Surely you’ve seen it, Doctor? The quickness of 
 
 The Doctor thought for a moment. ‘This Wallarian you won the Scope from . . . did he give you a blue or green disc, about this size?’ The Doctor formed a circle with finger and thumb.
 
-Vorg stroked his moustache. ‘Hard to say. He gave me all sorts of odds and ends. Most of ’em are in my old bag here.’ Vorg fished out a well-worn plastic toolbag, and displayed the contents—an amazing assortment of electronic odds and ends. The Doctor started
-
-108
-
-sorting through them.
+Vorg stroked his moustache. ‘Hard to say. He gave me all sorts of odds and ends. Most of ’em are in my old bag here.’ Vorg fished out a well-worn plastic toolbag, and displayed the contents—an amazing assortment of electronic odds and ends. The Doctor started <a id="page109"></a>sorting through them.
 
 ‘What’s your plan, Doctor?’ asked Shirna.
 
@@ -2268,11 +2156,7 @@ Vorg stuck a hand into the bag and pulled out a grimy disc. ‘This what you wan
 
 The Doctor grabbed the disc from him. ‘Thank heavens. Now, I’ll show you what I want you to do. Wait there a moment, will you?’ He ran over to the TARDIS and disappeared inside.
 
-Near by, Kalik and Orum had noticed the vibrating panel at the bottom of the Scope. In his slow-witted way Orum had been pondering Kalik’s plan, and had spotted a flaw. ‘Is it not possible,’ he inquired mildly, ‘that when the Drashigs break out of the Scope, one
-
-109
-
-will become oneself involved in the disaster?’
+Near by, Kalik and Orum had noticed the vibrating panel at the bottom of the Scope. In his slow-witted way Orum had been pondering Kalik’s plan, and had spotted a flaw. ‘Is it not possible,’ he inquired mildly, ‘that when the Drashigs break out of the Scope, one <a id="page110"></a>will become oneself involved in the disaster?’
 
 Kalik said impatiently. ‘There is a certain minimal risk.’
 
@@ -2294,11 +2178,7 @@ Vorg looked dubiously at the tangle of wires. ‘Is that it? It doesn’t look v
 
 ‘Phase one switch, phase two switch,’ muttered Vorg, hoping he could remember all these technicalities.
 
-The Doctor gave him a despairing look. ‘Now con-
-
-110
-
-centrate, Vorg, this is very important. I’ll need all the time I can get once I’m inside—and the phase two switch is the dematerialiser. So don’t pull the phase two switch until the very last minute, when the Scope is about to break down completely. If you pull the switch too early, it just won’t work.’
+The Doctor gave him a despairing look. ‘Now <a id="page111"></a>concentrate, Vorg, this is very important. I’ll need all the time I can get once I’m inside—and the phase two switch is the dematerialiser. So don’t pull the phase two switch until the very last minute, when the Scope is about to break down completely. If you pull the switch too early, it just won’t work.’
 
 Vorg nodded, scowling in concentration. ‘Phase one switch when you tell me, phase two switch at the last minute. Right!’
 
@@ -2316,15 +2196,11 @@ Vorg answered the Doctor’s question. ‘The I.C.C.A. is the Inner Constellatio
 
 ‘One has no wish to be unduly harsh,’ said Pletrac. ‘But people like you must be taught that rules and regulations are made to be observed. You are, it appears, something of a vagabond.’
 
-The Doctor grinned. ‘Oh yes, very much so,’ he admitted cheerfully. Changing his tone he snapped, ‘Now Vorg—phase one!’ The Doctor leaned as far inside the Scope’s inspection-hatch as he could get.
+The Doctor grinned. ‘Oh yes, very much so,’ he admitted cheerfully. Changing his tone he snapped, ‘*Now* Vorg—phase one!’ The Doctor leaned as far inside the Scope’s inspection-hatch as he could get.
 
-111
-
-Vorg gasped stupidly at him for a moment. Then, remembering his instructions and muttering, ‘Phase one, phase one,’ he leaned over the switchboard and pulled the phase one switch.
+<a id="page112"></a>Vorg gasped stupidly at him for a moment. Then, remembering his instructions and muttering, ‘Phase one, phase one,’ he leaned over the switchboard and pulled the phase one switch.
 
 The Doctor vanished.
-
-112
 
 ---
 
@@ -2341,22 +2217,20 @@ Vorg and Shirna ran to the switchboard. The phase two switch was a smoking ruin.
 
 Shirna said, ‘Maybe he is! But how are we going to get him out?’
 
+.fl
 The Doctor felt a swirling dizziness, then he lost consciousness for a moment as the compression-field of the Scope sucked him in. He recovered quickly, and found himself draped across a broken circuit, fairly close to the tunnel that led back to the ship’s hold. As he made his way through the interior of the Scope the Doctor was shocked to see how quickly damage and deterioration had spread. It was clear that the Scope wasn’t going to function much longer. He had a strictly limited time in which to find Jo.
 
-Jo had been waiting in the hold for what seemed like ages. She was beginning to fear the Doctor would never come. She sat with her eyes fixed on the octagonal plate in the floor of the hold, willing it to move, but nothing happened. She considered trying to climb through the torn gap left by the Drashig, but the climb looked steep and dangerous. And there was always the horrid possibility of meeting another Drashig on its way up. She wondered how long she could stay down here undetected. It had taken her only minutes to get the cabin door open, and there had been no one about when she’d crossed the deck and climbed down the cargo-hatch. She was hoping that when they did discover she was no longer in the cabin, they would search the rest of the ship before trying the hold again.
+<a id="page114"></a>Jo had been waiting in the hold for what seemed like ages. She was beginning to fear the Doctor would never come. She sat with her eyes fixed on the octagonal plate in the floor of the hold, willing it to move, but nothing happened. She considered trying to climb through the torn gap left by the Drashig, but the climb looked steep and dangerous. And there was always the horrid possibility of meeting another Drashig on its way up. She wondered how long she could stay down here undetected. It had taken her only minutes to get the cabin door open, and there had been no one about when she’d crossed the deck and climbed down the cargo-hatch. She was hoping that when they did discover she was no longer in the cabin, they would search the rest of the ship before trying the hold again.
 
 Jo’s reveries were interrupted by a metallic sliding sound. She leaned forward. The octagonal panel in the floor was moving back, and to her joy the head and shoulders of the Doctor appeared through it. ‘Jo?’ he called. ‘Jo, are you there?’
 
-Sheer relief somehow made Jo irritable. ‘Well, of course I’m here! I’ve been here for ages. Where have you been, Doctor?’
+Sheer relief somehow made Jo irritable. ‘Well, of course I’m here! I’ve been here for ages. Where have you *been*, Doctor?’
 
 ‘No time for questions,’ said the Doctor. ‘Come on, we’ve got to get out of here.’
 
-He led Jo along the same route as before, down the long tube and through the machinery towards the sheer drop. Once they arrived, there was only the long climb down and then they’d be free . . . In actual fact, they should be free when Vorg pulled the phase two switch; if the Doctor’s plan worked, they ought then to dematerialise outside the Scope. But the Doctor wanted to get Jo out before that if possible, just in
+He led Jo along the same route as before, down the long tube and through the machinery towards the sheer drop. Once they arrived, there was only the long climb down and then they’d be free . . . In actual fact, they should be free when Vorg pulled the phase two switch; if the Doctor’s plan worked, they ought then to dematerialise outside the Scope. But the Doctor wanted to get Jo out before that if possible, just in <a id="page115"></a>case Vorg let him down, or something else went wrong. He had no way of knowing just how badly things had gone wrong already.
 
-114
-
-case Vorg let him down, or something else went wrong. He had no way of knowing just how badly things had gone wrong already.
-
+.fl
 Urged on by Shirna, Vorg was doing his not very competent best to repair the phase two switch. He had never been much of a technician, but as Shirna had pointed out, only the switch was really damaged—the rest of the improvised switchboard was unharmed. And surely a switch was a switch. Vorg seemed all thumbs as he worked, but as her technical knowledge was even less than his, Shirna had no alternative than to let him get on with it.
 
 ‘How’s it coming, Vorg?’ she asked urgently.
@@ -2373,16 +2247,16 @@ Shirna held up the crystal strip. ‘What is it then?’
 
 ‘Never mind the military reminiscences,’ interrupted Shirna. ‘Just you finish repairing that switch. The power’s nearly down to critical . . .’
 
-115
+<a id="page116"></a>Vorg stuffed the strip in his pocket, and got back to work.
 
-Vorg stuffed the strip in his pocket, and got back to work.
-
+.fl
 They were almost at the top of the shaft when Jo started slowing down. ‘Come on, Jo,’ urged the Doctor. ‘Not much further now . . .’
 
 Jo stumbled and fell. ‘Sorry, Doctor. Can’t seem to get my . . . breath . . .’ Her head fell back.
 
 The Doctor could feel his own strength flagging. It was getting darker and colder as the Scope started to run down, and the air was becoming dangerously thin. The Doctor hoisted Jo on to his shoulders and staggered on.
 
+.fl
 In the passenger saloon Major Daly looked up from his book. It actually seemed to be cold. Cold in the tropics! And it was getting dark too. A freak tropical storm, perhaps.
 
 Clare ran into the saloon. ‘Daddy, what’s happening?’ she cried. ‘I don’t feel . . .’
@@ -2395,16 +2269,18 @@ He collapsed, slumping backwards in his chair. Andrews knelt beside Clare and tr
 
 The three bodies lay motionless, while the little saloon grew colder and darker . . .
 
-116
-
-The Doctor staggered along a metal-walled tunnel, Jo on his back. He knew it was hopeless. Even if he reached the rope, he’d never manage to climb down it, carrying Jo.
+.fl
+<a id="page117"></a>The Doctor staggered along a metal-walled tunnel, Jo on his back. He knew it was hopeless. Even if he reached the rope, he’d never manage to climb down it, carrying Jo.
 
 As the top of the shaft came in sight, the Doctor slumped to his knees, lowering Jo gently to the ground. ‘The phase two switch, Vorg,’ he muttered. ‘Press the phase two switch.’ He slid forwards on to his face . . .
 
+.fl
 All over the Scope life-forms were collapsing. Ogrons, Cybermen, Ice Warriors . . . Only the indomitable Drashigs hurled themselves time and time again against the base plates . . .
 
+.fl
 Vorg looked up. ‘Right,’ he said. ‘This is the last connection.’
 
+.fl
 Kalik and Orum were at the other side of the Scope, watching the vibrating base plate. It was so nearly free now . . . They saw Pletrac coming towards them, a Spaceport Functionary at his side. ‘Too late, Kalik,’ said Orum mournfully. ‘Pletrac is here. The Transporter has arrived. There will be no rebellion.’
 
 Kalik could not bear to see his dreams of power snatched away—and all for the want of a few more seconds.
@@ -2413,9 +2289,7 @@ Kalik could not bear to see his dreams of power snatched away—and all for the 
 
 Orum was dubious, but obedient as always. ‘One will do one’s best.’
 
-117
-
-As Orum moved to intercept Pletrac, Kalik grabbed a crowbar from Vorg’s tool-kit, and began prising at the base plate of the Scope. Busily finishing the last switch connection, it took Vorg a moment to notice him. Then, suddenly seeing what Kalik was doing, Vorg rushed round the Scope.
+<a id="page118"></a>As Orum moved to intercept Pletrac, Kalik grabbed a crowbar from Vorg’s tool-kit, and began prising at the base plate of the Scope. Busily finishing the last switch connection, it took Vorg a moment to notice him. Then, suddenly seeing what Kalik was doing, Vorg rushed round the Scope.
 
 ‘Stop that,’ he yelled. ‘Do you want to get us all killed?’
 
@@ -2429,11 +2303,7 @@ The Drashig grew so fast it seemed to materialise from thin air. Once at its ful
 
 The advice was unnecessary. Everyone in the Spaceport was already running.
 
-Kalik sprinted across the Spaceport, the Drashig at his heels, its claws scrabbling on the smooth floor.
-
-118
-
-Kalik stumbled and rolled over. The Drashig’s head swooped down, and Kalik swung wildly with the crowbar. The Drashig ate him, crowbar and all. Its appetite barely whetted, the Drashig swung round in quest of more prey. Shirna stood beside the Scope too terrified to move. The Drashig bore down on her.
+Kalik sprinted across the Spaceport, the Drashig at his heels, its claws scrabbling on the smooth floor. <a id="page119"></a>Kalik stumbled and rolled over. The Drashig’s head swooped down, and Kalik swung wildly with the crowbar. The Drashig ate him, crowbar and all. Its appetite barely whetted, the Drashig swung round in quest of more prey. Shirna stood beside the Scope too terrified to move. The Drashig bore down on her.
 
 Afterwards Vorg could never understand how he managed to move so quickly. He’d watched everything in bemused amazement, Kalik prising off the plate, the Drashig materialising, Pletrac’s attempt to use the Eradicator, Kalik’s sudden and horrible death . . . All at once Vorg realised what he had to do. Grabbing Shirna by the hand, he dragged her across to the Eradicator, thrusting her down behind it for shelter. Jumping into the control seat, he took the Tryzon Focuser from his pocket, slid it into the mechanism, swung round the Eradicator nozzle and fired . . .
 
@@ -2443,11 +2313,7 @@ There was another fearsome bellow, and Vorg saw a second Drashig bearing down up
 
 One by one the Drashigs came from the machine, shooting up to full size. One by one Vorg blasted them into nothingness. When the last monster was disposed of, Vorg stepped down from the gun, dusting his hands together. ‘Well,’ he said casually. ‘That’s that!’
 
-Shirna straightened up, looking at this new heroic Vorg with unbelieving eyes. Suddenly she shouted,
-
-119
-
-‘Don’t stand there preening yourself, Vorg! What about the Doctor?’
+Shirna straightened up, looking at this new heroic Vorg with unbelieving eyes. Suddenly she shouted, <a id="page120"></a>‘Don’t stand there preening yourself, Vorg! What about the Doctor?’
 
 They ran across to the Scope. Vorg looked at the dials all flickering on their lowest readings. ‘It’s too late,’ he said sadly. ‘I finished repairing the switch, but there’s no power to work it.’
 
@@ -2457,17 +2323,20 @@ Vorg threw the switch. ‘It’s no use—the power’s completely gone . . .’
 
 A faint hum of power was coming through the Doctor’s keyboard. It grew in strength as the failing Scope was able to draw power from the TARDIS console. Slowly the power-hum began to build, till the Scope was vibrating with energy.
 
+.fl
 In the misty swamp, a Drashig raised its head, bellowed—and vanished.
 
-The prostrate bodies of Major Daly, his daughter Clare and young Lieutenant Andrews faded quietly away from the saloon of the S.S. Bernice.
+.fl
+The prostrate bodies of Major Daly, his daughter Clare and young Lieutenant Andrews faded quietly away from the saloon of the S.S. *Bernice*.
 
+.fl
 All over the Scope, in all the different circuits, Ogrons, Cybermen, Ice Warriors and a variety of other life-forms faded away, to reappear back on their original planets.
 
+.fl
 Deep inside the machinery of the Scope, the bodies of Jo and the Doctor dematerialised . . .
 
-120
-
- . . . to appear in the Spaceport of Inter Minor, sprawled at the base of the TARDIS, just as the Doctor had planned. They recovered consciousness to find a delighted Vorg and Shirna standing over them. Helped by the two Lurmans, Jo and the Doctor got to their feet. Vorg shook the Doctor enthusiastically by the hand. ‘It worked, Doctor, it worked,’ he shouted.
+.fl
+<a id="page121"></a>. . . to appear in the Spaceport of Inter Minor, sprawled at the base of the TARDIS, just as the Doctor had planned. They recovered consciousness to find a delighted Vorg and Shirna standing over them. Helped by the two Lurmans, Jo and the Doctor got to their feet. Vorg shook the Doctor enthusiastically by the hand. ‘It worked, Doctor, it worked,’ he shouted.
 
 The Doctor grinned. ‘So I see. You cut it a bit fine, didn’t you?’
 
@@ -2479,7 +2348,7 @@ Jo gave a sigh of relief. ‘What about all the others though?’ she asked. ‘
 
 The Doctor was putting on his coat. ‘They’re all right too,’ he said. ‘I reversed the Scope’s original settings and linked them to the TARDIS. They should all be back on their ship.’
 
-‘The real ship this time? The real S.S. Bernice, sailing the real Indian Ocean, back in the year nineteen twenty-six?’
+‘The real ship this time? The real S.S. *Bernice*, sailing the real Indian Ocean, back in the year nineteen twenty-six?’
 
 The Doctor nodded. ‘Exactly!’
 
@@ -2487,11 +2356,8 @@ Jo smiled. ‘I’m glad about that. I grew quite fond of them all in the end. W
 
 The Doctor waved his hand airily. ‘Only in a few very small details.’
 
-Propped up in his bunk, Major Daly finished the last
-
-121
-
-page of his book. There was a tap on the cabin door, and his daughter Clare came in. ‘It’s only me. I’ve come to say good night.’
+.fl
+Propped up in his bunk, Major Daly finished the last <a id="page122"></a>page of his book. There was a tap on the cabin door, and his daughter Clare came in. ‘It’s only me. I’ve come to say good night.’
 
 Daly yawned. ‘I’ve been reading,’ he said sleepily. ‘Actually managed to finish my book. Seems like the longest one I ever read.’
 
@@ -2509,11 +2375,10 @@ Daly smiled slyly. ‘Not sure young Andrews is—he wouldn’t care how long th
 
 Clare laughed. ‘That’s what I mean. You’re a romantic! Good night, Daddy.’ She kissed his cheek and went out of the cabin.
 
-Daly yawned again. He reached out for his calendar and crossed off the last day of the voyage, then settled down to sleep. As he was drifting off, strange pictures floated through his mind. He heard the roar of guns, and the bellowing of monsters. There was something about a tall white-haired man, and a small girl with fair hair . . . stowaways . . . Daly couldn’t make any sense of it. Must be jumbled memories of some blood and thunder story he’d read a long time ago. Soon he was peacefully asleep. The S.S. Bernice steamed steadily towards Bombay.
+Daly yawned again. He reached out for his calendar and crossed off the last day of the voyage, then settled down to sleep. As he was drifting off, strange pictures floated through his mind. He heard the roar of guns, and the bellowing of monsters. There was something about a tall white-haired man, and a small girl with fair hair . . . stowaways . . . Daly couldn’t make any sense of it. Must be jumbled memories of some blood and thunder story he’d read a long time ago. Soon he was peacefully asleep. The S.S. *Bernice* steamed steadily towards Bombay.
 
-122
-
-Surrounded by an admiring audience of Officials and Functionaries, Vorg was telling the story of his valour for the hundreth time. ‘. . . then came the second Drashig, barrelling-in at ninety degrees. It was so close I could feel its breath. So I swung like this, see, and gave it a quick burst. Then the third—I got that one with a snap shot . . .’
+.fl
+<a id="page123"></a>Surrounded by an admiring audience of Officials and Functionaries, Vorg was telling the story of his valour for the hundreth time. ‘. . . then came the second Drashig, barrelling-in at ninety degrees. It was so close I could feel its breath. So I swung like this, see, and gave it a quick burst. Then the third—I got that one with a snap shot . . .’
 
 ‘Indeed we are all very grateful,’ interrupted Pletrac politely. ‘Your valour will long be remembered.’
 
@@ -2533,11 +2398,7 @@ The Doctor gave Jo a warning nudge. ‘They’re very hot on correct procedures 
 
 Pletrac gave a satisfied nod. At last the alien was learning correct behaviour. Jo gave the Doctor an understanding smile. They started edging towards the TARDIS.
 
-Pletrac turned his attention back to Vorg. ‘President
-
-123
-
-Zarb will no doubt wish to reward your valour with some appropriate decoration.
+Pletrac turned his attention back to Vorg. ‘President <a id="page124"></a>Zarb will no doubt wish to reward your valour with some appropriate decoration.’
 
 ‘A medal,’ said Vorg happily. ‘How very kind.’
 
@@ -2567,9 +2428,7 @@ He replaced the seed, and moved the pods about.
 
 ‘Very well,’ said Pletrac obligingly. ‘We will wager one credit-bar. The seed is under—this one!’ He was wrong.
 
-124
-
-Pletrac was indignant. ‘We shall play again,’ he insisted. ‘One was too hasty. One will not be mistaken a second time.’
+<a id="page124"></a>Pletrac was indignant. ‘We shall play again,’ he insisted. ‘One was too hasty. One will not be mistaken a second time.’
 
 ‘Another small wager,’ suggested Vorg casually. ‘Increase the stake a bit?’
 
