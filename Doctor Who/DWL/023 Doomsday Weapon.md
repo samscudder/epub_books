@@ -43,14 +43,14 @@ ISBN 0 426 10372 6
 
 half-title
 
-DOCTOR WHO<br />AND THE<br />DOOMSDAY WEAPON
+<a id="page1"></a>DOCTOR WHO<br />AND THE<br />DOOMSDAY WEAPON
 
 ---
 
 other_books
 
 .no-indent
-*Also available in the Target Adventure series:*
+*<a id="page2"></a>Also available in the Target Adventure series:*
 
 .fl.sc
 doctor who and the daleks
@@ -75,7 +75,7 @@ This book is sold subject to the condition that it shall not, by way of trade, b
 titlepage
 
 .adventure
-A TARGET ADVENTURE
+<a id="page3"></a>A TARGET ADVENTURE
 
 # DOCTOR WHO AND THE DOOMSDAY WEAPON
 
@@ -101,7 +101,7 @@ Universal-Tandem Publishing Co., Ltd.,
 
 copyright
 
-First published in Great Britain
+<a id="page4"></a>First published in Great Britain
 by Universal-Tandem Publishing Co., Ltd., 1974
 
 .space
@@ -120,7 +120,7 @@ by Wm. Brendon &amp; Son Ltd,. both of Tiptree, Essex
 
 contents
 
-# CONTENTS
+# <a id="page5"></a>CONTENTS
 
 .fl
 [1 A Missing Secret](1_a_missing_secret)
@@ -240,7 +240,7 @@ The young Time Lord moved his index finger along to the adjacent button. Instant
 
 ‘All right,’ said the old Keeper. ‘Now touch the button.’
 
-The young Time Lord touched the button. One line of bold handwriting appeared on the screen from the first inside page of the secret file. It said: *‘Thank you for letting me know where to find the Doomsday Weapon. —The Master.’*
+The young Time Lord touched the button. One line of bold handwriting appeared on the screen from the first inside page of the secret file. It said: *‘Thank you for letting me know where to find the Doomsday Weapon.—The Master.’*
 
 .dinkus
 · · · · ·
@@ -250,7 +250,7 @@ The three most superior Time Lords, known simply as the First, Second, and Third
 
 ‘At least the Master has a sense of humour,’ said the Third Time Lord.
 
-‘He is also exceedingly dangerous and vicious,’ said the Second Time Lord. ‘If he finds the Doomsday <a id="page12"></a>Weapon he can control the entire Universe through terror.
+‘He is also exceedingly dangerous and vicious,’ said the Second Time Lord. ‘If he finds the Doomsday <a id="page12"></a>Weapon he can control the entire Universe through terror.’
 
 The First Time Lord turned to a microphone set by his chair. ‘Status report on the Master,’ he said. Within a moment a voice answered from a loudspeaker in the ceiling above them.
 
@@ -323,11 +323,11 @@ Before Jo could make a retort, the Brigadier had entered. ‘Oh, ’morning, Mis
 
 ‘You’re wasting your time,’ said the Doctor.
 
-Jo looked from one of the men to the other as they talked, with as much understanding as a cat watching a ball bounced between two table-tennis players. She had never heard of ‘the Master’, nor did she know what ‘TARDIS’ meant. Then she realised that the work bench ‘phone was ringing, and since the other two were deep in this mysterious conversation she picked it up to answer—the first act of work since she had joined UNIT.
+Jo looked from one of the men to the other as they talked, with as much understanding as a cat watching a ball bounced between two table-tennis players. She had never heard of ‘the Master’, nor did she know what ‘TARDIS’ meant. Then she realised that the work bench ’phone was ringing, and since the other two were deep in this mysterious conversation she picked it up to answer—the first act of work since she had joined UNIT.
 
 ‘Hello?’
 
-A man’s voice asked for the Brigadier. Jo gave the ‘phone to Lethbridge-Stewart, and he had a quickfire conversation with the caller. Then he cradled the ‘phone, and turned back to the Doctor. He seemed very pleased.
+A man’s voice asked for the Brigadier. Jo gave the ’phone to Lethbridge-Stewart, and he had a quickfire conversation with the caller. Then he cradled the ’phone, and turned back to the Doctor. He seemed very pleased.
 
 ‘One of our agents thinks he’s traced the Master,’ said the Brigadier. ‘I hope to be back here within the hour with good news. Excuse me.’
 
@@ -396,11 +396,11 @@ But the Doctor was taking no notice of her. Instead, he was gazing in wonder at 
 
 Jo looked. The monitor screen showed a barren landscape, a treeless stretch of rock and occasional shrubs. “It looks like somewhere in North Wales,” she said, trying to humour him. “Now please open the doors.”
 
-“But don’t you realise,” he said, “that’s what’s outside. I must check the temperature and the atmosphere <a id="page20"></a>before we open those doors.’ The Doctor busied himself reading dials set in the control console. ‘Good,’ he said at last. ‘Very similar to Earth.’
+‘But don’t you realise,’ he said, ‘that’s what’s outside. I must check the temperature and the atmosphere <a id="page20"></a>before we open those doors.’ The Doctor busied himself reading dials set in the control console. ‘Good,’ he said at last. ‘Very similar to Earth.’
 
 ‘No little green men with two heads?’ queried Jo, sarcastically, still keeping her distance from the Doctor.
 
-The Doctor looked again at the monitor screen. ‘Not so far as I can see. Actually, two-headed species in the Cosmos are very rare. There are the Deagles, a sort of two-headed birdlike creature, on one of the planets in the Asphasian Belt, but I’ve only read about those. I haven’t been there yet . . .
+The Doctor looked again at the monitor screen. ‘Not so far as I can see. Actually, two-headed species in the Cosmos are very rare. There are the Deagles, a sort of two-headed birdlike creature, on one of the planets in the Asphasian Belt, but I’ve only read about those. I haven’t been there yet . . .’
 
 ![image](DWL023-01.jpg)
 
@@ -443,7 +443,7 @@ Jo said, ‘I want to go back to your TARDIS.’
 
 ‘This space travelling,’ said Jo. ‘Have you done this before?’
 
-‘For years I roamed the Universe,’ he said. ‘Then the Time Lords caught me, exiled me to Earth, and immobilised my TARDIS. You see, I don’t really want to work for UNIT. I want to be free.’ He paused, looking up from the piece of rock in his hand. ‘We could get to that valley in an hour or so, have a look round, <a id="page23"></a>and then go back to TARDIS and get back to Earth. What do you say?
+‘For years I roamed the Universe,’ he said. ‘Then the Time Lords caught me, exiled me to Earth, and immobilised my TARDIS. You see, I don’t really want to work for UNIT. I want to be free.’ He paused, looking up from the piece of rock in his hand. ‘We could get to that valley in an hour or so, have a look round, <a id="page23"></a>and then go back to TARDIS and get back to Earth. What do you say?’
 
 Jo gave in. ‘All right. But I still don’t believe any of this is really happening. I expect to wake up any moment and find—’
 
@@ -563,7 +563,7 @@ All the people grinned, but it wasn’t a happy grin. Jo realised that the young
 
 An older woman stepped forward to the couple who had seen the monster. ‘You could both do with something to eat. Come along with me.’
 
-‘All right,’ said the man, ‘for my wife’s sake. But we’ve got to *do* something. The crops won’t grow, and the <a id="page28"></a>Primitives aren’t all that friendly. If we’ve also got to fight off monsters, my vote is that we all go back to where we came from!
+‘All right,’ said the man, ‘for my wife’s sake. But we’ve got to *do* something. The crops won’t grow, and the <a id="page28"></a>Primitives aren’t all that friendly. If we’ve also got to fight off monsters, my vote is that we all go back to where we came from!’
 
 The man’s wife tugged at his sleeve, and reluctantly he went with her down one of the corridors. Ashe turned to the young man, Winton ‘How many men can you raise?’
 
@@ -763,7 +763,7 @@ The Doctor asked, ‘What do they live on?’
 
 The Doctor found this intriguing. ‘What makes you say that?’
 
-‘Wait till you see them,’ said Ashe. ‘Oh, don’t worry, they carry spears but they’re pretty harmless if you treat them gently. At least, that’s how I’ve found them. Now about going backwards . . . Although they don’t wear clothes, they wear belts and necklaces, sometimes arm bands, and these are always decorated with bits of machinery.
+‘Wait till you see them,’ said Ashe. ‘Oh, don’t worry, they carry spears but they’re pretty harmless if you treat them gently. At least, that’s how I’ve found them. Now about going backwards . . . Although they don’t wear clothes, they wear belts and necklaces, sometimes arm bands, and these are always decorated with bits of machinery.’
 
 ‘What sort of machinery?’
 
@@ -831,9 +831,7 @@ Ashe stood staring at the form lying on the ground, then crossed to the dome. Wi
 
 ‘Yes,’ said Ashe. ‘I suppose that’s the right thing to do.’ He turned to the Doctor rather shamefacedly. ‘We never reckoned on people dying or being killed in the colony. We’ll have to work out what to do.’
 
-The three men waited until the stretcher had been carried out. Then they entered the little dome. The simple furniture had all been wrecked. ‘We found her
-
-<a id="page42"></a>over here,’ said Winton, indicating the radio-telephone. ‘He was outside, where you saw him.’
+The three men waited until the stretcher had been carried out. Then they entered the little dome. The simple furniture had all been wrecked. ‘We found her <a id="page42"></a>over here,’ said Winton, indicating the radio-telephone. ‘He was outside, where you saw him.’
 
 ‘How did you get here before us?’ asked the Doctor.
 
@@ -847,7 +845,7 @@ The three men waited until the stretcher had been carried out. Then they entered
 
 ‘For a few moments,’ said Winton. ‘Like a big lizard it was, from the picture books.’
 
-The Doctor found the last remark strange, then remembered that these people of the year 2972 had probably never seen any real animals. All the Earth animals had been systematically exterminated by Mankind by the year 2500.’
+The Doctor found the last remark strange, then remembered that these people of the year 2972 had probably never seen any real animals. All the Earth animals had been systematically exterminated by Mankind by the year 2500.
 
 Ashe asked:
 
@@ -1194,7 +1192,7 @@ She laughed. It was a very pretty laugh. And now, for the first time, Dent reall
 
 As Dent sat there, touching the controls of the IMC spaceship, he felt happy and secure in the fact that he was an IMC man, with an IMC wife, IMC children, with a beautiful *four* room IMC home. His present and his future were as secure as IMC, and IMC would go on for ever.
 
-These pleasant thoughts were pushed from his mind by the arrival of First Officer Morgan, who came hurrying into the control room with a file in his hand. “I’ve just <a id="page62"></a>got the first survey results from the computer, Captain,’ he said, showing Dent the file. ‘There’s enough duralinium on this planet to build a million living units on Earth.’
+These pleasant thoughts were pushed from his mind by the arrival of First Officer Morgan, who came hurrying into the control room with a file in his hand. ‘I’ve just <a id="page62"></a>got the first survey results from the computer, Captain,’ he said, showing Dent the file. ‘There’s enough duralinium on this planet to build a million living units on Earth.’
 
 ‘Excellent,’ said Dent. He had trained his mind to switch instantly from one set of thoughts to another. All the personal memories were now switched off, and he was eagerly scanning his eyes down the set of figures on the computer print-out contained in the file.
 
@@ -1294,7 +1292,7 @@ Dent knew he was near to losing his temper. ‘But they shouldn’t be here at a
 
 ‘What’s good for IMC is good for Earth,’ said Dent rather smugly, realising that he was now blustering against the Doctor’s calm. ‘There are over a hundred thousand million people back on Earth, and they need all the minerals we can find!’
 
-‘What those people need,’ said the Doctor, ‘are new worlds to live on, like this one. Worlds where they can live like human beings again, instead of like battery hens.
+‘What those people need,’ said the Doctor, ‘are new worlds to live on, like this one. Worlds where they can live like human beings again, instead of like battery hens.’
 
 ‘That’s not my concern,’ said Dent. ‘Minerals are needed. It’s my job to get them.’
 
@@ -1555,7 +1553,7 @@ Morgan took from another pocket a little control unit, <a id="page79"></a>a repl
 
 The robot entered through the hole in the wall, its arms extended forward towards the Doctor. But now the metal hands had been replaced by big metal claws. Morgan pressed another control, and the robot stopped. With his free hand, Morgan pulled a small handgun from his trouser pocket, then backed to the main entrance, cutting off the Doctor’s escape.
 
-I wondered why we had all that charade about looking for my lost equipment,’ said the Doctor. ‘Of course your accomplices needed time to get the robot in position behind this dome.’
+‘I wondered why we had all that charade about looking for my lost equipment,’ said the Doctor. ‘Of course your accomplices needed time to get the robot in position behind this dome.’
 
 ‘That’s right,’ said Morgan. ‘When Captain Dent radio’d me to say he’d picked us up on radar, that really meant Charlie was in position fór the kill.’ He paused, and licked his dry lips. ‘I’m sorry about this, sir, really sorry. I hope you realise there’s nothing personal.’ He pressed a button on the remote-control, and immediately the robot’s clawed arms started to flay, and then its legs began to move it towards the Doctor.
 
@@ -2153,7 +2151,7 @@ But Winton found the right button to press. The projector came to life and put a
 
 Smedley looked into the locker again and brought out a big metal claw. ‘This is no optical illusion,’ he said. ‘This is what you killed the Leesons with. It’s the evidence we need. You’re murderers, and as of now the punishment on *our* planet is going to be death by hanging!’
 
-All the colonists seemed to agree with this. Then Morgan spoke up. ‘Captain Dent’s the killer,’ he said. ‘He’s killed colonists on other planets, too.
+All the colonists seemed to agree with this. Then Morgan spoke up. ‘Captain Dent’s the killer,’ he said. ‘He’s killed colonists on other planets, too.’
 
 <a id="page109"></a>Dent thought quickly. Morgan might make mistakes, but he would never act the traitor. So Dent responded, ‘Shut up, Morgan!’ and tried to make it sound convincing.
 
@@ -2315,7 +2313,7 @@ Jo pointed to a series of pictures that ran along all of one wall, and the Docto
 
 ‘What’s happening here?’ said Jo, pointing to a picture a long way along the series. It showed buildings in ruins, and the match-stick figures lying on top of one another in a heap.
 
-<a id="page118"></a>‘Some terrible catastrophe,’ said the Doctor. ‘Notice how the artist’s style is cruder here, more primitive. Look at this one.’ It was the last picture in the frieze. Priest-like figures were pushing a doll figure through a door, beyond which were flames.’
+<a id="page118"></a>‘Some terrible catastrophe,’ said the Doctor. ‘Notice how the artist’s style is cruder here, more primitive. Look at this one.’ It was the last picture in the frieze. Priest-like figures were pushing a doll figure through a door, beyond which were flames.
 
 ‘A sacrifice,’ said Jo.
 
@@ -2637,7 +2635,7 @@ As the Master returned the little black box into his pocket, his thumb gently sq
 · · · · ·
 
 .fl
-“Come on, Doctor,’ said Jo, ‘what I found is enough to prove to Mr. Ashe that the Master isn’t the Adjudicator. Let’s go before the Master comes and catches us here.’
+‘Come on, Doctor,’ said Jo, ‘what I found is enough to prove to Mr. Ashe that the Master isn’t the Adjudicator. Let’s go before the Master comes and catches us here.’
 
 The Doctor straightened up from the drawers he had been searching. ‘All right, Jo.’ He turned, then froze. ‘Jo! You’ve crossed back through the alarm beam!’
 
@@ -2731,7 +2729,7 @@ Morgan returned. ‘Captain Dent, sir,’ he said—Dent noted with satisfaction
 
 Ashe said, ‘Did you say *fake* Adjudicator?’
 
-Dent was amused. ‘Of course, you’re hoping that he’ll <a id="page140"></a>help you people against us! Sorry, but you’ll get no assistance from that direction. I want to find out who he is and what his game is. Where is he?
+Dent was amused. ‘Of course, you’re hoping that he’ll <a id="page140"></a>help you people against us! Sorry, but you’ll get no assistance from that direction. I want to find out who he is and what his game is. Where is he?’
 
 ‘I don’t know,’ Ashe lied. He had no reason to believe anything Dent said.
 
