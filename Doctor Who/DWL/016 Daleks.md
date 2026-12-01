@@ -35,7 +35,7 @@ ISBN 0 426 10110 3
 
 half-title
 
-DOCTOR WHO
+<a id="page1"></a>DOCTOR WHO
 <span class="sc">in an exciting adventure</span>
 <span class="sc">with the daleks</span>
 
@@ -50,7 +50,7 @@ The cover illustration and others contained within this book portray the first <
 other_books
 
 .no-indent
-*Also available in the Target series:*
+*<a id="page2"></a>Also available in the Target series:*
 
 .fl
 *Fiction*
@@ -78,7 +78,7 @@ This book is sold subject to the condition that it shall not, by way of trade, b
 .center
 **A TARGET ADVENTURE**
 
-# DOCTOR WHO
+# <a id="page3"></a>DOCTOR WHO
 
 .center
 IN AN EXCITING ADVENTURE
@@ -105,7 +105,7 @@ Universal-Tandem Publishing Co., Ltd.
 
 copyright
 
-First Published in Great Britain by Frederick Muller, Ltd., 1964
+<a id="page4"></a>First Published in Great Britain by Frederick Muller, Ltd., 1964
 
 .space
 First published in this edition by
@@ -127,7 +127,7 @@ and bound by Wm. Brendon & Son Ltd.,
 
 contents
 
-# Contents
+# <a id="page5"></a>Contents
 
 [1 A Meeting on the Common](1_a_meeting_on_the_common)
 
@@ -153,7 +153,7 @@ contents
 
 1_a_meeting_on_the_common
 
-# <span class="sc">chapter one</span><br />A Meeting on the Common
+# <a id="page7"></a><span class="sc">chapter one</span><br />A Meeting on the Common
 
 .fl
 I stopped the car at last and let the fog close in around me. I knew I was somewhere on Barnes Common and I had a suspicious idea it was the most deserted part as well. A warm fire and the supper my landlady would have waiting for me seemed as far away as New Zealand. I wondered how long it would take me to walk home to Paddington and the possible answer didn’t do anything to cheer me up. A fitting end to an impossible day, I thought savagely.
@@ -162,7 +162,7 @@ For a start, before breakfast, I’d torn my best sports jacket on a loose screw
 
 Just as the second hand completed its minute, I heard the sound of running footsteps. Probably somebody as lost as I was, I told myself, welcome for a delay from the final decision to begin walking. Suddenly, into the pallid glow of my headlights, a girl appeared. She stopped and I saw her hands moving slightly, and I could see her mouth opening to speak. I tore open the door and ran to her, catching her before she fell to the road.
 
-She hadn’t completely fainted and I could just make out the name she was saying – Susan – as I lifted her up and put her in the front seat, then her head rolled back on the seat-rest and she passed out altogether. She was in her early twenties, I guessed, and she had one of those deceptive sort of faces; attractive, yet with strong character. Her clothes were covered in mud and her stockings hung in ribbons about her legs. There was a big rip in the jacket of her suit on her shoulder and I could see the blood spreading over the material. I opened the bonnet and dipped my handkerchief in the radiator. This put an end to any idea of walking, I told myself. The cut on her shoulder didn’t look too good and might even need some stitches in it. I went back to her, wringing out the handkerchief, wondering why she didn’t have a handbag. Had somebody attacked her and stolen it? The obvious solution didn’t occur to me.
+She hadn’t completely fainted and I could just make out the name she was saying – Susan – as I lifted her up and put her in the front seat, then her head rolled back on the <a id="page8"></a>seat-rest and she passed out altogether. She was in her early twenties, I guessed, and she had one of those deceptive sort of faces; attractive, yet with strong character. Her clothes were covered in mud and her stockings hung in ribbons about her legs. There was a big rip in the jacket of her suit on her shoulder and I could see the blood spreading over the material. I opened the bonnet and dipped my handkerchief in the radiator. This put an end to any idea of walking, I told myself. The cut on her shoulder didn’t look too good and might even need some stitches in it. I went back to her, wringing out the handkerchief, wondering why she didn’t have a handbag. Had somebody attacked her and stolen it? The obvious solution didn’t occur to me.
 
 She began to move her head a little as I bathed her forehead. Her lips quivered slightly.
 
@@ -192,7 +192,7 @@ I heard the urgency in her voice. I nodded.
 
 ‘What happened?’ The answer came to me almost as soon as I asked. ‘Car crash?’
 
-‘Yes. Thank heavens you pulled up. You’d have driven right into it.’ She started to get out of the car.
+<a id="page9"></a>‘Yes. Thank heavens you pulled up. You’d have driven right into it.’ She started to get out of the car.
 
 ‘You’ve hurt your shoulder, you know.’
 
@@ -216,7 +216,7 @@ I looked at her, wondering what state she was in to hear what I had to say. The 
 
 ‘I’m afraid so.’
 
-The fog was beginning to line the back of my throat and, for the first time, I became aware of the strong smell of petrol. One of the lorry’s headlights still glared out into the night and I thought the less chance the petrol had the better. I felt a sudden anxiety that there would be a short circuit and the whole wreckage would explode in our faces. I climbed up again.
+The fog was beginning to line the back of my throat and, for the first time, I became aware of the strong smell of petrol. One of the lorry’s headlights still glared out into the night and I thought the less chance the petrol had the better. I felt a <a id="page10"></a>sudden anxiety that there would be a short circuit and the whole wreckage would explode in our faces. I climbed up again.
 
 ‘I’ll have to turn the lights off but don’t move for a moment. We’ll never find each other again.’
 
@@ -236,7 +236,7 @@ I swallowed and tried to get control of myself.
 
 We stood there shouting for a while, straining to hear some reply or movement. There was nothing but the cold, deadly silence.
 
-She said, ‘Perhaps it’s Susan.’
+<a id="page11"></a>She said, ‘Perhaps it’s Susan.’
 
 She started to lead me away from the wreckage and up the road and I had a feeling I’d disappointed her in some way. I apologized for frightening her and she turned and looked at me steadily.
 
@@ -264,7 +264,7 @@ I flashed the torch about. Apart from the ever-present broken glass, there wasn�
 
 ‘Perhaps it *was* her. The match-striker, I mean.’
 
-She shook her head. ‘She had a terrible cut on her forehead. Quite a lot of blood. It was on her face and her pullover. I’m sure she was unconscious.’
+She shook her head. ‘She had a terrible cut on her <a id="page12"></a>forehead. Quite a lot of blood. It was on her face and her pullover. I’m sure she was unconscious.’
 
 ‘But no stranger’s going to just come along and move her,’ I argued. ‘Move her where, anyway? We’re in the middle of Barnes Common.’
 
@@ -294,7 +294,7 @@ I leaned against her car.
 
 She said, ‘There’s every doubt in the world.’
 
-After the silence while I digested what she’d said, I must have moved my hand in exasperation. The light from the torch picked up the shine of something other than glass about five yards away. I crossed and picked up a small brass ornament with a broken piece of black tape threaded through the hole at one end. I showed it to the girl.
+After the silence while I digested what she’d said, I must have moved my hand in exasperation. The light from the torch picked up the shine of something other than glass about five yards away. I crossed and picked up a small brass <a id="page13"></a>ornament with a broken piece of black tape threaded through the hole at one end. I showed it to the girl.
 
 ‘It was Susan’s. She wore it round her neck.’ Her voice was flat and emotionless and I suddenly began to feel angry.
 
@@ -312,7 +312,7 @@ In the silence, I offered her a cigarette. She refused and I lit one for myself.
 
 The footsteps I heard were cautious ones. I could almost imagine the owner picking his way carefully and not just because of the poor visibility either. This sort of walking was deliberately quiet. I felt the girl’s fingers touch and then hold my arm. We both pressed ourselves back against the wreckage of the car and waited. I switched the torch off.
 
-The dim outline of a man became clearer. He was wearing a cloak and under his fur hat I could see his silver hair, surprisingly very long on the back of his neck and touching the collar of his cloak. His head was bent down, peering at the ground and in his hand he held a lighted match. He stopped suddenly, so near to us that I could have taken three steps and stood next to him. I saw him bend down on one knee and pick up something from the pavement. It was my cigarette.
+The dim outline of a man became clearer. He was wearing a cloak and under his fur hat I could see his silver hair, <a id="page14"></a>surprisingly very long on the back of his neck and touching the collar of his cloak. His head was bent down, peering at the ground and in his hand he held a lighted match. He stopped suddenly, so near to us that I could have taken three steps and stood next to him. I saw him bend down on one knee and pick up something from the pavement. It was my cigarette.
 
 All my concentration was directed towards the match he was holding. The strength of its light never altered and the quality of it was far whiter than any match I’d ever seen before. The other thing that puzzled me was that it didn’t seem to be burning any lower.
 
@@ -340,7 +340,7 @@ I couldn’t stop myself any longer.
 
 ‘That isn’t very likely, is it?’ I said. He waved a hand in the air, a gesture of bewilderment.
 
-‘The young are so thoughtless.’ I saw his eyes glinting with malicious amusement. ‘Perhaps one of her family found her and took her home.’
+<a id="page15"></a>‘The young are so thoughtless.’ I saw his eyes glinting with malicious amusement. ‘Perhaps one of her family found her and took her home.’
 
 I didn’t understand why he should be amused and, what was worse, his whole attitude was adding another layer of mystery to the business.
 
@@ -360,7 +360,7 @@ I pulled it out of my pocket. ‘Yes, I picked this up.’ His hand stretched ou
 
 ‘Are you trying to give me a lecture on human behaviour, young man?’ he said sharply. ‘I won’t tolerate anything of that kind. You possess something that belongs to somebody else. Please give it to me.’
 
-‘Yes, it does belong to someone else. And that someone doesn’t happen to be you. Have you taken that young girl somewhere?’
+‘Yes, it does belong to someone else. And that someone <a id="page16"></a>doesn’t happen to be you. Have you taken that young girl somewhere?’
 
 I spoke the last three words into the fog for the old man turned quickly and was swallowed up. I could hear his running footsteps. I glanced at the girl and saw the indecision in her eyes, but I wasn’t in the mood to leave it all to speculation. I took her hand firmly and she came with me without protest as we ran up the road after him. After a few seconds I couldn’t hear his footsteps any more and slowed down. I flashed the torch about me and made out the square shape of what seemed to be a hut set back from the road on the Common itself. I walked towards it and then both the girl and I stopped and stared at a police telephone box.
 
@@ -386,7 +386,7 @@ I stared at him for a few seconds, collecting my thoughts.
 
 ‘Now, now, you mustn’t lose control of yourself, you know. Locked, is it? How extraordinary.’
 
-His whole attitude was so friendly that I doubted my own memory of our first meeting. He stepped over and looked at the girl beside me carefully.
+<a id="page17"></a>His whole attitude was so friendly that I doubted my own memory of our first meeting. He stepped over and looked at the girl beside me carefully.
 
 ‘This appalling weather isn’t helping you at all. And there’s blood on your jacket. Most distressing. You have a car, of course?’
 
@@ -400,7 +400,7 @@ I nodded, completely speechless at his change of manner. He rubbed his chin refl
 
 I turned to go, helping the girl as she nearly stumbled over the uneven ground. I couldn’t get rid of my suspicions of him and the more I thought about it, this sudden geniality made it worse. I stopped and felt the girl’s eyes on me. She must have seen something in my face, a growing conviction that we were being fooled. She turned and looked back. I heard her catch her breath and I turned as well.
 
-The old man was holding up his lighted match, which still hadn’t burned any lower down the stem, and his other hand held a little sliver of metal which glittered. He put the metal into the lock and the door started to swing open. At the same moment he turned and looked at us. It was a look of malevolent cunning and triumph suddenly mixed with concern that he had been caught out. I ran back towards him and caught him by the shoulder. The doors continued to open slowly and a fierce, glowing radiance began to emanate from behind them. I leapt at the old man and we fell heavily to the ground. I could hear him snarling at me to let him go and not meddle in his affairs, but the words didn’t make too much impression on me because all I could think about was that whatever it might look like from the outside, I knew perfectly well that this was no ordinary police box on Barnes Common. Out of the corner of my eye I saw the girl go past me towards the opening doors.
+The old man was holding up his lighted match, which still hadn’t burned any lower down the stem, and his other hand held a little sliver of metal which glittered. He put the metal into the lock and the door started to swing open. At the same moment he turned and looked at us. It was a look of malevolent cunning and triumph suddenly mixed with concern that he had been caught out. I ran back towards him and caught him by the shoulder. The doors continued to open slowly and a fierce, glowing radiance began to emanate from behind them. I leapt at the old man and we fell heavily to the ground. I could hear him snarling at me to let him go and not meddle <a id="page18"></a>in his affairs, but the words didn’t make too much impression on me because all I could think about was that whatever it might look like from the outside, I knew perfectly well that this was no ordinary police box on Barnes Common. Out of the corner of my eye I saw the girl go past me towards the opening doors.
 
 ‘Stop her! Don’t go through the doors,’ the old man shouted desperately.
 
@@ -412,15 +412,13 @@ The old man sobbed with anger and tore himself away from me, and then as we both
 
 The light closed around me and I screwed my eyes up in agony and threw my hands up to my face. Almost at once, I tripped over something and fell headlong forward, hitting my head with a sickening crash on the floor. Weary and half dazed, remaining conscious only because of the memory of that pitiful scream, I tried to lift myself up on my knees and gradually opened my eyes, hoping the blinding light might have lessened. What I saw gave me a clarity greater than a bucket of freezing water tipped all over me.
 
-The terrible glare had diminished down to the ordinary electric power of a well-lit room, although I could see no evidence of any bulbs or fittings anywhere. The first real shock was the immense size of the room around me. This is a police telephone box, I kept repeating to myself. Just a small box big enough to hold two or at the most three standing people. I relaxed on my haunches and stared around and above me. I was in a room about twenty feet in height and with the breadth and width of a middle-sized restaurant. I calculated there would be room for at least fifty tables. In the centre was a six-sided control panel, each of the six working tops covered with different-coloured handles and switches, dials and buttons. In the centre of this panel was a round column of glass from which came a pulsating glow. The walls were broken by serried ranks of raised circles, this pattern itself being interrupted by banks of machines containing bulbs that flickered on and off. In one corner I spotted a row of at least twenty tape-recording spools spinning round furiously, while beneath them a similar number of barometric needles zig-zagged uneven courses across moving drums of paper. To make this nightmare even more unbelievable, dotted about the room were what looked to me like excellent copies of antique furniture. Here was a magnificent Chippendale, there a Sheraton chair. A most elegant Ormulu clock stood on a carved stand and beside it was another stand of marble upon which was a bust of Napoleon.
+The terrible glare had diminished down to the ordinary electric power of a well-lit room, although I could see no evidence of any bulbs or fittings anywhere. The first real shock was the immense size of the room around me. This is a police telephone box, I kept repeating to myself. Just a small box big enough to hold two or at the most three standing people. I relaxed on my haunches and stared around and above me. I was in a room about twenty feet in height and <a id="page19"></a>with the breadth and width of a middle-sized restaurant. I calculated there would be room for at least fifty tables. In the centre was a six-sided control panel, each of the six working tops covered with different-coloured handles and switches, dials and buttons. In the centre of this panel was a round column of glass from which came a pulsating glow. The walls were broken by serried ranks of raised circles, this pattern itself being interrupted by banks of machines containing bulbs that flickered on and off. In one corner I spotted a row of at least twenty tape-recording spools spinning round furiously, while beneath them a similar number of barometric needles zig-zagged uneven courses across moving drums of paper. To make this nightmare even more unbelievable, dotted about the room were what looked to me like excellent copies of antique furniture. Here was a magnificent Chippendale, there a Sheraton chair. A most elegant Ormulu clock stood on a carved stand and beside it was another stand of marble upon which was a bust of Napoleon.
 
 I hit my head, I told myself. I’ve fallen in the telephone box and I’m imagining it all. I tried closing my eyes and opening them again but it didn’t make any difference except that I became aware of the figure of a young girl staring at me. Her eyes were very dark and she looked frightened. I noticed that her clothes were normal enough, dark ski trousers and boots and a cherry-red sweater, although she was wearing a most extraordinary scarf tied closely around her forehead. It had thick red and yellow stripes on it and made her look like a pirate. I tried to smile, although the pain was back in my head where I’d hit it on the floor.
 
 ‘Now I know this is a dream,’ I said weakly. I heard a buzzing sound behind me.
 
-‘Close the doors, Susan.’ It was the old man’s voice. I saw the young girl move to the control panel obediently and turn one of the switches. The buzzing increased and I swung myself round on the floor. The double doors closed behind the old man. In front of him I saw the body of the girl I had met
-
-in the fog. She was lying full length on the floor and one of her shoes had come off. The old man examined her briefly. The young girl who had answered to the name of Susan walked past me and knelt beside the body.
+‘Close the doors, Susan.’ It was the old man’s voice. I saw the young girl move to the control panel obediently and turn one of the switches. The buzzing increased and I swung myself round on the floor. The double doors closed behind the old man. In front of him I saw the body of the girl I had met <a id="page20"></a>in the fog. She was lying full length on the floor and one of her shoes had come off. The old man examined her briefly. The young girl who had answered to the name of Susan walked past me and knelt beside the body.
 
 ‘Is Barbara all right?’
 
@@ -434,9 +432,7 @@ The old man shrugged.
 
 ‘And who’s that one?’ That one was me. They both regarded me thoughtfully and then the girl went on, ‘He wasn’t with us in the car.’
 
-‘Your teacher met him on the road after the accident,’
-
-replied the old man. ‘I’m extremely cross about this, Susan. You should never have let Miss Wright bring you out here.’
+‘Your teacher met him on the road after the accident,’ <a id="page21"></a>replied the old man. ‘I’m extremely cross about this, Susan. You should never have let Miss Wright bring you out here.’
 
 ‘I couldn’t help it, Grandfather. She insisted.’
 
@@ -462,7 +458,7 @@ Then I blacked out completely.
 
 2_prisoners_in_space
 
-# <span class="sc">chapter two</span><br />Prisoners in Space
+# <a id="page22"></a><span class="sc">chapter two</span><br />Prisoners in Space
 
 .fl
 I was standing in a cylinder of metal and it was so hot I could feel the sweat dripping off my forehead and running down my face. It was absolutely black but somewhere above me a circular metal door was being opened. I saw a tiny pin-point of light and the vague shape of a person climbing down towards me. Somehow or other I knew the person was nervous.
@@ -483,7 +479,7 @@ Barbara. The girl in the fog. The old man. Memory flooded back and at the same t
 
 ‘You’re free to come and go as you please – inside *Tardis*,’ she replied seriously.
 
-‘Thanks very much. What’s *Tardis*?’
+<a id="page23"></a>‘Thanks very much. What’s *Tardis*?’
 
 Susan waved her hand above vaguely. ‘This is. I made up the name from the initials.’ She changed the cloth over my head, waiting for me to ask her what initials, but I didn’t. She told me anyway. I knew she was going to.
 
@@ -499,7 +495,7 @@ It stung more than a little and I could feel my eyes watering, but at least the 
 
 She got up and moved to the doorway and the glass door slid open into the wall as she approached. I put my hands together and gripped them as hard as I could because it had been a police telephone box I’d run into and I didn’t like what was happening. She turned and looked back at me.
 
-‘I hope you didn’t get that job you were after with Donneby’s.’ I just stared at her for a moment or so and then shook my head. She looked genuinely relieved as if I’d cleared her conscience about something and went out. I took the cloth from my head and used it to dab the tears in my eyes. The ointment had begun to stop stinging now, but I was suddenly aware of a tiredness in all my muscles. I also realized that I wasn’t wearing my overcoat or the jacket of my suit and somebody had taken my shoes off. I tried to get off the bed but my body didn’t want to move. I sank back, thinking I’d have another try in a few seconds.
+‘I hope you didn’t get that job you were after with Donneby’s.’ I just stared at her for a moment or so and then shook my head. She looked genuinely relieved as if I’d cleared her conscience about something and went out. I took the cloth from my head and used it to dab the tears in my eyes. The ointment had begun to stop stinging now, but I was suddenly aware of a tiredness in all my muscles. I also realized that I <a id="page24"></a>wasn’t wearing my overcoat or the jacket of my suit and somebody had taken my shoes off. I tried to get off the bed but my body didn’t want to move. I sank back, thinking I’d have another try in a few seconds.
 
 The old man came into the room, followed by Susan and the girl she’d called Barbara, who looked very pale but completely under control. She came straight over to me and sat on the bed and took one of my hands.
 
@@ -515,7 +511,7 @@ I turned my eyes and met his. Without his cape or fur hat, he still clung to the
 
 He fitted the glasses firmly on his nose and pulled out a wallet and some other papers from his pocket. I was determined not to speak until he did, even though he had taken them from my jacket without asking. I wasn’t confident enough of my muscles yet.
 
-‘Ian Chesterton.’ He darted a look at me over the top of his glasses and then started sorting through the papers and letters. ‘You’re a schoolmaster with a degree in science. You don’t like being a teacher much, I gather. Well, I suppose that shows ambition although a certain lack of early purpose.’ He sniffed as if he didn’t approve of the way I was running my life. I couldn’t feel any fury or anger, yet I wasn’t indifferent either.
+‘Ian Chesterton.’ He darted a look at me over the top of his glasses and then started sorting through the papers and letters. ‘You’re a schoolmaster with a degree in science. You don’t like being a teacher much, I gather. Well, I suppose that shows ambition although a certain lack of early purpose.’ He sniffed as if he didn’t approve of the way I was running my <a id="page25"></a>life. I couldn’t feel any fury or anger, yet I wasn’t indifferent either.
 
 Suddenly he smiled at me. There are some men of sixty who smile and merely appear to be genial elderly men, and there are others who become younger. If I was right in my guess of his age, the smile made him shed about twenty years. I was surprised how much better I felt when he was friendly and realized that it quietened the awful anxiety and the suspicions about my sanity. You can’t experience too many things outside normal explanation without thinking you’re either dreaming or insane.
 
@@ -535,7 +531,7 @@ I felt Barbara’s hand tighten on mine for a second.
 
 I agreed.
 
-‘Of course, if your hiding-place was an aeronautical machine . . .’
+<a id="page26"></a>‘Of course, if your hiding-place was an aeronautical machine . . .’
 
 ‘Aeroplane, Grandfather,’ interrupted Susan, and he looked at her sharply, getting the silent apology he demanded. The old man turned his attention back to me again.
 
@@ -567,7 +563,7 @@ He nodded vigorously. ‘You’ve grasped the essentials, Chesterton. Of course,
 
 He looked at Susan briefly. Now we get to the biggest lie of all, I thought. Here it comes.
 
-‘My granddaughter and I are from another world. You and your companion are at present inside my Ship, the *Tardis*, which is able to cross the barriers of the fourth and fifth dimensions: Time and Space.’
+‘My granddaughter and I are from another world. You <a id="page27"></a>and your companion are at present inside my Ship, the *Tardis*, which is able to cross the barriers of the fourth and fifth dimensions: Time and Space.’
 
 I didn’t say a word. Barbara’s hand held on to mine as if she were petrified of the old man and I didn’t blame her. It wasn’t funny to be so close to a raving lunatic. After the pause, he went on:
 
@@ -595,7 +591,7 @@ I raised my eyebrows deliberately.
 
 ‘Oh, only one?’
 
-The Doctor stared at me for a moment.
+<a id="page28"></a>The Doctor stared at me for a moment.
 
 ‘Even on your planet you have a rule, I believe, that says there can only be one Captain to a ship. As Susan has told you, I have no doubt, you are at liberty to come and go as you please within the *Tardis*, but you must follow my orders without question at all times.’
 
@@ -617,7 +613,7 @@ He turned on his heel and walked out. Susan started to follow him and then looke
 
 ‘Tell him. Make him understand. It mustn’t be too great a shock.’ She turned and followed her grandfather and the glass door slid into place behind her.
 
-Barbara walked away slightly and sat down on one of the stools, her head turned away from me.
+<a id="page10"></a>Barbara walked away slightly and sat down on one of the stools, her head turned away from me.
 
 I said: ‘I’ll be all right if you can give me five minutes. Then we’ll get out of this mad-house.’
 
@@ -643,7 +639,7 @@ She shook her head slowly and turned her head away from me again. The old man ha
 
 She leaned against the glass door.
 
-‘I put an advertisement in one of the papers about four months ago – “Extra cramming in special subjects. Personal tuition. Prefer History or Geography but will generalize.” You know the sort of thing. I was fed up being a secretary in an office and those were the subjects I knew well. I thought it might be the beginning of bigger things. I rather fancied the idea of running a school all of my own and I’ve done quite a lot of teaching anyway. Relief work and that sort of thing.’ She smiled briefly. ‘I only had one reply, asking me to ring a certain telephone number. I did and spoke to Susan. She told me her name was Susan English and that her grandfather, a doctor, wanted her to have a course of special studies in History. From ten until four every day except Saturdays and Sundays. I asked if I could meet her grandfather and discuss the eventual object of the classes – was she to try for one of the universities? Why she wasn’t going to a finishing school? How much I was to be paid and so on. Susan told me I couldn’t meet her grandfather because he was very busy on research but that the object was to have a working knowledge of general English History and that I was to be paid twenty pounds a week.’
+‘I put an advertisement in one of the papers about four <a id="page30"></a>months ago – “Extra cramming in special subjects. Personal tuition. Prefer History or Geography but will generalize.” You know the sort of thing. I was fed up being a secretary in an office and those were the subjects I knew well. I thought it might be the beginning of bigger things. I rather fancied the idea of running a school all of my own and I’ve done quite a lot of teaching anyway. Relief work and that sort of thing.’ She smiled briefly. ‘I only had one reply, asking me to ring a certain telephone number. I did and spoke to Susan. She told me her name was Susan English and that her grandfather, a doctor, wanted her to have a course of special studies in History. From ten until four every day except Saturdays and Sundays. I asked if I could meet her grandfather and discuss the eventual object of the classes – was she to try for one of the universities? Why she wasn’t going to a finishing school? How much I was to be paid and so on. Susan told me I couldn’t meet her grandfather because he was very busy on research but that the object was to have a working knowledge of general English History and that I was to be paid twenty pounds a week.’
 
 I stared at her.
 
@@ -659,7 +655,7 @@ I stared at her.
 
 ‘Once in a while she’d let something slip out. She hadn’t seen her mother and father for a long time; she’d never been to England before; little things like that. It never got anywhere because she simply turned the conversation away whenever I tried to follow something up.’
 
-She moved away from the glass door and sat opposite to me on one of the stools. ‘It was in the History itself where I learned most about her. She once wrote me a thirty-page essay on Robespierre, which even went into details about what walks he took and the measurements of some of his clothes. On the other hand, she made the most terrible mistakes.’
+<a id="page31"></a>She moved away from the glass door and sat opposite to me on one of the stools. ‘It was in the History itself where I learned most about her. She once wrote me a thirty-page essay on Robespierre, which even went into details about what walks he took and the measurements of some of his clothes. On the other hand, she made the most terrible mistakes.’
 
 ‘Such as?’
 
@@ -677,7 +673,7 @@ There was silence for a moment or two while I considered everything she’d told
 
 She didn’t smile. I had the uncanny feeling she thought *I* was the one who was insane.
 
-‘It’s very kind of your grandfather to tell us when to come or go,’ I said coldly. ‘You might tell him we certainly are coming out. And furthermore,’ I stood up and heard the anger sharpening my words, ‘you can tell him I want those doors open and no more arguments.’
+‘It’s very kind of your grandfather to tell us when to come <a id="page32"></a>or go,’ I said coldly. ‘You might tell him we certainly are coming out. And furthermore,’ I stood up and heard the anger sharpening my words, ‘you can tell him I want those doors open and no more arguments.’
 
 Susan turned and went out of the room again without saying a word and I turned to Barbara.
 
@@ -695,7 +691,7 @@ He leant on the panel and looked at me seriously.
 
 The shuddering started to increase in the floor and I could feel it tingling up through the bones of my legs.
 
-‘I don’t know what you think you’re doing but if you don’t open the doors I’ll kick them down,’ I shouted. It wasn’t anger or fear that made me shout at him. The engine noise was now filling the control room. It was rather like a dozen of those war-time sirens all running down and not quite together.
+‘I don’t know what you think you’re doing but if you don’t open the doors I’ll kick them down,’ I shouted. It wasn’t anger or fear that made me shout at him. The engine noise was now filling the control room. It was rather like a dozen of <a id="page33"></a>those war-time sirens all running down and not quite together.
 
 ‘You won’t have to do any kicking,’ he said, quite mildly I thought. ‘I will open the doors in a moment and then you’ll see for yourself.’ He glanced at Susan. ‘So dogmatic, my dear. They can’t accept anything they can’t explain.’
 
@@ -705,9 +701,7 @@ The shuddering started to increase in the floor and I could feel it tingling up 
 .space
 ‘She believes us, Grandfather.’
 
-I looked at Barbara. She was staring up at the place the old man had told us both to watch, the scanner screen. I looked too. There was a kind of mist, rather like the fog on the picture, and I was sure we were looking out on to Barnes Common for a moment. Suddenly the floor gave a final
-
-shudder which made all of us stagger and Barbara clutched hold of my arm for support. The whine of the engines stopped suddenly and in dead silence I saw the screen clear. I felt the first real doubt since I’d run through the doors of the police box. I was looking at an extraordinary forest of white looking trees. The picture altered and gave a closer view of one of the trees. There were no leaves and it had a dead look about it.
+I looked at Barbara. She was staring up at the place the old man had told us both to watch, the scanner screen. I looked too. There was a kind of mist, rather like the fog on the picture, and I was sure we were looking out on to Barnes Common for a moment. Suddenly the floor gave a final <a id="page34"></a>shudder which made all of us stagger and Barbara clutched hold of my arm for support. The whine of the engines stopped suddenly and in dead silence I saw the screen clear. I felt the first real doubt since I’d run through the doors of the police box. I was looking at an extraordinary forest of white looking trees. The picture altered and gave a closer view of one of the trees. There were no leaves and it had a dead look about it.
 
 ‘Not particularly inspiring,’ murmured the Doctor, ‘but not very dangerous either.’
 
@@ -729,7 +723,7 @@ He knocked my hands away sharply and it crossed my mind that he was surprisingly
 
 ‘You invaded my Ship! I didn’t ask you in here, you assaulted me and forced your way in.’ He dropped his hand and some of the fury died away in his eyes, to be replaced by a superciliousness that didn’t do my temper any good at all.
 
-‘All that stupid, ridiculous mystery out on the road,’ I stormed. ‘Why didn’t you tell us you were Susan’s grandfather? Why lie about the key? Why run away? Of course we were worried because we didn’t know who you were and Susan was missing, so don’t start accusing people of forcing their way into your home when you know perfectly well there was an excellent reason to do so.’
+‘All that stupid, ridiculous mystery out on the road,’ I stormed. ‘Why didn’t you tell us you were Susan’s grandfather? Why lie about the key? Why run away? Of course we were worried because we didn’t know who you were and <a id="page35"></a>Susan was missing, so don’t start accusing people of forcing their way into your home when you know perfectly well there was an excellent reason to do so.’
 
 ‘Yes, well that’s all fairly logical, as far as it goes. Concern and curiosity are valid feelings, but scepticism, my dear Chesterton’ – and he was so superior I felt like kicking him – ‘yes, scepticism is a failing in your world.’
 
@@ -757,7 +751,7 @@ The Doctor brushed past me rudely. ‘Open the doors, Susan,’ he ordered. ‘T
 
 ‘But we haven’t checked everything properly yet, Grandfather.’
 
-‘I don’t care about that. I simply won’t stand here and be subjected to insult from a young man whose intellect can’t even stretch out to accept known and proved scientific fact. Open the doors!’
+‘I don’t care about that. I simply won’t stand here and be subjected to insult from a young man whose intellect can’t <a id="page36"></a>even stretch out to accept known and proved scientific fact. Open the doors!’
 
 Susan turned a little black switch. The lights glowed all around us again and there was the sound of that buzzing noise I’d heard before, rather like a swarm of angry bees. The two great double doors began to swing open. The Doctor marched towards them and looked back as he paused before going out.
 
@@ -769,7 +763,7 @@ He *had* been telling the truth. Every word made sense to me because there wasn�
 
 ‘Chesterton,’ he said gently, ‘this is the hardest part of all for you. I know exactly what you’re going through and it’s no triumph for me to be right. I have transported us all away from your world and your Universe and we have landed on a new planet. Accept that because you must. Tears and anger will not take you back to Earth, so learn from this new experience and profit by it.’
 
-I nodded dumbly and he patted my arm pleasantly enough. ‘That’s right, Chesterton. You’ll soon get used to it.’ He looked at Barbara.
+<a id="page37"></a>I nodded dumbly and he patted my arm pleasantly enough. ‘That’s right, Chesterton. You’ll soon get used to it.’ He looked at Barbara.
 
 ‘You’re extraordinarily cool, my dear, but I sense the sadness about you. As I have just said to your companion, try to rise above what has happened to you. At first it may be horrifying to you to be wrenched away from what you know and love and trust. I understand that, but isn’t there an enormous excitement in doing what none of your people has ever believed possible? It’s not a form of men al torture but a privilege to step out on to new soil and see an alien sun wheeling above you in another sky.’
 
@@ -781,7 +775,7 @@ She said, ‘We’d better keep up with the Doctor.’
 
 I nodded and we started to walk over to him. The world, my world, and my life on it seemed already to be moving into the distance. I glanced over my shoulder and looked at the Doctor’s Ship. Outwardly, just as it had been on the Common, it appeared to be a police telephone box, but I knew without any doubt at all that inside it the dimensions were different. Around me was a world that was new to me and might well be totally different from anything I had ever come up against before.
 
-I didn’t know whether I hated it or disliked it or what I felt yet. I only knew that the Doctor was right and that I had to accept it. Either that or go completely insane. Insanity would imply that everything around me was a stage setting of the mind, that I was hypnotized or drugged. Dreams and nightmares, I knew only too well, never sustain belief for very long and the more time I took to examine my surroundings and match them against my actions and sensations, the weaker the idea of fantasy became. I was certain I wasn’t hypnotized, I was sure I had not been drugged and I was positive I wasn’t dreaming.
+<a id="page38"></a>I didn’t know whether I hated it or disliked it or what I felt yet. I only knew that the Doctor was right and that I had to accept it. Either that or go completely insane. Insanity would imply that everything around me was a stage setting of the mind, that I was hypnotized or drugged. Dreams and nightmares, I knew only too well, never sustain belief for very long and the more time I took to examine my surroundings and match them against my actions and sensations, the weaker the idea of fantasy became. I was certain I wasn’t hypnotized, I was sure I had not been drugged and I was positive I wasn’t dreaming.
 
 I began to feel better. The Doctor had told me the wisest thing to do would be to open my mind and accept what had happened.
 
@@ -791,12 +785,12 @@ I did.
 
 3_the_dead_planet
 
-# <span class="sc">chapter three</span><br />The Dead Planet
+# <a id="page39"></a><span class="sc">chapter three</span><br />The Dead Planet
 
 .fl
 It was about twenty minutes later that I heard Barbara scream. We had penetrated quite deep into the forest of dead trees and then stopped for a breather. The Doctor decided to examine the soil and together he and I puzzled over its ashy texture. It was almost as if there had been a terrible fire in the forest at some time or another, yet this didn’t match up with the trees. They simply crumbled away when you touched them. Susan and Barbara went off in different directions, having been told to keep within calling distance by the Doctor, and Susan returned carrying a most delicate and beautiful flower she’d found. It was crystallized, of course, and the slightest touch would shatter it to pieces. I was just taking it from her to examine it more closely when Barbara screamed and the flower disintegrated in my hands.
 
-I ran towards the sound, the branches of trees cracking and powdering in clouds around me as I forced my way through. I found Barbara with her back pressed up against a tree, the knuckles of one hand pushed hard against her teeth. She was staring away from me into some bushes. I caught the glint of the eyes of some animal or other and stopped dead still.
+I ran towards the sound, the branches of trees cracking and powdering in clouds around me as I forced my way through. I found Barbara with her back pressed up against a tree, the <a id="page40"></a>knuckles of one hand pushed hard against her teeth. She was staring away from me into some bushes. I caught the glint of the eyes of some animal or other and stopped dead still.
 
 .space.center
 ![image](DWL016-03.jpg)
@@ -804,7 +798,7 @@ I ran towards the sound, the branches of trees cracking and powdering in clouds 
 .space
 ‘I just came around this tree and it was facing me,’ she whispered. I kept my eyes on it but there wasn’t a single movement. It was half hidden in some bushes but I could see the unnatural shine of two squat legs and the scales of its body gleamed dully in the speckled sunlight that shone through the trees above us. It was about the size of a small pig and eyes sprang out of the monster’s head on long stalks. I heard Susan and the Doctor crashing through the forest after us and when they came into view I motioned to them cautiously.
 
-‘Get ready to run.’
+<a id="page41"></a>‘Get ready to run.’
 
 I eased Barbara away from the tree that was giving one or two ominous creaks anyway as the pressure of her body increased. I led her away slowly and still the animal didn’t budge an inch.
 
@@ -826,7 +820,7 @@ Barbara had overcome her fear and she knelt down beside him. ‘But that’s imp
 
 He stood up suddenly. ‘Ashy soil. Crystallized flowers, dead trees and solidified metal. What does that suggest to you, Chesterton?’
 
-‘Heat, obviously. Concentrated heat and yet . . .’ I stared at him. ‘An atomic explosion of some sort.’
+<a id="page42"></a>‘Heat, obviously. Concentrated heat and yet . . .’ I stared at him. ‘An atomic explosion of some sort.’
 
 ‘Precisely. A gigantic one, too, and yet not an atomic or a hydrogen one as being experimented with on your planet. That would simply sweep everything away from the crust of this planet. Here, we have things in some sort of preservation.’
 
@@ -842,9 +836,7 @@ The Doctor motioned us to follow her. ‘I hope I haven’t brought you to a dea
 
 We ran after her and I found myself caught up with her excitement, as if finding a city was the discovery of the century. The Doctor hurried on ahead of me, his long white hair streaming out behind him, his arms working away at his sides and when we came up to where Susan was standing I noticed that he didn’t seem to be out of breath at all. I only hoped that I’d be as fit as he was when I reached his age.
 
-The forest did end, just as Susan said, and the little path broadened out into a clearing where the ashy soil was very loose and deep. Ahead of us, there was a long line of tall rocks and Susan was standing on a small boulder, shading her eyes against the sunlight and looking through a cleft just ahead of her. She turned back and watched us ploughing our way through the soil and laughed at us suddenly. I imagined from what Barbara had said that Susan was aged about fifteen but silhouetted there as she was, with her dark, short cut hair against the white rocks behind her, she looked like a young woman in her twenties, very attractive and vivacious. I wondered briefly what would happen when she met a man
-
-she wanted to marry and decided not to travel in the *Tardis* with her grandfather any longer. This opened up too many questions about what planet the Doctor and his granddaughter had come from originally and whether the people on it knew about such earth-like customs as marriage. I put the questions aside for another time and helped Barbara climb up on the boulder and the four of us (for the Doctor had scrambled up beside Susan with remarkable agility) stared through the cleft in the rocks at the city.
+The forest did end, just as Susan said, and the little path broadened out into a clearing where the ashy soil was very loose and deep. Ahead of us, there was a long line of tall rocks and Susan was standing on a small boulder, shading her eyes against the sunlight and looking through a cleft just ahead of her. She turned back and watched us ploughing our way through the soil and laughed at us suddenly. I imagined from what Barbara had said that Susan was aged about fifteen but silhouetted there as she was, with her dark, short cut hair against the white rocks behind her, she looked like a young woman in her twenties, very attractive and vivacious. I wondered briefly what would happen when she met a man <a id="page43"></a>she wanted to marry and decided not to travel in the *Tardis* with her grandfather any longer. This opened up too many questions about what planet the Doctor and his granddaughter had come from originally and whether the people on it knew about such earth-like customs as marriage. I put the questions aside for another time and helped Barbara climb up on the boulder and the four of us (for the Doctor had scrambled up beside Susan with remarkable agility) stared through the cleft in the rocks at the city.
 
 It was about a mile away, I judged, and looked like a cluster of electrical gadgets. There were polished metal domes that shone in the sunlight, all sorts of tall, square shaped buildings and what I described to myself as electric pylon masts and radar scanners dotted liberally around the domes and buildings.
 
@@ -1884,7 +1876,7 @@ I stared at them in amazement.
 
 Again he interrupted me. ‘Under any circumstances.’
 
-‘But Alydon,’ I persisted, ‘the Daleks aren’t human beings. They’re just evil, half creatures, half machines, determined to destroy you. Do you really imagine they’re going to leave it like this? They’ll find a way to come out of their city and destroy you in time. You know they will.’
+‘But Alydon,’ I persisted, ‘the Daleks aren’t human beings. <a id="page96"></a>They’re just evil, half creatures, half machines, determined to destroy you. Do you really imagine they’re going to leave it like this? They’ll find a way to come out of their city and destroy you in time. You know they will.’
 
 Alydon nodded. ‘Yes, we must move to another area.’
 
@@ -1910,12 +1902,12 @@ I waited. Ganatus stopped looking at Alydon and stared down at the ashy soil, ru
 
 7_the_lake_of_mutations
 
-# <span class="sc">chapter seven</span><br />The Lake of Mutations
+# <a id="page97"></a><span class="sc">chapter seven</span><br />The Lake of Mutations
 
 .fl
 The Thals had made their encampment quite near to the *Tardis* and, at first, when we arrived there were cheers and laughing faces from the women and children and the older men. I went over and joined the Doctor, Susan and Barbara and we all listened as Alydon related the events that had taken place. The Thals grouped themselves in a semicircle round Alydon with the children in the front rank and the mothers and single girls kneeling behind them, while the remainder of the men stood at the back. I noticed that nobody asked questions; they just seemed content to wait for the story to be unfolded.
 
-At Alydon’s feet sat the other Thal I had met, Ganatus, and a young woman whose name was Dyoni. Susan told me she was to be married to Alydon. Like the men, all the female Thals were perfectly proportioned and their hair was fair. As I watched the girls listening to Alydon’s story, I reflected that they were very much like a cluster of different jewels. Each one with her own sparkling beauty yet each one different. Of them all, Dyoni was undoubtedly the rarest gem. She wore her hair several inches longer than the other women, well below her waist and gleaming like fine spun gold in the sunlight that speckled through the dead white trees. The average height of the female Thal was about five foot six, but Dyoni was just under six foot and she had a superb dignity and grace which offset her height. I noticed she wore a small coronet on her head which bore some resemblance to the one the Thal leader, Temmosus, had worn. Susan whispered that she was his daughter.
+At Alydon’s feet sat the other Thal I had met, Ganatus, and a young woman whose name was Dyoni. Susan told me she was to be married to Alydon. Like the men, all the female Thals were perfectly proportioned and their hair was fair. As I watched the girls listening to Alydon’s story, I reflected that they were very much like a cluster of different jewels. Each one with her own sparkling beauty yet each one different. Of them all, Dyoni was undoubtedly the rarest gem. She wore <a id="page98"></a>her hair several inches longer than the other women, well below her waist and gleaming like fine spun gold in the sunlight that speckled through the dead white trees. The average height of the female Thal was about five foot six, but Dyoni was just under six foot and she had a superb dignity and grace which offset her height. I noticed she wore a small coronet on her head which bore some resemblance to the one the Thal leader, Temmosus, had worn. Susan whispered that she was his daughter.
 
 I didn’t know what to make of them. Alydon’s words echoed and re-echoed round my brain yet I couldn’t seriously believe that any person would willingly accept death rather than make some struggle. I whispered as much to the Doctor and he led us away until we were out of earshot. We sat down in a little glade and Susan produced wax cups of water and some food she had laid ready from the Ship.
 
@@ -1923,7 +1915,7 @@ I didn’t know what to make of them. Alydon’s words echoed and re-echoed roun
 
 ‘The result was mutation, Chesterton, as you may well have guessed, and that must have been the most terrible hardship of all. To discover that the offspring were ugly and deformed, to ask each other why it had happened and to know that there was only one possible reason – war.’
 
-I had never seen the Doctor more serious.
+<a id="page99"></a>I had never seen the Doctor more serious.
 
 ‘War between whom?’ I asked.
 
@@ -1948,14 +1940,14 @@ I made an expression of disgust.
 ‘Like something out of a nightmare.’
 
 .space.center
-![image](DWL016-09.jpg)
+<a id="page100"></a>![image](DWL016-09.jpg)
 
 .space
 ‘Well thank goodness we shan’t meet them again,’ she said. Barbara got to her feet and walked away slightly. The Doctor watched her carefully, then his eyes met mine. I raised my eyebrows but he shrugged eloquently. I knew him as an expert in summing up a situation and producing a solution with uncanny accuracy, but I also knew that he was not likely to hazard a guess about Barbara’s feelings. Or any woman’s for that matter. I got up and strolled over to her.
 
 ‘You’re pretty quiet, Barbara.’
 
-She started to break pieces of a branch off a tree and crumble them between her fingers, but she made no attempt to answer me or even give any indication that she knew I was anywhere within a mile of her.
+She started to break pieces of a branch off a tree and <a id="page101"></a>crumble them between her fingers, but she made no attempt to answer me or even give any indication that she knew I was anywhere within a mile of her.
 
 ‘Look, I know I upset you in the city. Will you accept it if I say I’m sorry I spoke harshly to you?’ I touched her arm lightly.
 
@@ -1979,7 +1971,7 @@ There was a pause for a moment or two while I thought of any little thing that I
 
 I glared at him murderously.
 
-‘There are times, Doctor,’ I said through my teeth, ‘when I could cheerfully pick you up, turn you upside down and drop you on your head. Preferably from the top of a mountain.’
+<a id="page102"></a>‘There are times, Doctor,’ I said through my teeth, ‘when I could cheerfully pick you up, turn you upside down and drop you on your head. Preferably from the top of a mountain.’
 
 It was so much water off a duck’s back for he smiled at me in the most engaging fashion, as if I’d just paid him a compliment.
 
@@ -2005,7 +1997,7 @@ I saw Susan come into the glade with Dyoni and even Barbara forgot her moodiness
 
 ‘I believe it’s simply a dislike for the unlike,’ I replied.
 
-The Doctor nodded and added, ‘There’ll never be any sort of treaty or understanding between the Thals and the Daleks as far as I can see, Alydon.’
+The Doctor nodded and added, ‘There’ll never be any sort <a id="page103"></a>of treaty or understanding between the Thals and the Daleks as far as I can see, Alydon.’
 
 After a minute, he said wearily, ‘You don’t see any hope then?’
 
@@ -2033,7 +2025,7 @@ Alydon and Dyoni looked at each other. It was not a look of indecision, merely a
 
 ‘It’s of no consequence to us anyway. We’re leaving.’
 
-Alydon gave a short bow and took Dyoni’s arm. They disappeared among the trees again. The Doctor frowned at me.
+Alydon gave a short bow and took Dyoni’s arm. They <a id="page104"></a>disappeared among the trees again. The Doctor frowned at me.
 
 ‘Have you ever known such contrary people, Chesterton? Here they have the opportunity to rebuild this world and make something out of it and all they want to do is sit back and give in.’
 
@@ -2065,7 +2057,7 @@ The Doctor began exploring his pockets again and I noticed a worried frown on hi
 
 Barbara said, ‘Are we going back into the Ship, Doctor?’
 
-He nodded in an abstracted sort of way, then suddenly his face cleared. He walked over to me and held out his hand.
+<a id="page105"></a>He nodded in an abstracted sort of way, then suddenly his face cleared. He walked over to me and held out his hand.
 
 ‘Give me the fluid link, Chesterton, will you?’
 
@@ -2088,7 +2080,7 @@ Practically all the rest of that day we spent talking and arguing with the Thals
 
 So we were a camp divided. The Doctor and I took one view and Barbara and Susan took another.
 
-The end was the same but it was the means to that end that set us quarrelling among ourselves. The Thals were frankly bewildered. It was quite clear that they simply had no conception of what fighting meant. They seemed to understand words like bravery and courage and only a fool would have called them cowards, but actual hostility was so strange to them it was like trying to explain what colour means to a blind man.
+The end was the same but it was the means to that end that set us quarrelling among ourselves. The Thals were frankly bewildered. It was quite clear that they simply had no conception of what fighting meant. They seemed to understand words like bravery and courage and only a fool would have called them cowards, but actual hostility was so strange to <a id="page106"></a>them it was like trying to explain what colour means to a blind man.
 
 I tried everything I knew, ending finally with what I was sure would not only explain what we were getting at but illustrate forcefully the physical strength that was inside them. The male Thals were all powerful, muscular men with splendid physiques and I came across the idea when I talked to Ganatus about physical fitness. He explained to me that they had several contests they engaged in, such as racing against each other and jumping. I decided to organize a boxing match. I picked Ganatus and his brother, Antodus, as the contestants and explained the rules to them. Then I marked out a rough square and appointed Alydon as a ‘second’ for Ganatus and the Doctor as one for Antodus. I was to be the referee.
 
@@ -2106,7 +2098,7 @@ The two men nodded thoughtfully and then Ganatus frowned.
 
 Antodus said, ‘Why should I wish to knock my brother down?’
 
-‘Why should you want to win a running race?’ I replied, having expected them to ask such questions. My answer seemed to satisfy them, for they faced each other and when I asked them if they were ready they smiled at me and said they were.
+‘Why should you want to win a running race?’ I replied, <a id="page107"></a>having expected them to ask such questions. My answer seemed to satisfy them, for they faced each other and when I asked them if they were ready they smiled at me and said they were.
 
 They just stood in front of each other with their hands by their sides.
 
@@ -2126,7 +2118,7 @@ Ganatus was game enough and his brother stood back and watched us carefully. I s
 
 ‘All right, Ganatus, now shoot your right fist forward and hit me with it. When I count three. Remember, hit me as hard as you can. Right – one . . . two . . . three!’
 
-Ganatus thrust out his arm about six feet away from me and then jumped at me, using his arm like a lance. I was so surprised by this, I ducked down and he sailed over my shoulder and landed in a heap on the floor. There was a tremendous roar of laughter from the Doctor and he fell over backwards into the crowd, who forgot their politeness and shouted with delight. Ganatus jumped to his feet and ran over and congratulated me.
+Ganatus thrust out his arm about six feet away from me and then jumped at me, using his arm like a lance. I was so surprised by this, I ducked down and he sailed over my shoulder and landed in a heap on the floor. There was a tremendous roar of laughter from the Doctor and he fell over <a id="page108"></a>backwards into the crowd, who forgot their politeness and shouted with delight. Ganatus jumped to his feet and ran over and congratulated me.
 
 ‘Ah, now I see,’ he exclaimed, his eyes alight with pleasure and admiration. ‘Agile and strong, you avoid me and bring me down as well.’
 
@@ -2144,7 +2136,7 @@ A cold, dogged fury began to overtake me. Ever since the fateful meeting on Barn
 
 ‘Or what we mustn’t do,’ added Alydon gently, ‘because we know it to be wrong.’
 
-I gripped him by the arm roughly.
+<a id="page109"></a>I gripped him by the arm roughly.
 
 ‘Supposing I was to take your history. That canister that you have guarded so well. You must prize it very highly.’
 
@@ -2166,7 +2158,7 @@ The ring of faces around me seemed to set into a watchfulness I had never notice
 
 There was a sort of sigh from the crowd that might have been disapproval or might have been fear. Still Alydon didn’t move or say a word. The girl’s face betrayed her horror of what I had suggested but she made no effort to draw back. I turned and started to drag her after me, as Dyoni gave one agonized glance at Alydon.
 
-I heard some heavy footsteps and then I was pulled round by a firm hand on my shoulder. A fist crashed into my jaw and I spun away, breaking a small tree behind me and falling with branches and twigs crumbling and snapping all around me.
+I heard some heavy footsteps and then I was pulled round by a firm hand on my shoulder. A fist crashed into my jaw and <a id="page110"></a>I spun away, breaking a small tree behind me and falling with branches and twigs crumbling and snapping all around me.
 
 As a blow it wasn’t a particularly hard one really; nor was it well directed. It had the merit of surprise, even though I was hoping for it. It was almost more of a push than anything else but all I could think of as I fell was that it had been offered by Alydon to stop me from doing something; that just as I had used violence, so had he. I looked up at him towering above me, with one of his arms protectively around Dyoni’s shoulders.
 
@@ -2188,7 +2180,7 @@ For a while I stayed where I was, listening to their movements getting farther a
 
 ‘You’re a fool, Ian Chesterton,’ she said sharply. ‘What can you do against those . . . those things down there? I forbid you to go.’
 
-‘You forbid me!’ I echoed. ‘We’ll see about that.’ We looked into each other’s eyes for a second or two and there was something in her’s that utterly defeated me. Then she turned on her heel and walked away, back in the direction of *Tardis*. The Doctor and Susan had been silent partners to the quarrel, although I knew that Susan was bursting to say something.
+‘You forbid me!’ I echoed. ‘We’ll see about that.’ We looked into each other’s eyes for a second or two and there was something in her’s that utterly defeated me. Then she turned on her heel and walked away, back in the direction of <a id="page111"></a>*Tardis*. The Doctor and Susan had been silent partners to the quarrel, although I knew that Susan was bursting to say something.
 
 ‘Why is she being so unfair?’ she cried out at last. The Doctor patted her arm and started to follow in Barbara’s footsteps.
 
@@ -2206,7 +2198,7 @@ I didn’t know what they were talking about, but there was no way of finding ou
 
 I had one set-back that didn’t help me to sleep that night and that was the discovery that the Doctor carried no armaments of any kind whatsoever on board. When Susan had mentioned this earlier in the cell underneath the city, saying that she had borrowed one of her Grandfather’s walking-sticks because it was all there was to defend herself with, I had dismissed this as a lack of knowledge on her part. Obviously, I had thought then, the Doctor wouldn’t want her meddling with guns or explosives. It was quite a shock to find that the only destructive thing was a small supply of the ever-lasting matches I had first seen the Doctor use in the fog on the Common. I had no idea how the Daleks would react to flame but I thought the matches might come in handy and he seemed willing to part with them.
 
-The morning brought a new surprise, however, that put all thoughts of a solo attack on the city to flight. Alydon was waiting for us when we stepped outside the Ship and I saw the two brothers, Ganatus and Antodus, with Dyoni, standing a little way behind him. He walked over and addressed himself directly to me.
+The morning brought a new surprise, however, that put <a id="page112"></a>all thoughts of a solo attack on the city to flight. Alydon was waiting for us when we stepped outside the Ship and I saw the two brothers, Ganatus and Antodus, with Dyoni, standing a little way behind him. He walked over and addressed himself directly to me.
 
 ‘I know exactly what you did and why you did it. I still could not restrain myself. I had to stop you. You were right, I care about life and you have made me realize that I care.’
 
@@ -2224,7 +2216,7 @@ We followed him to where the Thals were clustered in their familiar semicircle. 
 
 He smiled at me slightly then moved to his position in front of the Thals.
 
-‘Thals,’ he began, ‘I have thought over the matter I discussed with you all last night. You have elected me to replace Temmosus, but I cannot speak to you as your leader now. I can only say the words of Alydon and tell you what he thinks and what he is going to do. A part of my mind has been blank all these years and I suspect it is the same with you. I have shut out what I would not accept. Now, I *must* accept it. Which is the greatest responsibility? To live by our principle and not fight? To allow ourselves to be hunted and captured and then exterminated? That is what I have always believed because there seemed to be no other alternative. But I have found a new responsibility, and that is to *exist*. We were born to survive, not to die, and living is a much harder thing to do than dying. I say to myself, why even struggle against the elements? The scorching sun that has ruined our crops and made us travel in search of food? Why not just sit down in that sun for ever until we burn away or die of thirst? I say to myself, why even battle with the soil to grow things? I realize that all life is a struggle.’
+‘Thals,’ he began, ‘I have thought over the matter I discussed with you all last night. You have elected me to replace Temmosus, but I cannot speak to you as your leader now. I can only say the words of Alydon and tell you what he thinks and what he is going to do. A part of my mind has <a id="page113"></a>been blank all these years and I suspect it is the same with you. I have shut out what I would not accept. Now, I *must* accept it. Which is the greatest responsibility? To live by our principle and not fight? To allow ourselves to be hunted and captured and then exterminated? That is what I have always believed because there seemed to be no other alternative. But I have found a new responsibility, and that is to *exist*. We were born to survive, not to die, and living is a much harder thing to do than dying. I say to myself, why even struggle against the elements? The scorching sun that has ruined our crops and made us travel in search of food? Why not just sit down in that sun for ever until we burn away or die of thirst? I say to myself, why even battle with the soil to grow things? I realize that all life is a struggle.’
 
 I felt Susan’s hand touch mine and hold it. Perhaps she felt, as I did, that something new was being born here, some new purpose in the Thals – yet it was a purpose that was as old as time itself.
 
@@ -2244,7 +2236,7 @@ Ganatus and Antodus stepped forward to his side.
 
 ‘I speak for my brother and myself,’ said Ganatus. ‘We shall go with you.’
 
-Then there were shouts of agreement on all sides and the Thals surged forward and surrounded Alydon, the men eagerly competing with each other to join him and bombarding him with questions about his plans and the women asking how they could help. The children jumped and leapt with glee and cried out to be lifted on their mothers’ shoulders so that they could see more of Alydon and hear what he was saying.
+Then there were shouts of agreement on all sides and the <a id="page114"></a>Thals surged forward and surrounded Alydon, the men eagerly competing with each other to join him and bombarding him with questions about his plans and the women asking how they could help. The children jumped and leapt with glee and cried out to be lifted on their mothers’ shoulders so that they could see more of Alydon and hear what he was saying.
 
 The Doctor walked past me, delved into his inside pocket and put something to his lips. The shrill blast of a whistle cut through the confusion and the shouting died away into a silence of astonishment. I smiled to myself at the way the Doctor produced his little stage effects, but he never failed to get what he was after. This time it was attention and he was totally rewarded.
 
@@ -2254,7 +2246,7 @@ And that was how, two hours later, I found myself leading a small party away fro
 
 The Doctor’s plan was based on a remark made by Ganatus — that he had already explored the lake with his brother and two others before they came to the forest and had found it full of underwater creatures and dangerous reptiles. Two of their number had been lost and the place had been declared impassable. When he was escaping with his brother, however, Ganatus had noticed a number of thick metal pipes running out of the mountains and down into the lake. The Doctor decided that the Daleks had run pipes through the mountain to draw up water and refine it and possibly it provided them with hydro-electric power, too, since he was convinced that the static electricity they employed could not come from any atomic source.
 
-So he decided to split his ‘army’, as he now called it, into two groups. The larger one to distract the Daleks from the forest and desert area and, at a specified time, invade the city and cause as much trouble as possible. The smaller, which was entrusted to me, to force a way through the mountains. Then at the agreed time they were to attack the Daleks from the rear. It was a perfectly sound plan as far as it went, except that we had no guns of any sort at all. We would have to rely on surprise.
+So he decided to split his ‘army’, as he now called it, into two groups. The larger one to distract the Daleks from the <a id="page115"></a>forest and desert area and, at a specified time, invade the city and cause as much trouble as possible. The smaller, which was entrusted to me, to force a way through the mountains. Then at the agreed time they were to attack the Daleks from the rear. It was a perfectly sound plan as far as it went, except that we had no guns of any sort at all. We would have to rely on surprise.
 
 Apart from our lack of weapons, there was one other thing that bothered me. Barbara had insisted on coming with my party. I argued myself blue in the face but it didn’t make any difference, she was determined, and eventually I was faced with either refusing to go myself or giving in to her.
 
@@ -2264,7 +2256,7 @@ It took us over four hours to climb down the slopes from the forest and reach th
 
 Any ordinary jungle would have been enough to tackle but here everything was mutated. Wild flowers were everywhere, four or five heads to a stalk and each containing stripes and dots of different colours. Giant bushes grew out of the sides of trees, the roots of which gave birth to not one but many trunks. The nearer we got to the lake, the greater the mutation was. Worst of all was the weed grass which was twice the height of an average man, each blade as thick as a bamboo cane. Gradually, it closed in around us.
 
-Antodus led the way with the giant Kristas at his elbow, hacking their way through the undergrowth and forcing a way towards the lake. I followed these two, helping Alydon carry our food supplies and a small round canister that the Thals called their ‘fire-box’, while Ganatus and Barbara brought up the rear. Occasionally, the roar of some animal would shatter the silence and we would all stop in a vain attempt to work out how far away it was, but there was really no way of judging and certainly we heard no movements anywhere near us. The hard ground we had been travelling over for so long began to give way to soggy, squelchy mud and since we had only had one rest of twenty minutes in the whole journey, I asked Antodus to pick out a fairly dry section so that we could eat and collect our strength.
+Antodus led the way with the giant Kristas at his elbow, hacking their way through the undergrowth and forcing a way towards the lake. I followed these two, helping Alydon carry our food supplies and a small round canister that the <a id="page116"></a>Thals called their ‘fire-box’, while Ganatus and Barbara brought up the rear. Occasionally, the roar of some animal would shatter the silence and we would all stop in a vain attempt to work out how far away it was, but there was really no way of judging and certainly we heard no movements anywhere near us. The hard ground we had been travelling over for so long began to give way to soggy, squelchy mud and since we had only had one rest of twenty minutes in the whole journey, I asked Antodus to pick out a fairly dry section so that we could eat and collect our strength.
 
 ‘Very soon,’ he said, speaking over his shoulder, ‘we’ll be at the edge of the lake. My brother and I found an excellent spot there, a shelf of rock. It’s also protected on two sides. We should reach it very soon.’
 
@@ -2274,7 +2266,7 @@ I passed the news back to Ganatus and Barbara who were about ten yards behind me
 
 ‘That means circling the lake,’ murmured Ganatus. ‘We certainly can’t cross it.’
 
-Barbara said, ‘Couldn’t we make a raft? It would be a quicker way.’
+<a id="page117"></a>Barbara said, ‘Couldn’t we make a raft? It would be a quicker way.’
 
 ‘There are things in the lake,’ replied Antodus, which disposed of any short cuts. The thought of floating on the top of that lake and finding some reptile out of a sailor’s nightmare bobbing up a few feet away made a long circle round the swamp seem pleasant. Elyon, who had elected himself as chef, set up the fire-box, which also gave out a powerful light, and announced that he was taking the water-bags down to the lake.
 
@@ -2296,7 +2288,7 @@ Suddenly we heard Elyon’s voice from the lake. It floated across the still nig
 
 The moment of silence as we all stood there was abruptly broken by Kristas, who was the first to collect his wits. He leapt off the shelf of rock and ran into the blackness of the night. Barbara woke up and I ordered Antodus to stay with her. Ganatus and I followed Kristas.
 
-We found him kneeling beside the lake staring at two of the water-bags which floated on top of the water. He looked at me and held out his hand silently. He was holding a scrap of Elyon’s cloak, a strip about three inches in width and seven or eight inches long. I lit one of the Doctor’s matches and we all stared at the piece of material together. One end of it was soaked in blood.
+We found him kneeling beside the lake staring at two of <a id="page118"></a>the water-bags which floated on top of the water. He looked at me and held out his hand silently. He was holding a scrap of Elyon’s cloak, a strip about three inches in width and seven or eight inches long. I lit one of the Doctor’s matches and we all stared at the piece of material together. One end of it was soaked in blood.
 
 I looked out at the lake but nothing had disturbed its surface, no ripples gave us any sign or answered the horrified questions we asked ourselves.
 
@@ -2307,7 +2299,7 @@ Elyon was dead and the lake would reveal the secret of his dying only to its nex
 8_the_last_despairing_try
 
 .center
-![image](DWL016-10.jpg)
+<a id="page119"></a>![image](DWL016-10.jpg)
 
 # <span class="sc">chapter eight</span><br />The Last Despairing Try
 
@@ -2318,7 +2310,7 @@ The pale light of dawn brought a strange kind of beauty to the swamp. It had bee
 
 He stared moodily into the light of the fire-box.
 
-‘Oh, there have been accidents. My father was crushed by rocks in a landslide. But these things are a part of life.’ He lifted his head and stared at me. ‘Do you understand me when I say that what happened to Elyon was a part of death. Evil and monstrous.’
+‘Oh, there have been accidents. My father was crushed by rocks in a landslide. But these things are a part of life.’ He lifted his head and stared at me. ‘Do you understand me <a id="page120"></a>when I say that what happened to Elyon was a part of death. Evil and monstrous.’
 
 I knew how he felt. There was a part of him that had lain dormant, as with all the Thals, that part that knows adversity and battles against it. I thought about this and other things and after a long silence turned to him to explain what was being born inside him, but he was asleep. I sat there by the fire, watching the way its light gave way to the birth of the sun, wondering what the new day would bring. The swamp appeared to be calm and perfectly innocent, for none of the animal roars disturbed the night and nothing moved. I was grateful for the absence of any type of insects but I did wish there were birds or small tree animals that might have served as a warning of approaching danger.
 
@@ -2326,7 +2318,7 @@ I woke them up as late as I dared and after a hot drink of Ratanda – a kind of
 
 The hardest decision of all was the route. The swamp itself was passable only by means of the greatest effort. Thick vines the size of young trees were everywhere, twisted together. Giant trees and undergrowth combined with them to make every yard a struggle. On the other hand the vegetation ceased abruptly about twenty feet from the lake and the ground underfoot, although soft and muddy, was comparatively easy going. We could either take three or four times as long hacking our way through the undergrowth but be out of sight or take the quicker way, where all eyes could spot us, and be vulnerable to any attack. Eventually I decided it was worth the risk to take the quicker way, so we proceeded and made good time.
 
-They all questioned me about the brushwood I made them carry, but I wouldn’t be drawn. I felt I might be being overcautious and it didn’t impose too much hardship on them to bear a few small branches over their shoulders.
+They all questioned me about the brushwood I made them <a id="page121"></a>carry, but I wouldn’t be drawn. I felt I might be being overcautious and it didn’t impose too much hardship on them to bear a few small branches over their shoulders.
 
 The edge of the lake suddenly began to veer and then we came to few rocks and scrambled over and around them and the pipes came into view. They were enormous metal constructions, piercing right out of the mountains and down into the water. What lifted my spirits was the sight of the dark edge around where they left the mountain side.
 
@@ -2348,13 +2340,13 @@ The two brothers stared at me for a moment.
 
 We ran over to the little collection the other had dropped and added our own to the pile. The monster was threshing through the water now and seemed to fill the whole sky. I scrambled in my pocket and found one of the Doctor’s everlasting matches, struck it on a rock and, to my intense relief, the wood flared into flame instantly.
 
-Kristas and I picked up the flaming torches and turned just as the head of the monster reached out from the water’s edge towards us. A thrill of fear ran through me as I saw one terrible, red eye glaring malevolently at me and the branch nearly dropped out of my nerveless fingers. Kristas was equally dumb-struck. The monster’s mouth opened and began to show rows of razor-sharp teeth.
+<a id="page122"></a>Kristas and I picked up the flaming torches and turned just as the head of the monster reached out from the water’s edge towards us. A thrill of fear ran through me as I saw one terrible, red eye glaring malevolently at me and the branch nearly dropped out of my nerveless fingers. Kristas was equally dumb-struck. The monster’s mouth opened and began to show rows of razor-sharp teeth.
 
 I remembered Elyon. I shouted his name to Kristas and he jumped into action. We both jabbed upwards into the creature’s enormous head and then fell over backwards as it squealed out in agony and reared up. One of the torches had gone right into its mouth and lodged there and, as Kristas helped me to my feet, I saw the arms on the neck pulling at the branches in a vain endeavour to dislodge them. Then one of the flames must have reached that terrible eye and a louder and much more horrible bellow rent the air and the monster threshed sideways into the water. A huge spray drenched us and I caught a vision of a giant tail shooting out from beneath the surface, circling in the air and landing with an ear-splitting slap straight across the top of the lake.
 
 We ran after the others without another backward glance and found the three of them waiting for us at the edge of the undergrowth. Tears were running down Barbara’s face but there was another look from the two brothers, one very similar to the one that Kristas wore. It was a look of strange excitement and I recognized it instantly and was glad. They knew they were fighting now, that it was possible to stand against what seemed to be the invincible and defeat it. For the first time I felt that they were not simply the survivors of the planet Skaro, ekeing out a miserable half-existence and shutting their eyes to reality. They were the true heirs ready to earn their inheritance.
 
-We were about to move away when an incredible sight greeted our eyes. The entire surface of the lake erupted as twenty or thirty of the giant monsters shot into view and began to fight for the injured body of the one we had just defeated. Blinded and totally surrounded, it still fought briefly for life but the others must have known it was virtually defenceless and ripped and tore it to shreds before our eyes. Tremendous roars and squeals nearly deafened us and bigger and bigger waves began to crash against the undergrowth. I shouted to Ganatus to move on, content that our enemies were too occupied to care about us.
+We were about to move away when an incredible sight greeted our eyes. The entire surface of the lake erupted as twenty or thirty of the giant monsters shot into view and began to fight for the injured body of the one we had just defeated. Blinded and totally surrounded, it still fought briefly <a id="page123"></a>for life but the others must have known it was virtually defenceless and ripped and tore it to shreds before our eyes. Tremendous roars and squeals nearly deafened us and bigger and bigger waves began to crash against the undergrowth. I shouted to Ganatus to move on, content that our enemies were too occupied to care about us.
 
 It took us just over an hour to reach the mountainside and we rested for ten minutes under the shade of the two huge pipes. The sun was violently hot by this time and I examined the pipes, but as a ladder they were useless. Antodus had already singed his trousers against them and I ordered everyone to keep as far away from them as possible. They were soaking up heat and the lake steamed and bubbled where they entered. The pity of it was that there were metal clasps running up the pipe and if they’d been cooler we could have clambered up and into the caves easily.
 
@@ -2376,7 +2368,7 @@ I shrugged irritably and moved away, staring through the pipes at the lake. It w
 
 I turned back to her and looked at her straight in the eyes.
 
-‘Look, Barbara, just because I was lucky with that . . . that thing from the lake doesn’t mean you have to apologize.’ She opened her mouth to speak but I went on quickly: ‘I know . . . there isn’t anything to say sorry for. All right! Let’s just finish this business and get back to the Ship and the Doctor.’
+‘Look, Barbara, just because I was lucky with that . . . that thing from the lake doesn’t mean you have to apologize.’ She opened her mouth to speak but I went on quickly: ‘I know . . . <a id="page124"></a>there isn’t anything to say sorry for. All right! Let’s just finish this business and get back to the Ship and the Doctor.’
 
 She said, ‘And then what?’
 
@@ -2404,7 +2396,7 @@ He picked up the creeper, tested it with his huge hands and began to coil it.
 
 There was a short pause as he went on coiling the rope through his left hand and over his shoulder.
 
-He said, ‘It’s curious how everything we do I now see in terms of a struggle. I did not realize it before. The sun will be a worthy opponent.’
+He said, ‘It’s curious how everything we do I now see in <a id="page125"></a>terms of a struggle. I did not realize it before. The sun will be a worthy opponent.’
 
 He walked away and started up the mountain. I joined the others and we watched him anxiously. The first hundred and fifty feet or so were easy with plenty of foot and hand holds, but after that the rock face was smoother. I saw him stop at one point, ease off his sandals and hurl them down to us. The sun glistened on his skin and I knew the deadly process was working. Heat and strenuous exercise bringing out the perspiration which promptly dried in the heat, and however toughened the skin surface was the merciless sun would roast and shrivel it, flaking away each successive layer until it burned its way through to the shrinking flesh beneath.
 
@@ -2414,7 +2406,7 @@ Now Kristas reached the worst part of all. The mountain-side suddenly inclined o
 
 ‘It looks too risky,’ I shouted up to him but he started to pay out the creeper until he held the two ends in his right hand. With the other he took the slack end and bracing his back against the rock threw forward. It caught first time and Ganatus and his brother grinned at each other. Barbara stood beside us, shading her face with both hands as she watched. I saw Kristas pulling on the creeper as hard as he could and felt the sweat springing out on the palms of my hands. If Kristas fell there was only one destination and that was the lake spreading out beneath him — the lake with those monsters. I clamped my teeth together and shut out the thought.
 
-He swung away from safety and started to climb up the creeper laboriously. It meant that he had to hold both ends in one hand as he reached upwards with the other and only those huge fingers of his could have done it. A few minutes later his arm wrapped itself round the little knob of rock and he pulled himself up into the entrance of the cave. We all jumped up and waved our arms at him as he unhooked the creeper and pulled it up beside him. His arm appeared briefly in reply and then one end of the creeper snaked down towards us. It was too short by about fifty yards, of course, but we collected together our food and water-bags and the fire-box and began to scramble up the mountain. I chose the last position this time and the two brothers helped Barbara up first. We had one or two tricky moments where the going became smoother but then it was only a short way to reach the end of the creeper that dangled down so temptingly. One by one, Kristas pulled us up on to the ledge.
+He swung away from safety and started to climb up the creeper laboriously. It meant that he had to hold both ends <a id="page126"></a>in one hand as he reached upwards with the other and only those huge fingers of his could have done it. A few minutes later his arm wrapped itself round the little knob of rock and he pulled himself up into the entrance of the cave. We all jumped up and waved our arms at him as he unhooked the creeper and pulled it up beside him. His arm appeared briefly in reply and then one end of the creeper snaked down towards us. It was too short by about fifty yards, of course, but we collected together our food and water-bags and the fire-box and began to scramble up the mountain. I chose the last position this time and the two brothers helped Barbara up first. We had one or two tricky moments where the going became smoother but then it was only a short way to reach the end of the creeper that dangled down so temptingly. One by one, Kristas pulled us up on to the ledge.
 
 I stood there with Kristas for a few seconds.
 
@@ -2430,7 +2422,7 @@ He chuckled and we moved into the blackness of the cave. At least it was cool in
 
 We suddenly entered a small chamber and found we had three ways from which to choose. I counted my supply of the Doctor’s matches and found I had four left. I gave one each to Barbara, Ganatus and Kristas.
 
-‘Antodus, you take the fire-box and you and Kristas take the right hand.’ They nodded and moved off and I lit a match.
+<a id="page127"></a>‘Antodus, you take the fire-box and you and Kristas take the right hand.’ They nodded and moved off and I lit a match.
 
 ‘Barbara and I will try the centre,’ said Ganatus. He lit his match and started off. Barbara and I looked at each other briefly.
 
@@ -2452,7 +2444,7 @@ She led the way forward and the tunnel began to narrow down until the familiar b
 
 ‘Through here. He said he’d found something and then his foot must have slipped. I tried to catch him but then we both dropped the matches and I couldn’t see any more.’
 
-I squeezed in after her, wondering how Kristas was ever going to get through, and Antodus passed me the fire-box. I saw a wide fissure, pushed my head through it and held out my hand with the lighted match as far as I could. I was looking into an enormous chamber about twenty feet from its floor level and there was another small glow beneath me. It was Ganatus who was just in the process of sitting up. Beside him was one of the matches.
+I squeezed in after her, wondering how Kristas was ever going to get through, and Antodus passed me the fire-box. I saw a wide fissure, pushed my head through it and held out <a id="page128"></a>my hand with the lighted match as far as I could. I was looking into an enormous chamber about twenty feet from its floor level and there was another small glow beneath me. It was Ganatus who was just in the process of sitting up. Beside him was one of the matches.
 
 ‘Are you all right?’ I shouted. He looked up and rubbed his shoulder.
 
@@ -2476,7 +2468,7 @@ He picked up a piece of rock and let it fall. The wait seemed eternal and when w
 
 ‘We’ll just have to jump it,’ I sighed. ‘Well, at least we’ve got the creeper.’
 
-‘Yes,’ he replied, ‘you can throw it over to me when I’m on the other side.’
+<a id="page129"></a>‘Yes,’ he replied, ‘you can throw it over to me when I’m on the other side.’
 
 ‘You,’ I said definitely, ‘can throw it over to me.’
 
@@ -2494,7 +2486,7 @@ He nodded and moved to the left edge of our side, holding up the fire-box. I exa
 
 I wiped my hands carefully on my trousers, suddenly aware of how torn they were. Barbara moved up beside Kristas and looked down into the chasm.
 
-‘We won’t drop you,’ I heard him say gently and she gave him a tight little smile. Then she sat on the edge of the chasm, gripped the creeper above her head and started to swing over. Hand over hand she came, as if she had done it all her life, and when she was a yard away she pulled over her legs and rested them on the ledge and levered herself upwards. I caught her round the waist and pulled her beside me thankfully. Then I felt the muscles tightening in her back and she moved away from me. Isn’t there enough to do, I thought angrily, without all this ridiculous hatred.
+‘We won’t drop you,’ I heard him say gently and she gave him a tight little smile. Then she sat on the edge of the chasm, gripped the creeper above her head and started to swing over. Hand over hand she came, as if she had done it all her life, and when she was a yard away she pulled over her legs and rested them on the ledge and levered herself upwards. I <a id="page130"></a>caught her round the waist and pulled her beside me thankfully. Then I felt the muscles tightening in her back and she moved away from me. Isn’t there enough to do, I thought angrily, without all this ridiculous hatred.
 
 ‘There isn’t any need to make it quite so obvious,’ I breathed furiously. She didn’t say a word and as her face gleamed whitely with only the pale glow from the fire-box to illuminate it, I wasn’t sure whether there was a smile on her face or not. A sick fury made me press my lips together and it didn’t help when I heard a bellow of laughter from the other side of the chasm.
 
@@ -2516,7 +2508,7 @@ He grinned at me and took the fire-box from Antodus.
 
 ‘All right, Ganatus, you lead on with Barbara. You follow,’ I said to Kristas, ‘and let’s hope we find the pipes again soon.’
 
-They disappeared round the bend in the rock and I heard Ganatus call out that the ledge was widening out. I hitched the creeper over my shoulder more securely and beckoned with my head to Antodus. Kristas had turned the corner with the fire-box so we both lit the last of the everlasting matches and started to follow.
+<a id="page131"></a>They disappeared round the bend in the rock and I heard Ganatus call out that the ledge was widening out. I hitched the creeper over my shoulder more securely and beckoned with my head to Antodus. Kristas had turned the corner with the fire-box so we both lit the last of the everlasting matches and started to follow.
 
 I was just going to turn the corner when Antodus stumbled over his feet and his hand clutched at my shoulder. The creeper unwound and I grabbed at it and pushed myself against the rock, filled with a fear of falling. He tried to regain his balance but failed and just as I twisted to catch hold of him he hung suspended for a second then fell over the edge, his fingers just gripping hold of one end of the creeper.
 
@@ -2534,7 +2526,7 @@ His voice reached up at me from the darkness beneath.
 
 Suddenly light appeared as Kristas and Ganatus came around the corner, the former holding up the fire-box.
 
-‘Pass the rope under your arm if you can,’ I called out. Ganatus edged his way nearer to me and was just about to help me back when the creeper gave a jerk and at the same time there was a long, drawn-out scream and I tumbled backwards. Ganatus knelt beside me and hauled in the creeper unbelievingly. He leaned over the edge and called out his brother’s name and just at that moment we all heard the splash as the body hit the water and the beginnings of another scream was cut off almost as soon as it began. There was a second or two’s silence then a terrible threshing began, a noise much louder than one man’s desperate struggle for life could have made and, as if we needed any confirmation, the terrible screech of some water creature echoed and re-echoed about us. We all waited there in absolute horror as the sounds began to die down and finally there was a little series of splashes and everything became quiet. Ganatus was lying full length along the wider part of the ledge now and trying to stare through the pitch blackness beneath him.
+‘Pass the rope under your arm if you can,’ I called out. Ganatus edged his way nearer to me and was just about to help me back when the creeper gave a jerk and at the same <a id="page132"></a>time there was a long, drawn-out scream and I tumbled backwards. Ganatus knelt beside me and hauled in the creeper unbelievingly. He leaned over the edge and called out his brother’s name and just at that moment we all heard the splash as the body hit the water and the beginnings of another scream was cut off almost as soon as it began. There was a second or two’s silence then a terrible threshing began, a noise much louder than one man’s desperate struggle for life could have made and, as if we needed any confirmation, the terrible screech of some water creature echoed and re-echoed about us. We all waited there in absolute horror as the sounds began to die down and finally there was a little series of splashes and everything became quiet. Ganatus was lying full length along the wider part of the ledge now and trying to stare through the pitch blackness beneath him.
 
 ‘Antodus!’ he called out and when there was no reply he shouted the name again and again. I looked up at Kristas and then at Barbara who had followed them back and now leaned against the rock wall. Her whole body was shivering and her lips were drawn back in tragedy and horror. Eventually Ganatus gave up and buried his face in his hands and sobbed, his whole body racked with emotion. I stared ahead of me dumbly, all purpose gone, despair bringing out all the weakness of my muscles and joints that determination had forced me to forget. It was Kristas who took command and he lifted Ganatus up and told Barbara to carry the fire-box ahead of us. He nudged my shoulder with his foot and I got to my feet silently and followed him.
 
@@ -2542,7 +2534,7 @@ Ten minutes later the ledge broadened a little more and made an abrupt turn to t
 
 Again the passage turned to the left and we all stopped.
 
-Ahead of us was a wall of rock! I ran my hands over it, scraping off some of the skin from my fingers, but it was no good. The journey was over and I knew what it was like to have the real taste of failure in my mouth.
+<a id="page133"></a>Ahead of us was a wall of rock! I ran my hands over it, scraping off some of the skin from my fingers, but it was no good. The journey was over and I knew what it was like to have the real taste of failure in my mouth.
 
 ---
 
@@ -2559,7 +2551,7 @@ It was the fire-box that saved us. We might have sat there for many more hours u
 
 ‘We’ll have to go back,’ he muttered. ‘We’ll never cross that chasm again without light.’
 
-‘How long will it last now?’
+<a id="page134"></a>‘How long will it last now?’
 
 ‘I can only think some water must have splashed into it when we were beside the lake and those monsters were fighting,’ he said slowly. ‘The cells are supposed to re-charge themselves with their own light and heat. Normally, they only need overhauling every four or five years.’
 
@@ -2577,7 +2569,7 @@ The giant bent down and Barbara helped me clamber up. Almost at once I found a c
 
 I turned back to the others below me.
 
-‘I’m going through,’ I told them and they must have heard something in my voice. Even Ganatus got to his feet and stared up at me. I edged myself into the hole and started to lever myself forward with my hands and knees. The hole lasted about twenty feet then began to dip downwards and widen out. Beneath me I saw another rock chamber and I nearly laughed with pleasure because on the floor of it ran two metal pipes. I knew they were the ones from the lake. I followed them with my eyes and they disappeared again through another wall, but there was an arch between them and it was open! Through it a strong, white light shone and on the other side of it I could just see the edge of some metal flooring.
+‘I’m going through,’ I told them and they must have heard something in my voice. Even Ganatus got to his feet and stared up at me. I edged myself into the hole and started to lever myself forward with my hands and knees. The hole lasted about twenty feet then began to dip downwards and widen out. Beneath me I saw another rock chamber and I nearly laughed with pleasure because on the floor of it ran two metal pipes. I knew they were the ones from the lake. I followed them with my eyes and they disappeared again through another wall, but there was an arch between them and it was open! Through it a strong, white light shone and <a id="page134"></a>on the other side of it I could just see the edge of some metal flooring.
 
 I couldn’t wait to scramble back and tell them the news. Kristas was the last to make the journey and he was covered with little cuts and grazes when he finally dropped to the floor the other side. He grinned at me ruefully.
 
@@ -2593,7 +2585,7 @@ Barbara and Kristas had gone off to explore the other end of the room and I meas
 
 ‘Did you think I would give up?’
 
-‘I just know that there might not seem to be any purpose in your brother’s death. You and I and the others have to make sure there is one. He mustn’t have died in vain.’
+‘I just know that there might not seem to be any purpose <a id="page136"></a>in your brother’s death. You and I and the others have to make sure there is one. He mustn’t have died in vain.’
 
 ‘No,’ agreed Ganatus firmly.
 
@@ -2619,10 +2611,10 @@ Then I saw the door in front of us begin to slide sideways and just caught the l
 
 ‘Get back,’ I shouted and we fell into the lift again. I jabbed at a button wildly and the lift began to move upwards just as the Dalek slid into the ante-chamber.
 
-‘Why have they come earlier?’ asked Ganatus but the lift stopped again and this time the door to the corridor was open. I motioned them all to stay where they were and edged across and peered out. The corridor was deserted. I nearly jumped when the voice over the tannoy system broke out again.
+‘Why have they come earlier?’ asked Ganatus but the lift stopped again and this time the door to the corridor was open. I motioned them all to stay where they were and edged across and peered out. The corridor was deserted. I nearly <a id="page137"></a>jumped when the voice over the tannoy system broke out again.
 
 .space.center
-![image](DWL016-11.jpg)
+<a id="page138"></a>![image](DWL016-11.jpg)
 
 .space
 ‘Emergency! Thals are reported to have been seen on level twenty-nine.’ That was the one we’d just left. We had escaped from there and risen eight floors so we must be on level twenty-one.
@@ -2643,7 +2635,7 @@ I waved them all back into the lift and pressed a button that would take us up t
 
 ‘We don’t even know if this room is in this particular building,’ I explained. ‘We’ll just have to search round for it.’
 
-The lift stopped once again and we moved out of the antechamber cautiously and crossed the corridor. I waved my hand over a wall-bulb and we walked into a small room opposite. The light in it hurt my eyes and I screwed them up and saw that the entire area of the floor, except for two feet all round was taken up by a glass case under which I could see thousands of little green shoots. The heat in the room was terrific and I knew we couldn’t stay there much longer.
+The lift stopped once again and we moved out of the antechamber cautiously and crossed the corridor. I waved my hand over a wall-bulb and we walked into a small room opposite. The light in it hurt my eyes and I screwed them up and saw that the entire area of the floor, except for two feet all round was taken up by a glass case under which I could see thousands of little green shoots. The heat in the <a id="page139"></a>room was terrific and I knew we couldn’t stay there much longer.
 
 ‘Artificial sunlight,’ breathed Barbara. ‘Don’t you see, Ian – that’s how they grow things.’
 
@@ -2669,7 +2661,7 @@ I frowned at the others.
 
 Ganatus signalled silence again with a finger to his lips. I heard a soft scrape out in the corridor. Ganatus clenched his fist and as something began to emerge he leapt out into the corridor. Kristas and I followed in a flash and found him picking himself up. Another man was also struggling to his feet and I went to him and pulled him up delightedly. It was Alydon.
 
-We decided to get away from the brightly-lit room and a few yards down the corridor we found the very place, a similar sort of artificial sun room but lit only dimly. The glass case in the centre of the floor was very much smaller this time and nothing grew out of the earth. But there were other things that made me narrow my eyes thoughtfully. The Daleks obviously used this room as a kind of store for implements because there were orderly stacks of long metal rods dotted about. Each stack had different attachments; some had hooks, others small magnets, but it was when I saw a pile that had a sucker-like end that I realized that the Daleks must be able to replace the rods they carried with other types when they were working on different kinds of jobs.
+We decided to get away from the brightly-lit room and a few yards down the corridor we found the very place, a similar sort of artificial sun room but lit only dimly. The glass case in the centre of the floor was very much smaller this time and nothing grew out of the earth. But there were other things that made me narrow my eyes thoughtfully. The <a id="page140"></a>Daleks obviously used this room as a kind of store for implements because there were orderly stacks of long metal rods dotted about. Each stack had different attachments; some had hooks, others small magnets, but it was when I saw a pile that had a sucker-like end that I realized that the Daleks must be able to replace the rods they carried with other types when they were working on different kinds of jobs.
 
 ‘Anyway,’ I said to Kristas, ‘we can use some of these as weapons.’ I turned to Alydon, who had been hearing the story of our adventures from Ganatus and Barbara. He took the news of the deaths of Elyon and Antodus gravely.
 
@@ -2683,7 +2675,7 @@ I stared at him in horror. Barbara gripped his wrist.
 
 ‘How?’ she gasped.
 
-‘He had a theory that the Daleks covered their city with mechanical eyes and ears. Radio and television waves he said. I didn’t understand too clearly but we agreed to follow his plans. He brought out some shiny metal plates from his travelling machine. Tardis, I think he calls it.’
+‘He had a theory that the Daleks covered their city with mechanical eyes and ears. Radio and television waves he said. I didn’t understand too clearly but we agreed to follow his plans. He brought out some shiny metal plates from his travelling machine. *Tardis*, I think he calls it.’
 
 I nodded impatiently.
 
@@ -2693,7 +2685,7 @@ He gazed around at all of us sadly.
 
 ‘Well, go on, man!’ I demanded.
 
-‘Gurna saw the Doctor and Susan surrounded by a ring of Daleks. There was nothing he could do. He just had to stand there watching them being led away.’
+<a id="page141"></a>‘Gurna saw the Doctor and Susan surrounded by a ring of Daleks. There was nothing he could do. He just had to stand there watching them being led away.’
 
 ‘They weren’t killed, then?’
 
@@ -2717,7 +2709,7 @@ Was he right? Surely I was merely protecting the weakest of our party. I pushed 
 
 ‘There’s a lift down here,’ called Alydon and then I saw that behind me a whole series of metal doors were beginning to slide downwards.
 
-“How far ahead?” I snapped and hurried on. Kristas suddenly bounded past me and pushed at one of the doors that was trying to cut off our advance. He slowed it a little but couldn’t stop its progress. Barbara literally dived past him and ran on ahead.
+<a id="page142"></a>“How far ahead?” I snapped and hurried on. Kristas suddenly bounded past me and pushed at one of the doors that was trying to cut off our advance. He slowed it a little but couldn’t stop its progress. Barbara literally dived past him and ran on ahead.
 
 “One more before the lift,” she screamed out but by this time Kristas was on his knees. We all put our shoulders into holding the door and must have damaged the mechanism because it stopped altogether.
 
@@ -2733,7 +2725,7 @@ I set my mind grimly against any thought of sympathy or pity. We had to smash th
 
 The lift bumped to a gentle stop and we crept out and peered down the corridor. Level six was different from the others because a short way down the left hand turn I could see a huge archway. I caught a glimpse of Daleks gliding about swiftly within.
 
-I knew instinctively that this was the heart of the City of the Daleks, their Master Room. If we could put it out of action I felt we might just have a chance. At least, I reflected grimly, we’d give a good account of ourselves.
+I knew instinctively that this was the heart of the City of <a id="page143"></a>the Daleks, their Master Room. If we could put it out of action I felt we might just have a chance. At least, I reflected grimly, we’d give a good account of ourselves.
 
 I turned to Alydon.
 
@@ -2757,7 +2749,7 @@ We pressed ourselves close against the wall as a Dalek hurried by. I peered out 
 
 ‘I’ll go first. Kristas, you next. Barbara, stay close behind him and keep an eye over your shoulder.’
 
-I stepped out and began to creep up towards what must be the Master Room, searching the walls around me for any more of the viewing boxes that might warn them of our approach, but fortunately there weren’t any. I reached the archway and discovered with a shock that it wasn’t open as I’d first thought. The way was effectively barred by a plate-glass door, much too thick to break through. It was a set-back but I put the problem of how to get into the room aside for the moment and risked a look into the Master Room.
+I stepped out and began to creep up towards what must be the Master Room, searching the walls around me for any <a id="page144"></a>more of the viewing boxes that might warn them of our approach, but fortunately there weren’t any. I reached the archway and discovered with a shock that it wasn’t open as I’d first thought. The way was effectively barred by a plate-glass door, much too thick to break through. It was a set-back but I put the problem of how to get into the room aside for the moment and risked a look into the Master Room.
 
 The first thing I saw was a long metal pipe running up to the roof around which four or five Daleks were standing. I could see that they were supervising the tipping of some liquid from a metal container into an oblong box affair that was placed inside the pipe and reached by a glass door. The second thing I saw was a glass Dalek!
 
@@ -2765,7 +2757,7 @@ He was resting on a kind of dais and his casing was totally made of glass. Insid
 
 ‘Hurry, hurry,’ I heard it say and it spoke with a different kind of voice altogether, not like the dull, lifeless monotone of its fellows but more of a dreadful squeaking sound that only just made the words intelligible.
 
-What alerted me was the fact that I could actually hear anything through a thick plate of glass that ought to have made the room soundproof. I looked round for the reason and found it in a metal grille set at floor level on either side of the archway. It was about three feet high from the floor upwards and disappeared into the wall. If it runs along the wall in the side room, I reflected, we can forget the plate-glass door and break through the grille. I opened the side-door and pulled the other two into a little store room full of metal boxes. The grille ran along the wall all right and I beckoned them down. We had a perfect view of the Master Room. Almost immediately, Kristas gripped my shoulder. Barbara and I saw them at the same moment. The Doctor and Susan!
+What alerted me was the fact that I could actually hear anything through a thick plate of glass that ought to have made the room soundproof. I looked round for the reason and found it in a metal grille set at floor level on either side of the archway. It was about three feet high from the floor upwards and disappeared into the wall. If it runs along the wall in the side room, I reflected, we can forget the plate-glass door and break through the grille. I opened the side-door and pulled the other two into a little store room full of <a id="page145"></a>metal boxes. The grille ran along the wall all right and I beckoned them down. We had a perfect view of the Master Room. Almost immediately, Kristas gripped my shoulder. Barbara and I saw them at the same moment. The Doctor and Susan!
 
 Their arms and legs were clamped on to a wall by huge magnets and they were desperately struggling to free themselves.
 
@@ -2789,7 +2781,7 @@ The Doctor stopped his struggling and lifted his head up.
 
 ‘Stop this senseless slaughter,’ he bellowed.
 
-I saw the glass Dalek jump to its feet and give a little dance of rage, its one arm waving furiously and banging the inside of the glass.
+<a id="page146"></a>I saw the glass Dalek jump to its feet and give a little dance of rage, its one arm waving furiously and banging the inside of the glass.
 
 ‘Silence!’ it squeaked. ‘We shall be the people of Skaro. The only people!’
 
@@ -2809,13 +2801,13 @@ He gripped his metal rod firmly. There was the slightest smile on his lips that 
 
 We eased through the broken grille, gathered ourselves on the floor and leapt to our feet together. For some reason or other, I shouted out a bellow of defiance and, waving my metal rod over my head, I rushed at the Dalek in the glass casing.
 
-It was pointed towards the bank of dials and I saw its face turn to stare at me in astonishment as I ran up to it. I saw its casing begin to swivel and knew if the gun-stick could point at me in time I was finished. I jumped to one side as it fired past me and the glass plate covering the archway disintegrated and thousands of little bits of glass flew all over the room. I swung the metal rod high over my head and down and the glass shattered. The thing inside gave the most terrifying screech that made my heart thump against my breast and I saw it slipping over the broken glass and lie wriggling on the floor. Kristas used the metal pipe as a cover and hurled his rod straight at the dials. The Daleks in front of it had swung round at the sound of the death-throes of their leader and the metal rod crashed over their heads.
+It was pointed towards the bank of dials and I saw its face turn to stare at me in astonishment as I ran up to it. I saw its casing begin to swivel and knew if the gun-stick could point at me in time I was finished. I jumped to one side as it fired past me and the glass plate covering the archway <a id="page147"></a>disintegrated and thousands of little bits of glass flew all over the room. I swung the metal rod high over my head and down and the glass shattered. The thing inside gave the most terrifying screech that made my heart thump against my breast and I saw it slipping over the broken glass and lie wriggling on the floor. Kristas used the metal pipe as a cover and hurled his rod straight at the dials. The Daleks in front of it had swung round at the sound of the death-throes of their leader and the metal rod crashed over their heads.
 
 Immediately there was a tremendous surge of movement as two of the Daleks fired their gun-sticks at me. I dived away, bruising my shoulder on the ground. The blue, sparkling flames bit across the room and melted the wall behind where I had been standing.
 
 Barbara had freed both Susan and the Doctor and was just hurrying them to the Archway when it was filled with a dozen Thals led by Ganatus. They poured into the chamber and two of them fell immediately, cut down by the Dalek guns. I saw Kristas get behind one of the Daleks and lift it right off the ground and throw it straight at two others just as they fired. There was a colossal explosion which knocked Kristas backwards, sliding him along the floor towards me. He shook his head once and then picked up a metal canister from the floor near him and smashed in the top of another Dalek with it. I watched Ganatus jump on the back of a Dalek and be carried half across the room until it swivelled round suddenly and threw him off. A blue flame sped out from its gun and just caught the top of his shoulder and Ganatus fell with a groan.
 
-I was busy at the metal pipe in the centre of the room. I could see a hundred wires leading to the oblong metal box inside and I pulled two of them away. A sixth sense warned me of danger and I fell sideways as a Dalek’s sucker stick clanged sideways against the pipe in an effort to crush me. I could see there was just a fingerhold at the bottom of the casing and before it could move any more, I put my hands under it and toppled it over on one side. Another Thal was pinned to the wall on my right and I could see the Dalek sucker stick embedded in the man’s stomach. Then the awful blue flame crackled from its gun-stick and the Thal shivered and collapsed in a smoking heap on the ground.
+I was busy at the metal pipe in the centre of the room. I could see a hundred wires leading to the oblong metal box inside and I pulled two of them away. A sixth sense warned me of danger and I fell sideways as a Dalek’s sucker stick clanged sideways against the pipe in an effort to crush me. I could see there was just a fingerhold at the bottom of the casing and before it could move any more, I put my hands <a id="page148"></a>under it and toppled it over on one side. Another Thal was pinned to the wall on my right and I could see the Dalek sucker stick embedded in the man’s stomach. Then the awful blue flame crackled from its gun-stick and the Thal shivered and collapsed in a smoking heap on the ground.
 
 At that moment all the lights in the room died and at the same time there came the sound of failing engine noises, a gradual whirring down. Kristas was hammering in the top of another Dalek but he stepped back in surprise as all its rods shot upwards into the air. There was a dim light coming from somewhere and I realized that the lighting had only diminished, it hadn’t gone out totally. About eighty per cent of the power had failed. I felt a hand helping me to my feet and it was the Doctor, who handed me one of his everlasting matches. He’d obviously distributed them around the room for nine or ten of them were struck almost at the same time. The surviving Daleks were moving again but slowly now and I could see that their rods were beginning to fall downwards. From inside each one I began to hear a kind of moaning sound. It became louder and louder and Susan put her hands over her ears.
 
@@ -2829,7 +2821,7 @@ The Dalek I was near moved its eye-stick towards me slowly. Its other two sticks
 
 ‘Stop . . . our power . . . from failing,’ it grated out weakly. The Doctor came over and stood at my shoulder, listening intently.
 
-‘Power is our life,’ it went on. The voice was getting quieter and quieter now.
+<a id="page149"></a>‘Power is our life,’ it went on. The voice was getting quieter and quieter now.
 
 ‘Even if I wanted to,’ said the Doctor, ‘I don’t know how.’
 
@@ -2851,7 +2843,7 @@ Our eyes met. I didn’t say a word. There didn’t seem to be any point in raki
 
 ‘Best thing you could have done, my dear fellow,’ he replied gravely. ‘The best thing among a whole series of brave acts.’
 
-Alydon and a group of about twenty Thals entered the room and they all began to wander about, questioning those that had been in the fight and listening with rapt attention to a dozen different versions. Alydon came over and joined us, after bending over Barbara and Susan who were comforting Ganatus and binding his shoulder with a remnant of material that Kristas ripped off his own tunic.
+Alydon and a group of about twenty Thals entered the room and they all began to wander about, questioning those that had been in the fight and listening with rapt attention to a dozen different versions. Alydon came over and joined us, <a id="page150"></a>after bending over Barbara and Susan who were comforting Ganatus and binding his shoulder with a remnant of material that Kristas ripped off his own tunic.
 
 ‘Are they really dead, Doctor?’ Alydon said.
 
@@ -2876,7 +2868,7 @@ I said, ‘But remember also, Alydon, that you must go on fighting. You must bat
 .fl
 Barbara didn’t say a word to me on the journey back to the forest and although there was a triumphant feast that night she kept well away from me. She sat between the injured Ganatus and Alydon. From time to time, I sensed that she was looking at me but she always averted her eyes whenever I looked at her.
 
-At the end of the evening, as we sat within a ring of the fire-boxes, the Thals rained gifts on us and embarrassed us all with compliments. Embarrassed us all that is, except the Doctor, who accepted every present and every fine word with a grandness that somehow managed to avoid superiority or any sense of being patronizing. He was absolutely in his element and rose, as I guessed he would, to make a short speech to close the evening celebrations.
+At the end of the evening, as we sat within a ring of the fire-boxes, the Thals rained gifts on us and embarrassed us all with compliments. Embarrassed us all that is, except the Doctor, who accepted every present and every fine word with <a id="page151"></a>a grandness that somehow managed to avoid superiority or any sense of being patronizing. He was absolutely in his element and rose, as I guessed he would, to make a short speech to close the evening celebrations.
 
 ‘My friends,’ he began, and one thumb securely hooked itself in his waistcoat pocket while his other hand hung at his side ready for a battery of theatrical gestures. ‘My friends, we have shared an adventure with you. Together we have faced the power of the Daleks and won a magnificent victory. You can be sure we didn’t leave the city without searching every nook and cranny and everywhere the story was the same. The Daleks were all dead. That dreadful evil has been wiped away and all that’s good can prosper. As for us, my granddaughter, my two friends and I, we must leave you.’
 
@@ -2894,7 +2886,7 @@ I nodded and looked round for Barbara, but her place was empty.
 
 People were beginning to get up from the ground and stretch themselves and the women started to collect up the remnants of the feast and put things in order. The Doctor touched my arm.
 
-‘The last thing we want to do,’ he murmured, ‘is prolong the good-byes. I hate sentiment but I have a feeling these people can arouse it in me.’ He polished his glasses vigorously on his sleeve and adjusted them on his nose.
+‘The last thing we want to do,’ he murmured, ‘is prolong the good-byes. I hate sentiment but I have a feeling these <a id="page152"></a>people can arouse it in me.’ He polished his glasses vigorously on his sleeve and adjusted them on his nose.
 
 ‘Come along now,’ he said almost roughly.
 
@@ -2922,7 +2914,7 @@ There was a silence.
 
 Barbara went on. ‘He hates me. I know he does. I was stupid. Trying to fight . . . the way I felt.’
 
-I wonder neither of them could hear my heart pounding. Was I hearing things properly? There was another long silence and I hardly dared to breathe.
+I wonder neither of them could hear my heart pounding. <a id="page153"></a>Was I hearing things properly? There was another long silence and I hardly dared to breathe.
 
 ‘I don’t know about these things,’ said Kristas slowly, ‘but I know that time is never wasted, Barbara. You and he have been forced together, a bond has been created. Let time test both your feelings.’ He picked up a branch and began snapping little pieces off it and throwing them away. ‘Mind you, I’m speaking from my knowledge, my little knowledge,’ he added with a smile, ‘of you as a person. My own ways are simple and direct. There was a girl I sat next to at the feast tonight. Salthyana was her name. I will tell her tomorrow that I wish her to stay at my side for the rest of our lives, but that,’ he ended seriously, ‘would be too direct for you I suppose?’
 
@@ -2942,7 +2934,7 @@ I held out my hand to him. He put down the fire-box, and grasped it.
 
 Whatever sadness I saw in his eyes must have been in mine as well. Our hands gripped together and I had the greatest difficulty in not wincing with pain.
 
-‘Good-bye, Ian. I wish you wouldn’t go but I see your way is set.’
+<a id="page154"></a>‘Good-bye, Ian. I wish you wouldn’t go but I see your way is set.’
 
 I felt a ridiculous prickling in my eyes so I turned quickly and walked away from him, through that dead forest for the last time, my footsteps hurrying to take me away and leading me faster and faster towards the Ship. Just as I reached the glade, I saw Alydon and Dyoni in the distance. His arm was around her shoulders and her face was turned up towards his. There was a look on it of such intense happiness that I strangled the few words I wanted to say and walked quietly through the doors of the Ship, content with the memories I took with me.
 
@@ -2961,7 +2953,7 @@ I crossed the control room and sat down in the arm-chair.
 
 ‘Chesterton,’ he muttered, ‘and Miss Wright.’ She turned and faced him and then sat down on a low stool near the Ormulu clock. Susan folded her arms and looked from one to the other of us.
 
-‘I can’t promise either of you to return you to your planet Earth. I have said that before and I repeat it now. The Tardis, although excellent in many respects, does have one or two faults in it. I can never, for example, plan a journey with any accuracy. Both of you, if I may say so, have carried yourselves very well. Intruders you started out but it has been as friends and companions that I recognize your values.’
+‘I can’t promise either of you to return you to your planet Earth. I have said that before and I repeat it now. The Tardis, although excellent in many respects, does have one or two faults in it. I can never, for example, plan a journey with <a id="page155"></a>any accuracy. Both of you, if I may say so, have carried yourselves very well. Intruders you started out but it has been as friends and companions that I recognize your values.’
 
 He left his place by the control column and walked over to the double doors.
 
@@ -2988,10 +2980,10 @@ There was a short silence while Barbara and I looked at each other. I thought th
 I saw something move in her eyes and a faint blush tinged her cheeks. The light made her eyes glisten and I knew she was remembering everything she’d told Kristas in the wood and knowing I must have overheard it. The Doctor looked at her briefly then directed his gaze at me. It was not at all unkindly.
 
 .space.center
-![image](DWL016-12.jpg)
+<a id="page156"></a>![image](DWL016-12.jpg)
 
 .space
-‘It seems to me,’ he said gently, ‘that the young lady hasn’t made up her mind.’
+<a id="page157"></a>‘It seems to me,’ he said gently, ‘that the young lady hasn’t made up her mind.’
 
 I waited.
 
