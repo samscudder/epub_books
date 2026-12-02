@@ -298,8 +298,6 @@ Obediently Jo scrambled out after him, and they started walking towards the main
 
 The blob of jelly seemed to react to the sound of her voice. With a threatening crackle it began moving towards her . . .
 
-18
-
 ---
 
 2_attack_from_the_unknown
@@ -676,7 +674,7 @@ When he saw him the Brigadier opened his mouth like a stranded fish, spluttering
 
 Doctor Two beamed at him. ‘Oh yes, Brigadier. How are you, my dear fellow?’
 
-‘Pretty well, thanks,’ said the Brigadier, returning the handshake automatically. Then realising that he was greeting a man who too all intents and purposes no longer existed, he spluttered, ‘What the blazes is going on here?’
+‘Pretty well, thanks,’ said the Brigadier, returning the handshake automatically. Then realising that he was greeting a man who to all intents and purposes no longer existed, he spluttered, ‘What the blazes is going on here?’
 
 ‘It’s him, sir,’ explained Benton rather obviously. ‘The one we met first of all.’
 
