@@ -1834,7 +1834,7 @@ He nodded and turned to introduce me to another Thal who sat down beside me.
 
 He nodded to me briefly and then looked at Alydon.
 
-Alydon, you are the leader now that Temmosus is dead. Alydon looked back at the city without saying anything.
+‘Alydon, you are the leader now that Temmosus is dead.’ Alydon looked back at the city without saying anything.
 
 ‘We lost about seven men, including Temmosus,’ Ganatus went on.
 
