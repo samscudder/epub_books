@@ -9980,25 +9980,24 @@ what_you_need
 
 # <a id="page367"></a>What You Need
 
-Q33M U0YTAHW3VAH 3W
+ᗡƎƎИ UOY TAHW ƎVAH ƎW
 
-That’s what the sign said. Tim Carmichael, who worked for a trade paper that specialized in economics, and eked out a meager salary by selling sensational and untrue articles to the tabloids, failed to sense a story in the reversed sign. He thought it was a cheap publicity gag, something Dne seldom encounters on Park Avenue, where the shop fronts are noted for their classic dignity. And he was irritated.
+.fl
+<span class="smallcaps">That’s what the</span> sign said. Tim Carmichael, who worked for a trade paper that specialized in economics, and eked out a meager salary by selling sensational and untrue articles to the tabloids, failed to sense a story in the reversed sign. He thought it was a cheap publicity gag, something one seldom encounters on Park Avenue, where the shop fronts are noted for their classic dignity. And he was irritated.
 
 He growled silently, walked on, then suddenly turned and came back. He wasn’t quite strong enough to resist the temptation to unscramble the sentence, though his annoyance grew. He stood before the window, staring up, and said to himself, “ ‘We have what you need.’ Yeah?”
 
-The sign was in prim, small letters on a black painted ribbon that stretched across a narrow glass pane. Below it svas one of those curved, invisible-glass windows. Through the window Carmichael could see an expanse of white velvet, with a few objects carefully arranged there. A rusty aail, a snowshoe and a diamond tiara. It looked like a Dali lecor for Cartier or Tiffany.
+The sign was in prim, small letters on a black painted ribbon that stretched across a narrow glass pane. Below it was one of those curved, invisible-glass windows. Through the window Carmichael could see an expanse of white velvet, with a few objects carefully arranged there. A rusty nail, a snowshoe and a diamond tiara. It looked like a Dali décor for Cartier or Tiffany.
 
-“Jewelers?” Carmichael asked silently. “But why what you need?” He pictured millionaires miserably despondent :or lack of a matched pearl necklace, heiresses weeping inconsolably because they needed a few star sapphires. The >rinciple of luxury merchandising was to deal with the vhipped cream of supply and demand; few people needed
+“Jewelers?” Carmichael asked silently. “But why *what you need?*” He pictured millionaires miserably despondent for lack of a matched pearl necklace, heiresses weeping inconsolably because they needed a few star sapphires. The principle of luxury merchandising was to deal with the whipped cream of supply and demand; few people needed <a id="page368"></a>diamonds. They merely wanted them and could afford them.
 
-diamonds. They merely wanted them and could afford 1 them.
+“Or the place might sell jinni flasks,” Carmichael decided. “Or magic wands. Same principle as a Coney carny, though. A sucker trap. Bill the Whatzit outside and people will pay their dimes and flock in. For two cents—”
 
-“Or the place might sell jinni flasks,” Carmichael decid- ■ ed. “Or magic wands. Same principle as a Coney camy,, though. A sucker trap. Bill the Whatzit outside and people will pay their dimes and flock in. For two cents—”
+He was dyspeptic this morning, and generally disliked the world. Prospect of a scapegoat was attractive, and his press card gave him a certain advantage. He opened the door and walked into the shop.
 
-He was dyspeptic this morning, and generally disliked ! the world. Prospect of a scapegoat was attractive, and his s press card gave him a certain advantage. He opened the: door and walked into the shop.
+It was Park Avenue, all right. There were no showcases or counters. It might be an art gallery, for a few good oils were displayed on the walls. An air of overpowering luxury, with the bleakness of an unlived-in place, struck Carmichael.
 
-It was Park Avenue, all right. There were no showcases or counters. It might be an art gallery, for a few good oils ; were displayed on the walls. An air of overpowering luxu- ■ ry, with the bleakness of an unlived-in place, struck Carmi- ■ chael.
-
-Through a curtain at the back came a very tall man with carefully combed white hair, a ruddy, healthy face and sharp blue eyes. He might have been sixty. He wore expensive but careless tweeds, which somehow jarred with the decor.
+Through a curtain at the back came a very tall man with carefully combed white hair, a ruddy, healthy face and sharp blue eyes. He might have been sixty. He wore expensive but careless tweeds, which somehow jarred with the décor.
 
 “Good morning,” the man said, with a quick glance at Carmichael’s clothes. He seemed slightly surprised. “May I help you?”
 
@@ -10022,9 +10021,7 @@ The door opened. A florid man came in and greeted Talley cordially. Carmichael, 
 
 “It’s a bit early, Mr. Talley,” he said, “but I didn’t want to delay. Have you had time to get—what I needed?”
 
-“Oh, yes. I have it. One moment.” Talley hurried through the draperies and returned with a small, neatly wrapped parcel, which he gave to the florid man. The latter
-
-forked over a check—Carmichael caught a glimpse of the amount and gulped—and departed. His town car was at the curb outside.
+“Oh, yes. I have it. One moment.” Talley hurried through the draperies and returned with a small, neatly wrapped parcel, which he gave to the florid man. The latter <a id="page369"></a>forked over a check—Carmichael caught a glimpse of the amount and gulped—and departed. His town car was at the curb outside.
 
 Carmichael moved toward the door, where he could watch. The florid man seemed anxious. His chauffeur waited stolidly as the parcel was unwrapped with hurried fingers.
 
@@ -10052,7 +10049,7 @@ Carmichael was beginning to scent a story. “Of course, I could find out throug
 
 “No? They might be interested in knowing why an egg is worth five thousand dollars to one of your customers.”
 
-Talley said, “My clientele is so small I must charge high fees. You—ah—know that a Chinese mandarin has been known to pay thousands of taels for eggs of proved antiqui-ty.”
+Talley said, “My clientele is so small I must charge high fees. You—ah—know that a Chinese mandarin has been known to pay thousands of taels for eggs of proved antiquity.”
 
 “That guy wasn’t a Chinese mandarin,” Carmichael said.
 
@@ -10060,9 +10057,9 @@ Talley said, “My clientele is so small I must charge high fees. You—ah—kno
 
 “I think you do. I was in the advertising game for a while. Spelling your sign backwards is an obvious baited hook.”
 
-“Then you’re no psychologist,” Talley said. “It’s just that I can afford to indulge my whims. For five years I looked at that window every day and read the sign backwards—from inside my shop. It annoyed me. You know how a word will begin to look funny if you keep staring at it? Any word. It turns into something in no human tongue. Well, I discovered I was getting a neurosis about that sign. It makes no sense backwards, but I kept finding myself trying to read sense into it. When I started to say “Deen uoy tahw evah ew” to myself and looking for philological derivations, I called in a sign painter. People who are interested enough still drop in.”
+“Then you’re no psychologist,” Talley said. “It’s just <a id="page370"></a>that I can afford to indulge my whims. For five years I looked at that window every day and read the sign backwards—from inside my shop. It annoyed me. You know how a word will begin to look funny if you keep staring at it? Any word. It turns into something in no human tongue. Well, I discovered I was getting a neurosis about that sign. It makes no sense backwards, but I kept finding myself trying to read sense into it. When I started to say “Deen uoy tahw evah ew” to myself and looking for philological derivations, I called in a sign painter. People who are interested enough still drop in.”
 
-“Not many,” Carmichael said shrewdly. “This is Park Avenue. And you’ve got the place fixed up too expensively. Nobody in the low-income brackets—or the middle brackets—would come in here. So you run an upper-bracket
+“Not many,” Carmichael said shrewdly. “This is Park Avenue. And you’ve got the place fixed up too expensively. Nobody in the low-income brackets—or the middle brackets—would come in here. So you run an upper-bracket business.”
 
 “Wen’” Talley said, “yes, I do.”
 
@@ -10090,11 +10087,11 @@ Carmichael said quickly, “I’ve been doing some investigating. I’ve been no
 
 Talley’s face changed. “Indeed?”
 
-“Indeed. They’re all in a hurry to unwrap their little bundles. So that gave me my chance to find out. I missed a few, but—I saw enough to apply a couple of rules of logic, Mr. Talley. Item: your customers don’t know what they’re buying from you. It’s a sort of grab bag. A couple of times they were plenty surprised. The man who opened his parcel and found an old newspaper clipping. What about the sunglasses? And the revolver? Probably illegal, by the way——no license. And the diamond—it must have been paste, it was so big.”
+<a id="page371"></a>“In*deed*. They’re all in a hurry to unwrap their little bundles. So that gave me my chance to find out. I missed a few, but—I saw enough to apply a couple of rules of logic, Mr. Talley. *Item:* your customers don’t know what they’re buying from you. It’s a sort of grab bag. A couple of times they were plenty surprised. The man who opened his parcel and found an old newspaper clipping. What about the sunglasses? And the revolver? Probably illegal, by the way——no license. And the diamond—it must have been paste, it was so big.”
 
 “M-mmm,” Mr. Talley said.
 
-“I’m no smart apple, but I can smell a screwy setup. Most of your clients are big shots, in one way or another. And why didn’t any of ’em pay you, like the first man—the guy v/ho came in when I was here this morning?”
+“I’m no smart apple, but I can smell a screwy setup. Most of your clients are big shots, in one way or another. And why didn’t any of ’em pay you, like the first man—the guy who came in when I was here this morning?”
 
 “It’s chiefly a credit business,” Talley said. “I’ve my ethics. I have to, for my own conscience. It’s responsibility. You see, I sell—my goods—with a guarantee. Payment is made only if the product proves satisfactory.”
 
@@ -10102,79 +10099,75 @@ Talley’s face changed. “Indeed?”
 
 Talley said nothing.
 
-Carmichael grinned. “You’ve an errand boy. You send lim out and he comes back with bundles. Maybe he goes :o a grocery on Madison and buys an egg. Or a pawnshop m Sixth for a revolver. Or—well, anyhow, I told you I’d ind out what your business is.”
+Carmichael grinned. “You’ve an errand boy. You send him out and he comes back with bundles. Maybe he goes to a grocery on Madison and buys an egg. Or a pawnshop on Sixth for a revolver. Or—well, anyhow, I told you I’d find out what your business is.”
 
 “And have you?” Talley asked.
 
-“ ‘We have what you need,’ ” Carmichael said. “But iow do you know?”
+“ ‘We have what you need,’ ” Carmichael said. “But how do you *know?*”
 
 “You’re jumping to conclusions.”
 
-“I’ve got a headache—I didn’t have sunglasses!—and I 'on’t believe in magic. Listen, Mr. Talley, I’m fed up to ie eyebrows and way beyond on queer little shops that sell eculiar things. I know too much about ’em—I’ve written bout ’em. A guy walks along the street and sees a funny art of store and the proprietor won’t serve him—he sells nly to pixies—or else he does sell him a magic charm with double edge. W'ell—pfui!”
+“I’ve got a headache—I didn’t have sunglasses!—and I don’t believe in magic. Listen, Mr. Talley, I’m fed up to the eyebrows and way beyond on queer little shops that sell peculiar things. I know too much about ’em—I’ve written about ’em. A guy walks along the street and sees a funny sort of store and the proprietor won’t serve him—he sells only to pixies—or else he *does* sell him a magic charm with a double edge. W'ell—*pfui!*”
 
 “Mph,” Talley said.
 
-“ ‘Mph’ as much as you like. But you can’t get away
-
-from logic. Either you’ve got a sound, sensible racket here,, or else it’s one of those funny, magic-shop setups—and I! don’t believe that. For it isn’t logical.”
+“ ‘Mph’ as much as you like. But you can’t get away <a id="page372"></a>from logic. Either you’ve got a sound, sensible racket here, or else it’s one of those funny, magic-shop setups—and I don’t believe that. For it isn’t logical.”
 
 “Why not?”
 
-“Because of economics,” Carmichael said flatly. “Grant jl the idea that you’ve got certain mysterious powers—let’s |-say you can make telepathic gadgets. All right. Why the j: devil would you start a business so you could sell the gadgets so you could make money so you could live? You’d I simply put on one of your gadgets, read a stockbroker’s!; mind and buy the right stocks. That’s the intrinsic fallacy; in these crazy-shop things—if you’ve got enough stuff on i the ball to be able to stock and run such a shop, you; wouldn’t need a business in the first place. Why go round i Robin Hood’s bam?”
+“Because of economics,” Carmichael said flatly. “Grant the idea that you’ve got certain mysterious powers—let’s say you can make telepathic gadgets. All right. Why the devil would you start a business so you could sell the gadgets so you could make money so you could live? You’d simply put on one of your gadgets, read a stockbroker’s mind and buy the right stocks. That’s the intrinsic fallacy in these crazy-shop things—if you’ve got enough stuff on the ball to be able to stock and run such a shop, you wouldn’t need a business in the first place. Why go round Robin Hood’s barn?”
 
 Talley said nothing.
 
-Carmichael smiled crookedly. “ ‘I often wonder what the I vintners buy one half so precious as the stuff they sell,’ ” ’ he quoted. “Well—what do you buy? I know what you sell 1—eggs and sunglasses.”
+Carmichael smiled crookedly. “ ‘I often wonder what the vintners buy one half so precious as the stuff they sell,’ ” he quoted. “Well—what do *you* buy? I know what you sell—eggs and sunglasses.”
 
-“You’re an inquisitive man, Mr. Carmichael,” Talley, murmured. “Has it ever occurred to you that this is none of E your business?”
+“You’re an inquisitive man, Mr. Carmichael,” Talley murmured. “Has it ever occurred to you that this is none of your business?”
 
-“I may be a customer,” Carmichael repeated. “How? about that?”
+“I may be a customer,” Carmichael repeated. “How about that?”
 
-Talley’s cool blue eyes were intent. A new light dawned ! in them; Talley pursed his lips and scowled. “I hadn’t! thought of that,” he admitted. “You might be. Under the; circumstances. Will you excuse me for a moment?”
+Talley’s cool blue eyes were intent. A new light dawned in them; Talley pursed his lips and scowled. “I hadn’t thought of that,” he admitted. “You might be. Under the circumstances. Will you excuse me for a moment?”
 
 “Sure,” Carmichael said. Talley went through the curtains.
 
-Outside, traffic drifted idly along Park. As the sun slid! down beyond the Hudson, the street lay in a blue shadow/ that crept imperceptibly up the barricades of the buildings.. Carmichael stared at the sign—we have what you need)—and smiled.
+Outside, traffic drifted idly along Park. As the sun slid down beyond the Hudson, the street lay in a blue shadow that crept imperceptibly up the barricades of the buildings. Carmichael stared at the sign—<span class="smallcaps">we have what you need</span>—and smiled.
 
-In a back room, Talley put his eye to a binocular plate: and moved a calibrated dial. He did this several times., Then, biting his lip—for he was a gentle man—he called! his errand boy and gave him directions. After that he returned to Carmichael.
+In a back room, Talley put his eye to a binocular plate and moved a calibrated dial. He did this several times. Then, biting his lip—for he was a gentle man—he called his errand boy and gave him directions. After that he returned to Carmichael.
 
-“You’re a customer,” he said. “Under certain conditions.”
+<a id="page373"></a>“You’re a customer,” he said. “Under certain conditions.”
 
 “The condition of my bank account, you mean?”
 
-“No,” Talley said. “I’ll give you reduced rates. Understand one thing. I really do have what you need. You don’t 'enow what you need, but I know. And as it happens—well, [’ll sell you what you need for, let’s say, five dollars.”
+“No,” Talley said. “I’ll give you reduced rates. Understand one thing. I really do have what you need. You don’t know what you need, but I know. And as it happens—well, I’ll sell you what you need for, let’s say, five dollars.”
 
-Carmichael reached for his wallet. Talley held up a land.
+Carmichael reached for his wallet. Talley held up a hand.
 
-“Pay me after you’re satisfied. And the money’s the lominal part of the fee. There’s another part. If you’re sat-sfied, I want you to promise that you’ll never come near his shop again and never mention it to anyone.”
+“Pay me after you’re satisfied. And the money’s the nominal part of the fee. There’s another part. If you’re satisfied, I want you to promise that you’ll never come near this shop again and never mention it to anyone.”
 
-“I see,” Carmichael said slowly. His theories had changed lightly.
+“I see,” Carmichael said slowly. His theories had changed slightly.
 
-“It won’t be long before—ah, here he is now.” A buzz-tig from the back indicated the return of the errand boy. falley said, “Excuse me,” and vanished. Soon he returned <zith a neatly wrapped parcel, which he thrust into Carmi-hael’s hands.
+“It won’t be long before—ah, here he is now.” A buzzing from the back indicated the return of the errand boy. Talley said, “Excuse me,” and vanished. Soon he returned with a neatly wrapped parcel, which he thrust into Carmichael’s hands.
 
-“Keep this on your person,” Talley said. “Good after-loon.”
+“Keep this on your person,” Talley said. “Good afternoon.”
 
-Carmichael nodded, pocketed the parcel and went out. 7eeling affluent, he hailed a taxi and went to a cocktail bar le knew. There, in the dim light of a booth, he unwrapped fie bundle.
+Carmichael nodded, pocketed the parcel and went out. Feeling affluent, he hailed a taxi and went to a cocktail bar he knew. There, in the dim light of a booth, he unwrapped the bundle.
 
-Protection money, he decided. Talley was paying him iff to keep his mouth shut about the racket, whatever it /as. O.K., live and let live. How much would be—
+Protection money, he decided. Talley was paying him off to keep his mouth shut about the racket, whatever it was. O.K., live and let live. How much would be—
 
-Ten thousand? Fifty thousand? How big was the racket? le opened an oblong cardboard box. Within, nestling upon issue paper, was a pair of shears, the blades protected by a heath of folded, glued cardboard.
+Ten thousand? Fifty thousand? How big was the racket? He opened an oblong cardboard box. Within, nestling upon tissue paper, was a pair of shears, the blades protected by a sheath of folded, glued cardboard.
 
-Carmichael said something softly. He drank his highball nd ordered another, but left it untasted. Glancing at his /ristwatch, he decided that the Park Avenue shop would e closed by now and Mr. Peter Talley gone.
+Carmichael said something softly. He drank his highball and ordered another, but left it untasted. Glancing at his wristwatch, he decided that the Park Avenue shop would be closed by now and Mr. Peter Talley gone.
 
-“ . . . one half so precious as the stuff they sell,’ ” Car-lichael said. “Maybe it’s the scissors of Atropos. Blah.” le unsheathed the blades and snipped experimentally at le air. Nothing happened. Slightly crimson around the
+“ ‘. . . one half so precious as the stuff they sell,’ ” Carmichael said. “Maybe it’s the scissors of Atropos. Blah.” He unsheathed the blades and snipped experimentally at the air. Nothing happened. Slightly crimson around the <a id="page374"></a>cheekbones, Carmichael reholstered the shears and dropped them into the side pocket of his topcoat. Quite a gag!
 
-cheekbones, Carmichael reholstered the shears and dropped! them into the side pocket of his topcoat. Quite a gag!;
+He decided to call on Peter Talley tomorrow.
 
-He dicided to call on Peter Talley tomorrow.
-
-Meanwhile, what? He remembered he had a dinner dateii with one of the girls at the office, and hastily paid his bil| and left. The streets were darkening, and a cold wind blew southward from the Park. Carmichael wound his scarf tight--: er around his throat and made gestures toward passing taxis.
+Meanwhile, what? He remembered he had a dinner date with one of the girls at the office, and hastily paid his bill and left. The streets were darkening, and a cold wind blew southward from the Park. Carmichael wound his scarf tighter around his throat and made gestures toward passing taxis.
 
 He was considerably annoyed.
 
-Half an hour later a thin man with sad eyes—Jerry Worth, one of the copy writers from his office—greeted him at the bar where Carmichael was killing time. “Wait-1 ing for Betsy?” Worth said, nodding toward the restaurant annex. “She sent me to tell you she couldn’t make it. A rushil deadline. Apologies and stuff. Where were you today! Things got gummed up a bit. Have a drink with me.”
+Half an hour later a thin man with sad eyes—Jerry Worth, one of the copy writers from his office—greeted him at the bar where Carmichael was killing time. “Waiting for Betsy?” Worth said, nodding toward the restaurant annex. “She sent me to tell you she couldn’t make it. A rush deadline. Apologies and stuff. Where were you today! Things got gummed up a bit. Have a drink with me.”
 
-They worked on a rye. Carmichael was already slightly stiff. The dull crimson around his cheekbones had deep-) ened, and his frown had become set. “What you need,” he remarked. “Double crossing little—”
+They worked on a rye. Carmichael was already slightly stiff. The dull crimson around his cheekbones had deepened, and his frown had become set. “What you need,” he remarked. “Double crossing little—”
 
 “Huh?” Worth said.
 
@@ -10186,17 +10179,17 @@ They worked on a rye. Carmichael was already slightly stiff. The dull crimson ar
 
 “I got you out of a jam—”
 
-“Shut up,” Carmichael said, and ordered another round: Every time he felt the weight of the shears in his pocket he found his lips moving.
+“Shut up,” Carmichael said, and ordered another round. Every time he felt the weight of the shears in his pocket he found his lips moving.
 
-Five shots later Worth said plaintively, “I don’t mine doing good deeds, but I do like to mention them. And yoi won’t let me. All I want is a little gratitude.”
+Five shots later Worth said plaintively, “I don’t mind doing good deeds, but I do like to mention them. And you won’t let me. All I want is a little gratitude.”
 
-“All right, mention them,” Carmichael said. “Brag youj head off. Who cares?”
+“All right, mention them,” Carmichael said. “Brag your head off. Who cares?”
 
-Worth showed satisfaction. “That ore analysis—it was that. You weren’t at the office today, but I caught it. checked with our records and you had Trans-Steel al wrong. If I hadn’t altered the figures, it would have gon« down to the printer—”
+Worth showed satisfaction. “That ore analysis—it was that. You weren’t at the office today, but I caught it. I checked with our records and you had Trans-Steel all wrong. If I hadn’t altered the figures, it would have gone down to the printer—”
 
 “What?”
 
-“The Trans-Steel. They—”
+<a id="page375"></a>“The Trans-Steel. They—”
 
 “Oh, you fool,” Carmichael groaned. “I know it didn’t check with the office figures. I meant to put in a notice to have them changed. I got my dope from the source. Why don’t you mind your own business?”
 
@@ -10220,29 +10213,34 @@ There was rhythmic thunder in the building. The swift movement of the taxi had g
 
 Worth started yelling. His face showed drunken terror. He made ineffectual gestures.
 
-But this was all part of the nightmare. Carmichael saw what had happened. The ends of his scarf had caught in the moving gears somewhere and he was being drawn inex- ■ orably into meshing metal cogs. Men were running. The: clanking, thumping, rolling sounds were deafening. He: pulled at the scarf.
+But this was all part of the nightmare. Carmichael saw what had happened. The ends of his scarf had caught in <a id="page376"></a>the moving gears somewhere and he was being drawn inexorably into meshing metal cogs. Men were running. The: clanking, thumping, rolling sounds were deafening. He pulled at the scarf.
 
 Worth screamed, “ . . . knife! Cut it!”
 
-The warping of relative values that intoxication gives' saved Carmichael. Sober, he would have been helpless with panic. As it was, each thought was hard to capture, but clear and lucid when he finally got it. He remembered the;: shears, and he put his hand in his pocket. The blades-slipped out of their cardboard sheath, and he snipped!: through the scarf with fumbling, hasty movements.
+The warping of relative values that intoxication gives saved Carmichael. Sober, he would have been helpless with panic. As it was, each thought was hard to capture, but clear and lucid when he finally got it. He remembered the shears, and he put his hand in his pocket. The blades slipped out of their cardboard sheath, and he snipped through the scarf with fumbling, hasty movements.
 
 The white silk disappeared. Carmichael fingered the ragged edge at his throat and smiled stiffly.
 
-Mr. Peter Talley had been hoping that Carmichael! would not come back. The probability lines had shown two>: possible variants; in one,< all was well; in the other . . .1 Carmichael walked into the shop the next morning andt held out a five-dollar bill. Talley took it.
+.space
+Mr. Peter Talley had been hoping that Carmichael would not come back. The probability lines had shown two possible variants; in one, all was well; in the other . . .
 
-“Thank you. But you could have mailed me a check.”' “I could have. Only that wouldn’t have told me what IJ wanted to know.”
+Carmichael walked into the shop the next morning and held out a five-dollar bill. Talley took it.
 
-“No,” Talley said, and sighed. “You’ve decided, haven’t! you?”
+“Thank you. But you could have mailed me a check.”
+
+“I could have. Only that wouldn’t have told me what I wanted to know.”
+
+“No,” Talley said, and sighed. “You’ve decided, haven’t you?”
 
 “Do you blame me?” Carmichael asked. “Last night—do you know what happened?”
 
-“Yes ”
+“Yes.”
 
 “How?”
 
 “I might as well tell you,” Talley said. “You’d find out anyway. That’s certain, anyhow.”
 
-Carmichael sat down, lit a cigarette and nodded. “Logic. You couldn’t have arranged that little accident, by any: manner of means. Betsy Hoag decided to break our date: early yesterday morning. Before I saw you. That was the beginning of the chain of incidents that led up to the accident! Ergo, you must have known what was going to happen.”
+Carmichael sat down, lit a cigarette and nodded. “Logic. You couldn’t have arranged that little accident, by any manner of means. Betsy Hoag decided to break our date early yesterday morning. Before I saw you. That was the beginning of the chain of incidents that led up to the accident. *Ergo*, you must have known what was going to happen.”
 
 “I did know.”
 
@@ -10250,7 +10248,7 @@ Carmichael sat down, lit a cigarette and nodded. “Logic. You couldn’t have a
 
 “Mechanical. I saw that you would be crushed in the machine—”
 
-“Which implies an alterable future.”
+<a id="page377"></a>“Which implies an alterable future.”
 
 “Certainly,” Talley said, his shoulders slumping. “There are innumerable possible variants to the future. Different lines of probability. All depending on the outcome of various crises as they arise. I happen to be skilled in certain branches of electronics. Some years ago, almost by accident, I stumbled on the principle of seeing the future.”
 
@@ -10262,43 +10260,43 @@ Carmichael let smoke drift from his nostrils. He watched the blue coils through 
 
 “You follow a man’s whole life—in triplicate or quadruplicate or whatever?”
 
-“No,” Talley said. “I’ve got my device focused' so it’s sensitive to crisis curves. When those occur, I follow them :arther and see what probability paths involve the man’s safe and happy survival.”
+“No,” Talley said. “I’ve got my device focused so it’s sensitive to crisis curves. When those occur, I follow them farther and see what probability paths involve the man’s safe and happy survival.”
 
 “The sunglasses, the egg and the gloves—”
 
-Talley said, “Mr.—uh—Smith is one of my regular ffients. Whenever he passes a crisis successfully, with my lid, he comes back for another checkup. I locate his next crisis and supply him with what he needs to meet it. I gave lim the asbestos gloves. In about a month, a situation will trise where he must—under the circumstances—move a ed-hot bar of metal. He’s an artist. His hands—”
+Talley said, “Mr.—uh—Smith is one of my regular clients. Whenever he passes a crisis successfully, with my aid, he comes back for another checkup. I locate his next crisis and supply him with what he needs to meet it. I gave him the asbestos gloves. In about a month, a situation will arise where he must—under the circumstances—move a red-hot bar of metal. He’s an artist. His hands—”
 
 “I see. So it isn’t always saving a man’s life.”
 
-“Of course not,” Talley said. “Life isn’t the only vital actor. An apparently minor crisis may lead to—well, a di-orce, a neurosis, a wrong decision and the loss of undreds of lives indirectly. I insure life, health and happi-ess.”
+“Of course not,” Talley said. “Life isn’t the only vital actor. An apparently minor crisis may lead to—well, a divorce, a neurosis, a wrong decision and the loss of hundreds of lives indirectly. I insure life, health and happiness.”
 
-“You’re an altruist. Only why doesn’t the world storm our doors? Why limit your trade to a few?”
+“You’re an altruist. Only why doesn’t the world storm your doors? Why limit your trade to a few?”
 
 “I haven’t got the time or the equipment.”
 
-“More machines could be built.”
+<a id="page378"></a>“More machines could be built.”
 
-“Well,” Talley said, “most of my customers are wealthy} I must live.”
+“Well,” Talley said, “most of my customers are wealthy. I must live.”
 
-“You could read tomorrow’s stock-market reports if your wanted dough,” Carmichael said. “We get back to that old! question. If a guy has miraculous powers, why is he satis} fied to run a hole-in-the-wall store?”
+“You could read tomorrow’s stock-market reports if your wanted dough,” Carmichael said. “We get back to that old question. If a guy has miraculous powers, why is he satisfied to run a hole-in-the-wall store?”
 
 “Economic reasons. I—ah—I’m averse to gambling.”
 
-“It wouldn’t be gambling,” Carmichael pointed out. “ fjt often wonder what the vintners buy . . .’ Just what do you get out of this?”
+“It wouldn’t be gambling,” Carmichael pointed out. “I often wonder what the vintners buy . . .’ Just what *do* you get out of this?”
 
 “Satisfaction,” Talley said. “Call it that.”
 
-But Carmichael wasn’t satisfied. His mind veered from! the question and turned to the possibilities. Insurance, eh? Life, health and happiness.
+But Carmichael wasn’t satisfied. His mind veered from the question and turned to the possibilities. Insurance, eh? Life, health and happiness.
 
-“What about me? Won’t there be another crisis in my; life sometime?”
+“What about me? Won’t there be another crisis in my life sometime?”
 
-“Probably. Not necessarily one involving personal dan4 ger.”
+“Probably. Not necessarily one involving personal danger.”
 
-“Then T’m a permanent customer.”
+“Then I’m a permanent customer.”
 
 “I—don’t—”
 
-“Listen,” Carmichael said, “I’m not trying to shake your down. I’ll pay. I’ll pay plenty. I’m not rich, but I know exactly what a service like this would be worth to me. Noc worries—”
+“Listen,” Carmichael said, “I’m not trying to shake your down. I’ll pay. I’ll pay plenty. I’m not rich, but I know exactly what a service like this would be worth to me. No worries—”
 
 “It couldn’t be—”
 
@@ -10306,13 +10304,11 @@ But Carmichael wasn’t satisfied. His mind veered from! the question and turned
 
 “You’re an ordinary guy, yes,” Talley admitted. “Only—”
 
-“Why not?” Carmichael argued. “I won’t bother you. I! passed one crisis successfully, with your help. There’ll be another one due sometime. Give me what I need for that.. Charge me anything you like. I’ll get the dough somehow. Borrow it, if necessary. I won’t disturb you at all. All I ask is that you let me come in whenever I’ve passed a crisis,, and get ammunition for the next one. What’s wrong with: that?”
+“Why not?” Carmichael argued. “I won’t bother you. I passed one crisis successfully, with your help. There’ll be another one due sometime. Give me what I need for that. Charge me anything you like. I’ll get the dough somehow. Borrow it, if necessary. I won’t disturb you at all. All I ask is that you let me come in whenever I’ve passed a crisis, and get ammunition for the next one. What’s wrong with that?”
 
 “Nothing,” Talley said soberly.
 
-“Well, then. I’m an ordinary guy. There’s a girl—it’sf
-
-Betsy Hoag. I want to marry her. Settle down somewhere in the country, raise kids and have security. There’s nothing wrong with that either, is there?”
+“Well, then. I’m an ordinary guy. There’s a girl—it’s <a id="page379"></a>Betsy Hoag. I want to marry her. Settle down somewhere in the country, raise kids and have security. There’s nothing wrong with that either, is there?”
 
 Talley said, “It was too late the moment you entered this shop today.”
 
@@ -10350,9 +10346,10 @@ Carmichael smiled. “Thanks,” he said. “Thanks a lot. Do you have any idea 
 
 Looking after him, Talley smiled a wry, unhappy smile. He did not answer Carmichael’s goodbye. Not then.
 
-When the door had closed behind him, Talley fumed to the back of his shop and went through the door where the scanner was.
+When the door had closed behind him, Talley turned to the back of his shop and went through the door where the scanner was.
 
-The lapse of ten years can cover a multitude of changes. A man with the possibility of tremendous power almost within his grasp can alter, in that time, from a man who will not reach for it to a man who will—and moral values be damned.
+.space
+The lapse of ten years can cover a multitude of changes. A man with the possibility of tremendous power almost <a id="page380"></a>within his grasp can alter, in that time, from a man who will not reach for it to a man who will—and moral values be damned.
 
 The change did not come quickly to Carmichael. It speaks well for his integrity that it took ten years to work such an alteration in all he had been taught. On the day he first went into Talley’s shop there was little evil in him. But the temptation grew stronger week by week, visit by visit. Talley, for reasons of his own, was content to sit idly by, waiting for customers, smothering the inconceivable potentialities of his machine under a blanket of trivial functions. But Carmichael was not content.
 
@@ -10364,9 +10361,10 @@ Carmichael looked covetously at the eyepiece. It was window and doorway to a pow
 
 Talley did not seem to hear the careful footsteps or the creak of the door behind him. He did not stir as Carmichael lifted the gun slowly. One might think that he never guessed what was coming, or why, or from whom, as Carmichael shot him through the head.
 
+.space
 Talley sighed and shivered a little, and twisted the scanner dial. It was not the first time that the eyepiece had shown him his own lifeless body, glimpsed down some vista of probability, but he never saw the slumping of that familiar figure without feeling a breath of indescribable coolness blow backwards upon him out of the future.
 
-He straightened from the eyepiece and sat back in his chair, looking thoughtfully at a pair of rough-soled shoes lying beside him on a table. He sat quietly for a while, his eyes upon the shoes, his mind following Carmichael down the street and into the evening, and the morrow, and on towards that coming crisis which would depend on his secure footing on a subway platform as a train thundered by the place where Carmichael would be standing one day next week.
+He straightened from the eyepiece and sat back in his chair, looking thoughtfully at a pair of rough-soled shoes lying beside him on a table. He sat quietly for a while, his eyes upon the shoes, his mind following Carmichael down the street and into the evening, and the morrow, and on <a id="page381"></a>towards that coming crisis which would depend on his secure footing on a subway platform as a train thundered by the place where Carmichael would be standing one day next week.
 
 Talley had sent his messenger boy out this time for two pairs of shoes. He had hesitated long, an hour ago, between the rough-soled pair and the smooth. For Talley was a humane man, and there were many times when his job was distasteful to him. But in the end, this time, it had been the smooth-soled pair he had wrapped for Carmichael.
 
@@ -10376,15 +10374,14 @@ Carmichael, standing on a crowded subway platform, glittering with oily wetness 
 
 “Goodbye, Mr. Carmichael,” Talley murmured. It was the farewell he had not spoken when Carmichael left the shop. He spoke it regretfully, and the regret was for the Carmichael of today, who did not yet deserve that end. He was not now a melodramatic villain whose death one could watch unmoved. But the Tim Carmichael of today had atonement to make for the Carmichael of ten years ahead, and the payment must be exacted.
 
+.space
 It is not a good thing to have the power of life and death over one’s fellow humans. Peter Talley knew it was not a good thing—but the power had been put into his hands. He had not sought it. It seemed to him that the machine had grown almost by accident to its tremendous completion under his trained fingers and trained mind.
 
 At first it had puzzled him. How ought such a device to be used? What dangers, what terrible potentialities, lay in that Eye that could see through the veil of tomorrow? His was the responsibility, and it had weighed heavily upon him until the answer came. And after he knew the answer—well, the weight was heavier still. For Talley was a mild man.
 
-He could not have told anyone the real reason why he was a shopkeeper. Satisfaction, he had said to Carmichael.
+He could not have told anyone the real reason why he was a shopkeeper. Satisfaction, he had said to Carmichael. <a id="page382"></a>And sometimes, indeed, there was deep satisfaction. But at other times—at times like this—there was only dismay and humility. Especially humility.
 
-And sometimes, indeed, there was deep satisfaction. But at other times—at times like this—there was only dismay and humility. Especially humility.
-
-We have what you need. Only Talley knew that message was not for the individuals who came to his shop. The pronoun was plural, not singular. It was a message for the world—the world whose future was being carefully, lovingly reshaped under Peter Talley’s guidance.
+*We have what you need.* Only Talley knew that message was not for the individuals who came to his shop. The pronoun was plural, not singular. It was a message for the world—the world whose future was being carefully, lovingly reshaped under Peter Talley’s guidance.
 
 The main line of the future was not easy to alter. The future is a pyramid shaping slowly, brick by brick, and brick by brick Talley had to change it. There were some men who were necessary—men who could create and build—men who should be saved.
 
@@ -10398,7 +10395,7 @@ He had felt a little surer since the simile of the key had occurred to him. The 
 
 Remembering that, he leaned back in his chair and reached for an old and well-worn book. It fell open easily at a familiar passage. Peter Talley’s lips moved as he read the passage once again, in his room behind the shop on Park Avenue.
 
-“And I say also unto thee, that thou art Peter. . . . And I will give unto thee the keys of the Kingdom of Heaven. . . "
+*“And I say also unto thee, that thou art Peter. . . . And I will give unto thee the keys of the Kingdom of Heaven. . . .”*
 
 ---
 
@@ -10407,7 +10404,7 @@ absalom
 # <a id="page383"></a>Absalom
 
 .fl
-At dusk Joel Locke came home from the university where he held the chair of psychonamics. He came quietly into the house, by a side door, and stood listening, a tall, tight-lipped man of forty with a faintly sardonic mouth and cool gray eyes. He could hear the precipitron humming. That meant that Abigail Schuler, the housekeeper, was busy with her duties. Locke smiled slightly and turned toward a panel in the wall that opened at his approach.
+<span class="smallcaps">At dusk Joel</span> Locke came home from the university where he held the chair of psychonamics. He came quietly into the house, by a side door, and stood listening, a tall, tight-lipped man of forty with a faintly sardonic mouth and cool gray eyes. He could hear the precipitron humming. That meant that Abigail Schuler, the housekeeper, was busy with her duties. Locke smiled slightly and turned toward a panel in the wall that opened at his approach.
 
 The small elevator took him noiselessly upstairs.
 
@@ -10415,15 +10412,13 @@ There, he moved with curious stealth. He went directly to a door at the end of t
 
 Instantly the feeling of unsureness jolted back, freezing him where he stood. He made no sign, though his mouth tightened. He forced himself to remain quiet as he glanced around.
 
-It could have been the room of a normal twenty-year-old, not a boy of eight. Tennis rackets were heaped in a disorderly fashion against a pile of book records. The thia-minizer was turned on, and Locke automatically clicked the switch over. Abruptly he turned. The televisor screen was blank, yet he could have sworn that eyes had been watching him from it
+It could have been the room of a normal twenty-year-old, not a boy of eight. Tennis rackets were heaped in a disorderly fashion against a pile of book records. The thiaminizer was turned on, and Locke automatically clicked the switch over. Abruptly he turned. The televisor screen was blank, yet he could have sworn that eyes had been watching him from it.
 
 This wasn’t the first time it had happened.
 
-After a while Locke turned again and squatted to examine the book reels. He picked out one labeled briaff on entropic logic and turned the cylinder over in his hands,
+After a while Locke turned again and squatted to examine the book reels. He picked out one labeled <span class="smallcaps">briaff on entropic logic</span> and turned the cylinder over in his hands, <a id="page384"></a>scowling. Then he replaced it and went ont of the room, with a last, considering look at the televisor.
 
-scowling. Then he replaced it and went ont of the room, with a last, considering look at the televisor.
-
-Downstairs Abigail Schuler was fingering the Master-maid switchboard. Her prim mouth was as tight as the severe bun of gray-shot hair at the back of her neck.
+Downstairs Abigail Schuler was fingering the Mastermaid switchboard. Her prim mouth was as tight as the severe bun of gray-shot hair at the back of her neck.
 
 “Good evening,” Locke said. “Where’s Absalom?”
 
@@ -10443,19 +10438,18 @@ He started out, but Abigail coughed significantly.
 
 “He’d pine worse if I said yes. I’ve my reasons for not wanting him to study entropic logic. Do you know what it involves?”
 
-“I don’t—you know I don’t. Tm not an educated woman Brother Locke. But Absalom is bright as a button.”
+“I don’t—you know I don’t. I’m not an educated woman Brother Locke. But Absalom is bright as a button.”
 
+.space
 Locke made an impatient gesture.
 
 “You have a genius for understatement,” he said. “Bright as a button!”
 
 Then he shrugged and moved to the window, looking down at the play court below where his eight-year-old son played handball. Absalom did not look up. He seemed engrossed in his game. But Locke, watching, felt a cool, stealthy terror steal through his mind, and behind his back his hands clenched together.
 
-A boy who looked ten, whose maturity level was twenty, and yet who was still a child of eight. Not easy to handle. There were many parents just now with the same problem—something was happening to the graph curve that charts the percentage of child geniuses born in recent times.
+A boy who looked ten, whose maturity level was twenty, and yet who was still a child of eight. Not easy to handle. There were many parents just now with the same problem—something was happening to the graph curve that charts the percentage of child geniuses born in recent times. <a id="page385"></a>Something had begun to stir lazily far back in the brains of the coming generations and a new species, of a sort, was coming slowly into being. Locke knew that well. In his own time he, too, had been a child genius.
 
-Something had begun to stir lazily far back in the brains of the coming generations and a new species, of a sort, was coming slowly into being. Locke knew that well. In his own time he, too, had been a child genius.
-
-Other parents might meet the problem in other ways, he thought stubbornly. Not himself. He knew what was best for Absalom. Other parents might send their genius children to one of the creches where they could develop among their own kind. Not Locke.
+Other parents might meet the problem in other ways, he thought stubbornly. Not himself. He *knew* what was best for Absalom. Other parents might send their genius children to one of the crèches where they could develop among their own kind. Not Locke.
 
 “Absalom’s place is here,” he said aloud. “With me, where I can—” He caught the housekeeper’s eye and shrugged again, irritably, going back to the conversation that had broken off. “Of course he’s bright. But not bright enough yet to go to Baja California and study entropic logic. Entropic logic! It’s too advanced for the boy. Even you ought to realize that. It isn’t like a lollypop you can hand the kid—first making sure there’s castor oil in the bathroom closet. Absalom’s immature. It would actually be dangerous to send him to the Baja California University now to study with men three times his age. It would involve mental strain he isn’t fit for yet. I don’t want him turned into a psychopath.”
 
@@ -10469,7 +10463,7 @@ The housekeeper looked at him sharply, opened her thin lips to speak, and then c
 
 “Don’t try to interfere in things you don’t understand,” Locke said. “I tell you, I know what’s best for Absalom. He’s in the same place I was thirty-odd years ago. Who could know better? Call him in, will you? I’ll be in my study.”
 
-Abigail watched his retreating back, a pucker between her brows. It was hard to know what was best. The mores of the day demanded rigid good conduct, but sometimes a person had trouble deciding in her own mind what was the right thing to do. In the old days, now, after the atomic wars, when license ran riot and anybody could do anything he pleased, life must have been easier. Nowadays, in the violent backswing to a Puritan culture, you were expected to think twice and search your soul before you did a doubtful thing.
+Abigail watched his retreating back, a pucker between her brows. It was hard to know what was best. The mores <a id="page386"></a>of the day demanded rigid good conduct, but sometimes a person had trouble deciding in her own mind what was the right thing to do. In the old days, now, after the atomic wars, when license ran riot and anybody could do anything he pleased, life must have been easier. Nowadays, in the violent backswing to a Puritan culture, you were expected to think twice and search your soul before you did a doubtful thing.
 
 Well, Abigail had no choice this time. She clicked over the wall microphone and spoke into it.
 
@@ -10485,59 +10479,53 @@ In his study Locke stood quiet for a moment, considering. Then he reached for th
 
 He sat down before his private visor. His hands moved deftly.
 
-“Get me Dr. Ryan, the Wyoming Quizkid Creche. Joel Locke calling.”
+“Get me Dr. Ryan, the Wyoming Quizkid Crèche. Joel Locke calling.”
 
 Idly as he waited he reached out to take an old-fashioned cloth-bound book from a shelf of antique curiosa. He read:
 
+.fl.quote
 But Absalom sent spies throughout all the tribes of Israel, saying, As soon as ye hear the sound of the trumpet, then ye shall say, Absalom reigneth in Hebron. . . .
 
+.space
 “Brother Locke?” the televisor asked.
 
 The face of a white-haired, pleasant-featured man showed on the screen. Locke replaced the book and raised his hand in greeting.
 
 “Dr. Ryan. I’m sorry to keep bothering you.”
 
-“That’s all right,” Ryan said. “I’ve plenty of time. I’m supposed to be supervisor at the Creche, but the kids are running it to suit themselves.” He chuckled. “How’s Absalom?”
+“That’s all right,” Ryan said. “I’ve plenty of time. I’m supposed to be supervisor at the Crèche, but the kids are running it to suit themselves.” He chuckled. “How’s Absalom?”
 
-“There’s a limit,” Locke said sourly. “I’ve given the kid his head, outlined a broad curriculum, and now he wants to study entropic logic. There are only two universities that
+“There’s a limit,” Locke said sourly. “I’ve given the kid his head, outlined a broad curriculum, and now he wants to study entropic logic. There are only two universities that <a id="page387"></a>handle the subject, and the nearest’s in Baja California.”
 
-! handle the subject, and the nearest’s in Baja California.”
+“He could commute by copter, couldn’t he?” Ryan asked, but Locke grunted disapproval.
 
-“He could commute by copter, couldn’t he?” Ryan i asked, but Locke grunted disapproval.
-
-“Take too long. Besides, one of the requirements is in-| boarding, under a strict regime. The discipline, mental and I physical, is supposed to be necessary in order to master en-| tropic logic. Which is spinach. I got the rudiments at home, though I had to use the tri-disney to visualize it.”
+“Take too long. Besides, one of the requirements is in-boarding, under a strict regime. The discipline, mental and physical, is supposed to be necessary in order to master entropic logic. Which is spinach. I got the rudiments at home, though I had to use the tri-disney to visualize it.”
 
 Ryan laughed.
 
 “The kids here are taking it up. Uh—are you sure you understood it?”
 
-“Enough, yeah. Enough to realize it’s nothing for a kid | to study until his horizons have expanded.”
+“Enough, yeah. Enough to realize it’s nothing for a kid to study until his horizons have expanded.”
 
-“We’re having no trouble with it,” the doctor said.
+“We’re having no trouble with it,” the doctor said. “Don’t forget that Absalom’s a genius, not an ordinary youngster.”
 
-I “Don’t forget that Absalom’s a genius, not an ordinary j youngster.”
+“I know. I know my responsibility, too. A normal home environment has to be maintained to give Absalom some sense of security—which is one reason I don’t want the boy to live in Baja California just now. I want to be able to protect him.”
 
-“I know. I know my responsibility, too. A normal home j environment has to be maintained to give Absalom some S sense of security—which is one reason I don’t want the boy : to live in Baja California just now. I want to be able to i protect him.”
+“We’ve disagreed on that point before. All the quizkids are pretty self-sufficient, Locke.”
 
-“We’ve disagreed on that point before. All the quizkids i are pretty self-sufficient, Locke.”
+“Absalom’s a genius, and a child. Therefore he’s lacking in a sense of proportion. There are more dangers for him to avoid. I think it’s a grave mistake to give the quizkids their heads and let them do what they like. I refused to ! send Absalom to a Crèche for an excellent reason. Putting all the boy geniuses in a batch and letting them fight it out. Completely artificial environment.”
 
-“Absalom’s a genius, and a child. Therefore he’s lacking in a sense of proportion. There are more dangers for him to avoid. I think it’s a grave mistake to give the quizkids their heads and let them do what they like. I refused to ! send Absalom to a Creche for an excellent reason. Putting all the boy geniuses in a batch and letting them fight it out.
-
-; Completely artificial environment.”
-
-“I’m not arguing,” Ryan said. “It’s your business. Apparently you’ll never admit that there’s a sine curve of geniuses these days. A steady increase. In another genera-| tion—”
+“I’m not arguing,” Ryan said. “It’s your business. Apparently you’ll never admit that there’s a sine curve of geniuses these days. A steady increase. In another generation—”
 
 “I was a child genius myself, but I got over it,” Locke j said irritably. “I had enough trouble with my father. He was a tyrant, and if I hadn’t been lucky, he’d have managed to warp me psychologically way out of line. I adjusted, but I had trouble. I don’t want Absalom to have that trouble. That’s why I’m using psychonamics.”
 
 “Narcosynthesis? Enforced hypnotism?”
 
-“It’s not enforced,” Locke snapped. “It’s a valuable
-
-mental catharsis. Under hypnosis, he tells me everything that’s on his mind, and I can help him.”
+“It’s not enforced,” Locke snapped. “It’s a valuable <a id="page388"></a>mental catharsis. Under hypnosis, he tells me everything that’s on his mind, and I can help him.”
 
 “I didn’t know you were doing that,” Ryan said slowly. “I’m not at all sure it’s a good idea.”
 
-“I don’t tell you how to run your Creche.”
+“I don’t tell you how to run your Crèche.”
 
 “No. But the kids do. A lot of them are smarter than I am.”
 
@@ -10565,19 +10553,18 @@ And, for some reason, the boy had been trying to evade the hypnotic rapports lat
 
 Thoughts moved chaotically through Locke’s mind. He forgot that Absalom was waiting for him, and remembered only when Abigail’s voice, on the wall transmitter, announced the evening meal.
 
-At dinner Abigail Schuler sat like Atropos between father and son, ready to clip the conversation whenever it did not suit her. Locke felt the beginnings of a long-standing irritation at Abigail’s attitude that she had to protect Absa-
+.space
+At dinner Abigail Schuler sat like Atropos between father and son, ready to clip the conversation whenever it did not suit her. Locke felt the beginnings of a long-standing irritation at Abigail’s attitude that she had to protect <a id="page389"></a>Absalom against his father. Perhaps conscious of that, Locke himself finally brought up the subject of Baja California.
 
-I lom against his father. Perhaps conscious of that, Locke i himself finally brought up the subject of Baja California.
-
-“You’ve apparently been studying the entropic logic the-! sis.” Absalom did not seem startled. “Are you convinced I yet that it’s too advanced for you?”
+“You’ve apparently been studying the entropic logic thesis.” Absalom did not seem startled. “Are you convinced yet that it’s too advanced for you?”
 
 “No, Dad,” Absalom said. “I’m not convinced of that.”
 
-“The rudiments of calculus might seem easy to a youngster. But when he got far enough into it. . .1 went !' over that entropic logic, son, through the entire book, and ! it was difficult enough for me. And I’ve a mature mind.”
+“The rudiments of calculus might seem easy to a youngster. But when he got far enough into it. . . I went over that entropic logic, son, through the entire book, and it was difficult enough for me. And I’ve a mature mind.”
 
-“I know you have. And I know I haven’t, yet. But I still ! don’t think it would be beyond me.”
+“I know you have. And I know I haven’t, yet. But I still don’t think it would be beyond me.”
 
-“Here’s the thing,” Locke said. “You might develop psy-; chotic symptoms if you studied that thing, and you might | not be able to recognize them in time. If we could have a rapport every night, or every other night, while you were studying—”
+“Here’s the thing,” Locke said. “You might develop psychotic symptoms if you studied that thing, and you might not be able to recognize them in time. If we could have a rapport every night, or every other night, while you were studying—”
 
 “But it’s in Baja California!”
 
@@ -10591,7 +10578,7 @@ I lom against his father. Perhaps conscious of that, Locke i himself finally bro
 
 “You must let me be the judge of that, son.”
 
-“Maybe,” Absalom said. “I wish I’d gone to a quizkid creche, though.”
+“Maybe,” Absalom said. “I wish I’d gone to a quizkid crèche, though.”
 
 “Aren’t you happy here?” Abigail asked, hurt, and the boy gave her a quick, warm look of affection.
 
@@ -10599,11 +10586,11 @@ I lom against his father. Perhaps conscious of that, Locke i himself finally bro
 
 “You’d be a lot less happy with dementia praecox,” Locke said sardonically. “Entropic logic, for instance, presupposes a grasp of temporal variations being assumed for problems involving relativity.”
 
-“Oh, that gives me a headache,” Abigail said. “And if you’re so worried about Absalom’s overtraining his mind, you shouldn’t talk to him like that.” She pressed buttons and slid the cloisonne metal dishes into the compartment, I “Coffee Brother Locke . . . milk, Absalom . . . and I’ll take tea.”
+<a id="page390"></a>“Oh, that gives me a headache,” Abigail said. “And if you’re so worried about Absalom’s overtraining his mind, you shouldn’t talk to him like that.” She pressed buttons and slid the cloisonné metal dishes into the compartment. “Coffee Brother Locke . . . milk, Absalom . . . and I’ll take tea.”
 
-Locke winked at his son, who merely looked solemn. Abigail rose with her teacuo and headed toward the fireplace. Seizing the little hearth broom, she whisked away a few ashes, relaxed amid cushions, and warmed her skinny ankles by the wood fire. Locke patted back a yawn.
+Locke winked at his son, who merely looked solemn. Abigail rose with her teacup and headed toward the fireplace. Seizing the little hearth broom, she whisked away a few ashes, relaxed amid cushions, and warmed her skinny ankles by the wood fire. Locke patted back a yawn.
 
-“Until we settle this argument, son, matters must stand. Don’t tackle that book on entropic logic again. Or anything else on the subject. RUM?”
+“Until we settle this argument, son, matters must stand. Don’t tackle that book on entropic logic again. Or anything else on the subject. Right?”
 
 There was no answer.
 
@@ -10627,11 +10614,9 @@ He went out.
 
 “Of course he is, Abbie,” the boy agreed. But he remained thoughtful.
 
-The next day Locke went through his classes in an absent-minded fashion and, at noon, he televised Dr. Ryan at the Wyoming Quizkid Creche. Ryan seemed entirely too casual and noncommittal. He said he had asked the quiz-kids if they had been communicating with Absalom, and they had said no.
+The next day Locke went through his classes in an absent-minded fashion and, at noon, he televised Dr. Ryan at the Wyoming Quizkid Crèche. Ryan seemed entirely too casual and noncommittal. He said he had asked the quiz-kids if they had been communicating with Absalom, and they had said no.
 
-“But they’ll lie at the drop of a hat, of course, if they
-
-think it advisable,” Ryan added, with inexplicable amusement.
+“But they’ll lie at the drop of a hat, of course, if they <a id="page391"></a>think it advisable,” Ryan added, with inexplicable amusement.
 
 “What’s so funny?” Locke inquired.
 
@@ -10639,9 +10624,10 @@ think it advisable,” Ryan added, with inexplicable amusement.
 
 “Are you serious?”
 
+.space
 Ryan sobered.
 
-“I’ve a tremendous respect for the quizkids. And I think you’re making a very grave mistake in the way you’re handling your son. I was in your house once, a year ago. It’s your house. Only one room belongs to Absalom. He can’t leave any of his possessions around anywhere else. You’re dominating him tremendously.”
+“I’ve a tremendous respect for the quizkids. And I think you’re making a very grave mistake in the way you’re handling your son. I was in your house once, a year ago. It’s *your* house. Only one room belongs to Absalom. He can’t leave any of his possessions around anywhere else. You’re dominating him tremendously.”
 
 “I’m trying to help him.”
 
@@ -10653,7 +10639,7 @@ Ryan sobered.
 
 Locke glared at the screen. “What the devil do you mean?”
 
-“Just be careful,” Ryan said. “I believe in the mutant theory, after running this Creche for fifteen years.”
+“Just be careful,” Ryan said. “I believe in the mutant theory, after running this Crèche for fifteen years.”
 
 “I was a child genius myself,” Locke repeated.
 
@@ -10663,9 +10649,7 @@ Locke glared at the screen. “What the devil do you mean?”
 
 “I thought so. Mutations take time. The theory is that the transition is taking place right now, from homo sapiens to homo superior.”
 
-“I know. It’s logical enough. Each generation of mutations—this dominant mutation at least—taking another step forward till homo superior is reached. What that will
-
-be—”
+“I know. It’s logical enough. Each generation of mutations—this dominant mutation at least—taking another <a id="page392"></a>step forward till homo superior is reached. What that will be—”
 
 “I don’t think we’ll ever know,” Ryan said quietly. “I don’t think we’d understand. How long will it take, I wonder? The next generation? I don’t think so. Five more generations, or ten or twenty? And each one taking another step, realizing another buried potentiality of homo, until the summit is reached. Superman, Joel.”
 
@@ -10675,7 +10659,7 @@ be—”
 
 “Good Lord! Don’t you suppose I know my own son?”
 
-“I won’t answer that,” Ryan said. “I’m certain that I don’t know all there is to know about the quizkids in my Creche. Beltram, the Denver Creche supervisor, tells me the same thing. These quizkids are the next step in the mutation. You and I are members of a dying species, Brother Locke.”
+“I won’t answer that,” Ryan said. “I’m certain that I don’t know all there is to know about the quizkids in my Crèche. Beltram, the Denver Crèche supervisor, tells me the same thing. These quizkids are the next step in the mutation. You and I are members of a dying species, Brother Locke.”
 
 Locke’s face changed. Without a word he clicked off the televisor.
 
@@ -10683,19 +10667,25 @@ The bell was ringing for his next class. But Locke stayed motionless, his cheeks
 
 Presently, his mouth twisted in a curiously unpleasant smile, he nodded and turned from the televisor . . .
 
-He got home at five. He came in quietly, by the side entrance, and took the elevator upstairs. Absalom’s door was closed, but voices were coming through it faintly. Locke listened for a time. Then he rapped sharply on the panel. “Absalom. Come downstairs. I want to talk to you.” In the living room he told Abigail to stay out for a while. With his back to the fireplace, he waited until Absalom came.
+He got home at five. He came in quietly, by the side entrance, and took the elevator upstairs. Absalom’s door was closed, but voices were coming through it faintly. Locke listened for a time. Then he rapped sharply on the panel.
 
+“Absalom. Come downstairs. I want to talk to you.”
+
+In the living room he told Abigail to stay out for a while. With his back to the fireplace, he waited until Absalom came.
+
+.space.quote
 The enemies of my lord the king, and all that rise against thee to do thee hurt, be as that young man is. . . .
 
+.space
 The boy entered without obvious embarrassment. He came forward and he faced his father, the boy-face calm and untroubled. He had poise, Locke saw, no doubt of that.
 
-“I overheard some of your conversation, Absalom,” Locke said.
+<a id="page393"></a>“I overheard some of your conversation, Absalom,” Locke said.
 
 “It’s just as well,” Absalom said coolly. “I’d have told you tonight anyway. I’ve got to go on with that entropic course.”
 
 Locke ignored that. “Who were you vising?”
 
-“A boy I know. Malcolm Roberts, in the Denver quizkid Creche.”
+“A boy I know. Malcolm Roberts, in the Denver quizkid Crèche.”
 
 “Discussing entropic logic with him, eh? After what I’d told you?”
 
@@ -10709,15 +10699,16 @@ Locke put his hands behind him and interlaced his fingers.
 
 “This has nothing to do with morals.”
 
-“It has, though. And with ethics. Many of the youngsters—younger than I—at the quizkid creches are studying entropic logic. It hasn’t harmed them. I must go to a creche, or to Baja California. I must.”
+“It has, though. And with ethics. Many of the youngsters—younger than I—at the quizkid crèches are studying entropic logic. It hasn’t harmed them. I must go to a creche, or to Baja California. I must.”
 
+.space
 Locke bent his head thoughtfully.
 
 “Wait a minute,” he said. “Sorry, son. I got emotionally tangled for a moment. Let’s go back on the plane of pure logic.”
 
 “All right,” Absalom said, with a quiet, imperceptible withdrawal.
 
-‘Tin convinced that that particular study might be dangerous for you. I don’t want you to be hurt. I want you to have every possible opportunity, especially the ones I never had.”
+“I’m convinced that that particular study might be dangerous for you. I don’t want you to be hurt. I want you to have every possible opportunity, especially the ones I never had.”
 
 “No,” Absalom said, a curious note of maturity in his high voice. “It wasn’t lack of opportunity. It was incapability.”
 
@@ -10727,7 +10718,7 @@ Locke bent his head thoughtfully.
 
 “Of private matters?”
 
-“They’re of my race,” Absalom said. “You’re not. And please don’t talk about filial love. You broke that law yourself long ago.”
+“They’re of my race,” Absalom said. “You’re not. And <a id="page394"></a>please don’t talk about filial love. You broke that law yourself long ago.”
 
 “Keep talking,” Locke said quietly, his mouth tight. “But make sure it’s logical.”
 
@@ -10737,7 +10728,7 @@ Locke bent his head thoughtfully.
 
 The fire was too hot. Locke took a step forward from the hearth. Absalom made a slight movement of withdrawal. Locke looked at him intently.
 
-“It is a mutation,” the boy said. “Not the complete one, but Grandfather was one of the first steps. You, too—further along than he did. And I’m further than you. My children will be closer toward the ultimate mutation. The only psychonamic experts worth anything are the child geniuses of your generation.”
+“It *is* a mutation,” the boy said. “Not the complete one, but Grandfather was one of the first steps. You, too—further along than he did. And I’m further than you. My children will be closer toward the ultimate mutation. The only psychonamic experts worth anything are the child geniuses of your generation.”
 
 “Thanks.”
 
@@ -10745,25 +10736,21 @@ The fire was too hot. Locke took a step forward from the hearth. Absalom made a 
 
 Locke started to laugh. “What about logic now?”
 
-The boy swallowed. “It is logic. Once you were convinced that the mutation was cumulative, you couldn’t bear to think I’d displace you. It’s a basic psychological warp in you. You had the same thing with Grandfather, in a different way. That’s why you turned to psychonamics, where you were a small god, dragging out the secret minds of your students, molding their brains as Adam was molded. You’re afraid that I’ll outstrip you. And I will.”
+The boy swallowed. “It *is* logic. Once you were convinced that the mutation was cumulative, you couldn’t bear to think I’d displace you. It’s a basic psychological warp in you. You had the same thing with Grandfather, in a different way. That’s why you turned to psychonamics, where you were a small god, dragging out the secret minds of your students, molding their brains as Adam was molded. You’re afraid that I’ll outstrip you. And I will.”
 
 “That’s why I let you study anything you wanted, I suppose?” Locke asked. “With this exception?”
 
-“Yes, it is. A lot of child geniuses work so hard they bum themselves out and lose their mental capacities entirely. You wouldn’t have talked so much about the danger if—under these circumstances—it hadn’t been the one thing paramount in your mind. Sure you gave me my head. And, subconsciously, you were hoping I would burn myself out, so I wouldn’t be a possible rival any more.”
+“Yes, it is. A lot of child geniuses work so hard they bum themselves out and lose their mental capacities entirely. You wouldn’t have talked so much about the danger if—under these circumstances—it hadn’t been the one thing paramount in your mind. Sure you gave me my head. And, subconsciously, you were hoping I *would* burn myself out, so I wouldn’t be a possible rival any more.”
 
 “I see.”
 
-“You let me study math, plane geometry, calculus, non-Euclidean, but you kept pace with me. If you didn’t know
-
-the subject already, you were careful to bone up on it, to assure yourself that it was something you could grasp. You made sure I couldn’t outstrip you, that I wouldn’t get any knowledge you couldn’t get. And that’s why you wouldn’t let me take entropic logic.”
+“You let me study math, plane geometry, calculus, non-Euclidean, but you kept pace with me. If you didn’t know <a id="page395"></a>the subject already, you were careful to bone up on it, to assure yourself that it was something you *could* grasp. You made sure I couldn’t outstrip you, that I wouldn’t get any knowledge you couldn’t get. And that’s why you wouldn’t let me take entropic logic.”
 
 There was no expression on Locke’s face.
 
 “Why?” he asked coldly.
 
-“You couldn’t understand it yourself,” Absalom said.
-
-! “You tried it, and it was beyond you. You’re not flexible. Your logic isn’t flexible. It’s founded on the fact that a second-hand registers sixty seconds. You’ve lost the sense of wonder. You’ve translated too much from abstract to concrete. I can understand entropic logic. I can understand it!”
+“You couldn’t understand it yourself,” Absalom said. “You tried it, and it was beyond you. You’re not flexible. Your logic isn’t flexible. It’s founded on the fact that a second-hand registers sixty seconds. You’ve lost the sense of wonder. You’ve translated too much from abstract to concrete. I *can* understand entropic logic. I can understand it!”
 
 “You’ve picked this up in the last week,” Locke said.
 
@@ -10785,11 +10772,11 @@ Absalom swallowed again, but said nothing. Locke rose a little higher, looking d
 
 He walked to the door. He turned.
 
-“I’m going to prove to you that you’re my inferior,” he said coldly and quietly. “You’re going to admit it to me.”
+<a id="page396"></a>“I’m going to prove to you that you’re my inferior,” he said coldly and quietly. “You’re going to admit it to me.”
 
 Absalom said nothing.
 
-Locke went upstairs. He touched the switch on his bureau, reached into the drawer, and withdrew an elastic lu-cite belt. He drew its cool, smooth length through his fingers once. Then he turned to the dropper again.
+Locke went upstairs. He touched the switch on his bureau, reached into the drawer, and withdrew an elastic lucite belt. He drew its cool, smooth length through his fingers once. Then he turned to the dropper again.
 
 His lips were white and bloodless by now.
 
@@ -10829,9 +10816,9 @@ Abigail’s breath came out in a long, shuddering sigh.
 
 “Please, Abbie,” he coaxed. “You’ll faint or something. Lie down for a bit. It’s all right, really.”
 
-At last she took the dropper upstairs. Absalom, with a thoughtful glance at his father, went to the televisor.
+<a id="page397"></a>At last she took the dropper upstairs. Absalom, with a thoughtful glance at his father, went to the televisor.
 
-He called the Denver Creche. Briefly he outlined the situation.
+He called the Denver Crèche. Briefly he outlined the situation.
 
 “What had I better do, Malcolm?”
 
@@ -10839,7 +10826,7 @@ He called the Denver Creche. Briefly he outlined the situation.
 
 “I have it. It won’t hurt him?”
 
-“He’ll live. He’s psychotically warped already. This will just give it a different twist, one that’s safe for you. It’s projection. He’ll externalize all his wishes, feelings, and so forth. On you. He’ll get his pleasure only out of what you do, but he won’t be able to control you. You know the psy-chonamic key of his brain. Work with the frontal lobe chiefly. Be careful of Broca’s area. We don’t want aphasia. He must be made harmless to you, that’s all. Any killing would be awkward to handle. Besides, I suppose you wouldn’t want that.”
+“He’ll live. He’s psychotically warped already. This will just give it a different twist, one that’s safe for you. It’s projection. He’ll externalize all his wishes, feelings, and so forth. On you. He’ll get his pleasure only out of what *you* do, but he won’t be able to control you. You know the psy-chonamic key of his brain. Work with the frontal lobe chiefly. Be careful of Broca’s area. We don’t want aphasia. He must be made harmless to you, that’s all. Any killing would be awkward to handle. Besides, I suppose you wouldn’t want that.”
 
 “No,” Absalom said. “H-he’s my father.”
 
@@ -10847,13 +10834,14 @@ He called the Denver Creche. Briefly he outlined the situation.
 
 Absalom turned toward the unconscious figure on the floor.
 
+.space
 For a long time the world had been shadowy now. Locke was used to it. He could still fulfill his ordinary functions, so he was not insane, in any sense of the word.
 
 Nor could he tell the truth to anyone. They had created a psychic bloc. Day after day he went to the university and taught psychonamics and came home and ate and waited in hopes that Absalom would call him on the televisor.
 
 And when Absalom called, he might condescend to tell something of what he was doing in Baja California. What he had accomplished. What he had achieved. For those things mattered now. They were the only things that mattered. The projection was complete.
 
-Absalom was seldom forgetful. He was a good son. He called daily, though sometimes, when work was pressing, he had to make the call short. But Joel Locke could always work at his immense scrapbooks, filled with clippings and photographs about Absalom. He was writing Absalom’s biography, too.
+Absalom was seldom forgetful. He was a good son. He called daily, though sometimes, when work was pressing, he had to make the call short. But Joel Locke could always work at his immense scrapbooks, filled with clippings and <a id="page398"></a>photographs about Absalom. He was writing Absalom’s biography, too.
 
 He walked otherwise through a shadow world, existing in flesh and blood, in realized happiness, only when Absalom’s face appeared on the televisor screen. But he had not forgotten anything. He hated Absalom, and hated the horrible, unbreakable bond that would forever chain him to his own flesh—the flesh that was not quite his own, but one step further up the ladder of the new mutation.
 
