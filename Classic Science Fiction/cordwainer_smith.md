@@ -246,171 +246,34 @@ contents
 
 timeline
 
-A.D.
+# <a id="pageviii"></a>Timeline from THE INSTRUMENTALITY OF MANKIND
 
-STORIES
-
-EVENTS
-
-2,000 ► ► ►
-
-Rogov
-
-► ► 3,000 > ►►►►►►►►
-
-I
-
-War No. 814
-
-> 4,000 >►►►► 8,000 ►
-
-* Queen of tho
-
-Afternoon
-
-Mark
-
-Elf
-
-Forgotten Fir
-
-rst Age of Space
-
-The Ancient Wan; culminating In the collapse of all nations save China. Retreat of the true men Into Isolated cities, with most of Earth left to Beasts manshonyaggers and Unforgiven
-
-Advent of the Vomacts and the return of vitality to mankind Rule of the Jwindz succeeded by that of tho Instrumentality
-
-Timeline from THE INSTRUMENTALITY OF MANKIND
-
-A.D.
-
-9,000 >>>»>>>>>10,000
-
-STORIES
-
-i
-
-I
-
-The Game of Rat and Dragon* The Burning of the Brain*
-
-From Gustible’s Planet
-
-EVENTS
-
-Age of Pianoforming. Settlement of thousands of worlds, compared to 200 by sailship
-
-Stabilization of Utopia. Life spans standardized at 400 years. Programming of embryos, growing use of robots, underpeople
-
-1<44444<444<44 444444444444444444444444
-
-HO.
-
-14,000 >>>»>>>>>>>► 15,000 ►>►»►>►►►>►►►►►►
-
-I
-
-I
-
-STORIES The Dead Lady of
-
-Clown Town*
-
-Under Old Earth* Drunkboat
-
-44444444444444444444444444444444444444
-
-EVENTS
-
-Martyrdom of D’Joait, rebirth of old strong Religion. Founding of line of Jestocost
-
-Appearance of Lady Alice More, partner to Lord Jestocost in the Rediscovery of Man. Holy Insurgency. Visions from space 3
-
-•Stories In this collection.
-
-l	I
-
-Scanners Live in Vain* When the The Lady Who Sailed People The Soul*	Fell
-
-I	I
-
-Fall of China Discovery Of Stroon,
-
-
-
-Second Age of Space. Earth repopulated. Expansion to the nearer stars. Survivors of old Paradise VII colony settle Old North
-
-Australia.
-
-8,000 ►►►►►►►► >
-
-Think Blue, Count Two
-
-The Colonel Came Back from Nothing at All
-
-Discovery of Pianoforming,
-
-Early signs of anti-Utopia
-
+.fl
 Compiled by J. J. Pierce
 
-&
+| A.D.   | STORIES                                                      | EVENTS                                                       |
+| ------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
+| 2,000  | No, No, Not Rogov                                            | Forgotten First Age of Space                                 |
+| 3,000  | War No. 81-Q                                                 | The Ancient Warrs, culminating In the collapse of all nations save China. Retreat of the true men Into Isolated cities, with most of Earth left to Beasts, manshonyaggers and Unforgiven. |
+| 4,000  | Mark Elf                                                     | Advent of the Vomacts and the return of vitality to mankind Rule of the Jwindz succeeded by that of the Instrumentality. |
+| 5,000  | Queen of the Afternoon                                       |                                                              |
+| 6,000  | Scanners Live in Vain[^1]<br />The Lady Who Sailed The Soul[^1] | Second Age of Space. Earth repopulated. Expansion to the nearer stars. Survivors of old Paradise VII colony settle Old North Australia. |
+| 7,000  | When the People Fell                                         | Fall of China, Discovery of Stroon.                          |
+| 8,000  |                                                              | Discover of Planoforming, Early Signs of anti-Utopia.        |
+| 9,000  | The Game of Rat and Dragon[^1]<br />The Burning of the Brain[^1] | Age of Planoforming. Settlement of thousands of worlds, compared to 200 by sailship. |
+| 10,000 | From Gustible’s Planet                                       | Stabilization of Utopia. Life span standardized at 400 years. Programming of embryos, growing use of robots, underpeople. |
+| 11,000 |                                                              | Possible appearance of Daimoni. Adaptation of men to strange worlds like Viola Siderea. |
+| 12.000 | Himself in Anachron(?)                                       |                                                              |
+| 13,000 | The Crima and the Glory of Commander Suzdal[^1]<br />Golden the Ship Was - Oh! Oh! Oh![^1] | Ascendency of the Bright Empire and other potential rivals to the Instrumentality. |
+| 14,000 | The Dead Lady of Clown Town[^1]                              | Martyrdom of D’Joan, rebirth of old strong Religion. Founding of line of Jestocost. |
+| 15,000 | Under Old Earth[^1]<br />Drunkboat                           | Appearance of Lady Alice More, partner to Lord Jestocost in the Rediscovery of Man. Holy Insurgency. Visions from space 3. |
+| 16,000 | Mother Hitton’s Littul Kittons[^1]<br />Alpha Ralpha Boulevard[^1]<br />The Ballad of Lost C’Mell[^1]<br />Norstilia<br />A Planet Named Shayol[^1] | Civil rights for undepeople. Odyssey of Rod McBan. Spread of Rediscovery of Man. |
+|        | Cashier O’Neill Series:<br />On the Gem Planet<br />On the Storm Planet<br />On the Sand Planet<br />Three to a Given Star | Embargo on religion.                                         |
+|        | Projected series: The Lords of the Afternoon                 | Common destiny of men and under-people; religious climax.    |
 
+<a id="pageix"></a>Note: With Smith’s own notebooks lost, chronology is largely a matter of guesswork, based on internal evidence. But the order of stories and surrounding events can be fairly well established.
 
-
-► > 11,000 > ► > ► ► ► > ► ► 12,000 ► ► >
-
-I
-
-Himself in Anachron
-
-m
-
-Possible appearance of
-
-Daimoni. Adaptation of men to strange worlds
-
-like Viola Siderea
-
-13,000 ►►►►►►►►►►►>►► »
-
-The Crime and the Glory of Commander Suzdal*
-
-Gojden the Ship Was-Oh! Oh! Oh!*
-
-Ascendancy of the Bright Empire and other potential rivals to the Instrumentality
-
-444444444444444444444444444444444444444444k
-
-
-
-Cashier O’Neill Seriess On the Gem Planet On the Storm Planet On the Sand Planet Three to a Given Star
-
-Embargo on religion
-
-I
-
-Mother Hitton’s Uttul Kittons*
-
-Alpha Ralpha Boulevard* The Ballad of Lost C’mell*
-
-Norstrilla
-
-A Planet Named Shayol*
-
-Civil rights for underpeople.
-
-Odyssey of Rod McBan. Spread of Rediscovery
-
-of Man
-
-Projected series; Th@ Lords of the Afternoon
-
-Common destiny of men and under-people; religious climax
-
-14444444444444444444444444444444444444444
-
-Note: With Smith’s own notebooks lost, chronology is largely a matter of guesswork, based on internal evidence. But the order of stories and surrounding events can be fairly well established
+[^1]: Stories in this collection.
 
 ---
 
@@ -427,166 +290,109 @@ But “Scanners Live in Vain” was a story that refused to die, and its republi
 
 Today, he is recognized as one of the most creative SF writers of modem times. But, paradoxically, he is one of the least known or understood. Until shortly before his death, his very identity was a closely guarded secret.
 
-Not that Dr. Paul Myron Anthony Linebarger (1913-66) was ashamed of science fiction. He was proud of the field, and had even boasted once to the Baltimore Sun that SF had attracted more Ph.D.’s than any other branch of fiction.
+Not that Dr. Paul Myron Anthony Linebarger (1913-66) was ashamed of science fiction. He was proud of the field, and had even boasted once to the *Baltimore Sun* that SF had attracted more Ph.D.’s than any other branch of fiction.
 
-But he was a sensitive, emotional writer—and reluctant to become involved with his readers—to be forced to
+But he was a sensitive, emotional writer—and reluctant to become involved with his readers—to be forced to “explain” himself in a way that might destroy the spontaneity of his work.
 
-“explain” himself in a way that might destroy the sj taneity of his work.
-
-Beyond that, he probably enjoyed being a man of lystery, as elusive as some of the allusions in his stories. Smith was a myth maker in science fiction, and per-
-
-haps it takes a somewhat mythical figure to create true yths.
+Beyond that, he probably enjoyed being a man of mystery, as elusive as some of the allusions in his stories. Smith was a mythmaker in science fiction, and <a id="pagexii"></a>perhaps it takes a somewhat mythical figure to create true myths.
 
 A new acquaintance unsure of the number of syllables in Dr. Linebarger’s name would be answered by a significant gesture to the three Chinese characters on his tie. Only later would he learn the characters stood for Lin Bah Loh, or “Forest of Incandescent Bliss”—the name given him as godson to Sun Yat Sen, founder of the Chinese Republic.
 
-Dr. Linebarger’s life was certainly several cuts above the ordinary. At the age of seventeen, he negotiated a silver loan for China on behalf of his father—Sun’s legal advisor and one of the financiers of the Revolution of 1911. He later became a colonel in U.S. Army Intelligence, despite partial blindness and general ill health —he once shocked guests at a dinner party by downing a “cocktail” of hydrochloric acid to aid his digestion.
+Dr. Linebarger’s life was certainly several cuts above the ordinary. At the age of seventeen, he negotiated a silver loan for China on behalf of his father—Sun’s legal advisor and one of the financiers of the Revolution of 1911. He later became a colonel in U.S. Army Intelligence, despite partial blindness and general ill health—he once shocked guests at a dinner party by downing a “cocktail” of hydrochloric acid to aid his digestion.
 
-Although bora in Milwaukee—his father wanted to be sure that as a natural-bom citizen his son would be eligible for the presidency—Linebarger spent his formative years in Japan, China, France and Germany. By the time he grew up, he knew six languages and had become intimate with several cultures, both Oriental and Occidental.
+Although born in Milwaukee—his father wanted to be sure that as a natural-bom citizen his son would be eligible for the presidency—Linebarger spent his formative years in Japan, China, France and Germany. By the time he grew up, he knew six languages and had become intimate with several cultures, both Oriental and Occidental.
 
 He was only twenty-three when he earned his Ph.D. in political science at Johns Hopkins University, where he was later Professor of Asiatic politics for many years. Shortly thereafter, he graduated from editing his father’s books to publishing his own highly regarded works on Far Eastern affairs.
 
-When World War II broke out, he used his position on the Operations Planning and Intelligence Board to draft a set of qualifications for an intelligence operative in China that only he could meet—so off he went to Chungking as an Army lieutenant By war’s end, he was a major.
+When World War II broke out, he used his position on the Operations Planning and Intelligence Board to draft a set of qualifications for an intelligence operative in China that only he could meet—so off he went to Chungking as an Army lieutenant. By war’s end, he was a major.
 
-Dr. Linebarger turned his wartime experiences into Psychological Warfare, still regarded as the most authoritative text in the field. As a colonel, he was advisor to the British forces in Malaya and to the U.S. Eighth Army in Korea. But this self-styled “visitor to small
-
-wars” passed up Vietnam, feeling American involve-ient there was a mistake.
+Dr. Linebarger turned his wartime experiences into *Psychological Warfare*, still regarded as the most authoritative text in the field. As a colonel, he was advisor to the British forces in Malaya and to the U.S. Eighth Army in Korea. But this self-styled “visitor to small <a id="pagexiii"></a>wars” passed up Vietnam, feeling American involvement there was a mistake.
 
 Travels around the world took him to Australia, Greece, Egypt and many other countries; and his expertise was sufficiently valued that he became a leading member of the Foreign Policy Association and an advisor to President Kennedy.
 
-But even in childhood, his thoughts had turned to fiction—including science fiction. Like many budding SF writers, he discovered the genre at an early age. Since he was living in Germany at the time, he added to the fa-tiliar classics of Verne, Wells, Doyle and others such works as Alfred Doblin’s Giganten to his list of favorites.
+But even in childhood, his thoughts had turned to fiction—including science fiction. Like many budding SF writers, he discovered the genre at an early age. Since he was living in Germany at the time, he added to the familiar classics of Verne, Wells, Doyle and others such works as Alfred Doblin’s *Giganten* to his list of favorites.
 
-He was only fifteen when his first SF story, “War No. 81-Q,” was published. But unfortunately, no one seems to remember where. According to his widow, Genevieve, the story was bylined Anthony Bearden—a pseudonym later used for poetry published in little magazines. Two examples of this poetry appear in Norstrilia, also published by Ballantine.
+He was only fifteen when his first SF story, “War No. 81-Q,” was published. But unfortunately, no one seems to remember where. According to his widow, Genevieve, the story was bylined Anthony Bearden—a pseudonym later used for poetry published in little magazines. Two examples of this poetry appear in *Norstrilia*, also published by Ballantine.
 
 During the 1930s, Dr. Linebarger began keeping a secret notebook—part personal diary, part story ideas. Then in 1937, he began writing serious stories, mostly set in ancient or modem China, or in contemporary locales elsewhere. None were ever published, but their range—some use the same Chinese narrative techniques that later turn up in SF works like “The Dead Lady of Clown Town”—is remarkable.
 
-While back in China, he took on the name Felix C. Forrest—a pun on his Chinese name—for two psychological novels mailed home in installments and published after the war. Ria and Carola were remarkable novels for their feminine viewpoint and for the subtle interplay of cultural influences behind the interplay of character. Under the name of Carmichael Smith, Dr. Linebarger wrote Atomsk, a spy thriller set in the Soviet Union.
+While back in China, he took on the name Felix C. Forrest—a pun on his Chinese name—for two psychological novels mailed home in installments and published after the war. *Ria* and *Carola* were remarkable novels for their feminine viewpoint and for the subtle interplay of cultural influences behind the interplay of character. Under the name of Carmichael Smith, Dr. Linebarger wrote *Atomsk*, a spy thriller set in the Soviet Union.
 
-But his career in science fiction came about almost by accident. He may have submitted some stories to Amazing while still in China during the war; but if so, nothing ever came of them. It was during idle hours at the Pen-
+But his career in science fiction came about almost by accident. He may have submitted some stories to *Amazing* while still in China during the war; but if so, nothing ever came of them. It was during idle hours at the <a id="pagexiv"></a>Pentagon after his return that he turned an idea that had been bothering him into “Scanners Live in Vain.”
 
-tagon after his return that he turned an idea that had been bothering him into “Scanners Live in Vain.”
+The story was almost written in vain, for it was rejected by every major publication in the field. Fantasy Book, to which it was submitted five years later as a last resort, did not even pay for it. Although he had written another Cordwainer Smith story, “Himself in Anachron” (recently adapted by his widow for Harlan Ellison’s anthology *Last Dangerous Visions*) in 1946, he may well have despaired of any recognition in the genre.
 
-The story was almost written in vain, for it was rejected by every major publication in the field. Fantasy Book, to which it was submitted five years later as a last resort, did not even pay for it Although he had written
+But there were readers who took notice. Never mind that *Fantasy Book* had never before published a worthwhile story, never mind that the author was a total unknown. “Scanners Live in Vain” got to them.
 
-another Cordwainer Smith story, “Himself in Anach-ron” (recently adapted by his widow for Harlan Ellison’s anthology Last Dangerous Visions) in 1946, he well haw despaired of any recognition in the genre.
+“Martel was angry. He did not even adjust his blood away from anger. . . .”
 
-But there were readers who took notice. Never mind that Fantasy Book had never before published a worthwhile story, never mind that the author was a total unknown. “Scanners Live in Vain” got to them.
+It was more than just the bizarre situation that attracted attention—it was the way it was treated. From the opening lines, readers became part of Martel’s universe—a universe as real as our own, for all its strangeness. They were intrigued, and no doubt mystified.
 
-“Martel was angry. He did not even adjust his blood away from anger.
-
-It was more than just the bizarre situation that attracted attention—it was the way it was treated. From the opening lines, readers became part of Martel’s universe—a universe as real as our own, for all its strange-ess. They were intrigued, and no doubt mystified.
-
-was his Instrumentality of Mankind, which even the scanners held in awe? What were the Beasts and the mans! sense their
-
-ay
-
-n
-
-What
-
-* •
-
-Ml
-
-yaggers and the Unforgiven? One could portance to the hero, but beyond that
-
-only wonder.
+What was this Instrumentality of Mankind, which even the scanners held in awe? What were the Beasts and the manshonyaggers and the Unforgiven? One could sense their importance to the hero, but beyond that—only wonder.
 
 Smith clearly knew more about this universe than he let on—more, in fact, than he ever would let on. His universe had been forming in his mind at least since the time he wrote his first published story in 1928, and it took further shape in his secret notebook during the 1930s and 1940s.
 
-Already in “War No. 81-0,” his widow recalls, he had made reference to the Instrumentality—that all-powerful elite hierarchy that was to become central to the Cordwainer Smith stories twenty years and more later. Even the word may have had far more significance than it would appear at first
+Already in “War No. 81-Q,” his widow recalls, he had made reference to the Instrumentality—that all-powerful elite hierarchy that was to become central to the Cordwainer Smith stories twenty years and more later. Even the word may have had far more significance than it would appear at first.
 
-Lincbarger had been raised in a High Church Episcopalian family—his grandfather was a minister—and was devoutly religious. The word “instrumentality” has a distinct religious connotation, for in Roman Catholic
+Linebarger had been raised in a High Church Episcopalian family—his grandfather was a minister—and was devoutly religious. The word “instrumentality” has a distinct religious connotation, for in Roman Catholic <a id="pagexv"></a>and Episcopalian theology the priest performing the sacraments is the “instrumentality” of God Himself.
 
-ith’s epic of the future, the Instru-entality of Mankind has the hallmarks of both a political elite and a priesthood. Its hegemony is that, not of the galactic empire so typical of less imaginative SF, but of something far more subtle and pervasive—at once political and spiritual. Its lords see themselves not as ere governors or bureaucrats or politicians, but as instruments of human destiny itself.
+At the time he wrote “War No. 81-Q,” young Linebarger was also having a fling with Communism—a tendency his father eventually cured by sending him on a trip to the Soviet Union for his eighteenth birthday. But he remained struck by the sense of vocation and conviction of historical destiny to which Communism appealed.
 
-and Episcopalian theology the priest performing the sacraments is die “instrumentality” of God Himself.
+In Cordwainer Smith’s epic of the future, the Instrumentality of Mankind has the hallmarks of both a political elite and a priesthood. Its hegemony is that, not of the galactic empire so typical of less imaginative SF, but of something far more subtle and pervasive—at once political and spiritual. Its lords see themselves not as mere governors or bureaucrats or politicians, but as instruments of human destiny itself.
 
-At the time he wrote “War No. 81-Q,” young Line-barger was also having a fling with Communism—a tendency his father eventually cured by sending him on a trip to the Soviet Union for his eighteenth birthday. But he remained struck by the sense of vocation and conviction of historical destiny to which Communism appealed.
+Linebarger’s sense of religion infused his work in other ways, and not merely in references to the Old Strong Religion and the Holy Insurgency of *Norstrilia* and other late works.
 
-In Cordwainer S
-
-oth-
-
-Linebarger’s sense of religion infused his work ir er ways, and not merely in references to the Old Strong Religion and the Holy Insurgency of Norstrilia and other late works.
-
-There is, for example, the emphasis on quasi-religious ritual—compare, for instance, the Code of the Scanners to the Saying of the Law in H.G. Wells’ The Island of Dr. Moreau. Furthermore, there is the strong sense of vocation expressed by the scanners, sailors, pinlighters, Go-captains and the lords themselves—something very spiritual, even if not expressed in religious terms.
+There is, for example, the emphasis on quasi-religious ritual—compare, for instance, the Code of the Scanners to the Saying of the Law in H.G. Wells’ *The Island of Dr. Moreau*. Furthermore, there is the strong sense of vocation expressed by the scanners, sailors, pinlighters, Go-captains and the lords themselves—something very spiritual, even if not expressed in religious terms.
 
 But Linebarger was no mere Christian apologist who used SF as a vehicle for orthodox religious messages like those of, say, C.S. Lewis. He was also a social and psychological thinker, whose experience with diverse cultures gave him peculiar and seemingly contradictory ideas about human nature and morality.
 
-He could, for example, admire the samurai values of fantasy, courage and honor, and he showed his appreciation of Oriental art and literature in the furnishing of his home and his fiction. Yet he was so horrified by the tradition-bound fatalism and indifference to human life he found in the Orient that he became obsessed with the sanctity of life on any terms, as something too precious
+He could, for example, admire the samurai values of fantasy, courage and honor, and he showed his appreciation of Oriental art and literature in the furnishing of his home and his fiction. Yet he was so horrified by the tradition-bound fatalism and indifference to human life he found in the Orient that he became obsessed with the sanctity of life on any terms, as something too precious <a id="pagexvi"></a>to sacrifice to any concept of honor or morality—Oriental or Occidental.
 
-xvi
+While in Korea, Linebarger masterminded the surrender of thousands of Chinese troops who considered it shameful to give up their arms. He drafted leaflets explaining how the soldiers could surrender by shouting the Chinese words for “love,” “duty,” “humanity” and “virtue”—words that happened, when pronounced in that order, to sound like “I surrender” in English. He considered this act to be the single most worthwhile thing he had done in his life.
 
-to sacrifice to any concept of honor or morality—Oriental or Occidental
+Linebarger’s attitude is reflected in the apparently casual manner in which matters such as brainwashing are treated in his SF. For the Hunter and Elaine at the end of “The Dead Lady of Clown Town,” that is a more humane, if less “honorable” fate than death. Throughout the Smith canon, life is usually placed before honor, no matter how much the Oriental codes of honor and formality may permeate the hybrid culture of the future.
 
+Yet Linebarger felt there was a meaning to life beyond mere living. “The God he had faith in had to do with the soul of man and with the unfolding of history and of the destiny of all living creatures,” his Australian friend Arthur Burns once remarked; and it is this exploration of human—and more than human—destiny that gives Smith’s work its unity.
 
+Behind the invented cultures, behind the intricacies of plot and the joy or suffering of characters, there is Smith the philosopher, striving in a manner akin to that of Teilhard de Chardin (although there is no evidence of any direct influence) to reconcile science and religion, to create a synthesis of Christianity and evolution that will shed light on the nature of man and the meaning of history.
 
-While in Korea, Linebarger masterminded the st der of thousands of Chinese troops who considered it shameful to give up their arms. He drafted leaflets explaining how the soldiers could surrender by shouting the Chinese words for “love,” “duty” “humanity^’ and “virtue”—words that happened, when pronounced in that order, to sound like “I surrender” in English. He considered this act to be the single most worthwhile thing he had done in his life.
+The stories in this volume, collected in their proper order for the first time, form part of a vast historical cycle taking place over some fifteen thousand years. They are based on material from Linebarger’s original notebook and a second notebook—unfortunately lost—that he began keeping in the 1950s as new problems began to concern him.
 
-Linebarger’s attitude is reflected in the apparently casual manner in which matters such as brainwashing are treated in his SF. For the Hunter and Elaine at the
+Mankind is still haunted by the Ancient Wars and the <a id="pagexvii"></a>Dark Age that followed as this volume opens with “Scanners Live in Vain.” Other stories, one unpublished, hint at millennia of historical stasis, during which the true men sought inhuman perfection behind the electronic pales of their cities, while leaving the Wild to survivors of the Ancient World—the Beasts, manshonyaggers and Unforgiven.
 
-end of “The Dead Lady of Clown Town,” that is a more humane, if less “honorable” fate than death. Throughout the Smith canon, life is usually placed before honor, no matter how much the Oriental codes of honor and formality may permeate the hybrid culture of the future.
+Into this future came the VomAcht sisters, daughters of a German scientist who placed them in satellites in suspended animation at the close of World War II. Returning to Earth in the latter days of the Dark Age, they bring the “gift of vitality”—a concept that seems to have meant to Smith what the “life force” meant to Bergson and Shaw—back to mankind. Founders of the Vomact family, they represent a force in human nature that can be either good or evil, but is perhaps ultimately beyond either, and a necessary means for the working out of human destiny through evolution.
 
-Yet Linebarger felt there was a meaning to life beyond mere living. “The God he had faith in had to do with the soul of man and with the unfolding of history and of the destiny of all living creatures,” his Australian friend Arthur Bums once remarked; and it is this exploration of human—and more than human—destiny that gives Smith’s work its unity.
+The dual nature of the Vomacts and the force they represent is symbolized in the origin of their name: “Acht” is a German word with a double meaning: “proscribed” or “forbidden” and “care” or “attention.” And the Vomacts alternate as outlaws and benefactors throughout the Smith epic.
 
-Behind the invented cultures, behind the intricacies erf plot and the joy or suffering of characters, there is Smith the philosopher, striving in a manner akin to that of Teilhard de Chardin (although there is no evidence of any direct influence) to reconcile science and religion, to create a synthesis of Christianity and evolution that will shed light on the nature of man and the meaning of history.
+But the gift of vitality sets a new cycle of history in motion—the heroic age of the scanners, pinlighters and Go-captains. What stands out in these early stories is the starkness of the emotional impact—the impact of strange new experiences and relationships, whether of the telepathic symbiosis of men and partners in “The Game of Rat and Dragon” or the woman become a functioning part of her spacecraft in “The Lady Who Sailed *The Soul*.”
 
-The stories in this volume, collected in their proper order for the first time, form part of a vast historical cycle taking place over some fifteen thousand years. They are based on material from Linebarger’s original notebook and a second notebook—unfortunately lost—that he began keepring in the 1950s as new problems began to concern him.
+Some of Linebarger’s own experiences went into his work. Captain Wow was the name of one of his cats at his Washington home when he wrote “The Game of Rat and Dragon” at a single sitting one day in 1954. Cat Melanie was later to inspire C’mell, heroine of the underpeople, who were created by men from mere animals. Then, too, Linebarger’s frequent stays in hospitals, dependent on medical technology, gave him a feel for the linkage of man and machine.
 
-Mankind is still haunted by the Ancient Wars and the
+<a id="pagexviii"></a>But in “The Burning of the Brain,” we already begin to see signs of the Pleasure Revolution, a trend which Linebarger detested in his own time and which he saw putting an end to the heroic age in his imagined future. Near immortality—thanks to the santaclara drug, or stroon, grown in Norstrilia—makes life less desperate, but also less meaningful.
 
-xvii
+Real experience gives way to synthetic experience; in “Golden the Ship Was—Oh! Oh! Oh!” (as in “The Lady Who Sailed *The Soul*,” which was also co-authored by Genevieve Linebarger), the hero seeks pleasure directly from an electric current—and only an epoch-making crisis affords him a chance to see that there is a better way.
 
-M
+Under the ruthless benevolence of the Instrumentality, a bland utopia takes shape. Men are freed of the fear of death, the burden of labor, the risks of the unknown—but deprived of hope and freedom. The underpeople, created to do the labor of mankind, are more human than their creators. The gift of vitality, seemingly, has been lost, and history come to a stop.
 
-Dark Age that followed as this volume opens with Scanners Live in Vain.” Other stories, one unpublished, hint at millennia of historical stasis, during which the true men sought inhuman perfection behind the electronic pales of their cities, while leaving the Wild to survivors of the Ancient World—the Beasts, manshony-aggers and Unforgiven.
+In these stories, it is the underpeople—and the more enlightened lords of the Instrumentality who heed them—who hold the salvation of humanity in their hands. In “The Dead Lady of Clown Town,” the despised, animal-derived workers and robots must teach humans the meaning of humanity in order to free mankind from its seeming euphoria.
 
-Into this future came the VomAcht sisters, daughters of a German scientist who placed them in satellites in suspended animation at the close of World War n. Returning to Earth in the latter days of the Dark Age, they bring die “gift of vitality”—a concept that seems to have meant to Smith what the “life force” meant to Bergson and Shaw—back to mankind. Founders of the Vomact family, they represent a force in human nature that can be either good or evil, but is perhaps ultimately beyond either, and a necessary means for the working out of hu-an destiny through evolution.
+Lord Jestocost is inspired by the martyrdom of the dog-woman D’joan; and Santuna is transformed by the experiences in “Under Old Earth” into the Lady Alice More. Together, they become the architects of the Rediscovery of Man—bringing back freedom, risk, uncertainty and even evil.
 
-eaning: “attention.”
+Parallelling these events are glimpses of other parts of the universe of the Instrumentality. In “Mother Hitton’s Littul Kittons,” we learn why Old North Australia is the most heavily defended planet in the galaxy; but Viola Siderea is just as strange. And where else in science fiction is there a world like “A Planet Named Shayol,” where a daring conception in biological engineering is wedded to a classic vision of Hell?
 
-” or “forbidden” and “care” or
+<a id="pagexix"></a>Oriental narrative techniques, especially in “The Dead Lady of Clown Town” and “The Ballad of Lost C’mell” are prominent in the later stories. So is the sense of myth, whereby the just-mentioned stories are supposedly explanations of popular legends. But just how much of what is told “Under Old Earth” ever *really* took place?
 
-The dual nature of the Vomacts and the force they represent is symbolized in the origin of their name: “Acht” is a German word with a double “proscribed
+Smith creates a sense of immense time having passed. To Paul and Virginia, newly freed by the Rediscovery of Man in “Alpha Ralpha Boulevard,” our own age is lost in the dim past and is seen only through layer upon layer of half-forgotten history. Smith’s effect has rarely been duplicated—the first half of Robert Silverberg’s *Nightwings* is perhaps the most successful approximation.
 
-And the Vomacts alternate as oudaws and benefactors, throughout the Smith epic.
+Smith’s universe remains infinitely greater than our knowledge of it—we shall never know what empire once conquered Earth and brought tribute up that fabulous boulevard; nor the identity of the Robot, the Rat and the Copt, whose visions are referred to in *Norstrilia* and elsewhere; nor what ultimately becomes of the cat-people created in “The Crime and Glory of Commander Suzdal.”
 
-But the gift of vitality sets a new cycle of history in motion—the heroic age of the scanners, pinlighters and Go-captains. What stands out in these early stories is the starkness of the emotional impact—the impact of strange new experiences and relationships, whether of the telepathic symbiosis of men and partners in “The Game of Rat and Dragon” or the woman become a functioning part of her spacecraft in “The Lady Who Sailed the Soul.”
-
-Some of Linebarger’s own experiences went into his
-
-work. Captain Wow was the name of one of his cats at his Washington home when he wrote “The Game of Rat and Dragon” at a single sitting one day in 1954. Cat Melanie was later to inspire C’mell, heroine of the underpeople, who were created by men from mere ani-als. Then, too, Linebarger’s frequent stays in hospitals, dependent on medical technology, gave him a feel for the linkage of man and machine.
-
-Near immortality-stroon, grown in Norstrilia-but also less meaningful.
-
-But in “The Burning of the Brain,” we already begin to see signs of the Pleasure Revolution, a trend which Linebarger detested in his own time and which he saw putting an end to the heroic age in his imagined future.
-
--thanks to the santaclara drug, or
-
-akes life less desperate,
-
-Real experience gives way to synthetic experience; in “Golden the Ship Was, Oh, Oh, Oh” (as in “The Lady Who Sailed The Soul,” which was also co-authored by Genevieve Linebarger), the hero seeks pleasure directly from an electric current—and only an epoch-making crisis affords him a chance to see that there is a better way.
-
-Under the ruthless benevolence of the Instrumentality, a bland utopia takes shape. Men are freed of the fear of death, the burden of labor, the risks of the unknown —but deprived of hope and freedom. The underpeople, created to do the labor of mankind, are more human than their creators. The gift of vitality, seemingly, has been lost, and history come to a stop.
-
-In these stories, it is the underpeople—and the more enlightened lords of the Instrumentality who heed them —who hold the salvation of humanity in their hands. In “The Dead Lady of Clown Town,” the despised, uniat-derived workers and robots must teach humans the eaning of humanity in order to free mankind from its seeming euphoria.
-
-Lord Jestocost is inspired by the martyrdom of the dog-woman D’joan; and Santuna is transformed by the experiences in “Under Old Earth” into the Lady Alice More. Together, they become the architects of the Rediscovery of man—bringing back freedom, risk, uncertainty and even evil.
-
-Parallelling these events are glimpses of other parts of the universe of the Instrumentality. In “Mother Hitton’s Littul Kittons,” we learn why Old North Australia is the most heavily defended planet in the galaxy; but Viola Sidcrca is just as strange. And where else in science fiction is there a world like “A Planet Named Shayol,” where a daring conception in biological engineering is wedded to a classic vision of Hell?
-
-Oriental narrative techniques, especially in “The Dead Lady of Clown Town” and “The Ballad of Lost Cmell” are prominent in the later stories. So is the sense of myth, whereby the just-mentioned stories are supposedly explanations of popular legends. But just how much of what is told “Under Old Earth” ever really took place?
-
-Smith creates a sense of immense time having passed. To Paul and Virginia, newly freed by the Rediscovery of Man in “Alpha Ralpha Boulevard,” our own age is lost in the dim past and is seen only through layer upon layer of half-forgotten history. Smith’s effect has rarely been duplicated—the first half of Robert Silverberg’s Nightwings is perhaps the most successful approximation.
-
-Smith’s universe remains infinitely greater than our knowledge of it—we shall never know what empire once conquered Earth and brought tribute up that fabulous boulevard; nor the identity of the Robot, the Rat and the Copt, whose visions are referred to in Norstrilia and elsewhere; nor what ultimately becomes of the cat-people created in “The Crime and Glory of Commander Suzdal.”
-
-Then there is that unfulfilled sense of anticipation— where was Smith leading us? What comes after the Rediscovery of Man and the liberation of the underpeople by C’mell? Linebarger gives hints of a common destiny for man and underpeople—some religious fulfillment of history, perhaps. But they remain hints.
+Then there is that unfulfilled sense of anticipation—where was Smith leading us? What comes after the Rediscovery of Man and the liberation of the underpeople by C’mell? Linebarger gives hints of a common destiny for man and underpeople—some religious fulfillment of history, perhaps. But they remain hints.
 
 The work of Cordwainer Smith will always retain its enigmas. But that is part of its appeal. In reading his stories, we are caught up in experiences as real as life itself—and just as mysterious.
 
-—John J. Pierce Berkeley Heights, New Jersey
-
+.right
+—John J. Pierce
+Berkeley Heights, New Jersey
 January, 1975
 
 ---
@@ -595,85 +401,67 @@ scanners_live_in_vain
 
 # <a id="page1"></a>Scanners Live in Vain
 
-Here, humanity is still emerging from the Dark Age that is more fully described in the stories “Queen of the Afternoon” and “Mark Elf” and which reveal the “Beasts” to be mutated intelligent animals and the “manshonyaggers” to be old German killing machines —taken from Menschenjager, or “hunter of men” At the time Smith wrote the story in 1945, there was an abandoned shop in his neighborhood called the Little Cranch—what “cranch” meant, he had no idea—but he used the word anyway. The “ancient lady” ancestress of Vomact was one of the VomAcht sisters mentioned in Dark Age stories—which one, we don’t know.
+.intro_block
+Here, humanity is still emerging from the Dark Age that is more fully described in the stories “Queen of the Afternoon” and “Mark Elf” and which reveal the “Beasts” to be mutated intelligent animals and the “manshonyaggers” to be old German killing machines—taken from Menschenjager, or “hunter of men.” At the time Smith wrote the story in 1945, there was an abandoned shop in his neighborhood called The Little Cranch—what “cranch” meant, he had no idea—but he used the word anyway. The “ancient lady” ancestress of Vomact was one of the VomAcht sisters mentioned in Dark Age stories—which one, we don’t know.
 
-Martel was angry. He did not even adjust his blood away from anger. He stamped across the room by judg-ent, not by sight. When he saw the table hit the floor, and could tell by the expression on Luci’s face that the table must have made a loud crash, he looked down to see if his leg was broken. It was not. Scanner to the core, he had to scan himself. The action was reflex and automatic. The inventory included his legs, abdomen, chestbox of instruments, hands, arms, face and back with the mirror. Only then did Martel go back to being angry. He talked with his voice, even though he knew
-
-that his wife hated its blare and preferred to have him write.
+.fl
+<span class="smallcaps">Martel was angry.</span> He did not even adjust his blood away from anger. He stamped across the room by judgment, not by sight. When he saw the table hit the floor, and could tell by the expression on Luci’s face that the table must have made a loud crash, he looked down to see if his leg was broken. It was not. Scanner to the core, he had to scan himself. The action was reflex and automatic. The inventory included his legs, abdomen, chestbox of instruments, hands, arms, face and back with the mirror. Only then did Martel go back to being angry. He talked with his voice, even though he knew <a id="page2"></a>that his wife hated its blare and preferred to have him write.
 
 “I tell you, I must cranch. I have to cranch. It’s my worry, isn’t it?”
 
-y hus-, do it
-
-When Luci answered, he saw only a part of her words as he read her lips: “Darling . . . you’re band . . . right to love you . . . dangerous . .
-
-. . . dangerous . . . wait. .
+When Luci answered, he saw only a part of her words as he read her lips: “Darling . . . you’re my husband . . . right to love you . . . dangerous . . . do it . . . dangerous . . . wait . . .”
 
 He faced her, but put sound in his voice, letting the blare hurt her again: “I tell you, I’m going to cranch.”
 
-Catching her expression, he became rueful and a little tender: “Can’t you understand what it means to me? To get out of this horrible prison in my own head? To be a man again—hearing your voice, smelling smoke? To feel again—to feel my feet on the ground, to feel the air move against my face? Don’t you know what it means?”
+Catching her expression, he became rueful and a little tender: “Can’t you understand what it means to me? To get out of this horrible prison in my own head? To be a man again—hearing your voice, smelling smoke? To *feel* again—to feel my feet on the ground, to feel the air move against my face? Don’t you know what it means?”
 
-Her wide-eyed worrisome concern thrust him back into pure annoyance. He read only a few words as her lips moved: “ . . . love you . . . your own good . . . don’t you think I want you to be human? . . . your own good . . . too much ... he said . . . they said. . . .”
+Her wide-eyed worrisome concern thrust him back into pure annoyance. He read only a few words as her lips moved: “ . . . love you . . . your own good . . . don’t you think I want you to be human? . . . your own good . . . too much . . . he said . . . they said. . . .”
 
 When he roared at her, he realized that his voice must be particularly bad. He knew that the sound hurt her no less than did the words: “Do you think I wanted you to marry a scanner? Didn’t I tell you we’re almost as low as the habermans? We’re dead, I tell you. We’ve got to be dead to do our work. How can anybody go to the up-and-out? Can you dream what raw space is? I warned you. But you married me. All right, you married a man. Please, darling, let me be a man. Let me hear your voice, let me feel the warmth of being alive, of being human. Let me!”
 
-He saw by her look of stricken assent that he had won the argument. He did not use his voice again. Instead, he pulled his tablet up from where it hung against his chest. He wrote on it, using die pointed fingernail of his right forefinger—the talking nail of a scanner—in quick cleancut script: Ph, drlng, whrx cmching wire?
+He saw by her look of stricken assent that he had won the argument. He did not use his voice again. Instead, he pulled his tablet up from where it hung against his chest. He wrote on it, using the pointed fingernail of his right forefinger—the talking nail of a scanner—in quick cleancut script: *Pls, drlng, whrs crnching wire?*
 
-She pulled the long gold-sheathed wire out of the pocket of her apron. She let its field sphere fall to the carpeted floor. Swifdy, dutifully, with the deft obedience of
+She pulled the long gold-sheathed wire out of the pocket of her apron. She let its field sphere fall to the carpeted floor. Swiftly, dutifully, with the deft obedience of <a id="page3"></a>a scanner’s wife, she wound the cranching wire around his head, spirally around his neck and chest. She avoided the instruments set in his chest. She even avoided the radiating scars around the instruments, the stigmata of men who had gone up and into the out. Mechanically he lifted a foot as she slipped the wire between his feet. She drew the wire taut. She snapped the small plug into the high-burden control next to his heart-reader. She helped him to sit down, arranging his hands for him, pushing his head back into the cup at the top of the chair. She turned then, full-face toward him, so that he could read her lips easily. Her expression was composed.
 
-a scanner’s wife, she wound the cranching wire around his head, spirally around his neck and chest. She avoided the instruments set in his chest. She even avoided the radiating scars around the instruments, the stigmata of men who had gone up and into the out. Mechanically he lifted a foot as she slipped the wire between his feet. She drew the wire taut. She snapped the small plug into the high-burden control next to his heart-reader. She helped him to sit down, arranging his hands for him, pushing his head back into the cup at the top of the chair. She turned then, full-face toward him, so that he could read her lips easily. Her expression was composed.
-
-She knelt, scooped up the sphere at the other end of
-
-er back to hi
-
-He
-
-the wire, stood erect calmly, scanned her, and saw nothing in her posture but grief which would have escaped the eye of anyone but a scanner. She spoke: he could see her chest-muscles moving. She realized that she was not facing him, and turned so that he could see her lips.
+She knelt, scooped up the sphere at the other end of the wire, stood erect calmly, her back to him. He scanned her, and saw nothing in her posture but grief which would have escaped the eye of anyone but a scanner. She spoke: he could see her chest-muscles moving. She realized that she was not facing him, and turned so that he could see her lips.
 
 “Ready at last?”
 
-He smiled a yes.
+He smiled a *yes*.
 
-again. (Luci could never go under the wire.) She tossed the wire-sphere into the air. It caught in the force-field, and
+She turned her back to him again. (Luci could never bear to watch him go under the wire.) She tossed the wire-sphere into the air. It caught in the force-field, and hung there. Suddenly it glowed. That was all. All—except for the sudden red stinking roar of coming back to his senses. Coming back, across the wild threshold of pain.
 
-She turned her back to hi
+When he awakened, under the wire, he did not feel as though he had just cranched. Even though it was the second cranching within the week, he felt fit. He lay in the chair. His ears drank in the sound of air touching things in the room. He heard Luci breathing in the next room, where she was hanging up the wire to cool. He smelt the thousand and one smells that are in anybody’s room: the crisp freshness of the germ-burner, the sour-sweet tang of the humidifier, the odor of the dinner they had just eaten, the smells of clothes, furniture, of people themselves. All these were pure delight. He sang a phrase or two of his favorite song:
 
-bear to watch hi
+*“Here’s to the haberman, up-and-out!*
 
-hung there. Suddenly it glowed. That was all. All-cept for the sudden red stinking roar of coming back to his senses. Coming back, across the wild threshold of pain.
+<a id="page4"></a>*“Up—oh—and out—oh! up-and-out! . . .”*
 
-When he awakened, under the wire, he did not feel as though he had just cranched. Even though it was the second cranching within the week, he felt fit. He lay in the chair. His ears drank in the sound of air touching things in the room. He heard Luci breathing in the next room, where she was hanging up the wire to cool. He smelt the thousand and one smells that are in anybody’s room: the crisp freshness of the germ-burner, the sour-sweet tang of the humidifier, the odor of the dinner they had just eaten, the smells of clothes, furniture, of people themselves. All these were pure delight He sang a phrase or two of his favorite song:
+He heard Luci chuckle in the next room. He gloated over the sounds of her dress as she swished to the doorway.
 
-“Here’s to the haberman, up-and-out!
+She gave him her crooked little smile. “You sound all right. Are you all right, really?”
 
-She gave him her crooked little smile. “You sound all right Are you all right really?
-
-“Up—oh—and out—oh! up-and-out! . . .”
-
-He heard Luci chuckle in the next room. He gloatec over the sounds of her dress as she swished to the door way,
-
-Even with this luxury of senses, he scanned. He took the flash-quick inventory which constituted his professional skill. His eyes swept in the news of the instructs. Nothing showed off scale, beyond the nerve compression hanging in the edge of Danger. But he could not worry about the nerve-box. That always came through cranching. You couldn’t get under the wire without having it show on the nerve-box. Some day the box would go to Overload and drop back down to Dead. That was the way a haberman ended. But you couldn’t have everything. People who went to the up-and-out had to pay the price for space.
+Even with this luxury of senses, he scanned. He took the flash-quick inventory which constituted his professional skill. His eyes swept in the news of the instruments. Nothing showed off scale, beyond the nerve compression hanging in the edge of *Danger*. But he could not worry about the nerve-box. That always came through cranching. You couldn’t get under the wire without having it show on the nerve-box. Some day the box would go to *Overload* and drop back down to *Dead*. That was the way a haberman ended. But you couldn’t have everything. People who went to the up-and-out had to pay the price for space.
 
 Anyhow, he should worry! He was a scanner. A good one, and he knew it. If he couldn’t scan himself, who could? This cranching wasn’t too dangerous. Dangerous, but not too dangerous.
 
-Luci put out her hand and ruffled his hair as if she had been reading his thoughts, instead of just following them: “But you know you shouldn’t have! You
-
-shouldn’t!
+Luci put out her hand and ruffled his hair as if she had been reading his thoughts, instead of just following them: “But you know you shouldn’t have! You shouldn’t!”
 
 “But I did!” He grinned at her.
 
-Her gaiety still forced, she said: “Come on, darling, let’s have a good time. I have almost everything there is in the icebox—all your favorite tastes. And I have two new records just full of smells. I tried them out myself, and even I liked them. And you know “Which?”
+Her gaiety still forced, she said: “Come on, darling, let’s have a good time. I have almost everything there is in the icebox—all your favorite tastes. And I have two new records just full of smells. I tried them out myself, and even I liked them. And you know me—”
+
+“Which?”
 
 “Which what, you old darling?”
 
-He slipped his hand over her shoulders as he limped out of the room. (He could never go back to feeling the floor beneath his feet, feeling the air against his face, without being bewildered and clumsy. As if cranching was real, and being a haberman was a bad dream. But he was a haberman, and a scanner. “You know what I eant, Luci ... the smells, which you have. Which one did you like, on the record?”
+He slipped his hand over her shoulders as he limped out of the room. (He could never go back to feeling the floor beneath his feet, feeling the air against his face, without being bewildered and clumsy. As if cranching was real, and being a haberman was a bad dream. But he *was* a haberman, and a scanner.) “You know what I meant, Luci . . . the smells, which you have. Which one did you like, on the record?”
 
-**Well-l-l,” said she, judiciously, “there were some lamb chops that were the strangest things—”
+<a id="page5"></a>“Well-l-l,” said she, judiciously, “there were some lamb chops that were the strangest things—”
 
 He interrupted: “What are lambtchots?”
 
-“Wait till you smell them. Then guess. I’ll tell you this much. It’s a smell hundreds and hundreds of years old. They found about it in the old books.”
+“Wait till you smell them. Then guess. I’ll tell you this much. It’s a smell hundreds and hundreds of years old. They found out about it in the old books.”
 
 “Is a lambtchot a beast?”
 
@@ -683,81 +471,65 @@ When Luci had found the music wire and had thrown its sphere up into the force-f
 
 “Now sniff!”
 
-iff
+A queer, frightening, exciting smell came over the room. It seemed like nothing in this world, nor like anything from the up-and-out. Yet it was familiar. His mouth watered. His pulse beat a little faster; he scanned his heartbox. (Faster, sure enough.) But that smell, what was it? In mock perplexity, he grabbed her hands, looked into her eyes, and growled:
 
-A queer, frightening, exciting smell came over the room. It seemed like nothing in this world, nor like anything from the up-and-out. Yet it was familiar. IBs outh watered. His pulse beat a little faster; he scanned his heartbox. (Faster, sure enough.) But that smell, what was it? In mock perplexity, he grabbed her hands, looked into her eyes, and growled:
-
-“Tell me, darling! Tell me, or I’ll eat you up!
+“Tell me, darling! Tell me, or I’ll eat you up!”
 
 “That’s just right!”
 
 “What?”
 
-tf
-
-You’re right. It should meat.”
+“You’re right. It should make you want to eat me. It’s meat.”
 
 “Meat. Who?”
 
-ake you want to eat me. It’s
+“Not a person,” said she, knowledgeably, “a Beast. A Beast which people used to eat. A lamb was a small sheep—you’ve seen sheep out in the Wild, haven’t you?—and a chop is part of its middle—here!” She pointed at her chest.
 
-“Not a person,” said she, knowledgeably, “a Beast. A Beast which people used to eat. A lamb was a small sheep—you’ve seen sheep out in the Wild, haven’t you?
-
-•and a chop is part of its middle—here!” She pointed at her chest.
-
-Martel did not hear her. All his boxes had swung over toward Alarm, some to Danger. He fought against the roar of his own mind, forcing his body into excess excitement. How easy it was to be a scanner when you really stood outside your own body, haberman-fashion, and looked back into it with your eyes alone. Then you could manage die body, rule it coldly even in the endur-
-
-ing agony of space. But to realize that you were a body, that this thing was ruling you, that the mind could kick the flesh and send it roaring off into panic! That was bad.
+Martel did not hear her. All his boxes had swung over toward *Alarm*, some to *Danger*. He fought against the roar of his own mind, forcing his body into excess excitement. How easy it was to be a scanner when you really stood outside your own body, haberman-fashion, and looked back into it with your eyes alone. Then you could manage the body, rule it coldly even in the <a id="page6"></a>enduring agony of space. But to realize that you were a body, that this thing was ruling you, that the mind could kick the flesh and send it roaring off into panic! That was bad.
 
 He tried to remember the days before he had gone into the haberman device, before he had been cut apart for the up-and-out. Had he always been subject to the rush of his emotions from his mind to his body, from his body back to his mind, confounding him so that he couldn’t scan? But he hadn’t been a scanner then.
 
-He knew what had hit him. Amid the roar of his own pulse, he knew. In the nightmare of the up-and-out, that smell had forced its way through to him, while their ship burned off Venus and the habermans fought the collapsing metal with their bare hands. He had scanned then: all were in Danger. Chestboxes went up to Overload and dropped to Dead all around him as he had moved from man to man, shoving the drifting corpses out of his way as he fought to scan each man in turn, to clamp vises on unnoticed broken legs, to snap the sleeping valve on men whose instruments showed they were hopelessly near Overload. With men trying to work and cursing him for a scanner while he, professional zeal aroused, fought to do his job and keep them alive in the great pain of space, he had smelled that smell. It had fought its way along his rebuilt nerves, past the haberman cuts, past all the safeguards of physical and mental discipline. In the wildest hour of tragedy, he had smelled aloud. He remembered it was like a bad cranching, connected with the fury and nightmare all around him. He had even stopped his work to scan himself, fearful that the first effect might come, breaking past all haberman cuts and ruining him with the pain of space. But he had come through. His own instruments stayed and stayed at Danger, without nearing Overload. He had done his job, and won a commendation for it He had even forgotten the burning ship.
+He knew what had hit him. Amid the roar of his own pulse, he knew. In the nightmare of the up-and-out, that smell had forced its way through to him, while their ship burned off Venus and the habermans fought the collapsing metal with their bare hands. He had scanned then: all were in *Danger*. Chestboxes went up to *Overload* and dropped to *Dead* all around him as he had moved from man to man, shoving the drifting corpses out of his way as he fought to scan each man in turn, to clamp vises on unnoticed broken legs, to snap the sleeping valve on men whose instruments showed they were hopelessly near *Overload*. With men trying to work and cursing him for a scanner while he, professional zeal aroused, fought to do his job and keep them alive in the great pain of space, he had smelled that smell. It had fought its way along his rebuilt nerves, past the haberman cuts, past all the safeguards of physical and mental discipline. In the wildest hour of tragedy, he had smelled aloud. He remembered it was like a bad cranching, connected with the fury and nightmare all around him. He had even stopped his work to scan himself, fearful that the first effect might come, breaking past all haberman cuts and ruining him with the pain of space. But he had come through. His own instruments stayed and stayed at *Danger*, without nearing *Overload*. He had done his job, and won a commendation for it. He had even forgotten the burning ship.
 
 All except the smell.
 
-And here the smell was all over again—the smell of meat-with-fire. . .
+And here the smell was all over again—the smell of meat-with-fire . . .
 
-Luci looked at him with wifely concern. She obviously thought he had cranched too much, and was about to
+Luci looked at him with wifely concern. She obviously thought he had cranched too much, and was about to <a id="page7"></a>haberman back. She tried to be cheerful: “You’d better rest, honey.”
 
-haberman back. She tried to be cheerful: “You’d better rest, honey.”
+He whispered to her: “Cut—off—that—smell.”
 
-ell”
+She did not question his word. She cut the transmitter. She even crossed the room and stepped up the room controls until a small breeze flitted across the floor and drove the smells up to the ceiling.
 
-He whispered to her: “Cut—off—that—s:
+He rose, tired and stiff. (His instruments were normal, except that heart was fast and nerves still hanging on the edge of *Danger*.) He spoke sadly:
 
-She did not question his word. She cut the transmitter. She even crossed the room and stepped up the roo: controls until a small breeze flitted across the floor and drove the smells up to the ceiling.
+“Forgive me, Luci. I suppose I shouldn’t have cranched. Not so soon again. But darling, I have to get out from being a haberman. How can I ever be near you? How can I be a man—not hearing my own voice, not even feeling my own life as it goes through my veins? I love you, darling. Can’t I ever be near you?”
 
-He rose, tired and stiff. (His instruments were normal, except that heart was fast and nerves still hanging on the edge of Danger.) He spoke sadly:
+Her pride was disciplined and automatic: “But you’re a scanner!”
 
-“Forgive me, Luci. I suppose I shouldn’t have cranched. Not so soon again. But darling, I have to get out from being a haberman. How can I ever be near you? How can I be a man—not hearing my own voice, not even feeling my own life as it goes through my veins? I love you, darling. Can’t I ever be near you?” Her pride was disciplined and automatic: “But you’re a scanner!”
+“I know I’m a scanner. But so what?”
 
-99
+She went over the words, like a tale told a thousand times to reassure herself: “You are the bravest of the brave, and most skillful of the skilled. All mankind owes most honor to the scanner, who unites the Earths of mankind. Scanners are the protectors of the habermans. They are the judges in the up-and-out. They make men live in the place where men need desperately to die. They are the most honored of mankind, and even the chiefs of the Instrumentality are delighted to pay them homage!”
 
-“I know I’m a scanner. But so what?
+With obstinate sorrow he demurred: “Luci, we’ve heard that all before. But does it pay us back—”
 
-She went over the words, like a tale told a thousand times to reassure herself: “You are the bravest of the brave, and most skillful of the skilled. All mankind owes most honor to the scanner, who unites the Earths of mankind. Scanners are the protectors of the habermans. They are the judges in the up-and-out. They make men live in the place where men need desperately to die. They are the ost honored of mankind, and even the chiefs of the Instrumentality are delighted to pay them homage!”
+“‘Scanners work for more than pay. They are the strong guards of mankind.’ Don’t you remember that?”
 
-U
-
-With obstinate sorrow he demurred: “Luci. we’ve heard that all before. But does it pay us back
-
-‘Scanners work for more than pay. They are the strong guards of mankind.’ Don’t you remember that?” “But our lives, Luci. What can you get out of being the wife of a scanner? Why did you marry me? I’m hu-an only when I cranch. The rest of the time—you know what I am. A machine. A man turned into a machine. A man who has been killed and kept alive for duty. Don’t you realize what I miss?”
+“But our lives, Luci. What can you get out of being the wife of a scanner? Why did you marry me? I’m human only when I cranch. The rest of the time—you know what I am. A machine. A man turned into a machine. A man who has been killed and kept alive for duty. Don’t you realize what I miss?”
 
 “Of course, darling, of course—”
 
-He went on: “Don’t you think I remember my childhood? Don’t you think I remember what it is to be a an and not a haberman? To walk and feel my feet on
+He went on: “Don’t you think I remember my childhood? Don’t you think I remember what it is to be a man and not a haberman? To walk and feel my feet on <a id="page8"></a>the ground? To feel a decent clean pain instead of watching my body every minute to see if I’m alive? How will I know if I’m dead? Did you ever think of that, Luci? How will I know if I’m dead?”
 
-the ground? To feel a decent clean pain instead of watching my body every minute to see if I’m alive? How will I know if I’m dead? Did you ever think erf that, Luci? How will I know if I’m dead?”
+She ignored the unreasonableness of his outburst. Pacifyingly, she said: “Sit down, darling. Let me make you some kind of drink. You’re overwrought.”
 
-She ignored the unreasonableness of his outburst Pa-cifyingly, she said: “Sit down, darling. Let me make you some kind of drink. You’re overwrought”
+Automatically, he scanned. “No I’m not! Listen to me. How do you think it feels to be in the up-and-out with the crew tied-for-space all around you? How do you think it feels to watch them sleep? How do you think I like scanning, scanning, scanning month after month, when I can feel the pain of space beating against every part of my body, trying to get past my haberman blocks? How do you think I like to wake the men when I have to, and have them hate me for it? Have you ever seen habermans fight—strong men fighting, and neither knowing pain, fighting until one touches *Overload*? Do you think about that, Luci?” Triumphantly he added: “Can you blame me if I cranch, and come back to being a man, just two days a month?”
 
-Automatically, he scanned. “No I’m not! Listen to ie. How do you think it feels to be in the up-and-out with the crew tied-for-space all around you? How do you think it feels to watch them sleep? How do you think I like scanning, scanning, scanning month after month, when I can feel the pain of space beating against every part of my body, trying to get past my haberman blocks? How do you think I like to wake the men when I have to, and have them hate me for it? Have you ever seen habermans fight—strong men fighting, and neither knowing pain, fighting until one touches Overbad? Do you think about that, Luci?” Triumphantly he added: “Can you blame me if I cranch, and come back to being a man, just two days a month?”
+“I’m not blaming you, darling. Let’s enjoy your cranch. Sit down now, and have a drink.”
 
-‘Tm not blaming you, darling. Let’s enjoy your cranch. Sit down now, and have a drink.”
+He was sitting down, resting his face in his hands, while she fixed the drink, using natural fruits out of bottles in addition to the secure alkaloids. He watched her restlessly and pitied her for marrying a scanner; and then, though it was unjust, resented having to pity her.
 
-He was sitting down, resting his face in his hands, while she fixed the drink, using natural fruits out of bottles in addition to the secure alkaloids. He watched her restlessly and pitied her for marrying a scanner; and then, though it was unjust, resented haring to pity her.
-
-Just as she turned to hand him the drink, they bo* jumped a little as the phone rang. It should not have rung. They had turned it off. It rang again, obviously on the emergency circuit. Stepping ahead of Luci, Martel strode over to the phone and looked into it Vomact was looking at him.
+Just as she turned to hand him the drink, they both jumped a little as the phone rang. It should not have rung. They had turned it off. It rang again, obviously on the emergency circuit. Stepping ahead of Luci, Martel strode over to the phone and looked into it. Vomact was looking at him.
 
 The custom of scanners entitled him to be brusque, even with a senior scanner, on certain given occasions. This was one.
 
@@ -767,7 +539,7 @@ Before Vomact could speak, Martel spoke two words into the plate, not caring whe
 
 He cut the switch and went back to Luci.
 
-The phone rang again.
+<a id="page9"></a>The phone rang again.
 
 Luci said, gently, “I can find out what it is, darling. Here, take your drink and sit down.”
 
@@ -777,51 +549,35 @@ The phone rang again. In a fury, Martel rose and went to the plate. He cut it ba
 
 “Scanner Martel present and waiting, sir.”
 
-The lips moved solemnly: “Top emergency,
+The lips moved solemnly: “Top emergency.”
 
 “Sir, I am under the wire.”
 
 “Top emergency.”
 
-“Sir, don’t you understand? Martel mouthed his words, so he could be sure that Vomact followed. “I . . . am . . . under ... the . . .wire. Unfit ... for . . .Space!”
+“Sir, don’t you understand?” Martel mouthed his words, so he could be sure that Vomact followed. “I . . . am . . . under . . . the . . . wire. Unfit . . . for . . . Space!”
 
-Vomact repeated: ‘Top emergency. Report to Central Tie-in.”
+Vomact repeated: “Top emergency. Report to Central Tie-in.”
 
 “But, sir, no emergency like this—”
 
-Right, Martel. No emergency like this, ever before. Report to Tie-in.” With a faint glint of kindness, Vomact added: “No need to de-cranch. Report as you are.
+“Right, Martel. No emergency like this, ever before. Report to Tie-in.” With a faint glint of kindness, Vomact added: “No need to de-cranch. Report as you are.”
 
 This time it was Martel whose phone was cut out. The screen went gray.
 
-He turned to Luci. The temper had gone out of his voice. She came to him. She kissed him, and rumpled his hair. All she could say was,
+He turned to Luci. The temper had gone out of his voice. She came to him. She kissed him, and rumpled his hair. All she could say was, “I’m sorry.”
 
-Tm sorry.
-
-She kissed him again, knowing his disappointment ‘Take good care of yourself, darling. I’ll wait
+She kissed him again, knowing his disappointment. “Take good care of yourself, darling. I’ll wait.”
 
 He scanned, and slipped into his transparent aircoat. At the window he paused, and waved. She called, “Good luck!” As the air flowed past him he said to himself,
 
-This is the first time I’ve felt flight in—eleven years. Lord, but it’s easy to fly if you can feel yourself live!” Central Tie-in glowed white and austere far ahead. Martel peered. He saw no glare of incoming ships fro: the up-and-out, no shuddering flare of space-fire out of
+This is the first time I’ve felt flight in—eleven years. Lord, but it’s easy to fly if you can feel yourself live!” Central Tie-in glowed white and austere far ahead. Martel peered. He saw no glare of incoming ships from the up-and-out, no shuddering flare of space-fire out of
 
-99
+control, Everything was quiet, as it should be on an off-duty night.
 
-99
+And yet Vomnet had called. He had called an emergency higher than space. There wan no such thing. But Vomact had called it.
 
-U
-
-99
-
-99
-
-control, Everything wan quiet, an it should be on an off-duty night.
-
-And yet Vomnet had called. Ifc had called an emergency higher than space. There wan no such thing. But Vomnet had called It,
-
-When Martel got there, he found about half the scan-
-
-ners present, two dozen or so of them. He lifted the talk-
-
-ing finger. Most of the Scanners were standing face to face, talking in pairs as they read lips. A few of the old, impatient ones were scribbling on their tablets and then thrusting the tnblcls Into other people’s faces. All the faces wore the dull dead relaxed look of a haberman. When Martel entered the room, he knew that most of the others laughed in the deep Isolated privacy of their own minds, each thinking things it would be useless to express In formal words. It had been a long time since a scanner showed up at a meeting cranchcd.
+When Martel got there, he found about half the scanners present, two dozen or so of them. He lifted the talking finger. Most of the Scanners were standing face to face, talking in pairs as they read lips. A few of the old, impatient ones were scribbling on their tablets and then thrusting the tnblcls Into other people’s faces. All the faces wore the dull dead relaxed look of a haberman. When Martel entered the room, he knew that most of the others laughed in the deep Isolated privacy of their own minds, each thinking things it would be useless to express In formal words. It had been a long time since a scanner showed up at a meeting cranchcd.
 
 Vomnet was not there: probably, thought Martel, he was still on the phone calling others, ‘flic light of the phone flashed on and off; the bell rang. Martel felt odd when he realized that of all those nr
 
@@ -1205,7 +961,7 @@ was
 
 with Vomact’s nod of approval
 
-spoke to Vomact and —turned full-face to repeat his question:
+spoke to Vomact and—turned full-face to repeat his question:
 
 “Who speaks for the scanners out in space?”
 
@@ -1637,7 +1393,7 @@ Y»
 
 But I
 
-Martel did not take the hint. ‘1 must tell you that— “Sir, tell me in the morning. Go enjoy your cranch. Isn’t it supposed to be pleasure? Medically I know it well. But not in practice.”
+Martel did not take the hint. ‘1 must tell you that—“Sir, tell me in the morning. Go enjoy your cranch. Isn’t it supposed to be pleasure? Medically I know it well. But not in practice.”
 
 “It is pleasure. It’s normality—for a while. But listen. The scanners have sworn to destroy you, and your work.”
 
@@ -1829,7 +1585,7 @@ texts. At the age of five she was sent to school. Her M low schoolchildren immed
 
 Helen, Helen Fat and dumb Doesn’t know where Her daddys from!
 
-Helen took all this and perhaps it was an accident of genetics that she grew to become a compact little person —a deadly serious little brunette. Challenged by lessons, haunted by publicity, she became careful and reserved about friendships and desperately lonely in an inner world.
+Helen took all this and perhaps it was an accident of genetics that she grew to become a compact little person—a deadly serious little brunette. Challenged by lessons, haunted by publicity, she became careful and reserved about friendships and desperately lonely in an inner world.
 
 other came to an she an-
 
@@ -1949,7 +1705,7 @@ es she had
 
 He stared at her in open-eyed inquiry as though she had spoken to him in an unknown language and expected a reply. Finally he mumbled the answer,
 
-you— have done it?”
+you—have done it?”
 
 Her hand went to her
 
@@ -1959,7 +1715,7 @@ Louth in instinctive apology, lyself have put in to be a
 
 “No, no, no. You see, I sailor.”
 
-He merely looked at her, his young-old eyes open with observativeness. He did not stare, but merely seemed to be trying to understand words, each one of which he could comprehend individually but which in sum amounted to sheer madness. She did not turn away from his look, odd though it was. Once again, she had the chance to note the indescribable peculiarity of this man who had managed enormous sails out in the blind empty black between untwinkling stars. He was young as a boy. The hair which gave him his name was glossy black. His beard must have been removed permanently, because his skin was that of a middle-aged woman— well-kept, pleasant, but showing the unmistakable wrinkles of age and betraying no sign of the normal stubble which the males in her culture preferred to leave on their faces. The skin had age without experience. The uscles had grown older, but they did not show how the person had grown.
+He merely looked at her, his young-old eyes open with observativeness. He did not stare, but merely seemed to be trying to understand words, each one of which he could comprehend individually but which in sum amounted to sheer madness. She did not turn away from his look, odd though it was. Once again, she had the chance to note the indescribable peculiarity of this man who had managed enormous sails out in the blind empty black between untwinkling stars. He was young as a boy. The hair which gave him his name was glossy black. His beard must have been removed permanently, because his skin was that of a middle-aged woman—well-kept, pleasant, but showing the unmistakable wrinkles of age and betraying no sign of the normal stubble which the males in her culture preferred to leave on their faces. The skin had age without experience. The uscles had grown older, but they did not show how the person had grown.
 
 Helen had learned to be an acute observer of people as her mother took up with one fanatic after another; she knew full well that people carry their secret biographies written in the muscles of their faces, and that a stranger passing on the street tells us (whether he wishes to or not) all his inmost intimacies. If we but look sharply enough, and in the rigjxt light, we know whether fear or hope or amusement has tallied the hours of his days, we divine the sources and outcome of his most secret sensuous pleasures, we catch the dim but persistent
 
@@ -2703,7 +2459,7 @@ And so they had. The ship had moved to a second planoform. The stars were differ
 
 Terror blazed up in his mind, so sharp, so clear, that it came through as a physical wrench.
 
-The little girl named West had found something— something immense, long, black, sharp, greedy, horrific. She flung Captain Wow at it
+The little girl named West had found something—something immense, long, black, sharp, greedy, horrific. She flung Captain Wow at it
 
 Underhill tried to keep his own mind clear. “Watch out!” he shouted telepathically at the others, trying to move the Lady May around.
 
@@ -2807,7 +2563,7 @@ the_burning_of_the_brain
 
 # <a id="page84"></a>The Burning of the Brain
 
-Rejuvenation, implied in parts of “The Lady Who Sailed The Soul” and mentioned more explicitly here, is made possible by the santaclara drug (stroon) found only on Old North Australia (Norstrilia)— although it was some years after publication of this story, written in 1955, that the planet was mentioned by name in Smith’s fiction. Even at this period, we see the growing luxury and decadence of Instrumentality culture.
+Rejuvenation, implied in parts of “The Lady Who Sailed The Soul” and mentioned more explicitly here, is made possible by the santaclara drug (stroon) found only on Old North Australia (Norstrilia)—although it was some years after publication of this story, written in 1955, that the planet was mentioned by name in Smith’s fiction. Even at this period, we see the growing luxury and decadence of Instrumentality culture.
 
 1.	Dolores Oh
 
@@ -3073,7 +2829,7 @@ ees, sobbing by
 
 Dita could see the midbrain being burned blank, as the ship’s controls with the help of the pinlighters searched through the most magnificent intellect of its time for a last course into harbor.
 
-A pinlighter took Dita by the an
+A pinlighter took Dita by the arm.
 
 “We have reached destination,” he said.
 
@@ -3185,7 +2941,7 @@ It looked like an ordinary distress capsule. The kind of thing that was often sh
 
 some complication of the destiny of man among the stars. This capsule had apparently been flung across an immense distance, and from the capsule Suzdal got the story of Arachosia.
 
-The story was false. The brains of a whole planet— the wild genius of a malevolent, unhappy race—had been dedicated to the problem of ensnaring and attracting a normal pilot from Old Earth. The story which the capsule sang conveyed the rich personality of a wonderful woman with a contralto voice. The story was true, in part. The appeals were real, in part. Suzdal listened to the story and it sank, like a wonderfully orchestrated piece of grand opera, right into the fibers of his brain. It would have been different if he had known the real story.
+The story was false. The brains of a whole planet—the wild genius of a malevolent, unhappy race—had been dedicated to the problem of ensnaring and attracting a normal pilot from Old Earth. The story which the capsule sang conveyed the rich personality of a wonderful woman with a contralto voice. The story was true, in part. The appeals were real, in part. Suzdal listened to the story and it sank, like a wonderfully orchestrated piece of grand opera, right into the fibers of his brain. It would have been different if he had known the real story.
 
 Everybody now knows the real story of Arachosia, the bitter terrible story of the planet which was a paradise, which turned into a hell. The story of how people got to be something different from people. The story of what happened way out there in the most dreadful place among the stars.
 
@@ -3309,7 +3065,7 @@ But they could not research fast enough. Not enough to meet this disaster. It wa
 
 Femininity became carcinogenetic.
 
-Every woman on the planet began developing cancer at the same time, on her lips, in her breasts, in her groin, sometimes along the edge of her jaw, the edge of her lip, the tender portions of her body. The cancer had many forms, and yet it was always the same. There was something about the radiation which reached through, which reached into the human body, and which made a particular form of desoxycorticosterone turn into a subfor —unknown on earth—of pregnandiol, which infallibly caused cancer. The advance was rapid.
+Every woman on the planet began developing cancer at the same time, on her lips, in her breasts, in her groin, sometimes along the edge of her jaw, the edge of her lip, the tender portions of her body. The cancer had many forms, and yet it was always the same. There was something about the radiation which reached through, which reached into the human body, and which made a particular form of desoxycorticosterone turn into a subfor—unknown on earth—of pregnandiol, which infallibly caused cancer. The advance was rapid.
 
 The little baby girls began to die first. The women clung weeping to their fathers, their husbands. The [Others tried to say goodbye to their sons.
 
@@ -3949,7 +3705,7 @@ She was an intelligent woman. Bright brains serve adness as well as they serve s
 
 The people of Fomalhaut III, like the people of Man-home Earth itself, are almost uniformly handsome; it is only in the far-out, half-unreachable worlds that the hu-an stock, strained by the sheer effort to survive, becomes ugly, weary or varied. She did not look much different from the other intelligent, handsome people who flocked the streets. Her hair was black, and she was tall. Her arms and legs were long, the trunk of her body short. She wore her hair brushed straight back from a high, narrow, square forehead. Her eyes were an odd, deep blue. Her mouth might have been pretty, but it never smiled, so that no one could really tell whether it was beautiful or not She stood erect and proud: but so did everyone else. Her mouth was strange in its very lack of communicativeness and her eyes swept back and forth, back and forth like ancient radar, looking for the sick, the needy, and stricken, whom she had a passion to serve.
 
-How could she be unhappy? She had never had time to be happy. It was easy for her to think that happiness was something which disappeared at the end of childhood. Now and then, here and there, perhaps when a fountain murmured in sunlight or when leaves exploded in the startling Fomalhautian spring, she wondered that other people—people as responsible as herself by the doom of age, grade, sex, training and career number— should be happy when she alone seemed to have no time for happiness. But she always dismissed the thought and walked the ramps and streets until her arches ached, looking for work which did not yet exist.
+How could she be unhappy? She had never had time to be happy. It was easy for her to think that happiness was something which disappeared at the end of childhood. Now and then, here and there, perhaps when a fountain murmured in sunlight or when leaves exploded in the startling Fomalhautian spring, she wondered that other people—people as responsible as herself by the doom of age, grade, sex, training and career number—should be happy when she alone seemed to have no time for happiness. But she always dismissed the thought and walked the ramps and streets until her arches ached, looking for work which did not yet exist.
 
 Human flesh, older than history, more dogged than culture, has its own wisdom. The bodies of people are arked with the archaic ruses of survival, so that cm Fo-alhaut HI, Elaine herself preserved the skills of ancestors she never even thought about—those ancestors who, in the incredible and remote past, had mastered
 
@@ -3989,7 +3745,7 @@ her.
 
 She stepped through the doorway and pulled the door itself back into the closed position.
 
-She did not know it, but therewith unborn futures reeled out of existence, rebellion flamed into coming centuries, people and underpeople died in strange causes, mothers changed the names of unborn lords mid star-ships whispered back from places which men had not even imagined before. Spaces, which had always been there, waiting for men’s notice, would come the sooner —because of her, because of the door, because of her next few steps, what she would say and the child she would meet. (The ballad-writers told the whole story later on, but they told it backwards, from their own knowledge of D’joan and what Elaine had done to set the worlds afire. The simple truth is the fact that a lonely woman went through a mysterious door. That is alL Everything else happened later.)
+She did not know it, but therewith unborn futures reeled out of existence, rebellion flamed into coming centuries, people and underpeople died in strange causes, mothers changed the names of unborn lords mid star-ships whispered back from places which men had not even imagined before. Spaces, which had always been there, waiting for men’s notice, would come the sooner—because of her, because of the door, because of her next few steps, what she would say and the child she would meet. (The ballad-writers told the whole story later on, but they told it backwards, from their own knowledge of D’joan and what Elaine had done to set the worlds afire. The simple truth is the fact that a lonely woman went through a mysterious door. That is alL Everything else happened later.)
 
 At the top of the steps she stood, door closed behind her, the sunset gold of the unknown city streaming out
 
@@ -4763,7 +4519,7 @@ He had kept her right hand in his left hand. Now he released her suddenly. He st
 
 He walked briskly over to the little dog-girl, who was still seated on the chair looking at the mandala with open, sleeping eyes. He took her head firmly and gently between his two hands and turned her eyes away from the design. She struggled momentarily against his hands and then seemed to wake up fully.
 
-She smiled. “That was nice. I rested. How long was it —five minutes?”
+She smiled. “That was nice. I rested. How long was it—five minutes?”
 
 “More than that,” said the Hunter gently. “I want you to take Elaine’s hand.”
 
@@ -4807,7 +4563,7 @@ This is the time for the glaring top of the truth at the wearing sharing, said t
 
 Elaine realized that she was responding to hypnotic suggestions which the Lady Pane Ashash had put into the mind of the little dog-girl—suggestions which were triggered into full potency the moment that the three of them came into telepathic contact.
 
-For a fraction of a second, she perceived nothing but astonishment within herself. She saw nothing but herself —every detail, every secrecy, every thought and feeling and contour of flesh. She was curiously aware of how her breasts hung from her chest, the tension of her belly-muscles holding her female backbone straight and erect—
+For a fraction of a second, she perceived nothing but astonishment within herself. She saw nothing but herself—every detail, every secrecy, every thought and feeling and contour of flesh. She was curiously aware of how her breasts hung from her chest, the tension of her belly-muscles holding her female backbone straight and erect—
 
 Female backbone?
 
@@ -5715,7 +5471,7 @@ We know what the Lords Femtiosex and Limaono thought they were doing. They were 
 
 Finally, we have the testimony of the two lords themselves. They both lived to very advanced ages, and toward the end of their lives they were worried and annoyed to find that the episode of D’joan overshadowed all the bad things which had not happened during their long careers—bad things which they had labored to forestall for the protection of the planet Fomalhaut III and they were distressed to see themselves portrayed as casual, cruel men when in fact they were nothing of the sort. If they had seen that the story of Joan on Fom-alhaut III would get to be what it is today—one of the
 
-great romances of mankind, along with the story of C’mell or the romance of the lady who sailed The Soul —they would not only have been disappointed, but they
+great romances of mankind, along with the story of C’mell or the romance of the lady who sailed The Soul—they would not only have been disappointed, but they
 
 would have been justifiably angry at the fickleness of mankind as well. Their roles are clear, because they made them clear. The Lord Femtiosex accepts the responsibility for the notion of fire; the Lord Limaono agrees that he concurred in the decision. Both of them, many years later, reviewed the tapes of the scene and agreed that something which the Lady Arabella Underwood had said or thought—
 
@@ -5815,7 +5571,7 @@ lit) I
 
 Orson looks, on the tape the robots made, as though he knows perfectly well what the weaj bly did. Underpeople used to live with the danger of a violent death hanging over them from birth until remov-
 
-al. ) Be *bow* no fear of it, in the picture* we have: be bepm to ha^L Hit laughter is warm, generous, relaxed —Lee the friend})’ laughter of a happy foster-father who has found a guilty and embarrassed child, kaowia z foil well that die child expects punithmsm but will not get it “Shoot, man. Yon can’t kill me, man. Ti
+al. ) Be *bow* no fear of it, in the picture* we have: be bepm to ha^L Hit laughter is warm, generous, relaxed—Lee the friend})’ laughter of a happy foster-father who has found a guilty and embarrassed child, kaowia z foil well that die child expects punithmsm but will not get it “Shoot, man. Yon can’t kill me, man. Ti
 
 
 
@@ -5913,7 +5669,7 @@ does not matter. Do you have anything to say before I pronounce sentence?”
 
 “If you light a fire today, my Lord, it will never be put out in the hearts of men. You can destroy me. You can reject my love. You cannot destroy the goodness in yourselves, no matter how much goodness may anger
 
-you— “Shut
+you—“Shut
 
 up!” he roared. “I asked for a plea, not a speech. You will die by fire, here and now. What do you say to that?”
 
@@ -7049,7 +6805,7 @@ But Sun-boy did not weep.
 
 His ascetic, thin face was twisted in a broad grin of mockery. When he sang about sorrow it was not sorrow which he really expressed, but derision, laughter, contempt for ordinary human sorrow. The congohelium shimmered and the aurora borealis almost blinded Sto Odin. There were two other drums in the middle of the room, one with high notes and the other with even higher ones.
 
-The conghohelium resonated: boom—boom—doom— doom—room!
+The conghohelium resonated: boom—boom—doom—doom—room!
 
 The large ordinary drum rattled out, when Sun-boy passed it and reached out his fingers: ritiplin, ritiplin, rataplan, ritiplin!
 
@@ -7147,7 +6903,7 @@ To his immense relief, his robots turned around, themselves free, and accompanie
 
 His face was suddenly covered with kisses.
 
-His plastic cheek felt, thinly and dimly, the imprint, real and living, of female human lips. It was the odd girl —beautiful, bald, naked and golden-lipped—who had waited and shouted from the door.
+His plastic cheek felt, thinly and dimly, the imprint, real and living, of female human lips. It was the odd girl—beautiful, bald, naked and golden-lipped—who had waited and shouted from the door.
 
 Despite physical fatigue and the sudden shock of intruded knowledge, the Lord Sto Odin knew what he had to say.
 
@@ -7487,7 +7243,7 @@ e at
 
 • in
 
-This night she glanced for the two-hundredth ti the warning bank. The bank was quiet. No danger lights shone. Yet she felt an enemy out somewhere in the universe—an enemy waiting to strike at her and her world, to snatch at the immeasurable wealth of the Norstrilians —and she snorted with impatience. Come along, little man, she thought. Come along, little man, and die. Don’t keep me waiting.
+This night she glanced for the two-hundredth ti the warning bank. The bank was quiet. No danger lights shone. Yet she felt an enemy out somewhere in the universe—an enemy waiting to strike at her and her world, to snatch at the immeasurable wealth of the Norstrilians—and she snorted with impatience. Come along, little man, she thought. Come along, little man, and die. Don’t keep me waiting.
 
 She smiled when she recognized the absurdity of her own thought.
 
@@ -8505,7 +8261,7 @@ A man from the next table came over and stood beside me, but I did not so much a
 
 The man beside me spoke. “I can take you to God,” he said.
 
-“Who are you?” said I. “And who asked you to interfere?” This was not the kind of language that we had ever used when speaking the Old Common Tongue— when they had given us a new language they had built in temperament as well.
+“Who are you?” said I. “And who asked you to interfere?” This was not the kind of language that we had ever used when speaking the Old Common Tongue—when they had given us a new language they had built in temperament as well.
 
 The stranger kept his politeness—he was as French as we but he kept his temper well.
 
@@ -8837,7 +8593,7 @@ I had been thinking with my mind open; he thought back yes.
 
 It is delicious, he thought. It makes me sick and thril-ty and alive. It is like strong medicine, almost as good as stroon. I went there before. High up, I had much fear. It was wonderful and bad and good, all at the same time. I lived a thousand years in a single hour. I wanted more of it, but I thought it would be even more exciting with other people.
 
-“Now I will kill you,” said I in French. “You are very —very. .	I had to look for the word. “You are very
+“Now I will kill you,” said I in French. “You are very—very. .	I had to look for the word. “You are very
 
 evil.”
 
@@ -8897,7 +8653,7 @@ How should I have thought to carry food? Who ever carries food? Why would they c
 
 Macht kept tapping pillars, partly to keep out of our fight, and obtained an unexpected result.
 
-At one moment I saw him leaning over to give the pillar of a large lamp the usual hearty but guarded whop —in the next instant he yelped like a dog and was sliding uphill at a high rate of speed. I heard him shout something, but could not make out the words, before he disappeared into the clouds ahead.
+At one moment I saw him leaning over to give the pillar of a large lamp the usual hearty but guarded whop—in the next instant he yelped like a dog and was sliding uphill at a high rate of speed. I heard him shout something, but could not make out the words, before he disappeared into the clouds ahead.
 
 Virginia looked at me. “Do you want to go back now? Macht is gone. We can say that I got tired.”
 
@@ -9277,7 +9033,7 @@ You saved them. You saved their young, when the red-topped man was killing them 
 
 bad
 
-r	/	* - - -	“ ‘ * - — - ‘ * - ‘ / ✓
+r	/	* - - -	“ ‘ * -—- ‘ * - ‘ / ✓
 
 and kill other kinds of life. Others of you are good and protect life.
 
@@ -9361,7 +9117,7 @@ C’mell was coming into his life, but he did not know
 
 it. She was fated to win; that part, she herself did not know.
 
-Ever since mankind had gone through the Rediscovery of Man, bringing back governments, money, newspapers, national languages, sickness and occasional death, there had been the problem of the underpeople —people who were not human, but merely humanly shaped from the stock of Earth animals. They could
+Ever since mankind had gone through the Rediscovery of Man, bringing back governments, money, newspapers, national languages, sickness and occasional death, there had been the problem of the underpeople—people who were not human, but merely humanly shaped from the stock of Earth animals. They could
 
 speak, sing, read, write, work, love and die; but they were not covered by human law, which simply defined thei as “homunculi”
 
@@ -9991,7 +9747,7 @@ a_planet_named_shayol
 
 # <a id="page338"></a>A Planet Named Shayol
 
-Smith acknowledged his debt to Dante In this story, which retells parts of the Inferno in science-fiction form—but with a twist distinctly Smith’s own. The action apparently takes place even after that of Norstrilia, for banishment to Shayol is still used as a threat in the novel. At the end of this collection, as at the beginning, a member of the Vomact family appears— and we even meet Suzdal again. But Smith never shed any more light on the origin of the Go-Captain Alvarez. . ,
+Smith acknowledged his debt to Dante In this story, which retells parts of the Inferno in science-fiction form—but with a twist distinctly Smith’s own. The action apparently takes place even after that of Norstrilia, for banishment to Shayol is still used as a threat in the novel. At the end of this collection, as at the beginning, a member of the Vomact family appears—and we even meet Suzdal again. But Smith never shed any more light on the origin of the Go-Captain Alvarez. . ,
 
 Therb was a tremendous difference between the liner he ferry in Mercer’s treatment On the liner, the at-
 
@@ -10045,7 +9801,7 @@ No one had said “please” to Mercer since the guards had seized him at the ed
 
 The second “please” shook him. He had to speak. These were people, and he was a person again. He felt his voice rising, almost cracking into shrillness as he asked her, “Please, Ma’am, is the punishment going to begin?”
 
-“There’s no punishment here,” said the woman. “This is the satellite. Get on the table. We’re going to give you your first skin-toughening before you talk to die head doctor. Then		=— ”
+“There’s no punishment here,” said the woman. “This is the satellite. Get on the table. We’re going to give you your first skin-toughening before you talk to die head doctor. Then		=—”
 
 “You know my crime?” he said, greeting it almost like a neighbor.
 
@@ -11147,7 +10903,7 @@ The Lady Da, ex-empress of a fallen empire, addressed the other lady with ceremo
 
 Mercer had to catch her before she fell.
 
-(4
+
 
 You’ve all had enough,” said the Lady Johanna. “A storm ship with heavily armed troops is on its way to your ferry satellite. They will seize the medical personnel and find out who committed this crime against children.”
 
@@ -11165,7 +10921,7 @@ Mercer began to weep. He thought of the oceans of happiness which super-condamin
 
 He lifted his tear-stained face to the Lady Johanna Gnade and choked out the words. “Lady, we are all insane in this place. I do not think we want to leave.”
 
-She turned her face away, moved by enormous compassion. Her next words were to B’dikkat. “You are wise and good, even if you are not a human being. Give them all of the drug they can take. The Instrumentality will decide what to do with all of you. I will survey your planet with robot soldiers. Will the robots be safe, cowman?”
+She turned her face away, moved by enormous compassion. Her next words were to B’dikkat. “You are <a id="page373"></a>wise and good, even if you are not a human being. Give them all of the drug they can take. The Instrumentality will decide what to do with all of you. I will survey your planet with robot soldiers. Will the robots be safe, cowman?”
 
 B’dikkat did not like the thoughtless name she called him, but he held no offense. “The robots will be all right, Ma’am, but the dromozoa will be excited if they cannot feed them and heal them. Send as few as you can. We do not know how the dromozoa live or die.”
 
@@ -11181,11 +10937,12 @@ Who could tell them apart?
 
 The herd went back to its usual life, except that the intervals between needles were much shorter. The once-commander, Suzdal, refused the needle when he heard the news. Whenever he could walk, he followed the customs robots around as they photographed, took soil samples, and made a count of the bodies. They were particularly interested in the mountain of the Go-Cap-tain Alvarez and professed themselves uncertain as to whether there was organic life there or not. The mountain did appear to react to super-condamine, but they could find no blood, no heart-beat. Moisture, moved by the dromozoa, seemed to have replaced the once-human bodily processes.
 
+## <a id="page375"></a>5
+
+.space
 And then, early one morning, the sky opened.
 
 Ship after ship landed. People emerged, wearing clothes.
-
-
 
 The dromozoa ignored the newcomers. Mercer, who was in a state of bliss, confusedly tried to think this through until he realized that the ships were loaded to their skins with communications machines; the “people were either robots or images of persons in other places.
 
@@ -11209,15 +10966,9 @@ The voice of B’dikkat, without amplification, was al-iost as loud as hers thro
 
 She looked down at him, his enormous body reaching to ankle height on her swirling gown, and said in a very informal tone, “What do you want?”
 
-“Let me finish my work first,” he cried, so that all
+“Let me finish my work first,” he cried, so that all <a id="page376"></a>could hear. “Let me finish taking care of these people.” The specimens who had minds all listened attentively. The brainless ones were trying to dig themselves back into the soft earth of Shayol, using their powerful claws for the purpose. Whenever one began to disappear, a robot seized him by a limb and pulled him out again.
 
-could hear. “Let me finish taking care of these people.” The specimens who had minds all listened attentively. The brainless ones were trying to dig themselves back into the soft earth of Shayol, using their powerful claws for the purpose. Whenever one began to disappear, a robot seized him by a limb and pulled him out again.
-
-“Item: cephalectomies will be performed on all persons with irrecoverable minds. Their bodies will be left here. Their heads will be taken away and killed as pleasantly as we can manage, probably by an overdosage of super-cond amine. ”
-
-u
-
-M
+“Item: cephalectomies will be performed on all persons with irrecoverable minds. Their bodies will be left here. Their heads will be taken away and killed as pleasantly as we can manage, probably by an overdosage of super-condamine. ”
 
 The last big jolt,” murmured Commander Suzdal, who stood near Mercer. “That’s fair enough.
 
@@ -11229,7 +10980,7 @@ The Lady Johanna Gnade looked down at him. “Punishment is ended. We will give 
 
 At this an uproar seized the herd. They shouted, wept, cursed, appealed. They all wanted the needle, and if they had to stay on Shayol to get it, they would stay.
 
-“Item,” said the gigantic image of the lady, overriding their babble with her great but feminine voice, “you will not have super-condamine on the new planet, since without dromozoa it would kill you. But there will be caps. Remember the caps. We will try to cure you and to make people of you again. But if you give up, we will not force you. Caps are very powerful; with medical help you can live under them many years.”
+“Item,” said the gigantic image of the lady, overriding their babble with her great but feminine voice, “you will not have super-condamine on the new planet, since without dromozoa it would kill you. But there will be caps. *Remember the caps.* We will try to cure you and to make people of you again. But if you give up, we will not force you. Caps are very powerful; with medical help you can live under them many years.”
 
 A hush fell on the group. In their various ways, they were trying to compare the electrical caps which had <a id="page377"></a>stimulated their pleasure-lobes with the drug which had drowned them a thousand times in pleasure. Their mur-:ur sounded like assent.
 
@@ -11255,6 +11006,5 @@ Mercer thought the procedure arbitrary but he was so happy that he said nothing.
 
 The robots began to gather the pink herd into two groups. One group was to whisper in a ship over to a new world, new problems and new lives. The other group, no matter how much its members tried to scuttle into the dirt, was gathered for the last honor which humanity could pay their manhood.
 
-B’dikkat, leaving everyone else, jogged with his bottle across the plain to give the mountain-man Alvarez an especially large gift of delight
-
+B’dikkat, leaving everyone else, jogged with his bottle across the plain to give the mountain-man Alvarez an especially large gift of delight.
 
