@@ -30,7 +30,7 @@ THE LAUGH WAS ON LAZARUS is an original adventure based on ABC Television’s wo
 
 teaser
 
-A camel came loping awkwardly round the corner of the reptile house, with a lady between its humps. Steed backed away—he preferred his visions of beauty from a safe distance.
+<a id="page1"></a>A camel came loping awkwardly round the corner of the reptile house, with a lady between its humps. Steed backed away—he preferred his visions of beauty from a safe distance.
 
 The camel was an ugly creature with the face of a bad tempered, backward horse and it lacked grace. The woman was tawny haired, oval faced, and her flashing temperament was communicated in her physical bearing.
 
@@ -41,7 +41,7 @@ The camel was an ugly creature with the face of a bad tempered, backward horse a
 titlepage
 
 .author
-*John Garforth*
+<a id="page3"></a>*John Garforth*
 
 # *The Laugh was on Lazarus*
 
@@ -56,7 +56,7 @@ titlepage
 copyright
 
 .fl
-The Laugh was on Lazarus
+<a id="page4"></a>The Laugh was on Lazarus
 
 .fl
 *A Panther Book*
@@ -107,7 +107,7 @@ contents
 
 chapter_01
 
-# <a id="page7" />Chapter One
+# <a id="page7"></a>Chapter One
 
 I didn’t mean to kill the man. But I lose control sometimes. I go wild, smash up my playthings and spit at the crowds. Then they take me off to the sanatorium and I’m petted for a few days. I suppose I’m not really safe. But since I killed that man they’ve kept me behind bars, and they’ve decided to kill me as well.
 
@@ -115,7 +115,7 @@ I don’t mind them killing me. Things aren’t the same any more. Perhaps that�
 
 Sometimes when I’m lying here on the straw matting I can still hear the children’s laughter, the ooing and ahing, the applause. . . I can remember how comfortable it was being curled up asleep with Betty, she smelled so warm and alive. I suppose we just grew older - grew up. The tricks are more difficult as you grow older, and you don’t feel like all those acrobatics.
 
-It all came to an end when Bimbo went wild and attacked Hodgkins. One summer evening after the people had gone and we could hear the music from a <a id="page8" />radio in the flats opposite because it was hot and the windows were open. Hodgkins came in to see us before he went home and Betty ran forward to greet him. She used to throw her arms round his neck. . . But that particular evening Bimbo threw a jealous fit. It was all very silly. And we were separated after that.
+It all came to an end when Bimbo went wild and attacked Hodgkins. One summer evening after the people had gone and we could hear the music from a <a id="page8"></a>radio in the flats opposite because it was hot and the windows were open. Hodgkins came in to see us before he went home and Betty ran forward to greet him. She used to throw her arms round his neck. . . But that particular evening Bimbo threw a jealous fit. It was all very silly. And we were separated after that.
 
 I can still see Bimbo and Betty when I go past their place to the sanatorium. Sometimes I call out and they answer. But I get terribly lonely. It’s the boredom I can’t stand. I can hear all the life going on around me, I can see people playing in the park, and I remember the fun I once had. I don’t know why it had to change.
 
@@ -125,7 +125,7 @@ That night last week I knew that something was wrong, because all the animals we
 
 He must have climbed over the wall just after midnight. But the moon was out and there were lots of stars in the sky, so when the sense of fear in the air woke me up I could see someone moving about on the far side of the gardens.
 
-He was frightening. He walked in a jerky, angular way, and he moved his head as if he had decided to move his head in that direction – it wasn’t natural. And as he <a id="page9" />came close I could see the expression on his face, staring, with unseeing eyes, and his mouth twitched. I thought for a while that he couldn’t see me, but I was wrong. He had come to fetch me.
+He was frightening. He walked in a jerky, angular way, and he moved his head as if he had decided to move his head in that direction – it wasn’t natural. And as he <a id="page9"></a>came close I could see the expression on his face, staring, with unseeing eyes, and his mouth twitched. I thought for a while that he couldn’t see me, but I was wrong. He had come to fetch me.
 
 The man stopped by the door and read the name plate, then without looking at me he started fiddling with the lock. During those few minutes I suppose I worked up a fit of panic. He had such a cold smell about him, and when the door was forced open and he came in his touch was icy. That was why I panicked. It wasn’t just that I’m unreliable.
 
@@ -133,7 +133,7 @@ He had a needle like they use in the sanatorium and he was going to use it on me
 
 It was odd, because even before he went limp he never said a word or made a sound. There was nothing natural about him at all. So I tore all his clothes and scattered his belongings around the floor. I ate a shiny metal thing on his jacket, or rather I swallowed it, because I was biting at the cloth. I got really carried away.
 
-Then I went outside, and after a long time I calmed down. I was still frightened, and I didn’t know what to do, but eventually my mind was working normally <a id="page10" />again. The animals had quietened down and London was silent. It almost seemed as if nothing had happened.
+Then I went outside, and after a long time I calmed down. I was still frightened, and I didn’t know what to do, but eventually my mind was working normally <a id="page10"></a>again. The animals had quietened down and London was silent. It almost seemed as if nothing had happened.
 
 I went along to see Betty and Bimbo; not that they would be able to help, but I just went to see them. They were pleased to see me, but they couldn’t help. They made all the right noises, and I felt sad because we used to be so happy together, but there was nothing they could do.
 
@@ -149,7 +149,7 @@ I’ll be glad when I die.
 
 chapter_02
 
-# <a id="page11" />Chapter Two
+# <a id="page11"></a>Chapter Two
 
 Steed enjoyed these early mornings in April. The sun was shining warmly for the first time since October, and that exhilarated the old bones. Spring had come and the barren winter was visibly over. To someone of his cynical disposition it was reassuring to see the renewal of life, the cycle of birth and death continued. He patted a small elephant on the head and waved to a polar bear. The smell of change was in the air at London Zoo.
 
@@ -159,7 +159,7 @@ A camel came loping awkwardly round the corner of the reptile house, with a lady
 
 She tapped the camel on the neck and it lurched forward, buckled its legs and waited while she skipped to the ground. “I haven’t ridden a camel,” she announced, “since I was in Arabia four years ago.”
 
-“Quite right,” said Steed. “The motor car is faster, <a id="page12" />more comfortable, and it isn’t likely to eat you when your back is turned.” He prodded the camel away with his rolled umbrella and then took Mrs. Peel by the arm. “Did you read about the man who was killed here three nights ago?”
+“Quite right,” said Steed. “The motor car is faster, <a id="page12"></a>more comfortable, and it isn’t likely to eat you when your back is turned.” He prodded the camel away with his rolled umbrella and then took Mrs. Peel by the arm. “Did you read about the man who was killed here three nights ago?”
 
 “Yes. Very odd.” They walked leisurely across the canal bridge, glancing incredulously at the orange rumped agoutis and pausing to watch the sinister collection of owls, making eventually for the sanatorium at the far side. “I’d like to go back to Africa for a few months next year,” Emma Peel said nostalgically. “Did I tell you about the tiger I bagged when I was twenty-two?”
 
@@ -171,15 +171,15 @@ A man in a white coat sprang up as they opened the door and introduced himself a
 
 “Spring and all that,” said Steed.
 
-“Delightful. A man in *The Times* heard the first cuckoo last Monday. Let me take you through to our criminal. He is in solitary confinement. Yes, the animals are growing restive. It will soon be the normal mating season. . ..”
+“Delightful. A man in *The Times* heard the first cuckoo last Monday. Let me take you through to our criminal. He is in solitary confinement. Yes, the animals are growing restive. It will soon be the normal mating season. . . .”
 
-The chimpanzee stared apathetically at them and <a id="page13" />they stared back. Soon it lost interest and began picking its feet. Steed found it irrationally hard to imagine the animal killing a man – he was accustomed to thinking of chimps advertising tea, stealing the show at a circus, and helping Tarzan with the housework.
+The chimpanzee stared apathetically at them and <a id="page13"></a>they stared back. Soon it lost interest and began picking its feet. Steed found it irrationally hard to imagine the animal killing a man – he was accustomed to thinking of chimps advertising tea, stealing the show at a circus, and helping Tarzan with the housework.
 
 “When they are eight or nine years old they experience puberty,” said Dr. Heinecke, “and after that they can be highly dangerous. They are subject to violent fits of bad temper and they are jealous of their females, rather as homo sapiens are, except that chimpanzees are much more powerful. We shall have to put him down, I regret.”
 
 “For murder?” Steed asked wryly. “I thought capital punishment had been abolished everywhere.”
 
-“Only for people. We have to reassure the public. . ..”
+“Only for people. We have to reassure the public. . . .”
 
 Emma Peel had put her hand through the bars and was stroking its head. “What was the idea,” she asked “Did the man want to kidnap him?”
 
@@ -199,7 +199,7 @@ Dr. Heinecke explained that a hypodermic syringe had been found in the cage, and
 
 “Is that significant?”
 
-“Yes. That’s how we come into it.” Steed noticed that the chimpanzee hadn’t chewed Emma’s hand; in <a id="page14" />fact he seemed to be smiling in response. “Dr. Heinecke, I’d rather you didn’t slaughter this animal until we’ve discovered more about the incident. He might be able to help us.”
+“Yes. That’s how we come into it.” Steed noticed that the chimpanzee hadn’t chewed Emma’s hand; in <a id="page14"></a>fact he seemed to be smiling in response. “Dr. Heinecke, I’d rather you didn’t slaughter this animal until we’ve discovered more about the incident. He might be able to help us.”
 
 The chimpanzee stood up in his cage and pushed a paw through the bars towards Steed. Steed shook hands and then left.
 
@@ -217,21 +217,17 @@ The gibbons were swinging about in their massive cage, whooping and making more 
 
 chapter_03
 
-# <a id="page15" />Chapter Three
+# <a id="page15"></a>Chapter Three
 
 “He died four months ago from a heart attack. I ain’t seen him since. Well, I mean they buried him, didn’t they? Not that I saw much of him before he died, he was always down the boozer or off to the dogs.” She suddenly smiled. “Would you like a drink, dear?”
 
-Emma looked across the shabby room to the large barrel of stout in the corner. The bereaved widow was aspiring to the life of luxury. She even had a new radiogram with chromium decorations along the front.
-
-“No thank you, Mrs. Hammond.”
-
-The home was in a sooty block of tenement flats behind Camden Town, and conversation stopped every three minutes while a main line train clattered past on its way to Edinburgh or Manchester. The dark stairs up to the fifth floor were littered with tricycles and children and empty milk bottles. But Mrs. Hammond had never had it, as the man once said, so good. She lit another cigarette from a box of a hundred, coughed for a while, and then poured herself a glass of stout.
+Emma looked across the shabby room to the large barrel of stout in the corner. The bereaved widow was aspiring to the life of luxury. She even had a new radiogram with chromium decorations along the front. “No thank you, Mrs. Hammond.” The home was in a sooty block of tenement flats behind Camden Town, and conversation stopped every three minutes while a main line train clattered past on its way to Edinburgh or Manchester. The dark stairs up to the fifth floor were littered with tricycles and children and empty milk bottles. But Mrs. Hammond had never had it, as the man once said, so good. She lit another cigarette from a box of a hundred, coughed for a while, and then poured herself a glass of stout.
 
 “I can afford my little comforts now,” she said, “now that Frank’s kicked off.”
 
 “I must say you’ve accepted his death very bravely—”
 
-“Don’t tell me, duckie, I laughed all through the funeral. I’d have been pleased enough to be rid of the miserable devil for nothing, but then the insurance people paid me two thousand pounds.”
+“Don’t tell me, duckie, I laughed all through the funeral. I’d have been pleased enough to be rid of the <a id="page16"></a>miserable devil for nothing, but then the insurance people paid me two thousand pounds.”
 
 “That’s a lot of money.”
 
@@ -247,7 +243,7 @@ Mrs. Hammond had a pointed chin and a pointed nose, and when she started blinkin
 
 “I’m not interested in your money—”
 
-“No, I bet you ain’t. It’s all right for you with your fancy boots and that gestapo uniform! I suppose your husband’s a bleedin’ ballet dancer. What do you know about the likes of me and Eric? I worked fourteen hours a day since I was fifteen years old and I never got more than eight quid a week. What do you know about all that, Miss Fancy Boots? Because I’m not never going to part with my money. I earned it, being married to Frank.”
+“No, I bet you ain’t. It’s all right for you with your fancy boots and that gestapo uniform! I suppose your husband’s a bleedin’ ballet dancer. What do you know about the likes of me and Eric? I worked fourteen hours a day since I was fifteen years old and I never got more than eight quid a week. What do you know <a id="page17"></a>about all that, Miss Fancy Boots? Because I’m not never going to part with my money. I earned it, being married to Frank.”
 
 Emma was shocked by the woman’s sudden aggression, and slightly hurt as well, she didn’t know why. “Perhaps I will have a glass of stout. Thank you.” She smiled radiantly.
 
@@ -261,15 +257,16 @@ Emma found half a pint too much to knock back quickly so she had to think of mor
 
 “I’m all right, see; I’ve got a nice quiet lodger who doesn’t tell me what to do, and he doesn’t poke me about when I want to go to sleep. I’m keeping it this way.”
 
-She flicked the switch on the arm of the chair and the sound blared out from the television set. The interlude for nostalgia was over. Emma thanked her inaudibly for the stout and went outside. The bicycles, milk bottles and kids were still there on the stairs.
+She flicked the switch on the arm of the chair and the sound blared out from the television set. The interlude for nostalgia was over. Emma thanked her <a id="page18"></a>inaudibly for the stout and went outside. The bicycles, milk bottles and kids were still there on the stairs.
 
+.space
 The four people round the graveside watched in silence while the gravedigger tossed the loose earth to one side. Steed found it a hypnotic sight, like a funeral being run backwards, and the vicar was muttering ritual absolvences to himself. The sun had gone down, it was five o’clock, and Emma was looking slightly purple. But they waited until the coffin was reached.
 
 Steed was disappointed that at least a skull wasn’t thrown up during the operation. None of the alas-poor-Yorick business. The earth had been well turned over, recently, and the coffin was easy to lift out. Easy to crack open. It was empty.
 
 “Well,” said Emma, “we didn’t expect him to be in there.”
 
-“Somebody might have been in there,” said Steed. “Or there might have been a hundred-weight of scrap metal. At least we know that Hammond was buried. . ..”
+“Somebody might have been in there,” said Steed. “Or there might have been a hundred-weight of scrap metal. At least we know that Hammond was buried. . . .”
 
 “Like Houdini.”
 
@@ -277,7 +274,7 @@ The police sergeant solemnly made a note in his notebook, then he padded off to 
 
 “They do a nice line in cold snacks,” Steed explained. “I recommend the jambon persillé de bourgogne; it isn’t their recipe - Roderick stole it quite shamelessly from a little place in Dijon, but he does it very well.”
 
-Emma found him frequently insufferable on food, so she quickly tried to cap his expertise. “The Restaurant des Trois Faisans is not a little place. But as it’s Easter next week I’ll try some.”
+<a id="page19"></a>Emma found him frequently insufferable on food, so she quickly tried to cap his expertise. “The Restaurant des Trois Faisans is not a little place. But as it’s Easter next week I’ll try some.”
 
 The pub itself was comfortably old, with brass bed pans and fussy oak carvings, a lot of postcards around to Dear Roderick from people like Sammy Davis Jr. and a few silver tankards owned by the regular customers. Roderick was like his pub, fresh from the King’s Road, Chelsea. You wouldn’t guess he was nearly fifty unless you looked at him twice. He had a line in autobiography about being seduced by the Turks, which Steed told her he’d dreamed up during the boring bits of *Lawrence of Arabia*. That was probably out of revenge because Roderick called Steed the last of the real Edwardians.
 
@@ -285,7 +282,7 @@ The pub itself was comfortably old, with brass bed pans and fussy oak carvings, 
 
 The food was indeed worthy of the Duke of Burgundy, and a second Campari completed Emma’s feeling of satisfaction with the world. It was dark outside, they were sitting next to a blazing log fire, and the locals were trickling in, huddling in groups and adding to the atmosphere of Dickensian London. All that was needed now was somebody to lead off with a few ghost stories.
 
-“I see they’re digging up another body,” the oldest inhabitant announced to the world at large. “Another poor bugger must have escaped.” He cackled to himself, slopped some bitter down his whiskers, and nodded to himself with satisfaction. “I reckon there’s hope for me yet.”
+“I see they’re digging up another body,” the oldest inhabitant announced to the world at large. “Another poor bugger must have escaped.” He cackled to <a id="page20"></a>himself, slopped some bitter down his whiskers, and nodded to himself with satisfaction. “I reckon there’s hope for me yet.”
 
 “Who is it this time?” asked Roderick.
 
@@ -297,7 +294,7 @@ The hilarity didn’t really catch on. The younger people in the bar, those betw
 
 Emma nodded amiably.
 
-“She hasn’t taken to me! And I’m usually so good with women. Older women, perhaps. Well, I’m rattled tonight - you must make allowances. I always found zombies upsetting, even when I was young and I wanted to die before thirty. Come back tomorrow, darling, and I’ll try to amuse you. I used to know a girl like you, all black and severe, the strict disciplinarian governess type, but then I found I scarred easily.”
+“She hasn’t taken to me! And I’m usually so good with women. Older women, perhaps. Well, I’m rattled tonight - you must make allowances. I always found zombies upsetting, even when I was young and I wanted to die before thirty. Come back tomorrow, darling, and I’ll try to amuse you. I used to know a <a id="page21"></a>girl like you, all black and severe, the strict disciplinarian governess type, but then I found I scarred easily.”
 
 “When did all this start?” Steed asked tactfully, “about zombies, I mean.”
 
@@ -313,7 +310,7 @@ Roderick curled his pink lips in distaste. “Two young people came into the bar
 
 Emma yawned. A third Campari was having its effect on her. “There’s a poetic appropriateness in making love among the tombstones.”
 
-“Poetry,” said Roderick, “should never be so strenuous.”
+<a id="page22"></a>“Poetry,” said Roderick, “should never be so strenuous.”
 
 The yellow street lamps were visible in a misty haze and the air was damp when they came out of the pub. Across the road were the gothic gates and the silhouette of a baroque funeral chapel. And the black nothingness beyond, stretching up-hill for half a mile, was the cemetery, full of strange noises, creaking trees and rustling bushes, and the awful stillness of death.
 
@@ -327,7 +324,7 @@ The yellow street lamps were visible in a misty haze and the air was damp when t
 
 chapter_04
 
-# Chapter Four
+# <a id="page23"></a>Chapter Four
 
 Steed was not a religious man, God forbid, but he found the ceremonial of going to church on a Sunday morning pleasing. It was nicely formal, centuries old, and tastefully restrained. The boring sermon from the ineffectual vicar was reassuring affirmation of the English way of life. And of course he had known Message Morrison years ago, when Message had been responsible for the morale of Steed’s company in north Africa. He had been an entirely unsuitable chaplain, dangerously eager to demonstrate his own courage and embarrassingly keen to mix with the men in the mess. But, all being right with the world now, he had found his niche in a comfortable parish in Highgate.
 
@@ -335,7 +332,7 @@ An additional pleasure in the expedition was that Steed could imagine hours of w
 
 Message Morrison looked almost impressive in his black robes, standing at the lectern reading John, xi, 38-44 in his sepulchral voice. It was a melodramatic choice for the lesson, although Steed wasn’t surprised. He only wished that all vicars didn’t look more or less like Alastair Sim. The high bald dome, the eyes and jowls of a sad cocker spaniel.
 
-“The maid is not dead, but sleepeth,” he intoned during the second lesson. Steed nudged Emma, but she was listening avidly.
+<a id="page24"></a>“The maid is not dead, but sleepeth,” he intoned during the second lesson. Steed nudged Emma, but she was listening avidly.
 
 “He’s making capital of the situation,” Emma whispered.
 
@@ -349,11 +346,11 @@ Message Morrison intended that man *should* know it. He delivered a superbly Wes
 
 Then he learned why Message had asked him to attend the service. He had an exhibit. “I bring you positive proof, my children,” he called, “of the life hereafter. Here is a man who was raised from the dead, come to witness the word of God.”
 
-An appalled chill fell on the whole atmosphere, and as a door behind the altar opened people raised their hymn books to their mouths, mouthed silent prayers, or simply shuddered. After a moment a shuffling figure emerged to stand blinking on the chancel steps. It was, like so many of Morrison’s effects, in the worst possible taste. The man was old, unshaven, in baggy, torn clothes, and when a woman moaned audibly he seemed more frightened of her than she was of him.
+An appalled chill fell on the whole atmosphere, and as a door behind the altar opened people raised their hymn books to their mouths, mouthed silent prayers, <a id="page25"></a>or simply shuddered. After a moment a shuffling figure emerged to stand blinking on the chancel steps. It was, like so many of Morrison’s effects, in the worst possible taste. The man was old, unshaven, in baggy, torn clothes, and when a woman moaned audibly he seemed more frightened of her than she was of him.
 
-“This man is Jacob Burns. I found him yesterday, in the cemetery, wandering across the grass and through the tombs in a dazed condition. . ..”
+“This man is Jacob Burns. I found him yesterday, in the cemetery, wandering across the grass and through the tombs in a dazed condition. . . .”
 
-Steed grabbed Emma’s hand and led her quickly from the church. They went round the side of the yard and into the vestry, where they waited. A few minutes later they watched the eighty odd people file silently out into the day. There had been no mass conversions, no scenes of hysteria, but some kind of reaction was imminent. As soon as somebody could think of a way to react. . ..
+Steed grabbed Emma’s hand and led her quickly from the church. They went round the side of the yard and into the vestry, where they waited. A few minutes later they watched the eighty odd people file silently out into the day. There had been no mass conversions, no scenes of hysteria, but some kind of reaction was imminent. As soon as somebody could think of a way to react. . . .
 
 “Steed! How good of you to come. I was told that you were nosing about in the cemetery the other day, so I sent for you as soon as I found my man. You haven’t changed since forty-three! Is this your good lady?”
 
@@ -363,7 +360,7 @@ Message Morrison shook hands with Emma and then showed his risen friend to them 
 
 “Undoubtedly. It reminded me of the Christmas you brought a German soldier into the camp as a demonstration of brotherly love. . .”
 
-Morrison shook his head. “They shouldn’t have shot him.” He put an apologetic hand on Jacob’s shoulder. “The world doesn’t understand Christianity, Mrs Peel.”
+<a id="page26"></a>Morrison shook his head. “They shouldn’t have shot him.” He put an apologetic hand on Jacob’s shoulder. “The world doesn’t understand Christianity, Mrs Peel.”
 
 “Just as well,” said Emma. “I wouldn’t like to give all my worldly goods to Mr. Burns.” The girl who had inherited a fortune on the death of her shipping magnate father sat defiantly in the carved oak armchair and drummed her fingers on the head of a gargoyle. “What did you die of?” she demanded suddenly.
 
@@ -389,9 +386,7 @@ Morrison shook his head. “They shouldn’t have shot him.” He put an apologe
 
 “No, sir. I put it down to the government’s shakeout, the wages and prices freeze—”
 
-They became aware of a commotion in the churchyard outside. The congregation was reacting. They had decided like sensible Englishmen to hang around, phone the police, and someone with Irish blood in his veins had notified the press. Nearly a hundred people were assembled at the gates, and they were unhappy.
-
-Soon the atheists were likely to arrive with banners denouncing eternal life.
+They became aware of a commotion in the churchyard outside. The congregation was reacting. They had decided like sensible Englishmen to hang around, phone the police, and someone with Irish blood in his veins had notified the press. Nearly a hundred people were assembled at the gates, and they were unhappy. <a id="page27"></a>Soon the atheists were likely to arrive with banners denouncing eternal life.
 
 “Message, we’ll have to be quick,” said Steed. “What did you intend to do with this man?”
 
@@ -401,7 +396,7 @@ One advantage of driving about in a 1929 Bentley was that it stood up to assault
 
 “What are we going to do now?” Emma asked as they increased speed towards Kentish Town.
 
-“I don’t know. Wash our friend and put him into some clean clothes. . ..”
+“I don’t know. Wash our friend and put him into some clean clothes. . . .”
 
 “You can’t interfere with me!”
 
@@ -415,17 +410,20 @@ One advantage of driving about in a 1929 Bentley was that it stood up to assault
 
 “Man cannot live by bread and wine alone,” said Steed vaguely. “And you’d find it very draughty living in the church. Whereas I’ll let you go back to the heath tonight and you’ll be able to have a good sleep.”
 
-“Death isn’t a disease, or even an extreme destruction of the physical organs. It’s a simple absence of life. The heart stops beating, and once that happens I assume the nerves stop communicating to the brain - or maybe the brain stops registering the communications. Although of course the brain often stops registering while a body is still alive. And the nerves still work until the body is decayed, as you can see by passing an electric current through a corpse’s organs; they still twitch. I’m afraid we don’t understand much about being dead. It’s just a question of keeping the heart going.”
+.dinkus
+∗
+
+<a id="page28"></a>“Death isn’t a disease, or even an extreme destruction of the physical organs. It’s a simple absence of life. The heart stops beating, and once that happens I assume the nerves stop communicating to the brain - or maybe the brain stops registering the communications. Although of course the brain often stops registering while a body is still alive. And the nerves still work until the body is decayed, as you can see by passing an electric current through a corpse’s organs; they still twitch. I’m afraid we don’t understand much about being dead. It’s just a question of keeping the heart going.”
 
 They were deep, these scientists. Steed nearly asked him to describe time, but he could guess what the answer would be. All of the world’s great philosophical problems were like left and right, it was a question of describing them unambiguously.
 
 Dr. Sir Richard Manden was a dapper man with a white vandyke beard, a fastidious man with nostrils flared in distaste. He had been principal of the Department of Scientific Research for nearly a year, since his predecessor had died. He sat in his neat office and talked like a tired schoolmaster.
 
-“If I knew how to bring a corpse back to life,” he said with a prim laugh, “I’d be a millionaire.” He stopped laughing. “No, I expect I’d be put to death. But in another fifteen years we research workers might be closer to an answer. . ..”
+“If I knew how to bring a corpse back to life,” he said with a prim laugh, “I’d be a millionaire.” He stopped laughing. “No, I expect I’d be put to death. But in another fifteen years we research workers might be closer to an answer. . . .”
 
 “Somebody knows the answer already,” said Steed.
 
-“I doubt it. There are techniques for reviving the heart, but it has to be done very soon after death, and it has seldom lasted long. A lot depends on the cause of death.”
+“I doubt it. There are techniques for reviving the heart, but it has to be done very soon after death, and it <a id="page29"></a>has seldom lasted long. A lot depends on the cause of death.”
 
 Steed told the doctor about Frank Hammond.
 
@@ -443,11 +441,11 @@ Steed told the doctor about Frank Hammond.
 
 Dr. Sir Richard Manden was not amused. “That man you mentioned, Hammond, used to work here, you say.” He turned disdainfully to his files and looked up Hammond under H in the staff file. “Yes, he was in charge of the animals. We do a lot of experimental work here, and naturally the larger mammals are essential. Perhaps the fellow was mindlessly following a behaviour pattern that he had set when he was alive. After all, thirty years in the job is a long time, and he could have gone after the chimpanzee purely by instinct.”
 
-Second nature, thought Steed, like cleaning your teeth. “Perhaps you could show me round the laboratories? It seems to be relevant somehow, of that I’m absolutely certain. And also I’d probably find it reassuring. I object to the idea of dying.”
+Second nature, thought Steed, like cleaning your teeth. “Perhaps you could show me round the laboratories? It seems to be relevant somehow, of that I’m <a id="page30"></a>absolutely certain. And also I’d probably find it reassuring. I object to the idea of dying.”
 
 Steed also resented the idea of operations, so he found little comfort in the tour. The most melodramatic exhibit was a human heart in a glass aquarium, pumping blood through a series of glass tubes with great conviction. It looked more like a giant prune than a football bladder.
 
-“This heart could be transferred to a man who suffered from thrombosis,” the doctor explained, “in theory. But in practice the operation is so complex that the patient would die. 1 expect the time factor is too long.”
+“This heart could be transferred to a man who suffered from thrombosis,” the doctor explained, “in theory. But in practice the operation is so complex that the patient would die. I expect the time factor is too long.”
 
 “Ah well, keep at it. And what is this unhealthy jelly fish doing in here?”
 
@@ -467,13 +465,13 @@ Steed swung round in surprise. “The previous principal.”
 
 “I wonder whether it hurt.”
 
-Steed went home feeling quite disturbed. It was all very well to have zombies pottering about London against all natural laws, but he preferred it to be an evil, supernatural phenomenon. He shuddered at the thought of all those men in white coats and the poor old monkeys and the expensive equipment, working for years to achieve eternal life in a bottle of plasma. It wasn’t even symbolic.
+Steed went home feeling quite disturbed. It was all very well to have zombies pottering about London against all natural laws, but he preferred it to be an evil, supernatural phenomenon. He shuddered at the <a id="page31"></a>thought of all those men in white coats and the poor old monkeys and the expensive equipment, working for years to achieve eternal life in a bottle of plasma. It wasn’t even symbolic.
 
 ---
 
 chapter_05
 
-# Chapter Five
+# <a id="page32"></a>Chapter Five
 
 When Steed arrived at his flat in Westminster Mews it was all happening. Jacob Burns had been locked in the bathroom, Emma Peel was trying to get rid of a press conference, and a florid taxi driver was standing at the door shouting, “All right, you boys, let’s have you!”
 
@@ -491,11 +489,11 @@ Steed waved to the name-plate on the door. “Steed,” he murmured, “John Ste
 
 Benson had a habit of turning up with his phoney taxi when it was least convenient and taking Steed off to abominable meals with the man whom he insisted on calling His Nibs. The war-time cloak and dagger rituals died hard with the old man, and he could never telephone an instruction when there was time for a secret rendezvous.
 
-“He’ll have to wait while I deal with these damned journalists. Mrs. Peel! Bring out Jacob Burns.” He gestured ineffectively for quiet. “Gentlemen, please, you’ll get all the news you need.” He turned wearily to Benson. “I only wish they’d use the ash trays. Would you mind popping into the kitchen and fetching that bottle of whisky from the larder? It was given to me by an aunt last Christmas.”
+“He’ll have to wait while I deal with these damned journalists. Mrs. Peel! Bring out Jacob Burns.” He <a id="page33"></a>gestured ineffectively for quiet. “Gentlemen, please, you’ll get all the news you need.” He turned wearily to Benson. “I only wish they’d use the ash trays. Would you mind popping into the kitchen and fetching that bottle of whisky from the larder? It was given to me by an aunt last Christmas.”
 
 The keen newspapermen clustered round Jacob Burns and shouted questions. A photographer clambered on to the cherry wood table and danced about yelling, “Over here, Jake!” until Steed hooked him off with a clever twist of his umbrella. The scrum only broke up when the whisky appeared. Then Jacob had a chance to speak.
 
-“Being dead’s like anything else, you get used to it. . .. I was found in the cemetery by that vicar bloke and he gave me a breakfast. . .. I’d been dead for three days.”
+“Being dead’s like anything else, you get used to it. . . . I was found in the cemetery by that vicar bloke and he gave me a breakfast. . . . I’d been dead for three days.”
 
 “What about an exclusive, Jake? Fifty pounds.”
 
@@ -503,11 +501,11 @@ The keen newspapermen clustered round Jacob Burns and shouted questions. A photo
 
 “Hundred and fifty!”
 
-Suddenly the keen news-hounds stampeded to the phone to ask their editors how much they could bid, and while they were snatching the receiver from each other and shouting down the extension in the hall. . . the reporter who had offered a hundred slipped out of the flat with Jacob Burns. The place emptied in five seconds.
+Suddenly the keen news-hounds stampeded to the phone to ask their editors how much they could bid, and while they were snatching the receiver from each other and shouting down the extension in the hall . . . the reporter who had offered a hundred slipped out of the flat with Jacob Burns. The place emptied in five seconds.
 
 “What about that lunch appointment, Mr. S.?”
 
-Steed grinned at Emma Peel. “Don’t look so worried, Mrs. Peel. They’ll soon find that Jacob was a fraud. I’ve been doing some research. The poor fellow was never buried, and he never had a death certificate. My friend Message Morrison was precipitate as always.”
+Steed grinned at Emma Peel. “Don’t look so worried, Mrs. Peel. They’ll soon find that Jacob was a fraud. I’ve been doing some research. The poor fellow was <a id="page34"></a>never buried, and he never had a death certificate. My friend Message Morrison was precipitate as always.”
 
 “There’s more to it than that, Steed.” She looked very serious in her glittering silver Lurex suit and Vivier boots. “I think I’ll follow with the reporters.”
 
@@ -527,7 +525,7 @@ They drove straight past the Ritz and came to a halt ten minutes later outside a
 
 “I shan’t.”
 
-He pushed through the swing doors feeling distinctly alien to the place. He remembered one of those emotionally loaded lists that George Orwell had compiled, grouping together vegetarians, fruit juice drinkers, pacifists, fellow travellers. . .. Would they recognise Steed as an imposter? There didn’t seem to be any men with short corduroy trousers and hairy knees, and none of them had a haversack on his back.
+He pushed through the swing doors feeling distinctly alien to the place. He remembered one of those emotionally loaded lists that George Orwell had compiled, grouping together vegetarians, fruit juice drinkers, <a id="page35"></a>pacifists, fellow travellers. . . . Would they recognise Steed as an imposter? There didn’t seem to be any men with short corduroy trousers and hairy knees, and none of them had a haversack on his back.
 
 A square set, iron-grey-haired man looked up from his nut cutlet and waved. “Steed, my boy. Glad you arrived in time to eat. Sit down. How are you?”
 
@@ -543,7 +541,7 @@ Steed smiled weakly. “It would treble the travel expenses. Better make it a ge
 
 The old man looked angry. “What did you have, a T.V. dinner for one? That’s what I mean, Steed, you never have a decent meal. No wonder you look ill.” He scooped up a spoonful of nut cutlet and ate it ravenously, as if he were making a commercial. “What are all these dead people doing in London?” he demanded curtly.
 
-“I don’t know, sir. The one who made the lunch time news was an imposter. He hadn’t been brought back to life at all.”
+“I don’t know, sir. The one who made the lunch <a id="page36"></a>time news was an imposter. He hadn’t been brought back to life at all.”
 
 “You mean he was still dead?”
 
@@ -563,10 +561,11 @@ Steed sipped his lemon tea and waited for the conclusion.
 
 “There was nothing whatever wrong with the place. I told the Minister he attached too much importance to statistics. We put a man in the department, of course, and he reported the place above suspicion.”
 
-“Is he still alive?”
+<a id="page37"></a>“Is he still alive?”
 
 “Yes. He’s still there. He’s a vegetarian!”
 
+.space
 But Jacob Burns was dead now. He was lying in the empty grave where Frank Hammond should have been. His arms were crossed over his chest and his hands were holding his severed head. And a wooden stake had been driven through his heart. There was a note pinned on his stomach saying, “Now try it again.”
 
 The reporters were swarming about and the photographers were climbing over each other while Emma Peel went back to her car. She didn’t see much point in ringing for an ambulance. She just tried to put the sight of Jacob’s head out of her mind and concentrate on remembering what that reporter had looked like.
@@ -575,7 +574,7 @@ The reporters were swarming about and the photographers were climbing over each 
 
 chapter_06
 
-# Chapter Six
+# <a id="page38"></a>Chapter Six
 
 When Steed came out of the vegetarian restaurant it was raining heavily and he had only his dress umbrella with him. Damn. Benson had driven off with his master to a secret destination - like home. A clap of thunder reverberated across the sky and a few seconds later a fork of lightning licked towards the Post Office tower. It missed. The streets were quickly empty, the occasional taxis were engaged.
 
@@ -583,7 +582,7 @@ He waited in the doorway, but the downpour continued. Steed cursed himself for n
 
 At Leicester Square station he telephoned Emma Peel to be certain she was safe. He had a recurring nightmare about Emma, in which she was tied to railway lines in the path of an express train, and sometimes she was suspended over a cliff three hundred feet high. Her chirpy voice as she answered the phone was vaguely irritating. He wondered what had happened to Pearl White.
 
-“It’s been pretty disastrous for me as well,” said Steed, “I’ve ruined a new umbrella.”
+<a id="page39"></a>“It’s been pretty disastrous for me as well,” said Steed, “I’ve ruined a new umbrella.”
 
 He listened to her account of Jacob’s death and then agreed to have supper at her pent-house.
 
@@ -595,7 +594,7 @@ It was one of those glass walled places that in Switzerland are on the side of m
 
 “If you start that again,” Emma said warningly, “I’ll remind you of the bruises I collected from the beams of your old cottage in Wiltshire. A lot has been learned about plumbing since 1573.”
 
-Steed grinned and sat on an orange sofa designed for six people to sleep on. He didn’t say anything; but he always found it odd when a residence this size wasn’t divided into rooms. There were different levels and there were partitions, so that you knew whether to eat or paint a picture or watch television, but apart from unspeakable places like the sink, the lavatory and the bed, which were walled off, you couldn’t escape from anybody.
+Steed grinned and sat on an orange sofa designed for six people to sleep on. He didn’t say anything; but he always found it odd when a residence this size wasn’t divided into rooms. There were different levels and there were partitions, so that you knew whether to eat or paint a picture or watch television, but apart from unspeakable places like the sink, the lavatory and the <a id="page40"></a>bed, which were walled off, you couldn’t escape from anybody.
 
 “Are you painting at the moment,” he asked, “potting or sculpting?” She was a talented girl. There was a block of stone in the middle of the room as well, which could be awkward if any of her friends arrived with an Afghan hound.
 
@@ -605,25 +604,25 @@ Steed wondered whether he had been wise when he sat down at the table and found 
 
 “I’ve been trying this infra-red cooking,” Emma told him after he had tasted it and expressed his approval. “I’m rather pleased with the results.”
 
-“Why not? Science is everywhere, you can’t escape it. So long as they don’t invent a chemical wine. . ..”
+“Why not? Science is everywhere, you can’t escape it. So long as they don’t invent a chemical wine. . . .”
 
 Emma Peel was tucking into her steak with outrageous disregard for that slim, boyish figure. Then she paused. “Why do you think they murdered Jacob Burns?” she asked.
 
-Steed held up a reproving finger. “Please. Don’t spoil this luxury.” He sipped the glass of red wine, his confidence restored, and knew that it was Château Mouton-Rothschild. “Almost a sin,” he quoted, “to drink a wine from Pauillac before it is at least ten years old. 1945?”
+Steed held up a reproving finger. “Please. Don’t spoil this luxury.” He sipped the glass of red wine, his confidence restored, and knew that it was Château <a id="page41"></a>Mouton-Rothschild. “Almost a sin,” he quoted, “to drink a wine from Pauillac before it is at least ten years old. 1945?”
 
 Emma laughed delightedly. “How did you know?”
 
-“Because the best year before 1945 was 1937 and there are very few bottles left. I guessed it had to be 1945. . ..”
+“Because the best year before 1945 was 1937 and there are very few bottles left. I guessed it had to be 1945. . . .”
 
-Her face clouded over briefly, and Steed knew that she was remembering her husband stocking out the cellar with impeccable taste. She had still not entirely recovered from that afternoon when his test plane had disintegrated in the air at a speed beyond the sound barrier. It had been made worse, in a curious way, because at that speed and that height of course none of his body had been recovered. She still thought of him as he had climbed into the cockpit and waved dashingly. . .. But there’s nothing you can say to a girl by way of comfort. And probably her courage derived from the wound.
+Her face clouded over briefly, and Steed knew that she was remembering her husband stocking out the cellar with impeccable taste. She had still not entirely recovered from that afternoon when his test plane had disintegrated in the air at a speed beyond the sound barrier. It had been made worse, in a curious way, because at that speed and that height of course none of his body had been recovered. She still thought of him as he had climbed into the cockpit and waved dashingly. . . . But there’s nothing you can say to a girl by way of comfort. And probably her courage derived from the wound.
 
 He launched into a few amusing anecdotes about Roderick Pearson and the Chelsea scene. “He bought the pub in Highgate a few years ago when, as he claimed, the sexes merged and he made a pass at an amenable young creature who turned out to be a girl. Poor Roderick is easily shocked. That’s right, smile. I like Roderick because he tells me when I’m being pompous.”
 
 “Don’t be pompous,” said Emma.
 
-Steed laughed. “All right, so let’s watch television. No, no, I have a better idea. Is that a harpsichord over there? I love the harpsichord. We’ll have a Victorian half hour and you will play and I will listen as I sip my brandy.”
+Steed laughed. “All right, so let’s watch television. No, no, I have a better idea. Is that a harpsichord over there? I love the harpsichord. We’ll have a Victorian <a id="page42"></a>half hour and you will play and I will listen as I sip my brandy.”
 
-They didn’t discuss Jacob Burns for another hour. The brandy was good and Emma played with great proficiency. It was one of those evenings when Steed resented being a bachelor. He enjoyed the company so much, and yet he knew, as he had always known, that an undercover man does not fall in love. First rule of the game. He wondered whether Telemann had led a happy life: laughing children, contented wife, the little comforts. . ..
+They didn’t discuss Jacob Burns for another hour. The brandy was good and Emma played with great proficiency. It was one of those evenings when Steed resented being a bachelor. He enjoyed the company so much, and yet he knew, as he had always known, that an undercover man does not fall in love. First rule of the game. He wondered whether Telemann had led a happy life: laughing children, contented wife, the little comforts. . . .
 
 “Burns was a tramp,” he announced when the recital was over and he was pouring himself another brandy. “He can’t have been killed for any sane reason. He must have just got in the way, by claiming to be a zombie when he wasn’t.”
 
@@ -649,7 +648,7 @@ The television set was concealed in a wall cupboard, and at 9.30 p.m. Emma unvei
 
 At last the advertisements were over and the serious programme began with a dramatic shot of a cemetery, in the distance a funeral cortege moving slowly along the skyline, and music that was all cellos, a marching drum beat and an echo of the Last Post. Very sinister. “We’re bringing you this special programme tonight,” said a serious voice, “because all over north London there is something happening!” At which cryptic point the picture showed a serious young man standing outside Message Morrison’s church with a microphone in his hand.
 
-“This morning, in this church, the Reverend Maurice Morrison created the biggest sensation in church history. . ..” And all that. The picture changed after a while. Message Morrison in full clerical garb, puffing a churchwarden in his book-lined study, explained seriously how he had found Jacob Burns in the cemetery.
+“This morning, in this church, the Reverend Maurice Morrison created the biggest sensation in church history. . . .” And all that. The picture changed after a while. Message Morrison in full clerical garb, puffing a churchwarden in his book-lined study, explained seriously how he had found Jacob Burns in the cemetery.
 
 “There had been rumours for more than a week of peculiar goings-on in the cemetery, so naturally I had this at the back of my mind when I found Jacob. He was suffering from exposure and he claimed to have been there since Wednesday. Dead. He couldn’t account for the missing three days. I suppose I should have been more sceptical, but everybody was talking so much about these dead men—”
 
@@ -735,7 +734,7 @@ Suddenly they were galvanised into action. They closed in, knocked Steed to the 
 
 Steed found himself in a cold, damp-smelling room about eight feet square and eight feet high. It had rough stone walls and the only source of light was a guttering candle on the floor. He guessed from the flicker of the flame that the air was extremely poor in here. But there was nothing he could do about the situation. His hands were tied behind his back and a foul-tasting handkerchief was stuffed in his mouth.
 
-In one corner were a couple of rotting coffins and in another was a miniature, single kilowatt radio. One of the men was grunting into the grill-microphone. “We took him prisoner, doctor, because he saw us come into the tomb. He is the man who was with the police when they opened up Frank Hammond’s grave. . ..” A flat voice without interest or inflexion. Like the man who was guarding Steed, just sitting there, staring at him, not blinking, not seeing or caring, but pointing a gun at his stomach. The other two men had no particular job to do so they were sitting against the wall. Doing nothing. Just sitting against the wall.
+In one corner were a couple of rotting coffins and in another was a miniature, single kilowatt radio. One of the men was grunting into the grill-microphone. “We took him prisoner, doctor, because he saw us come into the tomb. He is the man who was with the police when they opened up Frank Hammond’s grave. . . .” A flat voice without interest or inflexion. Like the man who was guarding Steed, just sitting there, staring at him, not blinking, not seeing or caring, but pointing a gun at his stomach. The other two men had no particular job to do so they were sitting against the wall. Doing nothing. Just sitting against the wall.
 
 “The doctor will come tomorrow,” droned the one who had spoken over the radio transmitter. “We shall keep you here.” He turned to the guard. “The doctor said put him in one of the coffins, but I do not think he meant us to kill him first.”
 
@@ -781,7 +780,7 @@ chapter_08
 
 “Seemingly,” said Steed. “What a pity we left the brandy and the sandwiches on the bridge.” He grinned at her pale face. She was still panting from the nervous effort. “That was a pretty good massacre, Mrs. Peel. You can join my gang, even though you’re a girl. The days of Violet Elizabeth Bott are over.”
 
-“I think,” she said deprecatingly, “that zombies must be very delicate. I mean, they fell down like jelly. . ..”
+“I think,” she said deprecatingly, “that zombies must be very delicate. I mean, they fell down like jelly. . . .”
 
 Steed frowned as he walked across the room and sat before the tiny radio transmitter. “I know we’re in a spot at the moment, Mrs. Peel, but that’s no excuse for a mixed metaphor.” He wondered whether the radio would be marked with its wavelength, but of course it wasn’t. “Do you understand these gadgets?” he asked her.
 
@@ -823,7 +822,7 @@ Ho ho ho. Thorburn had been to Eton, and his sense of humour had been developed 
 
 “He’s just a glorified white collar worker,” said Steed.
 
-Emma was staring down at one of the corpses. “Do these things smell to you?” she asked thoughtfully. “I think they are disintegrating under our noses. Perhaps by morning they’ll be rotting bodies in the same state of decay as they would have been if the process had started when they died months ago. Just four skeletons. . ..”
+Emma was staring down at one of the corpses. “Do these things smell to you?” she asked thoughtfully. “I think they are disintegrating under our noses. Perhaps by morning they’ll be rotting bodies in the same state of decay as they would have been if the process had started when they died months ago. Just four skeletons. . . .”
 
 “My dear Mrs. Peel!” Strong words were called for. “These are decent British zombies, they aren’t mystic Russian monks. Don’t let Dostoievsky ruin your life!”
 
@@ -869,7 +868,7 @@ Thorburn guessed from the man’s eyes the approximate location of the door, so 
 
 “Thanks very much,” said Steed with less than gratitude. “I never did like those pharaohs preserved in tombs. Mrs. Peel and I have decided to be cremated.” He was half-way down the path when Thorburn called after him.
 
-“What about all this mess?” he called. “There are bodies. . ..”
+“What about all this mess?” he called. “There are bodies. . . .”
 
 “Run a check on them,” shouted Steed. “I want to know where they all worked. And have that ring-leader fellow delivered to my flat in Westminster Mews.”
 
@@ -957,7 +956,7 @@ It took him twenty minutes to reach the rear entrance to the Department of Scien
 
 Twelve typists looked at him aghast. “Dr. Manden? Oh. Twenty-three.”
 
-Steed beamed at them all. “Manden? This is John Steed, you remember, we had a chat several days ago about death. . .. Yes, I’ve brought in a dead man who needs your attention. . .. I never joke, sir. He’s one of your henchmen so I’ve had him put in your laboratory.”
+Steed beamed at them all. “Manden? This is John Steed, you remember, we had a chat several days ago about death. . . . Yes, I’ve brought in a dead man who needs your attention. . . . I never joke, sir. He’s one of your henchmen so I’ve had him put in your laboratory.”
 
 Another radiant smile at the twelve girls and he went out. Two porters were carrying the unconscious man into the lift so Steed followed.
 
@@ -987,7 +986,7 @@ When the man, Dr. Sears, was pronounced out of danger an ambulance was sent for 
 
 Steed chuckled. “I understand perfectly. The work goes on, but the personnel has to change when the mogul changes. I gather that most of Feuer’s men are now dead or retired.”
 
-Dr. Sir Richard Manden looked bored. He shook his head slowly and then rose to his feet. “I believe that question was gone into some weeks ago. The department was exonerated. . ..”
+Dr. Sir Richard Manden looked bored. He shook his head slowly and then rose to his feet. “I believe that question was gone into some weeks ago. The department was exonerated. . . .”
 
 “You mean there was no evidence at that time to demonstrate either what was wrong or why it was wrong. We have enough evidence now to close down this entire place.”
 
@@ -1151,7 +1150,7 @@ Her laugh was like an extended death rattle at the back of the throat. “We hav
 
 “But darling, we had to. We could never have persuaded them to come and work for us without killing them first. These scientists have integrity and things like that.”
 
-“So you had to kill them, bring them here and revive them, and then set them to work again on the D.S.R. projects. . ..”
+“So you had to kill them, bring them here and revive them, and then set them to work again on the D.S.R. projects. . . .”
 
 “Isn’t science wonderful?” she growled. “But don’t worry, darling, you’ll be more than just a walking intelligence. We have come to the really big step, and you can help. Did you know that you have a very trim figure?”
 
@@ -1177,7 +1176,7 @@ When we drive into the hospital courtyard she starts ringing the bell. As if we 
 
 “Where is the matron on duty? Quickly, please, this is an emergency. And I need to know which ward Dr. Sears is detained in..”
 
-The aged porter didn’t know whether to fetch the matron, ring the alarm or tell her where Dr. Sears was sleeping. But he tried to do all three. “Yes, miss, well, he’s in that ward at the end of the corridor, I think, Alexandra ward, and if you’ll come with me to the matron’s office. . .. “
+The aged porter didn’t know whether to fetch the matron, ring the alarm or tell her where Dr. Sears was sleeping. But he tried to do all three. “Yes, miss, well, he’s in that ward at the end of the corridor, I think, Alexandra ward, and if you’ll come with me to the matron’s office. . . . “
 
 “Go along, George Washington, fetch the patient and put him in the ambulance.”
 
@@ -1201,7 +1200,7 @@ They arrived back at the Department of Scientific Research at three in the morni
 
 “Excuse me, suh miss, but aren’t we wasting time while Mr. Steed is in danger?” asked George Washington. “It seems to me that our prisoner will have to be broken down so that he confesses what we already know - where the boss man is.”
 
-Emma sighed. “You may be right, Mr. Washington. But once we break into that house and rescue Steed then the game is over. Whoever is behind all this will vanish, and whatever his plan was it will be put into effect next year or the year after. We must take a chance. . ..”
+Emma sighed. “You may be right, Mr. Washington. But once we break into that house and rescue Steed then the game is over. Whoever is behind all this will vanish, and whatever his plan was it will be put into effect next year or the year after. We must take a chance. . . .”
 
 “Okay, miss,” he grinned, “what have we got to lose? Mr. Steed’s been at the top long enough.”
 
@@ -1215,7 +1214,7 @@ George Washington lifted Dr. Sears an inch off the floor and slapped him against
 
 Emma was quite unabashed about her enjoyment of physical perfection. She enjoyed Cassius Clay when he demonstrated his godlike superiority in speed, strength and beauty at the expense of lumbering oafs; she found it poetic and emotionally gratifying. So she watched George Washington toss the wretched Sears on the floor as if it were an aesthetic exercise. George Washington grinned dazzlingly, stripped the squalid man of his clothes and then hoisted him on to the operating table. But she should, she decided, be concentrating her mind on Sears. They wanted the information from him, after all. She would have to stop watching the Negro moving, smiling, casually humiliating the man.
 
-She watched George Washington take the electrical massage apparatus and hover with it above his naked flesh. She almost screamed herself as he applied it to Dr. Sears’s testicles. The man bucked so violently that he nearly snapped his bonds. She watched George Washington attach the current to the man’s breasts, and she was quivering with fear. George Washington was six feet two, broad in the shoulders and narrow in the hips. Twenty-three years old and vivacious. . ..
+She watched George Washington take the electrical massage apparatus and hover with it above his naked flesh. She almost screamed herself as he applied it to Dr. Sears’s testicles. The man bucked so violently that he nearly snapped his bonds. She watched George Washington attach the current to the man’s breasts, and she was quivering with fear. George Washington was six feet two, broad in the shoulders and narrow in the hips. Twenty-three years old and vivacious. . . .
 
 “I’m going upstairs,” she said quickly. “I ought to have been through Dr. Manden’s files three days ago.”
 
@@ -1229,15 +1228,15 @@ Emma flushed angrily. “We want to know why! We want to know who is behind all 
 
 She ought to have examined these papers before. What had Professor Feuer been working on? What kind of man was he, to begin this work with the staff who became zombies so quickly after his death? She could hear a few screams from the floor below, but they were coming from a murderer. Save your regrets for Jacob Burns! Or the dead men whom he persecuted. You’d have thought that a place like this would be sound-proofed.
 
-She struggled with George Washington’s keys and eventually unlocked the filing cabinets and the large oak desk. She would have to recommend George Washington for a commendation. He had thought of everything. The sort of under-cover man that England needs. There were diaries, schedules of experiments, the usual transactions with the Treasury and estimates for money. . .. Reports on progress. It was all very normal. A personnel file. A file on Dr. Feuer compiled by Manden.
+She struggled with George Washington’s keys and eventually unlocked the filing cabinets and the large oak desk. She would have to recommend George Washington for a commendation. He had thought of everything. The sort of under-cover man that England needs. There were diaries, schedules of experiments, the usual transactions with the Treasury and estimates for money. . . . Reports on progress. It was all very normal. A personnel file. A file on Dr. Feuer compiled by Manden.
 
 It seemed that Manden had been appointed before the great man had died.
 
 “Dr. Feuer is working like a man obsessed. He has been given six months to live, and instead of this reducing him to apathy as is normal in my experience it has made him obsessed with his work. This is the sign of greatness, it puts work before human frailty, knowledge before self. Just as Beethoven put his music before all. But I am frightened by the professor. I think he is mad.
 
-“I found a flaw in the accounts the week after I arrived. Twenty-five thousand pounds had vanished. But I could never prove it. The accounts are so chaotic, and by the time we come to audit the year’s expenditure Professor Feuer will be dead. So there will be no answer. It might have been a gorilla he bought, or a house, a second set of equipment. . .. And he will be a great scientist who should have won the Nobel Prize for Physics. We shall have to leave it to the accountants, and when people ask questions I shall have to say, these are *my* accounts, and this is *my* work. I am not responsible for anything that happened. . .. And the subject will be dropped. It is better that the subject be dropped. Dr. Feuer is a great man, and only the matter of being given six months to live has unsettled him.
+“I found a flaw in the accounts the week after I arrived. Twenty-five thousand pounds had vanished. But I could never prove it. The accounts are so chaotic, and by the time we come to audit the year’s expenditure Professor Feuer will be dead. So there will be no answer. It might have been a gorilla he bought, or a house, a second set of equipment. . . . And he will be a great scientist who should have won the Nobel Prize for Physics. We shall have to leave it to the accountants, and when people ask questions I shall have to say, these are *my* accounts, and this is *my* work. I am not responsible for anything that happened. . . . And the subject will be dropped. It is better that the subject be dropped. Dr. Feuer is a great man, and only the matter of being given six months to live has unsettled him.
 
-“I am proud to be following in his footsteps. . ..”
+“I am proud to be following in his footsteps. . . .”
 
 All that was written by Dr. Sir Richard Manden. Six months ago. Emma put the file back in his bottom drawer. After all, the poor bugger had *died* six months after the doctors had given him six months to live.
 
@@ -1303,13 +1302,13 @@ Steed was getting quite friendly with the chimpanzee in the next cage. He talked
 
 The chimpanzee bared its teeth and squawked. It was a friendly gesture.
 
-“I met a friend of yours the other day. Sensible beast and all that. He killed a dead man. I suppose they wanted to bring him here. . ..”
+“I met a friend of yours the other day. Sensible beast and all that. He killed a dead man. I suppose they wanted to bring him here. . . .”
 
 You get lonely, cooped up for hours in a small cage. Claustrophobic as well, you have to keep your imagination severely in check or you might panic. It’s better to go a little mad and talk in a civilised way to those in the same predicament. And the animal obviously felt the same way. Steed had dozed off at about three o’clock in the morning, and he’d been woken up by somebody patting him gently on the head. The chimpanzee had felt lonely. They hadn’t heard Margaret Windsor come into the room.
 
 “I presume you’re an animal lover, Mr. Steed,” she drawled from the doorway.
 
-“I’ll talk to anybody I have something in common with,” he said amiably. “I was telling my friend that a cousin of his at London Zoo refused to come here. Killed a zombie in preference. What I don’t understand is why your mob was trying to steal a chimpanzee from the zoo. . ..”
+“I’ll talk to anybody I have something in common with,” he said amiably. “I was telling my friend that a cousin of his at London Zoo refused to come here. Killed a zombie in preference. What I don’t understand is why your mob was trying to steal a chimpanzee from the zoo. . . .”
 
 Margaret Windsor tottered into the room on her high heeled shoes, a whisky in one hand and her cigarette holder in the other. “My dear sweet,” she grated affectionately, “the chimps we have here - such as your friend - were embezzled for us by Professor Feuer. Since he died we can’t get them legally because we aren’t a licensed research establishment. We needed another so that meant stealing it. Such a shame it all went wrong, although I expect the publicity has been good for us.” She gurgled. “There’s no such thing as bad publicity, so they say.”
 
@@ -1369,13 +1368,13 @@ When Margaret Windsor closed the cage door he bent her over and jammed her head 
 
 “Keep away,” he called as the zombies ran across the laboratory with guns drawn. He picked up the limp body and held it in front of him as a shield. The warm flesh made him shudder, but this was no time for delicacy. He slipped down from the cage and worked his way round to the chimpanzee. It was still friendly, and when he unlocked the cage with the same key the animal lumbered out making aggressive noises at the zombies.
 
-“Sorry to be ungallant, old thing,” Steed murmured to the woman as he laid her on the floor. “Perhaps some other time. . ..”
+“Sorry to be ungallant, old thing,” Steed murmured to the woman as he laid her on the floor. “Perhaps some other time. . . .”
 
 She moaned, but she stayed where she was.
 
 The zombies were too slow. They were still watching the chimpanzee when Steed ducked under the operating table and ran to the door. Another man ran at him from the hall, so Steed stepped smartly aside at the last moment and tripped him into the room. For a man who deplores violence, he reflected, he was surviving pretty well. He closed the door behind him and ignored the shots and crashing of objects in the room. His friend was quite capable of taking care of himself. He ran up the stairs in search of something to wear.
 
-Steed found that the upper part of the house was completely empty. He went from room to room and found evidence of a rapid flight. Clearly at least twenty people had been eating and sleeping on the premises. They had left, recently and precipitately, without bothering to clear up the evidence. There were unmade bunks and unwashed kitchen utensils, dirty washing. . .. Steed was disturbed about this sudden activity.
+Steed found that the upper part of the house was completely empty. He went from room to room and found evidence of a rapid flight. Clearly at least twenty people had been eating and sleeping on the premises. They had left, recently and precipitately, without bothering to clear up the evidence. There were unmade bunks and unwashed kitchen utensils, dirty washing. . . . Steed was disturbed about this sudden activity.
 
 He had no idea where they might have gone.
 
@@ -1439,7 +1438,7 @@ The assembled zombies began singing another hymn and Message Morrison was stalki
 
 “I beg your pardon?”
 
-“It’s all right, don’t apologise. Isn’t it strange how one never recognises a vicar in plain clothes? It was your domed head that gave you away in the moonlight. I do hope the fall didn’t do any damage. . ..”
+“It’s all right, don’t apologise. Isn’t it strange how one never recognises a vicar in plain clothes? It was your domed head that gave you away in the moonlight. I do hope the fall didn’t do any damage. . . .”
 
 Morrison stared at her for a moment and then shook his head. “Not at all, Mrs. Peel. I was a keen athlete until very recently. You must forgive the straight left, but you took me by surprise.” He was peering suspiciously at George Washington in the shadows. “Is this another of Steed’s under-cover chaps? Forgive my asking, but you were standing there like a couple who were too shy to ask for my professional services. Ho ho ho.”
 
@@ -1483,7 +1482,7 @@ Emma didn’t know whether to applaud or sit in a pew and keep quiet. She rememb
 
 “For peace, I heard you say it.” She sighed. “This is where we get to the interesting bit.” She had guessed that Message Morrison was behind all the publicity. He had deliberately created the newspaper scare, but Emma hadn’t known why. She hadn’t thought of the crusading church blundering into someone else’s pursuit of pure science. She wished they weren’t still standing around in the gothic church. It gave the vicar a psychological advantage, cloaked in black and surrounded by the symbols of Christianity. “What are you going to do with these people?”
 
-Morrison wandered over to the lectern and tapped uncertainly on the Bible. “What would you do?” he asked. “Remember, you can go anywhere, do anything. All you need to do is have a few guards or a top official declared dead, and then you can bring them back to life as Feuer’s gangsters brought back the D.S.R. people. By those means you could obtain any official secret from the Foreign Office, you could go into the Royal Mint one weekend and run off a few million pounds, you could steal an atomic aeroplane and bomb the Pentagon. . .. I suppose you could dominate the world.”
+Morrison wandered over to the lectern and tapped uncertainly on the Bible. “What would you do?” he asked. “Remember, you can go anywhere, do anything. All you need to do is have a few guards or a top official declared dead, and then you can bring them back to life as Feuer’s gangsters brought back the D.S.R. people. By those means you could obtain any official secret from the Foreign Office, you could go into the Royal Mint one weekend and run off a few million pounds, you could steal an atomic aeroplane and bomb the Pentagon. . . . I suppose you could dominate the world.”
 
 “I wouldn’t do anything,” said Emma. “I don’t need a few million pounds, and I’m too busy to dominate the world. So what was your idea?”
 
@@ -1505,7 +1504,7 @@ Morrison shook his head like a sad old owl. “Steed never did like my methods. 
 
 chapter_15
 
-# Chapter Fifteen
+# <a id="page110"></a>Chapter Fifteen
 
 Steed stood up shakily and looked about to see who had killed the woman. He saw George Washington standing at the top of the stairs giving a mock salute. “Thanks for coming in time,” said Steed.
 
@@ -1517,19 +1516,21 @@ Ten minutes later they were speeding back to London in George Washington’s red
 
 “No need to put it like that,” murmured Steed.
 
-“But I came equipped this time, with a grappling iron to reach the window and a gun to shoot my way through. . .” He seemed rather proud of his exploit.
+“But I came equipped this time, with a grappling iron to reach the window and a gun to shoot my way through. . . .” He seemed rather proud of his exploit.
 
 “You didn’t meet a chimpanzee in the grounds, I suppose?”
 
 George Washington looked suspicious. “No.”
 
-“Just wondered,” said Steed. “Friend of mine.” They were in a hurry to reach the church, of course, but George Washington was driving as if he’d read the Jaguar advertisements. “Have you driven a six and a half litre 1929 Bentley?” Steed asked. “Very safe cars, Bentleys.”
+“Just wondered,” said Steed. “Friend of mine.”
+
+They were in a hurry to reach the church, of course, <a id="page111"></a>but George Washington was driving as if he’d read the Jaguar advertisements. “Have you driven a six and a half litre 1929 Bentley?” Steed asked. “Very safe cars, Bentleys.”
 
 Dawn was breaking over the ridge of Highgate Hill, a cold grey light creeping around the houses, showing up each building with sudden, harsh clarity. Steed shivered. “You should never watch the dawn come up in London unless you’ve just fallen in love,” he said cryptically. It was light by the time they drew up outside the church.
 
 “Shouldn’t we be careful?” whispered George Washington.
 
-“No no, old Message Morrison is a friend of mine from the army days. He won’t fire on us or anything like that. He just needs a straight talk. . .”
+“No no, old Message Morrison is a friend of mine from the army days. He won’t fire on us or anything like that. He just needs a straight talk. . . .”
 
 But Message Morrison was gone. So were the zombies. And there was no trace of Emma. The church was completely deserted. “They’ve taken off on their mission,” said George Washington.
 
@@ -1537,7 +1538,7 @@ They found three meths men in the vestry but they took no notice while Steed sea
 
 “Washington!” Steed called. “Come into the vestry. I need you to remember precisely what the vicar said to Mrs. Peel. What were the alternatives he listed?”
 
-“Yes suh boss,” said Washington. “He thought they could go into the Royal Mint and print ten million pounds. But that can be ruled out because the Mint only manufactures coins. Then he said they could steal official secrets from the Foreign Office or steal an aeroplane and drop bombs on the Pentagon.”
+“Yes suh boss,” said Washington. “He thought they could go into the Royal Mint and print ten million pounds. But that can be ruled out because the Mint only manufactures coins. Then he said they could steal <a id="page112"></a>official secrets from the Foreign Office or steal an aeroplane and drop bombs on the Pentagon.”
 
 Steed smiled in spite of himself. “Poor old Message, he wouldn’t recognise an official secret if it was stamped with Hands Off. And besides, he’s a patriot. He wouldn’t sell his country for money.”
 
@@ -1555,7 +1556,7 @@ George Washington was crushed. “All right,” he said, “that leaves stealing
 
 Thorburn lived in a Georgian square in Islington. A basement flat that was always half dark. The steps were presumably Georgian as well, and they had last been cleaned in 1784. Steed knocked for nearly ten minutes before Thorburn staggered blearily to the door.
 
-“Thought we’d join you for breakfast,” said Steed. “Lucky we popped round or you’d have overslept this morning.”
+“Thought we’d join you for breakfast,” said Steed. <a id="page113"></a>“Lucky we popped round or you’d have overslept this morning.”
 
 “It’s Saturday,” he groaned. “I’m not working today.”
 
@@ -1567,7 +1568,7 @@ Thorburn lived in a Georgian square in Islington. A basement flat that was alway
 
 “So this case is all cleared up?” said Thorburn wearily.
 
-“Yes,” said Steed, “we were working while you basked in the luxury of your warm bed. The whole thing was planned by Feuer and executed by Dr. Sears and Margaret Windsor. Amen. By the way, do we know anything about Miss Windsor? She didn’t seem to be a scientist. Perhaps she was just a rich patron who provided the house and a little immoral support.”
+“Yes,” said Steed, “we were working while you basked in the luxury of your warm bed. The whole thing was planned by Feuer and executed by Dr. Sears and Margaret Windsor. Amen. By the way, do we know anything about Miss Windsor? She didn’t seem to be a <a id="page114"></a>scientist. Perhaps she was just a rich patron who provided the house and a little immoral support.”
 
 “I think she was on the D.S.R. management committee as well,” said George Washington. “The local councillor type who does good work on Wednesday afternoons.”
 
@@ -1583,10 +1584,11 @@ Thorburn stopped picking the sleep out of his eyes and gaped. “Not Morrison?�
 
 “Morrison. Which is why I need to know where that dead American serviceman was from.”
 
-“Of course.” Thorburn turned over the piles of papers on his table and eventually found a blue report on the floor. “He was from a place just outside Oxford. The funny thing is that nearly a dozen American servicemen died there recently. An epidemic of heart diseases.”
+“Of course.” Thorburn turned over the piles of <a id="page115"></a>papers on his table and eventually found a blue report on the floor. “He was from a place just outside Oxford. The funny thing is that nearly a dozen American servicemen died there recently. An epidemic of heart diseases.”
 
 “Amazing,” said Steed.
 
+.space
 Emma could see what was happening through the perspex lid of the coffin. “I’m terribly sorry, Mrs. Peel, but this will be for less than fifteen minutes. There’s no other certain way of getting us all on to the plane.” She could see two American air force uniforms in the hearse with Message Morrison, and she knew that eight more U.S. airmen were in the car behind.
 
 The simplicity of the scheme amused her. They pulled up at the gates of the most closely guarded establishment in England, the dead airmen showed their papers, they explained that Emma was an American serviceman’s wife being flown home and that Morrison was the religious escort. And they were waved through. They were in an atomic air base.
@@ -1595,7 +1597,7 @@ An airman saluted the driver as they were going through the maze of buildings by
 
 Joe leaned out of the hearse and yelled back. “So did I.” Then he sped on towards the eight U.2s that were maintained in constant readiness for immediate takeoff. Message Morrison had remarked that it was either immediate or nothing, but the zombies had assured him that the American airforce was a hundred percent efficient, dad.
 
-The men were slow in thought, and it was partly because some part of their imagination was killed that they were so obedient to their new masters, but in performing the tasks they’d been trained for they were perfect. Half-way down the mile-long tarmac they raced to the planes and screeched to a halt by the first hatch. It would now take slightly less than a minute for the security guards to reach them.
+<a id="page116"></a>The men were slow in thought, and it was partly because some part of their imagination was killed that they were so obedient to their new masters, but in performing the tasks they’d been trained for they were perfect. Half-way down the mile-long tarmac they raced to the planes and screeched to a halt by the first hatch. It would now take slightly less than a minute for the security guards to reach them.
 
 Emma was bumped around in the coffin and then she was handed into the plane. A lone mechanic had come running from the next plane and she caught a glimpse of him succumbing to the vicar’s straight left. Then the doors were closed and the crew was working towards take-off. She was deafened momentarily by the roar of the jets, the roar rose and fell, then subsided into a steady hum as the plane moved forward.
 
@@ -1607,7 +1609,7 @@ She had to restrain a feeling of triumph as the vicar prised open the coffin for
 
 Morrison shrugged apologetically, and then flapped his hands. “Because the British government should protect you. I’ve been a little nervous in case they shoot us down, but with you aboard we should be safe.” He smiled uncertainly. “Do you mind?”
 
-“Of course I - *mind*! I don’t approve of dropping H-bombs on anybody. I think you’re mad. And if this was a normal turbine engine I’d bash you over the head and just turn the plane round. Unfortunately I can’t pilot a jet.”
+“Of course I - *mind*! I don’t approve of dropping H-bombs on anybody. I think you’re mad. And if this was a normal turbine engine I’d bash you over the head <a id="page117"></a>and just turn the plane round. Unfortunately I can’t pilot a jet.”
 
 The plane lifted suddenly, seemed to pause a few feet off the ground and then soared out in to the sky. They were away.
 
@@ -1615,7 +1617,7 @@ The plane lifted suddenly, seemed to pause a few feet off the ground and then so
 
 chapter_16
 
-# Chapter Sixteen
+# <a id="page118"></a>Chapter Sixteen
 
 “You can’t shoot the thing down,” said Steed, “because there’s a lady on board. She’s a British agent. And anyway, won’t that H-bomb explode or something?”
 
@@ -1623,7 +1625,7 @@ chapter_16
 
 “I don’t know,” said Steed. “Could I have a word with her over your radio?”
 
-“They don’t answer,” said a private in the corner. “Perhaps they don’t know how it works. . ..”
+“They don’t answer,” said a private in the corner. “Perhaps they don’t know how it works. . . .”
 
 “Listen, butch, those are American airmen up there, they know all there is to know.”
 
@@ -1631,7 +1633,7 @@ chapter_16
 
 “We’ll shoot the plane down.”
 
-The Texan was scarlet with four large whiskies and rage, stomping round his office while Steed sat blandly offering advice. Steed had been there for nearly an hour, the fighter planes had been with the bomber for almost as long, waiting for instructions to fire, and high level telephone calls had been made between ministers and the army.
+The Texan was scarlet with four large whiskies and <a id="page119"></a>rage, stomping round his office while Steed sat blandly offering advice. Steed had been there for nearly an hour, the fighter planes had been with the bomber for almost as long, waiting for instructions to fire, and high level telephone calls had been made between ministers and the army.
 
 A private had been sitting in the corner of the room jerking rhythmically to the beat of his transistor radio, chewing gum, he probably pulled K.P. and knew what that expression meant. Something to do with cleaning out the latrines, probably. He had a crew-cut and maybe a mother in Wisconsin who read the *New Yorker*. Private Salinger. He suddenly said, “Hey, Chuck, listen to this. It’s that kook on the news.”
 
@@ -1645,17 +1647,18 @@ The Private scratched his head. “Nothing. He’s just going to land at Kennedy
 
 Steed snatched the blue telephone from the colonel’s desk and put through a call to the B.B.C. “I’ll speak to Carlton-Greene himself,” he said. That took a little arranging, with names and top-priority code words repeated to a switchboard operator, a secretary, an administrative assistant and then the man himself. Meanwhile the colonel took up a symbolic position before a wall map of the Atlantic.
 
-“Hugh, hello. John Steed here. I wonder if you could give me the full text of that message you’ve received from Morrison?”
+<a id="page120"></a>“Hugh, hello. John Steed here. I wonder if you could give me the full text of that message you’ve received from Morrison?”
 
 The colonel and Private Salinger hunched over the receiver with him and listened to Message Morrison’s press statement. It had apparently been delivered that morning by a choirboy.
 
 “I could have wiped out Washington with this H-bomb,” said the press statement, “but that wasn’t my intention. I am a minister of God’s church and in this plane with me are men who have been raised from the dead. We represent the forces of Life. These men have been called zombies, but they are the crew of this plane. When we land peacefully at Kennedy airport to demonstrate God’s word, please treat my crew with respect.”
 
+.space
 “Billy Graham will seethe with envy when he hears that,” laughed Emma Peel.
 
 She could see the coast line of New York in the distance, a city stretching up towards the sky, glittering like a model in the sunlight. It was early morning again in America. She watched the city rush at them and then slide past underneath. The crew were shouting to each other through the internal radio and grinning triumphantly. They were excited to be home, and Emma herself was strangely elated to be back in a country she hadn’t expected to visit again so soon.
 
-To her surprise there were crowds of cheering people waiting at Kennedy airport and a brass band had found its way on to the landing strip. Perhaps they were heroes. As they were talked down to the runway she could see television cameras and a swarm of reporters. There were also four police cars and something like a battalion of troops. The fighter planes that had flown alongside across the Atlantic remained circling in the sky.
+To her surprise there were crowds of cheering people waiting at Kennedy airport and a brass band had found its way on to the landing strip. Perhaps they were heroes. As they were talked down to the runway she <a id="page121"></a>could see television cameras and a swarm of reporters. There were also four police cars and something like a battalion of troops. The fighter planes that had flown alongside across the Atlantic remained circling in the sky.
 
 They made a perfect landing and Message Morrison swooped about the plane shaking hands, congratulating the crew.
 
@@ -1673,7 +1676,7 @@ The steps had been driven alongside the plane and a minor riot had broken out be
 
 Message Morrison stepped out of the plane and waved to the cheering crowds behind the crush barrier. “I bring you tidings of great joy,” he announced, and everybody laughed. It was just like old times.
 
-Emma hoped the television cameras would be gone by the time she appeared. The crew went out next and were treated with great curiosity. She hadn’t come dressed for public appearances. Tight black pants and a gabardine tunic were all very well as working clothes. . .. She watched the police lead Morrison away. Perhaps he knew what he was doing. She tossed her hair back, straightened her sweater, and went out.
+Emma hoped the television cameras would be gone by the time she appeared. The crew went out next and were treated with great curiosity. She hadn’t come dressed for public appearances. Tight black pants and a <a id="page122"></a>gabardine tunic were all very well as working clothes. . . . She watched the police lead Morrison away. Perhaps he knew what he was doing. She tossed her hair back, straightened her sweater, and went out.
 
 “Mrs. Peel?”
 
@@ -1685,7 +1688,7 @@ It was a man from the C.I.A. Emma smiled at him and gave her personal assurance 
 
 chapter_17
 
-# Chapter Seventeen
+# <a id="page123"></a>Chapter Seventeen
 
 Steed gestured with his umbrella towards Karl Marx. “I wonder what he would say if he knew how much trouble has been made in his name? He looks quite an affable character.”
 
@@ -1693,11 +1696,11 @@ They walked on, paused by Galsworthy’s grave to reflect on Edwardian England, 
 
 They looked for George Eliot’s grave but they couldn’t find it.
 
-“I’ve grown quite attached to this place,” said Emma. “It’s really beautiful, with all this tangle of bushes and weeds overgrowing on to the tombs. I’m sure that if dead men ever do walk again then this is where they’ll want to walk. In about six weeks when the trees begin to flower and the buds open. . ..”
+“I’ve grown quite attached to this place,” said Emma. “It’s really beautiful, with all this tangle of bushes and weeds overgrowing on to the tombs. I’m sure that if dead men ever do walk again then this is where they’ll want to walk. In about six weeks when the trees begin to flower and the buds open. . . .”
 
 They walked down the hill past a newsvendor who was shouting, “Ten years for the Flying Vicar. Full report!” They bought the evening paper and read about the trial. Poor old Message Morrison. He had been charged under the Defence of the Realm Act. It would be many years before Steed bought him that drink.
 
-The bishop of this and that, the Church establishment and the voices of authority had all paid public tribute to his sincerity, regretted his zeal and condemned his irresponsibility. It seemed as if he would be defrocked. Unless they made him a prison chaplain.
+<a id="page124"></a>The bishop of this and that, the Church establishment and the voices of authority had all paid public tribute to his sincerity, regretted his zeal and condemned his irresponsibility. It seemed as if he would be defrocked. Unless they made him a prison chaplain.
 
 “He’s lucky they didn’t charge him with being directly responsible for the deaths of those servicemen who flew the plane,” said Steed.
 
@@ -1715,7 +1718,7 @@ The saloon bar of the Dragon was unusually full for early evening, unusually lou
 
 “Correct.”
 
-“I do wish I was narrower in the hips, duckie, so that I could try them on; But I’ll never be 36-22-38 again. Steed, you look as elegant as ever. Let me break a bottle of my finest brandy to drink with your pork pie.” He held himself together and rubbed his sides while he laughed at the joke.
+“I do wish I was narrower in the hips, duckie, so that I could try them on; But I’ll never be 36-22-38 <a id="page125"></a>again. Steed, you look as elegant as ever. Let me break a bottle of my finest brandy to drink with your pork pie.” He held himself together and rubbed his sides while he laughed at the joke.
 
 “There’s the copper who put the vicar away,” said one of the inhabitants in the corner.
 
@@ -1727,14 +1730,14 @@ A fleshy woman with white hair joined in song with the piped music and an Irishm
 
 “Shall we take the floor?” Emma asked when it became obvious that Steed wouldn’t ask her.
 
-“I last executed a sedate waltz on V. J. night twenty-one years ago,” he pronounced. “I pulled a muscle in the thigh.”
+“I last executed a sedate waltz on V.J. night twenty-one years ago,” he pronounced. “I pulled a muscle in the thigh.”
 
 He watched while Emma and Roderick hurled themselves about the floor in erotic jungle rhythms. They seemed possessed with a wild frenzy. Steed was almost glad that George Washington wasn’t here to reduce Mrs. Peel to exhaustion. He’d been sent off on another mission, sweeping floors in an electronics factory.
 
 While the noise increased and the booze flowed towards the pagan ritual of the evening Steed concentrated his mind on real culture. Poetry. There was a framed verse by Byron above the fireplace.
 
-.space.revindent
-Many to the steep of Highgate hie.
+.space.revindent.quote
+<a id="page126"></a>Many to the steep of Highgate hie.
 Ask, ye Boetian shades, the reason why?
 Tis to the worship of the solemn Horn
 Grasped in the holy hand of Mystery
@@ -1752,11 +1755,11 @@ Roderick banged for silence on a brass bell over the counter. “Silence, ladies
 
 The local alcoholics had clearly scented the prospect of free beer and the place was crowded. Steed and Emma went to the bar and waited idiotically for their Freedom. The ceremony was designed to send him chasing after Mrs. Peel. She was warm and beautiful. He resented the narcissistic kisses that Roderick was showering her with. Steed put his arm round her shoulders while they drank the ritual beer.
 
-The horns were Saxon drinking horns, but placed on his head they reminded Steed of the cuckold symbol. “Excuse me, Roderick, but you’ve kissed Mrs. Peel so much that you’ve almost washed her.”
+<a id="page127"></a>The horns were Saxon drinking horns, but placed on his head they reminded Steed of the cuckold symbol. “Excuse me, Roderick, but you’ve kissed Mrs. Peel so much that you’ve almost washed her.”
 
 The bar waited in silence while Roderick read out the scroll of privilege:
 
-.space.thin
+.space.quote
 “If at any time you are going through Highgate, and want to rest yourself, and you see a pig lying in a ditch, you have the liberty to kick her out and take her place; but if you see three lying together, you must only kick out the middle one and lie between the other two.
 God save the Queen.”
 
@@ -1767,7 +1770,7 @@ The dancing resumed, the music grew louder and the beer flowed. After all, Steed
 
 “All right, all right, all right! What’s all this bleedin’ noise?” It was a policeman. “We’ve had complaints from every house within a mile of this place. So what’s going on?”
 
-Steed rose unsteadily to his feet and began to explain that it was his fault. After all, they were men doing a job. Fine chaps working under difficulties. That sort of thing. “I mean, Mrs. Peel and I are freemen of the village of Highgate, you see. So we were paying for the drinks and giving everyone a decent riot.”
+Steed rose unsteadily to his feet and began to explain that it was his fault. After all, they were men doing a job. Fine chaps working under difficulties. That sort of thing. “I mean, Mrs. Peel and I are freemen of the village <a id="page128"></a>of Highgate, you see. So we were paying for the drinks and giving everyone a decent riot.”
 
 “Are you trying to be funny? What’s free in Highgate?”
 
@@ -1780,3 +1783,4 @@ Roderick said yes.
 “Okay, you can both come down to the station with me. We’ll sort out the pig business there. Come on, and you, sweetheart.”
 
 Emma and Steed waved sadly to the people in the bar and followed the policeman. They had a car of their own, but so had the policeman. He just didn’t like people who caused riots. They sat in the back seat with another policeman between them, and the car sped off towards Kentish Town.
+
