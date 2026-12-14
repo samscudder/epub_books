@@ -139,7 +139,7 @@ ISBN 0-517-33486-0
 
 contents
 
-# CONTENTS
+# <a id="pagev"></a>CONTENTS
 
 [FOREWORD](foreword) *Alix G. Perrachon*
 [CONCERNING SCIENCE FICTION](concerning_science_fiction) *John W. Campbell, Jr.*
@@ -173,7 +173,7 @@ contents
 [THE GREAT KEINPLATZ EXPERIMENT](the_great_keinplatz_experiment) *Arthur Conan Doyle*
 [THE REMARKABLE CASE OF DAVIDSON’S EYES](the_remarkable_case_of_davidsons_eyes) *H. G. Wells*
 [THE TISSUE-CULTURE KING](the_tissue-culture_king) *Julian Huxley*
-[THE ULTIMATE CATALYST](the_ultimate_catalyst) *John Taine*
+<a id="pagevi"></a>[THE ULTIMATE CATALYST](the_ultimate_catalyst) *John Taine*
 [THE TERRIBLE SENSE](the_terrible_sense) *Calvin Peregoy*
 [A SCIENTIST DIVIDES](a_scientist_divides) *Donald Wandrei*
 
@@ -213,7 +213,7 @@ contents
 
 foreword
 
-# FOREWORD
+# <a id="pagevii"></a>FOREWORD
 
 .fl
 Nearly four decades have passed since the first volume of Groff Conklin’s famous science fiction series was originally published. Then titled *The Best of Science Fiction*, this collection of the genre’s great short stories from the twenties, thirties, and forties, as well as from the nineteenth century, has now found its place among the classics. Compiled from pioneer science fiction magazines, they are the works of science fiction’s most memorable writers, including H.G. Wells, Robert Heinlein, Isaac Asimov, A. E. van Vogt, and Theodore Sturgeon. With the publication of this anthology, science fiction was well on its way to becoming an important branch of modern literature—thus, its well-deserved new title, *The Golden Age of Science Fiction*.
@@ -226,7 +226,7 @@ Of special interest to today’s reader are the earlier stories such as those by
 
 In “The Machine” (1935), Don A. Stuart discusses yet another threat to human society—that of the amazing “thinking machines,” or computers, and their potentially detrimental effect on man’s intelligence, memory, and learning. Over forty years ago, Stuart foresaw the impact of a totally computerized society on daily life—one that we have only begun to experience. As computers become more sophisticated, may we not gradually evolve into a society, such as the one depicted in “The Machine,” where human labor will become a thing of the past?
 
-The computerized society’s sterilizing effect becomes more alarmingly Orwellian in Robert Heinlein’s “Universe” (1941). Through generations of living in the cloistered quarters of a spaceship, its inhabitants have been so thoroughly brainwashed that they can no longer even conceive of the possibility of an outside world.
+<a id="pageviii"></a>The computerized society’s sterilizing effect becomes more alarmingly Orwellian in Robert Heinlein’s “Universe” (1941). Through generations of living in the cloistered quarters of a spaceship, its inhabitants have been so thoroughly brainwashed that they can no longer even conceive of the possibility of an outside world.
 
 Another foreshadowing—the daringly modern concept of using bombs as peacekeeping instruments—emerged as early as 1889 in Frank R. Stockton’s “The Great War Syndicate.” The United States and Great Britain are shown engaged in a superpower struggle, which the Americans solve by threatening to destroy their enemy with the newly invented atomic-like “Instantaneous Motor” bomb.
 
@@ -246,7 +246,7 @@ Alix Gudefin Perrachon
 concerning_science_fiction
 
 .author
-JOHN W. CAMPBELL, JR.
+<a id="pageix"></a>JOHN W. CAMPBELL, JR.
 
 # CONCERNING SCIENCE FICTION
 
@@ -257,7 +257,7 @@ But like the detective field, science fiction has had its special followers and 
 
 In the public mind, “Buck Rogers” is the standard science-fiction character; the comic strip has tended to be accepted as representative of the field. It is—to precisely the extent that Dick Tracy is representative of detective fiction.
 
-Actually, Buck Rogers evolved—or devolved—out of a series of stories that Phil Nowlan wrote in the old *Amazing Stories*. In the original stories, Rogers was not “Buck,” and the stories were well and thoughtfully done. The first one, by the way, was largely devoted to a plot revolving about the point that a light, highly portable rocket-launcher would make a far more practical and effective weapon for infantry troops than would either rifles or ray-guns. By 1940, the United States Army had adopted this view, and the weapon became known as a “bazooka.” Phil Nowlan’s first story of Rogers had an excellent dissertation on the military qualities and advantages of bazookas, though he could not, of course, know the particular name later attached to the weapon.
+Actually, Buck Rogers evolved—or devolved—out of a series of stories that Phil Nowlan wrote in the old *Amazing Stories*. In the original stories, Rogers was not “Buck,” and the stories were well and thoughtfully done. The first one, by the way, was largely devoted to a plot revolving about the point that a light, highly portable rocket-launcher would make a far more practical and effective weapon for infantry troops than would either rifles or ray-guns. By <a id="pagex"></a>1940, the United States Army had adopted this view, and the weapon became known as a “bazooka.” Phil Nowlan’s first story of Rogers had an excellent dissertation on the military qualities and advantages of bazookas, though he could not, of course, know the particular name later attached to the weapon.
 
 In general, there are three broad divisions of science fiction:
 
@@ -273,7 +273,7 @@ As an example, *Solution Unsatisfactory*, with which this book begins, is a Grad
 
 How can such uncannily accurate prophecy be attained?
 
-One of the basic propositions of the scientific method might be stated as “The proof of the theory is in the predictions thereof.” A useful advance in theoretical science must produce a theory which not only explains all known phenomena in the simplest and most coherent manner known, but *must also accurately predict still undiscovered phenomena*. In other words, “If my theory is correct, then carrying out Process A on Substance B should produce Effect C. This has never been done. Let us see if the prediction is correct—and if it is, my theory will have served some use, and will have a further indication of correctness.’”
+One of the basic propositions of the scientific method might be stated as “The proof of the theory is in the predictions thereof.” A useful advance in theoretical science must produce a theory which not only explains all known phenomena in the simplest and most coherent manner known, but *must also accurately predict still undiscovered phenomena*. In other words, “If my theory is correct, then carrying out Process A on Substance B should produce Effect C. <a id="pagexi"></a>This has never been done. Let us see if the prediction is correct—and if it is, my theory will have served some use, and will have a further indication of correctness.’”
 
 Science is always in the business of prediction. The chemist “predicts” that if you combine hydrogen and oxygen, you will get heat and water vapor. That low level of prediction anyone is familiar with. It is on precisely the same sort of basis, however, that scientists, in 1940, reported that if you combined uranium isotope 235 with neutrons, you would get enormous energy, various unstable elements, and more neutrons.
 
@@ -285,7 +285,7 @@ MacDonald’s story is one of several excellent examples of this type of story. 
 
 There are, incidentally, other ways of making perfectly accurate prophecies of things to come. Men were predicting flying machines long before any faintest concept was formed of the difficulties involved, or the principles which might overcome those problems. Man is a curious beastie; he is sufficiently lazy to work harder than any other animal on Earth to make life easier. If enough people want something badly enough, long enough, eventually someone, somewhere, somewhat, somehow will produce it. Men wanted flying machines; eventually they got them.
 
-Men want spaceships. The Germans built the first, and used it as a bomb-carrying weapon, a rocket cargo ship with a cargo of sudden death, delivered without warning, to an unknown address. But men will adapt, and improve, and enlarge—and men will reach the Moon. We know how, now. But it has been predicted for centuries before the most remote roots of our present knowledge were available. It’s been standard stuff, in fact, since men knew the Moon was another world, not a silver dish in the sky.
+Men want spaceships. The Germans built the first, and used it as a bomb-carrying weapon, a rocket cargo ship with a cargo of sudden death, delivered without warning, to an unknown address. <a id="pagexii"></a>But men will adapt, and improve, and enlarge—and men will reach the Moon. We know how, now. But it has been predicted for centuries before the most remote roots of our present knowledge were available. It’s been standard stuff, in fact, since men knew the Moon was another world, not a silver dish in the sky.
 
 You can predict long-term trends; what man wants hard enough, somebody will eventually figure out.
 
@@ -297,13 +297,13 @@ For that philosophical question, the synthetic environment of a self-sustaining 
 
 *Killdozer*, by Theodore Sturgeon, is an almost pure example of science-fiction adventure. Sturgeon spent a large portion of the war carving Navy bases out of islands with earth-moving machinery such as he describes. I think the description of the vicious battle between the bulldozer and the power shovel one of the tensest fight descriptions I’ve read. To Sturgeon, obviously, those brutally powerful machines he worked with took on a perverse and deadly personality—and he put that into his story.
 
-Science fiction is made up of many factors, and the science-fiction author encounters problems of storytelling technique unknown in more conventional fields. It is a matter of general experience that the novelette form in science fiction is far more apt to be effective than the short story. The reason for this lies in the inherent nature of the medium: science fiction presents a new world-picture, a different era, a different planet perhaps, or a different dimension. In the world in which the story is laid, a “taxi” may be an anti-gravity-powered flying machine. The social and economic customs of the people may be totally different. If these factors are to be of importance in the development of the story, they must be explained.
+Science fiction is made up of many factors, and the science-fiction <a id="pagexiii"></a>author encounters problems of storytelling technique unknown in more conventional fields. It is a matter of general experience that the novelette form in science fiction is far more apt to be effective than the short story. The reason for this lies in the inherent nature of the medium: science fiction presents a new world-picture, a different era, a different planet perhaps, or a different dimension. In the world in which the story is laid, a “taxi” may be an anti-gravity-powered flying machine. The social and economic customs of the people may be totally different. If these factors are to be of importance in the development of the story, they must be explained.
 
 In older science fiction—H. G. Wells and nearly all stories written before 1935—the author took time out to bring the reader up to date as to what had happened before his story opened. The best modern writers of science fiction have worked out some truly remarkable techniques for presenting a great deal of background and associated material without intruding into the flow of the story. That is no small feat, when a complete new world must be established at the same time a story is being presented.
 
 This makes it extremely difficult to get a good, solid short story in science fiction. Only by using the most stylized, standardized features of science fiction can it be accomplished, in most cases. Rocket-drive spaceships are standard, for instance. To the regular reader of science fiction, description of the basic structure and mechanism of a rocket ship is as unnecessary as description of a gun is in a detective story.
 
-Science fiction is *not* pseudo-science. Pseudo-science is what the Sunday-Supplement features present. By definition, the term means false, imitation science, attempting to pass itself off as the genuine article. Science fiction is no more pseudo-science than fiction is pseudo-truth. Fiction makes no pretense of being truth; most books and magazines explicitly state, on the flyleaf or in the magazine indicia, that no such characters existed nor did the events actually happen. Science fiction is fiction, purely fiction, and makes no claim to be fact. But it does claim—and with provable truth—that many of its stories are extrapolations of known science into possible future engineering. Also, the good science-fiction author takes the same sort of care with his background science that the good detective-fiction writer does with his local color. A reasonably quick-minded reader of science fiction can readily pick up an astonishing fund of scientific fact from reading the stories. The general proposition of uranium fission was described in accurate detail in various stories published before 1941 ended. Most science-fiction readers have as good a knowledge of the general layout of the solar system as they have of the Earth’s geography. They’ve been there in much the sense that many a detective-book fan feels he’s practically been through Scotland Yard himself.
+Science fiction is *not* pseudo-science. Pseudo-science is what the Sunday-Supplement features present. By definition, the term means false, imitation science, attempting to pass itself off as the genuine article. Science fiction is no more pseudo-science than fiction is pseudo-truth. Fiction makes no pretense of being truth; most books and magazines explicitly state, on the flyleaf or in the magazine indicia, that no such characters existed nor did the events actually happen. Science fiction is fiction, purely fiction, and makes no claim to be fact. But it does claim—and with provable truth—that many of its stories are extrapolations of known science into possible future engineering. Also, the good science-fiction author takes the same sort of care with his background science that the good detective-fiction writer does with his local color. A reasonably quick-minded reader of science fiction can readily pick up an astonishing fund of scientific fact from reading the stories. The general proposition of uranium fission was described in accurate detail in various stories published before 1941 ended. Most science-fiction readers have as <a id="pagexiv"></a>good a knowledge of the general layout of the solar system as they have of the Earth’s geography. They’ve been there in much the sense that many a detective-book fan feels he’s practically been through Scotland Yard himself.
 
 The top authors of science fiction are, in general, professional technicians of one sort or another, who write the stories as a hobby which makes some useful pocket money. But primarily, they write to place before other keen and interested minds the ideas, suggestions, and problems they have themselves encountered.
 
@@ -319,13 +319,16 @@ The reason was hard to find. He didn’t lack imagination, or have a stereotyped
 
 In fantasy, the author knows it isn’t true, the reader knows it isn’t true, knows it didn’t happen, and can’t ever happen, and everybody is agreed. But in science fiction, this man felt an overwhelming pressure on the part of the author to convince him that the story was possible, and could happen, a driving sincerity that oppressed and repelled him. The author was trying to convince him that the story—which he knew perfectly well was utterly “fantastic”—*could, and quite probably would, happen.*
 
-In effect, he didn’t like science fiction because the author was sincere, highly competent, and had put into his story such a feeling of certainty and reality that it almost forced the reader to accept its message against his own “better judgment”:
+In effect, he didn’t like science fiction because the author was sincere, highly competent, and had put into his story such a feeling <a id="pagexv"></a>of certainty and reality that it almost forced the reader to accept its message against his own “better judgment”:
 
 The story we were discussing—in 1942—was *Solution Unsatisfactory*. In Chicago, at that time, the nuclear physicists were working out ways to handle the terribly deadly radioactive dusts produced in the by-products of uranium fission.
 
 This book begins with that story. It ends with *Jackdaw*, a story of the philosophical problem type.
 
 The atomic age has opened, and to date we have an answer to it—secrecy—best described as an unsatisfactory solution. Practically none of our Representatives—on whom not only we, but the world, must depend—have taken the trouble to study the Smyth Report on Atomic Energy.[^1] Unless our foreign policy becomes less muddled, we are rather apt to present just such a philosophical problem in the end as *Jackdaw*.
+
+.fl
+1946
 
 [^1]: Has *your* Representative, by the way? Part of your job as a citizen is to know—or accept his ignorance.
 
@@ -334,7 +337,7 @@ The atomic age has opened, and to date we have an answer to it—secrecy—best 
 introduction
 
 .author
-GROFF CONKLIN
+<a id="pagexvii"></a>GROFF CONKLIN
 
 # INTRODUCTION
 
@@ -346,7 +349,7 @@ So hopelessly fantastic did *The Great War Syndicate* seem then and later that i
 
 However, on August 6, 1945, *The Great War Syndicate* suddenly came alive again. Through the purest chance—a chance, let me add, which has not blessed the efforts of many other fantasy writers—the effects of Stockton’s miraculous cannon, as he described them, were uncannily like those of the atom bomb which eliminated Hiroshima. Much of the mechanics with which he surrounded the operation of the weapon is sheer nonsense, and yet his description of its results on land and on sea is startlingly vivid and true.
 
-In order to bring this short novel—it ran to over 125 pages in the original—down to manageable size for an anthology of short stories, I have excised endless descriptions of Stockton’s other weapons, and much of the details of Britain’s bumbling defense against them. However, I have left in the last few hundred words of the tale, if only because they have an uncomfortably modern sound, in view of the debate which has been agitating American and British journalists and politicians on the control of atomic power.
+In order to bring this short novel—it ran to over 125 pages in the original—down to manageable size for an anthology of short <a id="pagexviii"></a>stories, I have excised endless descriptions of Stockton’s other weapons, and much of the details of Britain’s bumbling defense against them. However, I have left in the last few hundred words of the tale, if only because they have an uncomfortably modern sound, in view of the debate which has been agitating American and British journalists and politicians on the control of atomic power.
 
 Of course, *The Great War Syndicate* was unadulterated day-dreaming. But the fact that it was written when it was has led some of science fiction’s more avid followers to stake out claims on the future. Who knows, these intrepid romanticists say, but what today’s science fiction may not turn out to be tomorrow’s technological commonplace?
 
@@ -358,7 +361,7 @@ It is in its embroideries that the largest merit of science fiction resides. I t
 
 One of the purposes of literature is to transport the reader. Science fiction does that. Let more ponderous branches of the art also edify, inform, and elevate. They, too, transport the reader, but rarely as far up as Sirius or as far down as the hydrogen atom. And the fact that here are ideas and dreams which man has never before thought or imagined in the written history of the world gives these tales a certain permanence.
 
-## II
+## <a id="pagexix"></a>II
 
 .space
 Far be it from one who has grown up with the age of electricity to doubt the old saw that that which can be imagined, can be. The world of 1946, even without the atom, would seem hilariously impossible to the world of 1846, as impossible as the wildest of the stories within the covers of this book may seem to us today. But don’t let that fool you. They were writing of men on the moon as far back as 1835, and they were not joking about it, either.
@@ -371,7 +374,7 @@ Today *The Moon Hoax* is dreary and prolix reading; but in its time it set a pat
 
 Yet it would have been much simpler in 1835 to imagine the existence of men on the moon than it would have been to conceive of music coming out of a flat piece of rubber, or floods of light from a tiny strand of wire, or flight by air at speeds near that of sound. It is, therefore, nothing short of foolhardy for us realistic moderns to sneer too omnisciently at the vagaries of the S-F boys.
 
-Indeed, much science fiction is definitely possible. Consider how little we know about the world we live on, and in, and under. Until it is proved that the world is not partly hollow—and it has not been—Jules Verne’s classic *Journey to the Center of the Earth* will remain one of those tantalizingly un-disprovable adventures of the imagination. No one has ever been into the ionosphere, that high and rarefied region beyond the reach of the highest flying plane, and until someone explores it, the horrors envisaged in Anson MacDonald’s *Goldfish Bowl* are definitely not impossible. Again, there is no completely scientific reason why catastrophic earthquakes and volcanic eruptions should occur only along the great faults. We know new volcanoes can appear; we are living in the first period in the written history of man when a brand-new volcano actually has been born on land, Mexico’s Paricutin. Another one could start up in North Carolina just as well, as in Morrison Colladay’s *Giant in the Earth*.
+Indeed, much science fiction is definitely possible. Consider how little we know about the world we live on, and in, and under. Until it is proved that the world is not partly hollow—and it has not been—<a id="pagexx"></a>Jules Verne’s classic *Journey to the Center of the Earth* will remain one of those tantalizingly un-disprovable adventures of the imagination. No one has ever been into the ionosphere, that high and rarefied region beyond the reach of the highest flying plane, and until someone explores it, the horrors envisaged in Anson MacDonald’s *Goldfish Bowl* are definitely not impossible. Again, there is no completely scientific reason why catastrophic earthquakes and volcanic eruptions should occur only along the great faults. We know new volcanoes can appear; we are living in the first period in the written history of man when a brand-new volcano actually has been born on land, Mexico’s Paricutin. Another one could start up in North Carolina just as well, as in Morrison Colladay’s *Giant in the Earth*.
 
 Moreover, no scientist alive today, much less a mere editor of a science-fiction anthology, dare say that there cannot be life on the planets, or even, as a matter of objective fact, on or in the moon itself. We have never been on the moon; and where we have not been, we cannot know, no matter how enormous the magnification of our telescopes, or our microscopes, either, for that matter. Life can be sub-microscopic in size and still be very important, as witness the filterable virus—though perhaps not quite as important as Ralph Milne Farley’s telepathic germ, gruesomely imagined in his *Liquid Life*.
 
@@ -382,7 +385,7 @@ For fun, after all, is the primary import of science fiction, which, like the de
 ## III
 
 .space
-If you are interested in the anatomy of literature, you may like to know that the classifier of literary form has created a niche for science fiction. It falls under the general heading of fantasy, which is itself a sub-branch of the species “imaginative writing.” Imaginative writing includes everything that is not based on historical fact, and is so broad a classification that only the philosophers of literature have much use for it.
+If you are interested in the anatomy of literature, you may like to know that the classifier of literary form has created a niche for <a id="pagexxi"></a>science fiction. It falls under the general heading of fantasy, which is itself a sub-branch of the species “imaginative writing.” Imaginative writing includes everything that is not based on historical fact, and is so broad a classification that only the philosophers of literature have much use for it.
 
 Under the broad heading of fantasy, there are four primary types: the utopia, the fairy tale, the supernatural story, and science fiction. Each of these four classifications may be further subdivided by the intent with which the writers approach their material: romantic, satirical, and moral, are the three major moods which motivate fantasy writers.
 
@@ -390,7 +393,7 @@ The utopia usually is a moral or metaphysical fantasy civilization. In the old d
 
 But the outstanding characteristic of the utopia is its purposiveness. Whether straight stuff or satirical (as are Huxley’s *Brave New World* or Zamiatin’s *We*) they always have a moral, an end in view, a line to sell, a philosophy to put across. In this resides much of their dullness. The average utopia is a bore because it represents one man’s ideas of what he, with all his foibles and quirks of mind, thinks the perfect world ought to be, or, if he claims the satirist’s robes, what he thinks tomorrow’s world is likely to be, given today’s social infirmities and tomorrow’s scientific skill at accentuating them.
 
-The sub-species fairy tale comprises an enormous portion of the total field of fantasy, and the best portion, too. A rich mine of miscellaneous stuffs it contains. Mice wear tophats and talk Oxford English; beautiful girls spout jewels instead of words; jackasses change into handsome princelings; and ogres nearly, but not quite, devour harmless little children.
+The sub-species fairy tale comprises an enormous portion of the total field of fantasy, and the best portion, too. A rich mine of miscellaneous stuffs it contains. Mice wear tophats and talk Oxford English; beautiful girls spout jewels instead of words; jackasses <a id="pagexxii"></a>change into handsome princelings; and ogres nearly, but not quite, devour harmless little children.
 
 At first the fairy tale originated in, and to some extent it still stems from, the religious impulses of man. Many of the theological worlds of ancient religion are fairy tales, wrapped around, it is true, with an aura of belief which makes them more the subject of anthropological study than of literary criticism. Yet they are fairy tales in essence.
 
@@ -402,7 +405,7 @@ However, as a general thing, the supernatural story is easily identifiable. It d
 
 The tale of the supernatural is a large and sullen section of literature which has inspired some extraordinarily able writers during its history. I have always—perhaps it is a defect in my imagination—been at a loss to understand the attraction in this particular school of writing. Even *Dracula*, though it delightfully frightened me when I was fifteen, fails to chill or charm today. Sometimes I have felt that only those people like supernatural stories who still have a sneaking suspicion, deep underneath their own quite rational minds, that there really are Powers and Potentates of Darkness abroad in the land. They propitiate this fearsome possibility by writing and reading about it, even if they “really” don’t believe in it. *Homo sapiens* is still pretty much a creature of his own age-long struggle against the Unknown: and even at his most intelligent he is prone to see bogeys.
 
-If this is true, it may be suggested that science fiction is composed of “supernatural” writing for materialists. You may read every science-fiction story that is true science fiction, and never once have to compromise with your id. The stories all have rational explanations, provided you are willing to grant the word “rational” a certain elasticity.
+<a id="pagexxiii"></a>If this is true, it may be suggested that science fiction is composed of “supernatural” writing for materialists. You may read every science-fiction story that is true science fiction, and never once have to compromise with your id. The stories all have rational explanations, provided you are willing to grant the word “rational” a certain elasticity.
 
 ## IV
 
@@ -413,7 +416,7 @@ However, the modern concept of science fiction, though it remained without the n
 
 Following Richard Locke, his friend Edgar Allan Poe established a type of science fiction which has by now, unfortunately, nearly disappeared, but which while it lasted produced some very pretty effects. I refer to his stories of the mind; those which deal with hypnotism, mesmerism, and other still unexplored sciences. Today, the few stories which deal with the mind most often have to do with telepathy, while the elements of control which one mind may have over others are more or less ignored.[^5] It is unfortunate, for more fantastic possibilities can spring from man’s fooling around with his mind than from his playing with any of the inanimate objects of his attention, from electrons to nebulae.
 
-Soon after Poe’s great period, the expatriate Irishman Fitz James O’Brien settled in New York, *circa* 1850, and began going Poe one better with his tales of super-microscopes, invisible men, and the like. The only trouble with O’Brien’s stories was that he neglected to arrange any scientific mumbo-jumbo to “explain” their happenings, and so they are science fiction only by implication. Nevertheless, his *What Was It?* and *The Diamond Lens* still have their charm for the literary archaeologist.
+Soon after Poe’s great period, the expatriate Irishman Fitz James O’Brien settled in New York, *circa* 1850, and began going Poe one better with his tales of super-microscopes, invisible men, and the <a id="pagexxiv"></a>like. The only trouble with O’Brien’s stories was that he neglected to arrange any scientific mumbo-jumbo to “explain” their happenings, and so they are science fiction only by implication. Nevertheless, his *What Was It?* and *The Diamond Lens* still have their charm for the literary archaeologist.
 
 After O’Brien, the deluge. Jules Verne began to delight the young of all ages with his adventurous machinery. Conan Doyle, Ambrose Bierce, Jack London dabbled in the field, though with not too great success. However, Doyle’s *The Great Keinplatz Experiment*, reprinted here, has the pleasant quality of being both science fiction and funny, a rare combination indeed. H. Rider Haggard and others of his fictional school developed the sciences of exploration and geographical prospecting with a fine disregard for the petty limitations of the known world.
 
@@ -421,7 +424,7 @@ At this time, also, Frank Stockton turned out his atom-dream, *The Great War Syn
 
 Finally, the elder statesmen of modern science fiction began making their appearance: H. G. Wells, George Allen England, Charles B. Stilson, Austin Hall, Homer Eon Flint, Garrett P. Serviss, Julian Hawthorne, and a number of other writers, most of whom you no doubt have never heard about. These men ran lengthy serials in the old *Argosy*, *Black Cat*, *Cavalier*, *All Story*, and other progenitors of the modern pulps, which ruled during that wild and woolly period between the Spanish-American War and the mid-Twenties. Few of them wrote any short stories, and so most of them cannot be represented here.
 
-It was not until the year 1926 that science fiction finally attained the dignity of a magazine of its own. In a sentimental way, *The Best of Science Fiction* is a celebration of the 20th birthday of *Amazing Stories*, which first appeared in April, 1926, and of the pioneering acuteness of Hugo Gernsback, who had the nerve to launch the venture. Gernsback had for some years been publishing, in his popular-science magazine called *Science and Invention* (which he no longer controls), some of the wilder romancings about time and space which the S-F authors of that day were producing; and the acclaim with which these fictional interludes in what was otherwise a pure “hobby-lobby” type of home-mechanics magazine were greeted interested him. He had the editorial astuteness to realize that the new form of popular writing was no longer just a squalling infant. It was climbing out of its swaddling clothes and demanding attention. It had an audience. So Gernsback decided to take a flyer and *Amazing Stories* was the result.
+It was not until the year 1926 that science fiction finally attained the dignity of a magazine of its own. In a sentimental way, *The Best of Science Fiction* is a celebration of the 20th birthday of *Amazing Stories*, which first appeared in April, 1926, and of the pioneering acuteness of Hugo Gernsback, who had the nerve to launch the venture. Gernsback had for some years been publishing, in his popular-science magazine called *Science and Invention* (which he no longer controls), some of the wilder romancings about time and space which the S-F authors of that day were producing; and the acclaim with which these fictional interludes in what was otherwise a pure “hobby-lobby” type of home-mechanics magazine were greeted interested him. He had the editorial astuteness to realize that the new <a id="pagexxv"></a>form of popular writing was no longer just a squalling infant. It was climbing out of its swaddling clothes and demanding attention. It had an audience. So Gernsback decided to take a flyer and *Amazing Stories* was the result.
 
 It was a trail blazer, and a success. For one reason or another, however, Mr. Gernsback moved out of control within three years, and started a competitor—or rather, two competitors: *Air Wonder Stories* and *Science Wonder Stories*. These appeared under his editorship in 1929, but two proved to be one too many, so after a few months he combined them into *Wonder Stories*, which he carried on until 1936. The founder of the science-fiction magazine then moved out of the field for good, and *Wonder Stories* became *Thrilling Wonder Stories* under a new owner.
 
@@ -431,17 +434,17 @@ Six years previous to the demise of *Wonder Stories*, another science-fiction ma
 
 It was in *Astounding Science-Fiction* that all of the stories on atomic power (except Frank Stockton’s) which appear in this book were first published. Some of them were uncomfortably near the truth.
 
-As a matter of fact, the story which leads off in this book, *Solution Unsatisfactory*, is included here with the greatest reluctance. It is one instance where science fiction has dangerously sinister overtones of possibility. I was not finally convinced that I should include it, as the publishers urged that I should, until I read the following news item in *The Washington Post* for Friday, November 2, 1945.
+As a matter of fact, the story which leads off in this book, *Solution Unsatisfactory*, is included here with the greatest reluctance. It is one instance where science fiction has dangerously sinister overtones of possibility. I was not finally convinced that I should include it, as the <a id="pagexxvi"></a>publishers urged that I should, until I read the following news item in *The Washington Post* for Friday, November 2, 1945.
 
 .space.center
 ATOM WAR THREAT
 MAY FORCE U. S. TO
 SELECT DICTATOR
 
-.space
+.space.thin
 Chicago, Nov. 1 (AP).—Dr. Harold C. Urey, Nobel prize winner who helped develop the atomic bomb, declared today that in “five years or perhaps less” when any nation can make the bomb, it may be necessary for the United States to establish a dictatorial form of government to act quickly against an atomic war threat.
 
-“I do not see any way to keep our democratic form of government if everybody has atomic bombs,” Urey said. “If everyone has them, it will be necessary for our government to move quickly in a manner not now possible under our diffused form of government.”
+.thin“I do not see any way to keep our democratic form of government if everybody has atomic bombs,” Urey said. “If everyone has them, it will be necessary for our government to move quickly in a manner not now possible under our diffused form of government.”
 
 .space
 This, coupled with Albert Einstein’s statement that even if two-thirds of the world’s people were destroyed by atomic bombs, enough brains and enough books would remain to enable civilization to continue, has persuaded me that *Solution Unsatisfactory* should be included, though still against my better judgment.
@@ -450,7 +453,7 @@ I do not agree, for instance, with the author’s particular political bias, as 
 
 However, as E. B. White has so cogently said, “The brotherhood of man can never be achieved till the democracies realize that today’s fantasy is tomorrow’s communiqué.” Let us devoutly hope that *Solution Unsatisfactory* stops short of being a preview of the next war’s official dispatches.
 
-Where the science-fiction writer will go now that nuclear fission is fact instead of fancy is a very simple question to answer. He will go on writing science fiction, safe in the knowledge that there are still quite a few things to write about which are in advance of current scientific developments. As a matter of fact, practically all contemporary S-F writers are far, far ahead of the atom. One author has his space ships travelling at the square of the speed of light. Another makes Pluto habitable by creating a lens a million miles across which concentrates the sun’s rays on that planet’s surface. The most advanced writers of this remarkable crew no longer use fuel for travelling through space. These dreamers have discovered an Einsteinian concept known as hyper-space, which transmits their characters in an instant to the farthest known star in our heavens, and beyond.
+Where the science-fiction writer will go now that nuclear fission is fact instead of fancy is a very simple question to answer. He will go on writing science fiction, safe in the knowledge that there are still quite a few things to write about which are in advance of current scientific developments. As a matter of fact, practically all contemporary S-F writers are far, far ahead of the atom. One author has his space ships travelling at the square of the speed of light. Another makes Pluto habitable by creating a lens a million miles across which concentrates the sun’s rays on that planet’s surface. <a id="pagexxvii"></a>The most advanced writers of this remarkable crew no longer use fuel for travelling through space. These dreamers have discovered an Einsteinian concept known as hyper-space, which transmits their characters in an instant to the farthest known star in our heavens, and beyond.
 
 These more advanced methods of locomotion will be found in this book only in Murray Leinster’s *First Contact*. After all, *The Best of Science Fiction* is a primer for those still untutored in the gentle art of scientific dreaming. You may do your post-graduate work by reading any of the current issues of Mr. Campbell’s magazine, where you may learn the latest developments in extra-galactic travel.
 
@@ -465,7 +468,7 @@ Beyond simple representation, the first and most obvious standard for an antholo
 
 However, since some of the most outstanding science-fiction writers have written chiefly in the novel form, you will find no items in this book from novelists like S. Fowler Wright, George Allen England, David Lindsay, Edwin Balmer and Philip Wylie, A. Merritt, C. S. Lewis, Olaf Stapledon, or J. U. Giesy. You will have to hunt the back files of the science-fiction pulps, or the shelves of your local public library, if you want to have a go at their works.
 
-Neither will you find certain of the older favorites in science fiction. Jules Verne, for instance, is missing; so is H. Rider Haggard; so are many others of their age and type. The trouble with them is that their stories today seem dull and old-fashioned, and they would be out of place in an exhibit composed of such streamlined stuff as is in this book.
+<a id="pagexxviii"></a>Neither will you find certain of the older favorites in science fiction. Jules Verne, for instance, is missing; so is H. Rider Haggard; so are many others of their age and type. The trouble with them is that their stories today seem dull and old-fashioned, and they would be out of place in an exhibit composed of such streamlined stuff as is in this book.
 
 Many Big Shots in contemporary science fiction are missing too, and they are left out with a malediction upon them, those writers who have given the art its bad name, the comic-strip boys, the creators of *Superman* and the *Time Top*, the run-of-the-mill S-F pulpists, those highly prosperous producers for juveniles who are responsible for Phil Stong’s denunciation of most science fiction as a “pabulum of reiterated nonsense.”
 
@@ -477,7 +480,7 @@ Finally, there are one or two tales not to be found within this book, in these i
 
 One of those stories, a diller about a dye which had the uncomfortable power of dissolving granite into huge, towering, evil-smelling blue crystals in an explosive instant, has remained elusive and unfound. If any reader of this book knows the whereabouts of this I. G. Farbenindustrie promotion piece, I would appreciate hearing from him.
 
-Then there was another wonderful tale, which appeared, as I remember, in the *Saturday Evening Post*. It had to do with a New York skyscraper which collapsed as a result of the forgetfulness of the occupant of the penthouse apartment, who went away one weekend and forgot to turn off the bath water. The construction of the building being solid and watertight, none of the water could leak out. So, at the end of a day or so, the whole enormous structure gave way under the accumulated weight of the liquid in the penthouse.
+Then there was another wonderful tale, which appeared, as I remember, in the *Saturday Evening Post*. It had to do with a New York skyscraper which collapsed as a result of the forgetfulness of the occupant of the penthouse apartment, who went away one weekend and forgot to turn off the bath water. The construction of the <a id="pagexxix"></a>building being solid and watertight, none of the water could leak out. So, at the end of a day or so, the whole enormous structure gave way under the accumulated weight of the liquid in the penthouse.
 
 Even a plea for help in the *New York Times Book Review’s* “Queries and Answers” page brought no results on that one. I hope that this notice will flush the story out of hiding.
 
@@ -486,7 +489,7 @@ Even a plea for help in the *New York Times Book Review’s* “Queries and Answ
 .space
 Merely for historical interest, I would like to present a checklist of the science-fiction magazines which were examined during the preparation of this book:
 
-.fl
+.fl.thin
 *Air Wonder Stories*
 *Amazing Stories*
 *Astonishing Stories*
@@ -509,7 +512,7 @@ Merely for historical interest, I would like to present a checklist of the scien
 .space
 These magazines are to be found in that extraordinary collection of the trivia of modern publishing which is known as the Cellar Reserve of the Library of Congress. Hundreds and hundreds of unbound piles of pulps, comics, and miscellaneous serial items are hidden away in that cavernous underground storeroom. The Library of Congress, being the copyright depository for every publication in the nation, receives copies of all of America’s printed output. It has cost it nothing to collect the Cellar Reserve, but thanks are due to the curators for realizing that even the pulps and the comics have their niche in modern society and deserve to be kept, and also for their unfailing courtesy over a year-long period in digging out for me those interminable, dusty piles of science-fiction magazines from which this book has been compiled.
 
-I would also like to extend my mixed blessings to Mr. Edmund Fuller, the editor of Crown Publishers. It was only through my own savage struggles for survival that I was able to edit this book myself; for Mr. Fuller became so entranced with the undertaking that I often had to beat him off with a broomstick in order to keep the volume from being entirely composed of stories by Don Stuart, Anson MacDonald, Robert Heinlein, and Lewis Padgett.
+I would also like to extend my mixed blessings to Mr. Edmund Fuller, the editor of Crown Publishers. It was only through my own savage struggles for survival that I was able to edit this book myself; for Mr. Fuller became so entranced with the undertaking that I often had to beat him off with a broomstick in order to keep the <a id="pagexxx"></a>volume from being entirely composed of stories by Don Stuart, Anson MacDonald, Robert Heinlein, and Lewis Padgett.
 
 Even so, he deserves a good part of the credit for the present shape of *The Best of Science Fiction*. Somehow or other, we have managed to remain friends, despite that fact!
 
@@ -533,7 +536,7 @@ January, 1946
 
 part_1
 
-# PART ONE<br />THE ATOM
+# <a id="page1"></a>PART ONE<br />THE ATOM
 
 ---
 
@@ -7090,7 +7093,7 @@ Blake gave him a sharp look, started to speak, reconsidered, and started again. 
 
 “Hummph!”
 
-“—but we have the means to accomplish it, if, as we believe to be true, the Kanaka column supplies the water which becomes the Wahini column on the return trip.” He outlined the method. He and Eisenberg totaled between them nearly twenty-five years of bathysphere experience, eight for Eisenberg, seventeen for himself. They had brought aboard the Mahan, at present in an uncouth crate on the fantail, a modified bathysphere. Externally it was a bathysphere with its anchor weights removed; internally it <a id="page">254</a>much more nearly resembled some of the complicated barrels in which foolhardy exhibitionists have essayed the spectacular, useless trip over Niagara Falls. It would supply air, stuffy but breatheable, for forty-eight hours; it held water and concentrated food for at least that period; there were even rude but adequate sanitary arrangements.
+“—but we have the means to accomplish it, if, as we believe to be true, the Kanaka column supplies the water which becomes the Wahini column on the return trip.” He outlined the method. He and Eisenberg totaled between them nearly twenty-five years of bathysphere experience, eight for Eisenberg, seventeen for himself. They had brought aboard the Mahan, at present in an uncouth crate on the fantail, a modified bathysphere. Externally it was a bathysphere with its anchor weights removed; internally it <a id="page254"></a>much more nearly resembled some of the complicated barrels in which foolhardy exhibitionists have essayed the spectacular, useless trip over Niagara Falls. It would supply air, stuffy but breatheable, for forty-eight hours; it held water and concentrated food for at least that period; there were even rude but adequate sanitary arrangements.
 
 But its principal feature was an anti-shock harness, a glorified corset, a strait jacket, in which a man could hang suspended clear of the walls by means of a network of Gideon cord and steel springs. In it, a man might reasonably hope to survive most violent pummeling. He could perhaps be shot from a cannon, bounced down a hillside, subjected to the sadistic mercy of a baggage smasher, and still survive with bones intact and viscera unruptured.
 
@@ -7645,7 +7648,7 @@ Graves nodded. “It’s worth trying.”
 
 Since they had no way of measuring the watches, each kept the vigil until sleepiness became intolerable, then awakened the other. But nothing happened. Their food ran out, was not replaced. They conserved their water balls with care, were finally reduced to one, which was not drunk because each insisted on being noble about it—the other must drink it! But still no manifestation of any sort from their unseen captors.
 
-After an unmeasured and unestimated length of time—but certainly long, almost intolerably long—at a time when Eisenberg was in a light, troubled sleep, he was suddenly awakened by a touch and the sound of his name. He sat up, blinking, disoriented. “Who? What? Wha’sa matter?”
+<a id="page271"></a>After an unmeasured and unestimated length of time—but certainly long, almost intolerably long—at a time when Eisenberg was in a light, troubled sleep, he was suddenly awakened by a touch and the sound of his name. He sat up, blinking, disoriented. “Who? What? Wha’sa matter?”
 
 “I must have dozed off,” Graves said miserably. “I’m sorry, Bill.” Eisenberg looked where Graves pointed. Their food and water had been renewed.
 
@@ -13609,14 +13612,7 @@ It disappeared, yet it was still there! I could feel that it was there, with its
 
 And then I felt still more. I felt, abruptly, with sure instinct, a sense of impending peril!
 
-I stumbled to my feet and backed away from the place where the disk had been. I backed till I bumped against one of the six-sided masses—and
-
-<a id="page536"></a>
-
-536
-PAUL ERNST
-
-as I backed I saw in the air before me a thin orange line that bulged in the middle, and then a narrow ellipse.
+I stumbled to my feet and backed away from the place where the disk had been. I backed till I bumped against one of the six-sided masses—and <a id="page536"></a>as I backed I saw in the air before me a thin orange line that bulged in the middle, and then a narrow ellipse.
 
 The thing was still there. It had not actually disappeared; it had simply turned till its thin boundary line was presented to me. And when I moved back I had reached an angle where I could gaze across its surface and see it again.
 
@@ -13640,13 +13636,8 @@ The thing that had come from the disk was not so close to me that I could see it
 
 For what seemed ages the line remained just that—a line. Then it thickened—more in some places than in others, as the creature turned, till at length I could see the full breadth of a thing that makes my blood run cold even as I tell of it.
 
-It was fully seven feet tall. It was rather manlike in general outline, yet it did not even vaguely resemble a human being. It had no legs, but stood on what appeared to be a single, thick leg like an oblong pedestal on which
-
-<a id="page537"></a>
-
-THE 32nd OF MAY 537
-
-was set the keystone-shaped torso. Atop the torso was a perfectly round disk in the center of which was set a single eye, which also was round. It had arms, of a sort—two long narrow oblongs hanging by its sides. There were no joints perceptible in the arms, but I saw them curl inward a little on each other, as the creature stood watching me, which indicated that there were no bones in the thing which would necessitate joints.
+.space
+It was fully seven feet tall. It was rather manlike in general outline, yet it did not even vaguely resemble a human being. It had no legs, but stood on what appeared to be a single, thick leg like an oblong pedestal on which <a id="page537"></a>was set the keystone-shaped torso. Atop the torso was a perfectly round disk in the center of which was set a single eye, which also was round. It had arms, of a sort—two long narrow oblongs hanging by its sides. There were no joints perceptible in the arms, but I saw them curl inward a little on each other, as the creature stood watching me, which indicated that there were no bones in the thing which would necessitate joints.
 
 Oh, yes, it watched me!
 
@@ -13670,12 +13661,7 @@ Again a soundless scream tore from my lips. For with that deliberate though mean
 
 And then I was released from the mystifying, deadly pressure, and the creature was gone.
 
-<a id="page538"></a>
-
-538
-PAUL ERNST
-
-I don’t know how I knew that it was really gone, instead of just turned edge on me so that it was visible but near. I don’t know how I knew that I had barely escaped a death incomprehensible to my human mind. But I did know. I think the only guess that can be made as to how I knew, is that there in that place where man’s mind and man’s reasoning power were as useless as machine guns in a world of ghosts, the animal instinct buried deep in me as in every human being began to function with desperate over-sensitiveness in the age-old effort at preservation of life.
+<a id="page538"></a>I don’t know how I knew that it was really gone, instead of just turned edge on me so that it was visible but near. I don’t know how I knew that I had barely escaped a death incomprehensible to my human mind. But I did know. I think the only guess that can be made as to how I knew, is that there in that place where man’s mind and man’s reasoning power were as useless as machine guns in a world of ghosts, the animal instinct buried deep in me as in every human being began to function with desperate over-sensitiveness in the age-old effort at preservation of life.
 
 Anyway, I was sure that for the moment my life was spared, though why I could not guess. And I began frantically to try to scheme how to get back to the place from which I had so strangely slipped—the Barton living room.
 
@@ -13699,12 +13685,7 @@ I climbed to the top of the four-foot mass nearest me and, sinking to my ankles 
 
 Desperately I tried to remember which way I had run when I lost my head and fled in blind madness. But I couldn’t. And I believe that moment would have been my last if I had not chanced to see, by accident, a flaw in the side of a plant a few yards to my right.
 
-<a id="page539"></a>
-
-THE 32nd OF MAY
-539
-
-I ran toward the plant. And as I neared it, my hopes grew.
+<a id="page539"></a>I ran toward the plant. And as I neared it, my hopes grew.
 
 There was a ragged chunk out of the side of the thing—and in no other that I could see was there a blemish of any kind to mar the geometric perfection.
 
@@ -13732,12 +13713,7 @@ I leaped to the right, but I did not move fast enough.
 
 I felt the invisible winds, or currents of mystic power formed in some way by the angle of the two rods, tear at my left side.
 
-<a id="page540"></a>
-
-540
-PAUL ERNST
-
-And I looked down at myself to see that my left shoulder hung two inches lower than it should, and that my left arm was so dislocated as to be twisted almost out of its socket.
+<a id="page540"></a>And I looked down at myself to see that my left shoulder hung two inches lower than it should, and that my left arm was so dislocated as to be twisted almost out of its socket.
 
 Again, the shock was so great that it beat the pain that must come soon. I could only stare stupidly at my arm and dodge again as the thing with the single deadly eye shifted its rods.
 
@@ -13763,13 +13739,8 @@ I felt the great wind begin to tear at me.
 
 With my single arm, in a paroxysm of fright, I raised my body to a position where I could stand upright on the other side of the root—
 
-The air was tinged with a warm, pinkish light. Before me was the wall of a house, with a window in it on the seat of which was a carelessly flung straw hat. The musical vibrations of a clock bell were pulsing in the air—the
-
-<a id="page541"></a>
-
-THE 32nd OF MAY 541
-
-Barton clock, over the fireplace, sounding the last note of midnight.
+.space
+The air was tinged with a warm, pinkish light. Before me was the wall of a house, with a window in it on the seat of which was a carelessly flung straw hat. The musical vibrations of a clock bell were pulsing in the air—the <a id="page541"></a>Barton clock, over the fireplace, sounding the last note of midnight.
 
 I stood for a moment with my back to the fireplace, shuddering, my clothes clammy with perspiration.
 
@@ -13833,7 +13804,7 @@ Anyway, I said, “Sure!” and we moved to the corner table. He ordered, and I 
 
 “Harvey, your memory isn’t so good. We’ve met before.”
 
-“I meet ’em all,” I told him. “Sometimes they are driving Black Marias, and sometimes they’re in ’em. Mostly, they’re lying in the Morgue, with a pretty white card tied to their big toe. Or, maybe—Hey!” I said, “You’re not Ki Patterson, who used to write for the Cincinnati News?”
+“I meet ’em all,” I told him. “Sometimes they are driving Black Marias, and sometimes they’re in ’em. Mostly, they’re lying in the Morgue, with a pretty white card tied to their big toe. Or, maybe—Hey!” I said, “You’re not Ki Patterson, who used to write for the Cincinnati *News*?”
 
 He grinned then.
 
@@ -13849,14 +13820,7 @@ Now that he had told me who he was, I could recognize him. But the last time I h
 
 I remembered that night, two years ago, when he and his expedition had taken off from Roosevelt Field for their exploration trip to the Maratan Plateau in upper Peru. The primary purpose of the trip had been scientific research. The Maratan Plateau, as you undoubtedly know, is one of the many South American spots as yet unexplored. It was Burch Patterson’s plan to study the region, incidentally paying expenses à la Frank Buck, by “bringing back alive” whatever rare beasts city zoos would shell out for.
 
-For a few weeks, the expedition had maintained its contact with the civilized world. Then, suddenly—that was all! A month . . . two months . . . passed. No word or sign from the explorers. The United States government sent notes to the Peruvian solons. Peru replied in smooth, diplomatic terms that hinted Uncle Sam would a damn sight better keep his nutsack adven-
-
-<a id="page544"></a>
-
-544
-NELSON BOND
-
-turers in his own backyard. A publicity-seeking aviatrix ballyhooed funds for a “relief flight”—but was forbidden the attempt when it was discovered she had already promised three different companies to endorse their gasoline.
+For a few weeks, the expedition had maintained its contact with the civilized world. Then, suddenly—that was all! A month . . . two months . . . passed. No word or sign from the explorers. The United States government sent notes to the Peruvian solons. Peru replied in smooth, diplomatic terms that hinted Uncle Sam would a damn sight better keep his nutsack <a id="page544"></a>adventurers in his own backyard. A publicity-seeking aviatrix ballyhooed funds for a “relief flight”—but was forbidden the attempt when it was discovered she had already promised three different companies to endorse their gasoline.
 
 The plight of the lost expedition was a nine-days’ wonder. Then undeclared wars grabbed page one. And the National Air Registry scratched a thin blue line through the number of pilot Burchard Patterson, and wrote after his name, “Lost.”
 
@@ -13872,7 +13836,7 @@ I was quiet for a moment. The way he repeated the names was like the tolling of 
 
 “I’m sorry, Burch. Terribly sorry. But, tell me, what made you come here tonight? And why all the secrecy?”
 
-“I came here tonight,” he said, “searching for someone I could trust. I hoped no one would remember my face—for it is changed, you know. I have something, Len. Something so great, so stupendous, that I hardly know how to present it to the world. Or even—if I should.
+“I came here tonight,” he said, “searching for someone I could trust. I hoped no one would remember my face—for it *is* changed, you know. I have something, Len. Something so great, so stupendous, that I hardly know how to present it to the world. Or even—if I should.
 
 “I liked the way you kept out of that crazy argument a few minutes ago—” He motioned to the bar, where a new wrangle was now in progress. “—because you obviously had an open mind on the subject. I think you are the man whose help and advice I need.”
 
@@ -13890,14 +13854,11 @@ He leaned over the table; stared at me intently.
 
 “Don’t stall, Len. This is important. Will you?”
 
-<a id="page545"></a>
-
-THE MONSTER FROM NOWHERE 545
-
-I told you I was snoopy. I stood up.
+<a id="page545"></a>I told you I was snoopy. I stood up.
 
 “My hat’s in the cloak-room,” I said. “Let’s go!”
 
+.space
 Patterson’s estate was in North Jersey. A rambling sort of place, some miles off the highway. It was easy to see how he could return to it, open it up, and still not let anyone know he had returned. As we drove, he cleared up a few foggy points for me.
 
 “I didn’t return to the States on a regular liner. I had reasons for not doing so—which you will understand in a short time.
@@ -13914,7 +13875,7 @@ He frowned. “Maybe I’m making a mistake, Len. It is the damnedest thing you 
 
 I said, “Well, what the hell is it, Burch?” Then I suddenly remembered a motion picture I’d seen some years ago; a thing based on a story by H. G. Wells. “It’s not a—a monster, is it?” I asked. “Some beast left over from prehistoric ages?”
 
-“No; not exactly. At least, I can assure you of this—it is not a fossil, either living or dead. It’s a thing entirely beyond man’s wildest imaginings.”
+“No; not exactly. At least, I can assure you of *this*—it is not a fossil, either living or dead. It’s a thing entirely beyond man’s wildest imaginings.”
 
 I leaned back and groaned. “I feel like a darned kid,” I told him, “on Christmas Eve. Step on it, guy!”
 
@@ -13922,7 +13883,7 @@ There were lights in the house when we got there. As Burch Patterson had hoped, 
 
 “I found your note,” Ki said, “and knew you’d be right back. I needn’t tell you I’m tickled to death you’re safe, Burch. But—why all the secrecy?”
 
-“That’s what I asked him,” I said. “But he’s not giving out.”
+“That’s what *I* asked him,” I said. “But he’s not giving out.”
 
 “It’s something,” Ki accused, “about the old work shop behind the house. I know that. I was snooping around back there, and—”
 
@@ -13932,12 +13893,7 @@ Burch Patterson’s face whitened. He clutched his brother’s arm swiftly.
 
 “No. I couldn’t. The place was locked. Say—” Ki stared at his brother curiously. “Are you feeling okay, guy? Are you sure you’re not—”
 
-<a id="page546"></a>
-
-546
-NELSON BOND
-
-“You must be careful,” said Burch Patterson. “You must be very, very careful when you approach that shed. I am going to take you out there now. But you must stand exactly where I tell you to, and not make any sudden moves.”
+<a id="page546"></a>“You must be careful,” said Burch Patterson. “You must be very, very careful when you approach that shed. I am going to take you out there now. But you must stand exactly where I tell you to, and not make any sudden moves.”
 
 He strode to a library table; took out three automatics. One he tucked into his own pocket. The others he handed to us. “I’m not sure,” he said, “that these would be any good if—if anything happened. But it is the only protection we have. You *might* be lucky enough to hit a vulnerable spot.”
 
@@ -13969,13 +13925,7 @@ That is all I can call it. It had substance, but it had no form. Or, to be more 
 
 Where the steel rod pierced this blob of *thing* was a clotted, brownish excrescence. This, I think, accounted for some of the animal odor. But not all of it. The whole shop was permeated with the musty scent.
 
-The *thing* changed! As I watched, there seemed to be, at one time, a
-
-<a id="page547"></a>
-
-THE MONSTER FROM NOWHERE 547
-
-globular piece of matter twisting on the rod. An instant later, the globe had turned into a triangle—then into something remotely resembling a cube. It was constantly in motion; constantly in flux. But here is the curious part. It did not change shape slowly, as an amoeba, so that you could watch the sphere turn into an oblong; the oblong writhed into a formless blob of flesh. It made these changes instantaneously!
+The *thing* changed! As I watched, there seemed to be, at one time, a <a id="page547"></a>globular piece of matter twisting on the rod. An instant later, the globe had turned into a triangle—then into something remotely resembling a cube. It was constantly in motion; constantly in flux. But here is the curious part. It did not change shape slowly, as an amoeba, so that you could watch the sphere turn into an oblong; the oblong writhed into a formless blob of flesh. It made these changes instantaneously!
 
 Ki Patterson cried, “Good God, Burch! What unholy thing is this?” and took a step forward, past his brother’s shoulder.
 
@@ -13991,16 +13941,12 @@ The whisky was a big help. It brought my voice back. “Well, Burch,” I said, 
 
 “You have seen,” said Burch Patterson soberly, “the thing that killed Toland, and Fletcher, and Gainelle.”
 
+.space
 “We found it,” said Burch, “on the Maratan Plateau. For we did get there, you know. Yes. Even though our radio went bad on us, just after we left Quiché, and we lost contact with the world. For a while, we considered going into Lima for repairs, but Fletcher thought he could fix it up once we were on solid ground, so we let it ride.
 
 “We found a good, natural landing field on the Plateau, and began our investigations.” He brooded silently for a minute. Then, reluctantly, “The Maratan is even richer in paleontological data than men have dared hope. But Man must never try to go there again. Not until his knowledge is greater than it is today.”
 
-<a id="page548"></a>
-
-548
-NELSON BOND
-
-Ki said, “Why? That *thing* outside?”
+<a id="page548"></a>Ki said, “Why? That *thing* outside?”
 
 “Yes. It is the Gateway for that—and others like it.
 
@@ -14030,21 +13976,17 @@ Ki said, “Why? That *thing* outside?”
 
 “I am not a good pilot, under the best conditions. Now I was frantic; crazed with fear. Somehow I managed to reach the plane. But in attempting to take off, I cracked up. I must bear a charmed life. I was not injured, myself, but the plane was ruined. My expedition, hardly started, was already at an end.”
 
-<a id="page549"></a>
-
-THE MONSTER FROM NOWHERE 549
-
-I was beginning to understand, now, why Burch Patterson had not wanted the world to know of his return. A tale as wild and fantastic as this would lead him to but one spot—the psychopathic ward. Had I not seen the thing there in the shed, I would never have believed him myself. But as it was—
+<a id="page549"></a>I was beginning to understand, now, why Burch Patterson had not wanted the world to know of his return. A tale as wild and fantastic as this would lead him to but one spot—the psychopathic ward. Had I not seen the *thing* there in the shed, I would never have believed him myself. But as it was—
 
 “And then?” I asked.
 
-“I think there is a form of insanity,” said Burch, “which is braver than bravery. I think that insanity came upon me then. All I could comprehend was that some thing—a thing that changed its shape—had killed my companions.
+“I think there is a form of insanity,” said Burch, “which is braver than bravery. I think that insanity came upon me then. All I could comprehend was that some *thing*—a *thing* that changed its shape—had killed my companions.
 
-“I determined to capture that thing—or die in the attempt. But first I had to sit down and figure out what it was!”
+“I determined to capture that *thing*—or die in the attempt. But first I had to sit down and figure out what it *was!*”
 
 Ki licked his lips. “And—and did you figure it out, Burch?”
 
-“I think so. But the result of my reasoning is as fantastic as the thing itself. That is why I want the help and advice of you two. I will tell you what I think. Then you must say what it is best to do.”
+“I think so. But the result of my reasoning is as fantastic as the *thing* itself. That is why I want the help and advice of you two. I will tell you what I think. Then you must say what it is best to do.”
 
 I poured another drink all around. It wasn’t my house, or my liquor, but nobody seemed to mind. Ki and I waited for Burch to begin. Burch had picked up, and was now handling with a curiously abstract air, a clean, white sheet of notepaper. As he began, he waved this before us.
 
@@ -14060,7 +14002,7 @@ I said, “I see what you mean now. But what has that to do with—”
 
 “A sheet of paper,” I said, “with a hole in it.”
 
-“Yes. But what does the Flatlander see?”
+“Yes. But what does the *Flatlander* see?”
 
 Ki looked excited. “I get it, Burch! He sees an unexpected, solid object appear before him—out of nowhere! If he walks around this object, he discovers it to be crudely round!”
 
@@ -14074,38 +14016,33 @@ Ki looked excited. “I get it, Burch! He sees an unexpected, solid object appea
 
 “And if I thrust another finger through Flatland—”
 
-<a id="page550"></a>
-
-550
-NELSON BOND
-
-“Another strangely shaped piece of solid matter materializes before the Flatlander!” Ki’s eyes were widening by the moment. I didn’t understand why.
+<a id="page550"></a>“Another strangely shaped piece of solid matter materializes before the Flatlander!” Ki’s eyes were widening by the moment. I didn’t understand why.
 
 I said, “I told you I didn’t have a scientific mind, Burch. What does all this mean?”
 
-Burch said patiently, “I have merely been establishing a thought-pattern, Len, so you can grasp the next step of my reasoning. Forget the Flatlander now—or, rather, try to think of us as being in his place!
+Burch said patiently, “I have merely been establishing a thought-pattern, Len, so you can grasp the next step of my reasoning. Forget the Flatlander now—or, rather, try to think of *us* as being in his place!
 
 “Would we not, to a creature whose natural habitat is a higher plane than ours, appear much the same sort of projection as the Flatlander is to us?
 
-“Suppose a creature of this higher plane projected a portion of himself into our dimension—as I projected my finger into Flatland. We would not be able to see all of him, just as the Flatlander could not see all of us. We would see only a tri-dimensional cross-section of him; as the Flatlander saw a bi-dimensional cross-section of us!”
+“Suppose a creature of this higher plane projected a portion of himself into *our* dimension—as I projected my finger into Flatland. We would not be able to see *all* of him, just as the Flatlander could not see all of us. We would see only a tri-dimensional cross-section of him; as the Flatlander saw a bi-dimensional cross-section of us!”
 
 This time I got it. I gasped:
 
-“Then you think that thing in the work-shed is a cross-section of a creature from the—”
+“Then you think that *thing* in the work-shed is a cross-section of a creature from the—”
 
 “Yes, Len. From the Fourth Dimension!”
 
 Patterson smiled wanly.
 
-“That is the decision I reached on the Maratan Plateau. There confronted me the problem of capturing the thing. The answer eluded me for weeks. Finally, I found it.”
+“That is the decision I reached on the Maratan Plateau. There confronted me the problem of capturing the *thing*. The answer eluded me for weeks. Finally, I found it.”
 
 “It was—” Ki was leaning forward breathlessly.
 
-“The Flatlander,” said Burch, “could not capture my finger, ever, by lassoing it. No matter how tight he drew his noose, I could always withdraw my finger.
+“The Flatlander,” said Burch, “could not capture my finger, *ever*, by lassoing it. No matter how tight he drew his noose, I could always withdraw my finger.
 
-“But he could secure a portion of me, by fastening me to his dimension. Thus—” He showed us how a pin, laid flat in Flatland, could pierce a small piece of skin. “Now if this pin were bolted securely, the finger thus prisoned could not be withdrawn.
+“But he *could* secure a portion of me, by fastening me to his dimension. Thus—” He showed us how a pin, laid flat in Flatland, could pierce a small piece of skin. “Now if this pin were bolted securely, the finger thus prisoned could not be withdrawn.
 
-“That was the principle on which I worked, but my task had just begun. It took months to effect the capture. I had to study, from afar, the amorphous black thing which was my quarry. Try to form some concept of what incredible Fourth Dimensional beast would cast projections of that nature into the Third.
+“That was the principle on which I worked, but my task had just begun. It took months to effect the capture. I had to study, from afar, the amorphous black *thing* which was my quarry. Try to form some concept of what incredible Fourth Dimensional beast would cast projections of that nature into the Third.
 
 “Finally I decided that one certain piece of black matter, occurring in a certain relationship to the changing whole, was a foot. How, it is not important to tell. It was, after all, theory, coupled with guesswork.
 
@@ -14113,13 +14050,7 @@ Patterson smiled wanly.
 
 Ki said, “And then?”
 
-“The rest is a long and tiresome story. Somehow I found my way to
-
-<a id="page551"></a>
-
-THE MONSTER FROM NOWHERE 551
-
-a native village; there employed natives to drag my captive from the Plateau. We were handicapped by the fact that we could never get too near the trap. You see, it is a *limb* we have imprisoned. The head, or eating apparatus, or whatever it is, is still free. That is what tried to reach you, Ki, there in the shed.
+“The rest is a long and tiresome story. Somehow I found my way to <a id="page551"></a>a native village; there employed natives to drag my captive from the Plateau. We were handicapped by the fact that we could never get too near the trap. You see, it is a *limb* we have imprisoned. The head, or eating apparatus, or whatever it is, is still free. That is what tried to reach you, Ki, there in the shed.
 
 “Anyway, we made an arduous trek to the coast. As I have told you, I chartered a vessel. The sailors hated my cargo, and feared it. The trip was not an easy one. But I was determined, and my determination bore fruit. And—here we are.”
 
@@ -14151,18 +14082,14 @@ Burch looked at me anxiously.
 
 Ki said, “You give me a pain, Len. In the neck.”
 
-<a id="page552"></a>
+<a id="page552"></a>“Same to you,” I told him, “only lower down. Well, so long, guys.” And I went home.
 
-552
-NELSON BOND
+.space
+I kept my word. Though I had the mimsies all night, tossing and thinking about that crazy, changing black *thing*, I didn’t put a word concerning it on paper. I half expected to hear from Burch Patterson some time during the next day. But I didn’t. Then, the following morning, I saw why. The *Call* carried a front page blast, screaming to the astonished world the news that, “the missing explorer, Burch Patterson, has returned home,” and that “tonight there will be a convocation of eminent scientists” at his home to view some marvel brought back from the wilds of upper Peru.
 
-“Same to you,” I told him, “only lower down. Well, so long, guys.” And I went home.
+All of which meant that brother Ki’s arguments had proven more persuasive than mine. And that tonight there was to be a preview of that damned *thing*.
 
-I kept my word. Though I had the mimsies all night, tossing and thinking about that crazy, changing black thing, I didn’t put a word concerning it on paper. I half expected to hear from Burch Patterson some time during the next day. But I didn’t. Then, the following morning, I saw why. The Call carried a front page blast, screaming to the astonished world the news that, “the missing explorer, Burch Patterson, has returned home,” and that “tonight there will be a convocation of eminent scientists” at his home to view some marvel brought back from the wilds of upper Peru.
-
-All of which meant that brother Ki’s arguments had proven more persuasive than mine. And that tonight there was to be a preview of that damned thing.
-
-I was pretty sore about it. I thought the least they could have done was give me the news beat on the yarn. But there wasn’t any use crying over spilt milk. Anyway, I remembered that Ki’s paper had a tie-up with the Call. It was natural he should route the story that way.
+I was pretty sore about it. I thought the least they could have done was give me the news beat on the yarn. But there wasn’t any use crying over spilt milk. Anyway, I remembered that Ki’s paper had a tie-up with the *Call*. It was natural he should route the story that way.
 
 And then I went down to the office, and Joe Slade, the human buzz saw who calls himself our City Editor, waved me up to his desk.
 
@@ -14176,17 +14103,13 @@ I said, “Who—me? Listen, chief, give it to Bill Reynolds, won’t you? I’v
 
 “What do you mean—science?” He pushed back his eyeshade and glared at me. “Do you know what this is all about?”
 
-That stopped me. I didn’t want to go, but if I ever admitted that I’d known about Patterson’s changeable what-is-it, and not beaten the Call to the streets with the story, I would be scanning the want ads in fifteen seconds flat. So I gulped and said, “Okay, boss. I’ll go.”
+That stopped me. I didn’t want to go, but if I ever admitted that I’d known about Patterson’s changeable what-is-it, and not beaten the *Call* to the streets with the story, I would be scanning the want ads in fifteen seconds flat. So I gulped and said, “Okay, boss. I’ll go.”
 
 Everybody and his brother was there that night. I recognized a professor of Physics from Columbia U., and the Dean of Paleontology from N. Y. U. Two old graybeards from the Academy of Natural History were over in a corner discussing something that ended in —zoic, and the curator of the Museum was present, smelling as musty as one of his ancient mummies.
 
 The Press was out in force. All the bureaus, and most of the New York papers. Ki was doing the receiving. Burch had not yet put in an appearance. I found a minute to get Ki aside, and told him what a skunky trick I thought he’d pulled on me, but he merely shrugged.
 
-<a id="page553"></a>
-
-THE MONSTER FROM NOWHERE 553
-
-“I’m sorry, Len. But you had your chance. After all, I had to think of my own paper first.” Then he smiled. “And besides, you were in favor of destroying the thing.”
+<a id="page553"></a>“I’m sorry, Len. But you had your chance. After all, I had to think of my own paper first.” Then he smiled. “And besides, you were in favor of destroying the *thing*.”
 
 “I still am,” I told him dourly.
 
@@ -14194,7 +14117,7 @@ THE MONSTER FROM NOWHERE 553
 
 It was my turn to shrug. “It was either come or lose my job,” I said. “What do you think?”
 
-Then Burch put in an appearance, and the whole outfit went genteelly crazy. Flash bulbs started blazing, and all my learned confreres of the Third Estate started shooting questions at him. About his trip, the loss of his comrades, his experiences. I knew all that stuff, so I just waited for the big blow-off to follow.
+Then Burch put in an appearance, and the whole outfit went genteelly crazy. Flash bulbs started blazing, and all my learned *confrères* of the Third Estate started shooting questions at him. About his trip, the loss of his comrades, his experiences. I knew all that stuff, so I just waited for the big blow-off to follow.
 
 It came, at last. The moment when Burch said:
 
@@ -14204,22 +14127,15 @@ Ki and Burch had fixed up the place a little; put chalk lines on the floor to sh
 
 “And I warn you,” Burch said, just before he opened the shed door, “not to move beyond those lines. Afterward you will understand why.”
 
-Then the crowd began to file in. From my vantage point in the rear, I could tell when the first pair of eyes sighted that thing—and when every subsequent visitor saw it, as well. Gasps, exclamations, and little cries of astonishment rippled through the crowd as one by one they moved into the room.
+Then the crowd began to file in. From my vantage point in the rear, I could tell when the first pair of eyes sighted that *thing*—and when every subsequent visitor saw it, as well. Gasps, exclamations, and little cries of astonishment rippled through the crowd as one by one they moved into the room.
 
-The thing was still suspended on its imprisoning rod. As before, it was wriggling and moving; changing its shape with such rapidity that the human eye could scarcely view one shape before that turned into another. In view of what Burch had told me, I could comprehend the thing better now. I could understand how, if that black blob of flesh captured by the bar were really—as Burch presumed—a leg of some ultra-dimensional monster, the movements of that limb, as it sought to break free, would throw continually changing projections into our world.
+The *thing* was still suspended on its imprisoning rod. As before, it was wriggling and moving; changing its shape with such rapidity that the human eye could scarcely view one shape before that turned into another. In view of what Burch had told me, I could comprehend the *thing* better now. I could understand how, if that black blob of flesh captured by the bar were *really*—as Burch presumed—a leg of some ultra-dimensional monster, the movements of that limb, as it sought to break free, would throw continually changing projections into our world.
 
-I could understand, too, why from time to time we would see other bits of solid matter appear in various sections of the room. Though these seemed disassociated with that chunk hanging on the trap, I knew it was really separate portions of the same beast. Because if a man were to thrust four fingers, simultaneously, into Flatland, to the Flatlander these would appear to be four separate objects; while in reality they were part of a single unit in a dimension beyond his powers of conception.
+I could understand, too, why from time to time we would see *other* bits of solid matter appear in various sections of the room. Though these seemed disassociated with that chunk hanging on the trap, I knew it was really separate portions of the same beast. Because if a *man* were to thrust four fingers, simultaneously, into Flatland, to the Flatlander these would appear to be four separate objects; while in reality they were part of a single unit in a dimension beyond his powers of conception.
 
 The astonishment of the professors was something to behold. I began to feel a little bit ashamed of myself, there in the background. Perhaps I had been wrong to give Burch the advice I had. Perhaps, as Ki had said, this was one of the greatest discoveries of all time. It belonged to the world of science.
 
-One of the photographers was dropping to his knee, levelling his Graflex
-
-<a id="page554"></a>
-
-554
-NELSON BOND
-
-at the shifting, changing thing on the rod. I caught myself thinking, swiftly, “He shouldn’t do that!” Evidently Burch had the same idea. He took a swift step forward; cried, “Please! If you don’t mind—”
+One of the photographers was dropping to his knee, levelling his Graflex <a id="page554"></a>at the shifting, changing *thing* on the rod. I caught myself thinking, swiftly, “He shouldn’t do that!” Evidently Burch had the same idea. He took a swift step forward; cried, “Please! If you don’t mind—”
 
 He spoke too late. The man’s finger pressed. For an instant the room was flooded with light.
 
@@ -14241,15 +14157,11 @@ I cried, “Burch!”
 
 Burch had turned to face the coalescing monster. A revolver in his hand was filling the little room with thunder. Orange gouts of flame belched from its muzzle; and I knew he was not missing. Still the thing was closing in on him. I saw what seemed to be four jet circles appear in a ring over the head of Burch Patterson. Saw the circles expand; and a wider expanse of black—flat and sinister—appear directly over his head. They came together with a clutching, enveloping movement. Then—he was gone!
 
-Somehow I managed to struggle out of that work shed. Not that it made any difference. For with the disappearance of Burch Patterson, the thing itself disappeared.
+Somehow I managed to struggle out of that work shed. Not that it made any difference. For with the disappearance of Burch Patterson, the *thing* itself disappeared.
 
-I won’t try to describe the frightened group of news men and scientists who gathered at the Patterson house. Who trembled and quaked, and offered fantastic reasons for that which had transpired. Who finally summoned up courage enough to return to the shed cautiously; seeking the mortal remains of Burch. Patterson.
+I won’t try to describe the frightened group of news men and scientists who gathered at the Patterson house. Who trembled and quaked, and offered fantastic reasons for that which had transpired. Who finally summoned up courage enough to return to the shed cautiously; seeking the mortal remains of Burch Patterson.
 
-<a id="page555"></a>
-
-THE MONSTER FROM NOWHERE 555
-
-They never found anything, of course. Ki was there, but Ki was dead. Burch was gone. The air was still putrid with that unearthly animal stench. Beneath the steel “trap” Patterson had built for his *thing*, there was a pool of drying brownish fluid. One of the scientists wanted to take a sample of this for analysis. He returned to the house for a test-fube in which to put it . . .
+<a id="page555"></a>They never found anything, of course. Ki was there, but Ki was dead. Burch was gone. The air was still putrid with that unearthly animal stench. Beneath the steel “trap” Patterson had built for his *thing*, there was a pool of drying brownish fluid. One of the scientists wanted to take a sample of this for analysis. He returned to the house for a test-fube in which to put it . . .
 
 Maybe it was the wrong thing for me to do. But I thought, then, that it was best. And I still think so. If he had taken that sample; made that analysis; sooner or later another expedition would have set out for the Maratan Plateau in search of that *thing* whose blood did not correspond to that of any known animal. I didn’t believe this should happen. So, while he was gone, I set fire to the work shed. It was an old place; old and dry as tinder. By the time he had returned, it was a seething cauldron of flame. It made a fitting pyre for the body of Ki Patterson . . .
 
@@ -14284,9 +14196,9 @@ TOMMY DORT went into the captain’s room with his last pair of stereo-photos an
 
 “I’m through, sir. These are the last two pictures I can take.”
 
-He handed over the photographs and looked with professional interest at the visiplates which showed all space outside the ship. Subdued, deep-red lighting indicated the controls and such instruments as the quartermaster on duty needed for navigation of the spaceship Llanvabon. There was a deeply cushioned control chair. There was the little gadget of oddly angled mirrors—remote descendant of the back-view mirrors of twentieth-century motorists—which allowed a view of all the visiplates without turning the head. And there were the huge plates which were so much more satisfactory for a direct view of space.
+He handed over the photographs and looked with professional interest at the visiplates which showed all space outside the ship. Subdued, deep-red lighting indicated the controls and such instruments as the quartermaster on duty needed for navigation of the spaceship *Llanvabon*. There was a deeply cushioned control chair. There was the little gadget of oddly angled mirrors—remote descendant of the back-view mirrors of twentieth-century motorists—which allowed a view of all the visiplates without turning the head. And there were the huge plates which were so much more satisfactory for a direct view of space.
 
-The Llanvabon was a long way from home. The plates which showed every star of visual magnitude and could be stepped up to any desired magnification, portrayed stars of every imaginable degree of brilliance, in the startlingly different colors they show outside of atmosphere. But every one was unfamiliar. Only two constellations could be recognized as seen from Earth, and they were shrunken and distorted. The Milky Way seemed vaguely out of place. But even such oddities were minor compared to a sight in the forward plates.
+The *Llanvabon* was a long way from home. The plates which showed every star of visual magnitude and could be stepped up to any desired magnification, portrayed stars of every imaginable degree of brilliance, in the startlingly different colors they show outside of atmosphere. But every one was unfamiliar. Only two constellations could be recognized as seen from Earth, and they were shrunken and distorted. The Milky Way seemed vaguely out of place. But even such oddities were minor compared to a sight in the forward plates.
 
 There was a vast, vast mistiness ahead. A luminous mist. It seemed motionless. It took a long time for any appreciable nearing to appear in the vision plates, though the spaceship’s velocity indicator showed an incredible speed. The mist was the Crab Nebula, six light-years long, three and a half light-years thick, with outward-reaching members that in the telescopes of Earth gave it some resemblance to the creature for which it was named. It was a cloud of gas, infinitely tenuous, reaching half again <a id="page560"></a>as far as from Sol to its nearest neighbor-sun. Deep within it burned two stars; a double star; one component the familiar yellow of the sun of Earth, the other an unholy white.
 
@@ -14302,12 +14214,7 @@ It was not that Tommy Dort was four thousand years old. He was, actually, in his
 
 The *Llanvabon* bored on through space. Slowly, slowly, slowly, the incredible luminosity crept across the vision plates. It blotted out half the universe from view. Before was glowing mist, and behind was a star-studded emptiness. The mist shut off three-fourths of all the stars. Some few of the brightest shone dimly through it near its edge, but only a few. Then there was only an irregularly shaped patch of darkness astern against which stars shone unwinking. The *Llanvabon* dived into the nebula, and it seemed as if it bored into a tunnel of darkness with walls of shining fog.
 
-Which was exactly what the spaceship was doing. The most distant photographs of all had disclosed structural features in the nebula. It was not amorphous. It had form. As the *Llanvabon* drew nearer, indications of structure grew more distinct, and Tommy Dort had argued for a curved approach for photographic reasons. So the spaceship had come up to the nebula on a vast logarithmic curve, and Tommy had been able to take successive photographs from slightly different angles and get stereopairs which showed the nebula in three dimensions; which disclosed billowings and hollows and an actually complicated shape. In places, the nebula displayed convolutions like those of a human brain. It was into one of those
-
-<a id="page561"></a>
-
-FIRST CONTACT 561
-hollows that the spaceship now plunged. They had been called “deeps” by analogy with crevasses in the ocean floor. And they promised to be useful.
+Which was exactly what the spaceship was doing. The most distant photographs of all had disclosed structural features in the nebula. It was not amorphous. It had form. As the *Llanvabon* drew nearer, indications of structure grew more distinct, and Tommy Dort had argued for a curved approach for photographic reasons. So the spaceship had come up to the nebula on a vast logarithmic curve, and Tommy had been able to take successive photographs from slightly different angles and get stereopairs which showed the nebula in three dimensions; which disclosed billowings and hollows and an actually complicated shape. In places, the nebula displayed convolutions like those of a human brain. It was into one of those <a id="page561"></a>hollows that the spaceship now plunged. They had been called “deeps” by analogy with crevasses in the ocean floor. And they promised to be useful.
 
 The skipper relaxed. One of a skipper’s functions, nowadays, is to think of things to worry about, and then worry about them. The skipper of the *Llanvabon* was conscientious. Only after a certain instrument remained definitely non-registering did he ease himself back in his seat.
 
@@ -14327,14 +14234,7 @@ The extra-bright spot on the scanner rolled outward, obliterating the undifferen
 
 The visiplate went up to maximum magnification. Still nothing. The skipper ground his teeth. Tommy Dort said meditatively:
 
-“D’you know, sir, I saw something like this on a liner on the Earth—Mars run once, when we were being located by another ship. Their locator
-
-<a id="page562"></a>
-
-562
-MURRAY LEINSTER
-
-beam was the same frequency as ours, and every time it hit, it registered like something monstrous, and solid.”
+“D’you know, sir, I saw something like this on a liner on the Earth—Mars run once, when we were being located by another ship. Their locator <a id="page562"></a>beam was the same frequency as ours, and every time it hit, it registered like something monstrous, and solid.”
 
 “That,” said the skipper savagely, “is just what’s happening now. There’s something like a locator beam on us. We’re getting that beam and our own echo besides. But the other ship’s invisible! Who is out here in an invisible ship with locator devices? Not men, certainly!”
 
@@ -14362,11 +14262,7 @@ The skipper glanced at the distance indicator. The phantom object still made its
 
 The blasters are those beams of ravening destruction which take care of recalcitrant meteorites in a spaceship’s course when the deflectors can’t handle them. They are not designed as weapons, but they can serve as pretty good ones. They can go into action at five thousand miles, and draw on the entire power output of a whole ship. With automatic aim and a traverse of five degrees, a ship like the *Llanvabon* can come very close to blasting a hole through a small-sized asteroid which gets in its way. But not on overdrive, of course.
 
-<a id="page563"></a>
-
-FIRST CONTACT 563
-
-Tommy Dort had approached the bow-quartering visiplate. Now he jerked his head around.
+<a id="page563"></a>Tommy Dort had approached the bow-quartering visiplate. Now he jerked his head around.
 
 “Blasters, sir? What for?”
 
@@ -14382,14 +14278,7 @@ He pressed the sleeve-communicator button again.
 
 “Navigation officers, attention! Every star map on this ship is to be prepared for instant destruction. This includes photographs and diagrams from which our course or starting point could be deduced. I want all astronomical data gathered and arranged to be destroyed in a split second, on order. Make it fast and report when ready!”
 
-He released the button. He looked suddenly old. The first contact of humanity with an alien race was a situation which had been foreseen in many fashions, but never one quite so hopeless of solution as this. A solitary Earth-ship and a solitary alien, meeting in a nebula which must be remote from the home planet of each. They might wish peace, but the line of conduct which best prepared a treacherous attack was just the seeming of friendliness. Failure to be suspicious might doom the human race—and a peaceful exchange of the fruits of civilization would be the greatest benefit
-
-<a id="page564"></a>
-
-564
-MURRAY LEINSTER
-
-imaginable. Any mistake would be irreparable, but a failure to be on guard would be fatal.
+He released the button. He looked suddenly old. The first contact of humanity with an alien race was a situation which had been foreseen in many fashions, but never one quite so hopeless of solution as this. A solitary Earth-ship and a solitary alien, meeting in a nebula which must be remote from the home planet of each. They might wish peace, but the line of conduct which best prepared a treacherous attack was just the seeming of friendliness. Failure to be suspicious might doom the human race—and a peaceful exchange of the fruits of civilization would be the greatest benefit <a id="page564"></a>imaginable. Any mistake would be irreparable, but a failure to be on guard would be fatal.
 
 The captain’s room was very, very quiet. The bow-quartering visiplate was filled with the image of a very small section of the nebula. A very small section indeed. It was all diffused, featureless, luminous mist. But suddenly Tommy Dort pointed.
 
@@ -14405,12 +14294,7 @@ The alien ship had made one sign of less than lethal intention. As it drew near 
 
 The moment of actual approach, however, was tenseness itself. The *Llanvabon*’s needle-pointed bow aimed unwaveringly at the alien bulk. A relay to the captain’s room put a key under his hand which would fire the blasters with maximum power. Tommy Dort watched, his brow wrinkled. The aliens must be of a high degree of civilization if they had spaceships, and civilization does not develop without the development of foresight. These aliens must recognize all the implications of this first contact of two civilized races as fully as did the humans on the *Llanvabon*.
 
-The possibility of an enormous spurt in the development of both, by peaceful contact and exchange of their separate technologies, would probably appeal to them as to man. But when dissimilar human cultures are in contact, one must usually be subordinate or there is war. But subordination between races arising on separate planets could not be peacefully arranged. Men, at least, would never consent to subordination, nor was it likely that any highly developed race would agree. The benefits to be derived from commerce could never make up for a condition of inferiority.
-
-<a id="page565"></a>
-
-FIRST CONTACT 565
-Some races—men, perhaps—would prefer commerce to conquest. Perhaps—perhaps!—these aliens would also. But some types even of human beings would have craved red war. If the alien ship now approaching the *Llanvabon* returned to its home base with news of humanity’s existence and of ships like the *Llanvabon*, it would give its race the choice of trade or battle. They might want trade, or they might want war. But it takes two to make trade, and only one to make war. They could not be sure of men’s peacefulness, nor could men be sure of theirs. The only safety for either civilization would lie in the destruction of one or both of the two ships here and now.
+The possibility of an enormous spurt in the development of both, by peaceful contact and exchange of their separate technologies, would probably appeal to them as to man. But when dissimilar human cultures are in contact, one must usually be subordinate or there is war. But subordination between races arising on separate planets could not be peacefully arranged. Men, at least, would never consent to subordination, nor was it likely that any highly developed race would agree. The benefits to be derived from commerce could never make up for a condition of inferiority. <a id="page565"></a>Some races—men, perhaps—would prefer commerce to conquest. Perhaps—perhaps!—these aliens would also. But some types even of human beings would have craved red war. If the alien ship now approaching the *Llanvabon* returned to its home base with news of humanity’s existence and of ships like the *Llanvabon*, it would give its race the choice of trade or battle. They might want trade, or they might want war. But it takes two to make trade, and only one to make war. They could not be sure of men’s peacefulness, nor could men be sure of theirs. The only safety for either civilization would lie in the destruction of one or both of the two ships here and now.
 
 But even victory would not be really enough. Men would need to know where this alien race was to be found, for avoidance if not for battle. They would need to know its weapons, and its resources, and if it could be a menace and how it could be eliminated in case of need. The aliens would feel the same necessities concerning humanity.
 
@@ -14442,17 +14326,11 @@ Tommy Dort’s eyes brightened. The skipper watched the visiplate, with sweat-dr
 
 The skipper said, without moving his eyes from the plate:
 
-“Mr. Dort would you care to go out and look the thing over? I can’t
-
-<a id="page566"></a>
-
-566
-MURRAY LEINSTER
-
-order you, but I need all my operating crew for emergencies. The observation staff—”
+“Mr. Dort would you care to go out and look the thing over? I can’t <a id="page566"></a>order you, but I need all my operating crew for emergencies. The observation staff—”
 
 “Is expendable. Very well, sir,” said Tommy briskly. “I won’t take a lifeboat, sir. Just a suit with a drive in it. It’s smaller and the arms and legs will look unsuitable for a bomb. I think I should carry a scanner, sir.”
 
+.space
 The alien ship continued to retreat. Forty, eighty, four hundred miles. It came to a stop and hung there, waiting. Climbing into his atomic-driven spacesuit just within the *Llanvabon*’s air lock, Tommy heard the reports as they went over the speakers throughout the ship. That the other ship had stopped its retreat at four hundred miles was encouraging. It might not have weapons effective at a greater distance than that, and so felt safe. But just as the thought formed itself in his mind, the alien retreated precipitately still farther. Which, as Tommy reflected as he emerged from the lock, might be because the aliens had realized they were giving themselves away, or might be because they wanted to give the impression that they had done so.
 
 He swooped away from the silvery-mirror *Llanvabon*, through a brightly glowing emptiness which was past any previous experience of the human race. Behind him, the *Llanvabon* swung about and darted away. The skipper’s voice came in Tommy’s helmet phones.
@@ -14469,11 +14347,7 @@ It was a slightly distorted sphere, not much over six feet in diameter. It bounc
 
 He caught hold of a horn and drew himself to the object. It was all metal, dead-black. He could feel no texture through his space gloves, of course, but he went over and over it, trying to discover its purpose.
 
-<a id="page567"></a>
-
-FIRST CONTACT 567
-
-“Deadlock, sir,” he said presently. “Nothing to report that the scanner hasn’t shown you.”
+<a id="page567"></a>“Deadlock, sir,” he said presently. “Nothing to report that the scanner hasn’t shown you.”
 
 Then, through his suit, he felt vibrations. They translated themselves as clankings. A section of the rounded hull of the object opened out. Two sections. He worked his way around to look in and see the first nonhuman civilized beings that any man had ever looked upon.
 
@@ -14489,18 +14363,12 @@ There were no stars. The nebula obscured them with its light. The only thing vis
 
 He passed another lonely figure, a little later, headed for the alien sphere with a vision plate to set up. The two spaceships, each knowing that it dared not risk its own race by the slightest lack of caution, would communicate with each other through this small round robot. Their separate vision systems would enable them to exchange all the information they dared give, while they debated the most practical way of making sure that their own civilization would not be endangered by this first contact with another. The truly most practical method would be the destruction of the other ship in a swift and deadly attack—in self-defense.
 
-The *Llanvabon*, thereafter, was a ship in which there were two separate enterprises on hand at the same time. She had come out from Earth to make close-range observations on the smaller component of the double star at the nebula’s center. The nebula itself was the result of the most titanic explosion of which men have any knowledge. The explosion took place some time in the year 2946 B. C., before the first of the seven cities of long-dead Ilium was even thought of. The light of that explosion reached Earth in the year 1054 A. D., and was duly recorded in ecclesiastical annals and somewhat more reliably by Chinese court astronomers. It was bright enough to be seen in daylight for twenty-three successive days. Its light—and it was four thousand light-years away—was brighter than that of Venus.
+.space
+The *Llanvabon*, thereafter, was a ship in which there were two separate enterprises on hand at the same time. She had come out from Earth to make close-range observations on the smaller component of the double star at the nebula’s center. The nebula itself was the result of the most titanic explosion of which men have any knowledge. The explosion took place some time in the year 2946 <span class="smallcaps">b. c.</span>, before the first of the seven cities of long-dead Ilium was even thought of. The light of that explosion reached Earth in the year 1054 <span class="smallcaps">a. d.</span>, and was duly recorded in ecclesiastical annals and somewhat more reliably by Chinese court astronomers. It was bright enough to be seen in daylight for twenty-three successive days. Its light—and it was four thousand light-years away—was brighter than that of Venus.
 
-From these facts, astronomers could calculate nine hundred years later the violence of the detonation. Matter blown away from the center of the explosion would have traveled outward at the rate of two million three
+From these facts, astronomers could calculate nine hundred years later the violence of the detonation. Matter blown away from the center of the explosion would have traveled outward at the rate of two million three <a id="page568"></a>hundred thousand miles an hour; more than thirty-eight thousand miles a minute; something over six hundred thirty-eight miles per second. When twentieth-century telescopes were turned upon the scene of this vast explosion, only a double star remained—and the nebula. The brighter star of the doublet was almost unique in having so high a surface temperature that it showed no spectrum lines at all. It had a continuous spectrum. Sol’s surface temperature is about 7,000° Absolute. That of the hot white star is 500,000 degrees. It has nearly the mass of the sun, but only one fifth its diameter, so that its density is one hundred seventy-three times that of water, sixteen times that of lead, and eight times that of iridium—the heaviest substance known on Earth. But even this density is not that of a dwarf white star like the companion of Sirius. The white star in the Crab Nebula is an incomplete dwarf; it is a star still in the act of collapsing Examination—including the survey of a four-thousand-year column of its light—was worth while. The *Llanvabon* had come to make that examination. But the finding of an alien spaceship upon a similar errand had implications which overshadowed the original purpose of the expedition.
 
-<a id="page568"></a>
-
-568
-MURRAY LEINSTER
-
-hundred thousand miles an hour; more than thirty-eight thousand miles a minute; something over six hundred thirty-eight miles per second. When twentieth-century telescopes were turned upon the scene of this vast explosion, only a double star remained—and the nebula. The brighter star of the doublet was almost unique in having so high a surface temperature that it showed no spectrum lines at all. It had a continuous spectrum. Sol’s surface temperature is about 7,000° Absolute. That of the hot white star is 500,000 degrees. It has nearly the mass of the sun, but only one fifth its diameter, so that its density is one hundred seventy-three times that of water, sixteen times that of lead, and eight times that of iridium—the heaviest substance known on Earth. But even this density is not that of a dwarf white star like the companion of Sirius. The white star in the Crab Nebula is an incomplete dwarf; it is a star still in the act of collapsing Examination—including the survey of a four-thousand-year column of its light—was worth while. The Llanvabon had come to make that examination. But the finding of an alien spaceship upon a similar errand had implications which overshadowed the original purpose of the expedition.
-
-A tiny bulbous robot floated in the tenuous nebular gas. The normal operating crew of the Llanvabon stood at their posts with a sharp alertness which was productive of tense nerves. The observation staff divided itself, and a part went half-heartedly about the making of the observations for which the Llanvabon had come. The other half applied itself to the problem the spaceship offered.
+A tiny bulbous robot floated in the tenuous nebular gas. The normal operating crew of the *Llanvabon* stood at their posts with a sharp alertness which was productive of tense nerves. The observation staff divided itself, and a part went half-heartedly about the making of the observations for which the *Llanvabon* had come. The other half applied itself to the problem the spaceship offered.
 
 It represented a culture which was up to space travel on an interstellar scale. The explosion of a mere five thousand years since must have blasted every trace of life out of existence in the area now filled by the nebula. So the aliens of the black spaceship came from another solar system. Their trip must have been, like that of the Earth ship, for purely scientific purposes. There was nothing to be extracted from the nebula.
 
@@ -14508,10 +14376,7 @@ They were, then, at least near the level of human civilization, which meant that
 
 In the Crab Nebula the problem was acute and immediate. The future relationship of the two races would be settled here and now. If a process for friendship could be established, one race, otherwise doomed, would survive and both would benefit immensely. But that process had to be established, and confidence built up, without the most minute risk of danger from treachery. Confidence would need to be established upon a foundation of necessarily complete distrust. Neither dared return to its own base if the other could do harm to its race. Neither dared risk any of the necessities to trust. The only safe thing for either to do was destroy the other or be destroyed.
 
-<a id="page569"></a>
-
-FIRST CONTACT 569
-But even for war, more was needed than mere destruction of the other. With interstellar traffic, the aliens must have atomic power and some form of overdrive for travel above the speed of light. With radio location and visiplates and short-wave communication they had, of course, many other devices. What weapons did they have? How widely extended was their culture? What were their resources? Could there be a development of trade and friendship, or were the two races so unlike that only war could exist between them? If peace was possible, how could it be begun?
+<a id="page569"></a>But even for war, more was needed than mere destruction of the other. With interstellar traffic, the aliens must have atomic power and some form of overdrive for travel above the speed of light. With radio location and visiplates and short-wave communication they had, of course, many other devices. What weapons did they have? How widely extended was their culture? What were their resources? Could there be a development of trade and friendship, or were the two races so unlike that only war could exist between them? If peace was possible, how could it be begun?
 
 The men on the *Llanvabon* needed facts—and so did the crew of the other ship. They must take back every morsel of information they could. The most important information of all would be of the location of the other civilization, just in case of war. That one bit of information might be the decisive factor in an interstellar war. But other facts would be enormously valuable.
 
@@ -14525,14 +14390,7 @@ It progressed rapidly. Tommy Dort was one of those who made the first progress r
 
 The skipper’s eyes turned to Tommy Dort.
 
-“We’ve hooked up some machinery,” said Tommy, “that amounts to a mechanical translator. We have vision plates, of course, and then short-wave beams direct. They use frequency-modulation plus what is probably variation in wave forms—like our vowel and consonant sounds in speech. We’ve never had any use for anything like that before, so our coils won’t handle it, but we’ve developed a sort of code which isn’t the language of either set of us. They shoot over short-wave stuff with frequency-modula-
-
-<a id="page570"></a>
-
-570
-MURRAY LEINSTER
-
-tion, and we record it as sound. When we shoot it back, it’s reconverted into frequency-modulation.”
+“We’ve hooked up some machinery,” said Tommy, “that amounts to a mechanical translator. We have vision plates, of course, and then short-wave beams direct. They use frequency-modulation plus what is probably variation in wave forms—like our vowel and consonant sounds in speech. We’ve never had any use for anything like that before, so our coils won’t handle it, but we’ve developed a sort of code which isn’t the language of either set of us. They shoot over short-wave stuff with frequency-<a id="page570"></a>modulation, and we record it as sound. When we shoot it back, it’s reconverted into frequency-modulation.”
 
 The skipper said, frowning:
 
@@ -14562,12 +14420,7 @@ The psychologist was a good man at psychological mensuration, which is a good an
 
 “What?”
 
-“They’re oxygen breathers,” said Tommy, “and they’re not too dissimilar to us in other ways. It seems to me, sir, that parallel evolution has been at work. Perhaps intelligence evolves in parallel lines, just as . . . well . . . basic bodily functions. I mean,” he added conscientiously, “any living being of any sort must ingest, metabolize, and excrete. Perhaps any intelli-
-
-<a id="page571"></a>
-
-FIRST CONTACT 571
-gent brain must perceive, apperceive, and find a personal reaction. I’m sure I’ve detected irony. That implies humor, too. In short, sir, I think they could be likable.”
+“They’re oxygen breathers,” said Tommy, “and they’re not too dissimilar to us in other ways. It seems to me, sir, that parallel evolution has been at work. Perhaps intelligence evolves in parallel lines, just as . . . well . . . basic bodily functions. I mean,” he added conscientiously, “any living being of any sort must ingest, metabolize, and excrete. Perhaps any <a id="page571"></a>intelligent brain must perceive, apperceive, and find a personal reaction. I’m sure I’ve detected irony. That implies humor, too. In short, sir, I think they could be likable.”
 
 The skipper heaved himself to his feet.
 
@@ -14583,18 +14436,12 @@ The alien skipper seemed to receive the message. He made a gesture which was wry
 
 “He says, sir, ‘That is all very well, but is there any way for us to let each other go home alive? I would be happy to hear of such a way if you can contrive it. At the moment it seems to me that one of us must be killed.’”
 
+.space
 The atmosphere was of confusion. There were too many questions to be answered all at once. Nobody could answer any of them. And all of them had to be answered.
 
 The *Llanvabon* could start for home. The alien ship might or might not be able to multiply the speed of light by one more unit than the Earth vessel. If it could, the *Llanvabon* would get close enough to Earth to reveal its destination—and then have to fight. It might or might not win. Even if it did win, the aliens might have a communication system by which the *Llanvabon’s* destination might have been reported to the aliens’ home planet before battle was joined. But the *Llanvabon* might lose in such a fight. If she was to be destroyed, it would be better to be destroyed here, without giving any clue to where human beings might be found by a forewarned, forearmed alien battle fleet.
 
-The black ship was in exactly the same predicament. It too, could start for home. But the *Llanvabon* might be faster and an overdrive field can be trailed, if you set to work on it soon enough. The aliens, also, would not know whether the *Llanvabon* could report to its home base without return-
-
-<a id="page572"></a>
-
-572
-MURRAY LEINSTER
-
-ing. If the alien was to be destroyed, it also would prefer to fight it out here, so that it could not lead a probable enemy to its own civilization.
+The black ship was in exactly the same predicament. It too, could start for home. But the *Llanvabon* might be faster and an overdrive field can be trailed, if you set to work on it soon enough. The aliens, also, would not know whether the *Llanvabon* could report to its home base without <a id="page572"></a>returning. If the alien was to be destroyed, it also would prefer to fight it out here, so that it could not lead a probable enemy to its own civilization.
 
 Neither ship, then, could think of flight. The course of the *Llanvabon* into the nebula might be known to the black ship, but it had been the end of a logarithmic curve, and the aliens could not know its properties. They could not tell from that from what direction the Earth ship had started. As of the moment, then, the two ships were even. But the question was and remained, “What now?”
 
@@ -14606,13 +14453,8 @@ There was a gadget for the recording of short-wave trains which was as casually 
 
 But that was another question. Neither ship could leave without first destroying the other. But while the flood of information was in passage, neither ship could afford to destroy the other. There was the matter of the outer coloring of the two ships. The *Llanvabon* was mirror-bright exteriorly. The alien ship was dead-black by visible light. It absorbed heat to perfection, and should radiate it away again as readily. But it did not. The black coating was not a “black body” color or lack of color. It was a perfect reflector of certain infrared wave lengths while simultaneously it fluoresced in just those wave bands. In practice, it absorbed the higher frequencies of heat, converted them to lower frequencies it did not radiate—and stayed at the desired temperature even in empty space.
 
-Tommy Dort labored over his task of communications. He found the alien thought-processes not so alien that he could not follow them. The discussion of technics reached the matter of interstellar navigation. A star
-
-<a id="page573"></a>
-
-FIRST CONTACT 573
-
-map was needed to illustrate the process. It would not have been logical to use a star map from the chart room—but from a star map one could guess the point from which the map was projected. Tommy had a map made specially, with imaginary but convincing star images upon it. He translated directions for its use by the coder and decoder. In return, the aliens presented a star map of their own before the visiplate. Copied instantly by photograph, the Nav officers labored over it, trying to figure out from what spot in the galaxy the stars and Milky Way would show at such an angle. It baffled them.
+.space
+Tommy Dort labored over his task of communications. He found the alien thought-processes not so alien that he could not follow them. The discussion of technics reached the matter of interstellar navigation. A star <a id="page573"></a>map was needed to illustrate the process. It would not have been logical to use a star map from the chart room—but from a star map one could guess the point from which the map was projected. Tommy had a map made specially, with imaginary but convincing star images upon it. He translated directions for its use by the coder and decoder. In return, the aliens presented a star map of their own before the visiplate. Copied instantly by photograph, the Nav officers labored over it, trying to figure out from what spot in the galaxy the stars and Milky Way would show at such an angle. It baffled them.
 
 It was Tommy who realized finally that the aliens had made a special star map for their demonstration too, and that it was a mirror-image of the faked map Tommy had shown them previously.
 
@@ -14622,26 +14464,27 @@ There was one of the aliens to whom communication became as normal a function as
 
 In the third week of communication, the decoder suddenly presented Tommy with a message in the message frame:
 
-You are a good guy. It is too bad we have to kill each other.—Buck.
+.space.quote.smaller
+You are a good guy. It is too bad we have to kill each other.—<span class="smallcaps">Buck</span>.
 
+.space
 Tommy had been thinking much the same thing. He tapped off the rueful reply:
 
+.space.quote.smaller
 We can’t see any way out of it. Can you?
 
+.space
 There was a pause, and the message frame filled up again:
 
-If we could believe each other, yes. Our skipper would like it. But we can’t believe you, and you can’t believe us. We’d trail you home if we got a chance, and you’d trail us. But we feel sorry about it.—Buck.
+.space.quote.smaller
+If we could believe each other, yes. Our skipper would like it. But we can’t believe you, and you can’t believe us. We’d trail you home if we got a chance, and you’d trail us. But we feel sorry about it.—<span class="smallcaps">Buck</span>.
 
+.space
 Tommy Dort took the messages to the skipper.
 
 “Look here, sir!” he said urgently. “These people are almost human, and they’re likable cusses.”
 
-<a id="page574"></a>
-
-574
-MURRAY LEINSTER
-
-The skipper was busy about his important task of thinking things to worry about, and worrying about them. He said tiredly:
+<a id="page574"></a>The skipper was busy about his important task of thinking things to worry about, and worrying about them. He said tiredly:
 
 “They’re oxygen breathers. Their air is twenty-eight percent oxygen instead of twenty, but they could do very well on Earth. It would be a highly desirable conquest for them. And we still don’t know what weapons they’ve got or what they can develop. Would you tell them how to find Earth?”
 
@@ -14653,31 +14496,20 @@ Tommy was silent, but he moved restlessly.
 
 “If we smash this black ship and get home,” said the skipper, “Earth Government will be annoyed if we don’t tell them where it came from. But what can we do? We’ll be lucky enough to get back alive with our warning. It isn’t possible to get out of those creatures any more information than we give them, and we surely won’t give them our address! We’ve run into them by accident. Maybe—if we smash this ship—there won’t be another contact for thousands of years. And it’s a pity, because trade could mean so much! But it takes two to make a peace, and we can’t risk trusting them. The only answer is to kill them if we can, and if we can’t, to make sure that when they kill us they’ll find out nothing that will lead them to Earth. I don’t like it,” added the skipper tiredly, “but there simply isn’t anything else to do!”
 
+.space
 On the *Llanvabon*, the technicians worked frantically in two divisions. One prepared for victory, and the other for defeat. The ones working for victory could do little. The main blasters were the only weapons with any promise. Their mountings were cautiously altered so that they were no longer fixed nearly dead ahead, with only a 5° traverse. Electronic controls which followed a radio-locator master-finder would keep them trained with absolute precision upon a given target regardless of its maneuverings. More, a hitherto unsung genius in the engine room devised a capacity-storage system by which the normal full-output of the ship’s engines could be momentarily accumulated and released in surges of stored power far above normal. In theory, the range of the blasters should be multiplied and their destructive power considerably stepped up. But there was not much more that could be done.
 
-The defeat crew had more leeway. Star charts, navigational instruments carrying telltale notations, the photographic record Tommy Dort had made on the six-months’ journey from Earth, and every other memo-
+The defeat crew had more leeway. Star charts, navigational instruments carrying telltale notations, the photographic record Tommy Dort had made on the six-months’ journey from Earth, and every other <a id="page575"></a>memorandum offering clues to Earth’s position, were prepared for destruction. They were put in sealed files, and if any one of them was opened by one who did not know the exact, complicated process, the contents of all the files would flash into ashes and the ash be churned past any hope of restoration. Of course, if the *Llanvabon* should be victorious, a carefully not-indicated method of reopening them in safety would remain.
 
-<a id="page575"></a>
+There were atomic bombs placed all over the hull of the ship. If its human crew should be killed without complete destruction of the ship, the atomic-power bombs should detonate if the *Llanvabon* was brought alongside the alien vessel. There were no ready-made atomic bombs on board, but there were small spare atomic-power units on board. It was not hard to trick them so that when they were turned on, instead of yielding a smooth flow of power they would explode. And four men of the earth ship’s crew remained always in spacesuits with closed helmets, to fight the ship should it be punctured in many compartments by an unwarned attack.
 
-FIRST CONTACT
-575
+Such an attack, however, would not be treacherous. The alien skipper had spoken frankly. His manner was that of one who wryly admits the uselessness of lies. The skipper and the *Llanvabon*, in turn, heavily admitted the virtue of frankness. Each insisted—perhaps truthfully—that he wished for friendship between the two races. But neither could trust the other not to make every conceivable effort to find out the one thing he needed most desperately to conceal—the location of his home planet. And neither dared believe that the other was unable to trail him and find out. Because each felt it his own duty to accomplish that unbearable—to the other—act, neither could risk the possible existence of his race by trusting the other. They must fight because they could not do anything else.
 
-randum offering clues to Earth’s position, were prepared for destruction. They were put in sealed files, and if any one of them was opened by one who did not know the exact, complicated process, the contents of all the files would flash into ashes and the ash be churned past any hope of restoration. Of course, if the Llanvabon should be victorious, a carefully not-indicated method of reopening them in safety would remain.
-
-There were atomic bombs placed all over the hull of the ship. If its human crew should be killed without complete destruction of the ship, the atomic-power bombs should detonate if the Llanvabon was brought alongside the alien vessel. There were no ready-made atomic bombs on board, but there were small spare atomic-power units on board. It was not hard to trick them so that when they were turned on, instead of yielding a smooth flow of power they would explode. And four men of the earth ship’s crew remained always in spacesuits with closed helmets, to fight the ship should it be punctured in many compartments by an unwarned attack.
-
-Such an attack, however, would not be treacherous. The alien skipper had spoken frankly. His manner was that of one who wryly admits the uselessness of lies. The skipper and the Llanvabon, in turn, heavily admitted the virtue of frankness. Each insisted—perhaps truthfully—that he wished for friendship between the two races. But neither could trust the other not to make every conceivable effort to find out the one thing he needed most desperately to conceal—the location of his home planet. And neither dared believe that the other was unable to trail him and find out. Because each felt it his own duty to accomplish that unbearable—to the other—act, neither could risk the possible existence of his race by trusting the other. They must fight because they could not do anything else.
-
-They could raise the stakes of the battle by an exchange of information beforehand. But there was a limit to the stake either would put up. No information on weapons, population, or resources would be given by either. Not even the distance of their home bases from the Crab Nebula would be told. They exchanged information; to be sure, but they knew a battle to the death must follow, and each strove to represent his own civilization as powerful enough to give pause to the other’s ideas of possible conquest—and thereby increased its appearance of menace to the other, and made battle more unavoidable.
+They could raise the stakes of the battle by an exchange of information beforehand. But there was a limit to the stake either would put up. No information on weapons, population, or resources would be given by either. Not even the distance of their home bases from the Crab Nebula would be told. They exchanged information, to be sure, but they knew a battle to the death must follow, and each strove to represent his own civilization as powerful enough to give pause to the other’s ideas of possible conquest—and thereby increased its appearance of menace to the other, and made battle more unavoidable.
 
 It was curious how completely such alien brains could mesh, however. Tommy Dort, sweating over the coding and decoding machines, found a personal equation emerging from the at first stilted arrays of word-cards which arranged themselves. He had seen the aliens only in the vision screen, and then only in light at least one octave removed from the light they saw by. They, in turn, saw him very strangely, by transposed illumination from what to them would be the far ultra-violet. But their brains worked alike. Amazingly alike. Tommy Dort felt an actual sympathy and even something close to friendship for the gill-breathing, bald, and dryly ironic creatures of the black space vessel.
 
-<a id="page576"></a>
-
-576
-MURRAY LEINSTER
-
-Because of that mental kinship he set up—though hopelessly—a sort of table of the aspects of the problem before them. He did not believe that the aliens had any instinctive desire to destroy man. In fact, the study of communications from the aliens had produced on the *Llanvabon* a feeling of tolerance not unlike that between enemy soldiers during a truce on Earth. The men felt no enmity, and probably neither did the aliens. But they had to kill or be killed for strictly logical reasons.
+<a id="page576"></a>Because of that mental kinship he set up—though hopelessly—a sort of table of the aspects of the problem before them. He did not believe that the aliens had any instinctive desire to destroy man. In fact, the study of communications from the aliens had produced on the *Llanvabon* a feeling of tolerance not unlike that between enemy soldiers during a truce on Earth. The men felt no enmity, and probably neither did the aliens. But they had to kill or be killed for strictly logical reasons.
 
 Tommy’s table was specific. He made a list of objectives the men must try to achieve, in the order of their importance. The first was the carrying back of news of the existence of the alien culture. The second was the location of that alien culture in the galaxy. The third was the carrying back of as much information as possible about that culture. The third was being worked on, but the second was probably impossible. The first—and all—would depend on the result of the fight which must take place.
 
@@ -14689,12 +14521,7 @@ Tommy Dort soured on his own brain which could find no answer which would work. 
 
 If both races could be warned, though, and each knew that the other did not want to fight, and if they could communicate with each other but not locate each other until some grounds for mutual trust could be reached—
 
-It was impossible. It was chimerical. It was a daydream. It was non-
-
-<a id="page577"></a>
-
-FIRST CONTACT 577
-sense. But it was such luring nonsense that Tommy Dort ruefully put it into the coder to his gill-breathing friend Buck, then some hundred thousand miles off in the misty brightness of the nebula.
+It was impossible. It was chimerical. It was a daydream. It was <a id="page577"></a>nonsense. But it was such luring nonsense that Tommy Dort ruefully put it into the coder to his gill-breathing friend Buck, then some hundred thousand miles off in the misty brightness of the nebula.
 
 “Sure,” said Buck, in the decoder’s word-cards flicking into place in the message frame. “That is a good dream. But I like you and still won’t believe you. If I said that first, you would like me but not believe me, either. I tell you the truth more than you believe, and maybe you tell me the truth more than I believe. But there is no way to know. I am sorry.”
 
@@ -14718,15 +14545,8 @@ The skipper looked at him unseeingly.
 
 His voice went on in the utterly quiet captain’s room, with the visi-plates showing only a vast mistiness outside and the two fiercely burning stars in the nebula’s heart.
 
-The skipper himself went through the air lock with Tommy. For one reason, the action Tommy had suggested would need his authority behind it. For another, the skipper had worried more intensely than anybody else on the *Llanvabon*, and he was tired of it. If he went with Tommy, he
-Digitized by Google
-
-<a id="page578"></a>
-
-578
-MURRAY LEINSTER
-
-would do the thing himself, and if he failed he would be the first one killed —and the tape for the Earth ship’s maneuvering was already fed into the control board and correlated with the master-timer. If Tommy and the skipper were killed, a single control pushed home would throw the *Llanvabon* into the most furious possible all-out attack, which would end in the complete destruction of one ship or the other—or both. So the skipper was not deserting his post.
+.space
+The skipper himself went through the air lock with Tommy. For one reason, the action Tommy had suggested would need his authority behind it. For another, the skipper had worried more intensely than anybody else on the *Llanvabon*, and he was tired of it. If he went with Tommy, he <a id="page578"></a>would do the thing himself, and if he failed he would be the first one killed—and the tape for the Earth ship’s maneuvering was already fed into the control board and correlated with the master-timer. If Tommy and the skipper were killed, a single control pushed home would throw the *Llanvabon* into the most furious possible all-out attack, which would end in the complete destruction of one ship or the other—or both. So the skipper was not deserting his post.
 
 The outer air lock door swung wide. It opened upon that shining emptiness which was the nebula. Twenty miles away, the little round robot hung in space, drifting in an incredible orbit about the twin central suns, and floating ever nearer and nearer. It would never reach either of them, of course. The white star alone was so much hotter than Earth’s sun that its heat-effect would produce Earth’s temperature on an object five times as far from it as Neptune is from Sol. Even removed to the distance of Pluto, the little robot would be raised to cherry-red heat by the blazing white dwarf. And it could not possibly approach to the ninety-odd million miles which is the Earth’s distance from the sun. So near, its metal would melt and boil away as vapor. But, half a light-year out, the bulbous object bobbed in emptiness.
 
@@ -14748,18 +14568,13 @@ They reached the round object. They clung to its short, scanner-tipped horns.
 
 They waited.
 
-Then, out of the mist, came two other figures. The alien spacesuits were
-
-<a id="page579"></a>
-
-FIRST CONTACT 579
-also power-driven. The aliens themselves were shorter than men, and their helmet openings were coated with a filtering material to cut off visible and ultraviolet rays which to them would be lethal. It was not possible to see more than the outline of the heads within.
+Then, out of the mist, came two other figures. The alien spacesuits were <a id="page579"></a>also power-driven. The aliens themselves were shorter than men, and their helmet openings were coated with a filtering material to cut off visible and ultraviolet rays which to them would be lethal. It was not possible to see more than the outline of the heads within.
 
 Tommy’s helmet phone said, from the communication room on the *Llanvabon*:
 
 “They say that their ship is waiting for you, sir. The air lock door will be open.”
 
-The skipper’s voice said heavily:
+The skipper’s voice said heavily: 
 
 “Mr. Dort, have you seen their spacesuits before? If so, are you sure they’re not carrying anything extra, such as bombs?”
 
@@ -14781,12 +14596,7 @@ He did. The air was good. By analysis it was thirty percent oxygen instead of tw
 
 An arched opening. A ramp with the same soft stuff underfoot. Lights which actually shed a dim, dull-red glow about. The aliens had stepped up some of their illuminating equipment as an act of courtesy. The light might hurt their eyes, but it was a gesture of consideration which made Tommy even more anxious for his plan to go through.
 
-<a id="page580"></a>
-
-580
-MURRAY LEINSTER
-
-The alien skipper faced them with what seemed to Tommy a gesture of wryly humorous deprecation. The helmet phones said:
+<a id="page580"></a>The alien skipper faced them with what seemed to Tommy a gesture of wryly humorous deprecation. The helmet phones said:
 
 “He says, sir, that he greets you with pleasure, but he has been able to think of only one way in which the problem created by the meeting of these two ships can be solved.”
 
@@ -14806,13 +14616,7 @@ The skipper stopped for breath, scowling. Tommy Dort inconspicuously put his own
 
 “He says, sir,” reported the helmet phones, “that all you say is true. But that his race has to be protected, just as you feel that yours must be.”
 
-“Naturally,” said the skipper angrily, “but the sensible thing to do is to figure out how to protect it! Putting its future up as a gamble in a fight is not sensible. Our races have to be warned of each other’s existence. That’s true. But each should have proof that the other doesn’t want to fight, but wants to be friendly. And we shouldn’t be able to find each other, but we
-
-<a id="page581"></a>
-
-FIRST CONTACT 581
-
-should be able to communicate with each other to work out grounds for a common trust. If our governments want to be fools, let them! But we should give them the chance to make friends, instead of starting a space war out of mutual funk!”
+“Naturally,” said the skipper angrily, “but the sensible thing to do is to figure out how to protect it! Putting its future up as a gamble in a fight is not sensible. Our races have to be warned of each other’s existence. That’s true. But each should have proof that the other doesn’t want to fight, but wants to be friendly. And we shouldn’t be able to find each other, but we <a id="page581"></a>should be able to communicate with each other to work out grounds for a common trust. If our governments want to be fools, let them! But we should give them the chance to make friends, instead of starting a space war out of mutual funk!”
 
 Briefly, the space phone said:
 
@@ -14826,21 +14630,15 @@ The captain’s room of the alien ship was a strange scene, with its dull-red il
 
 “Swap ships!” roared the skipper. “Swap ships and go on home! We can fix our instruments so they’ll do no trailing, he can do the same with his. We’ll each remove our star maps and records. We’ll each dismantle our weapons. The air will serve, and we’ll take their ship and they’ll take ours, and neither one can harm or trail the other, and each will carry home more information than can be taken otherwise! We can agree on this same Crab Nebula as a rendezvous when the double-star has made another circuit, and if our people want to meet them they can do it, and if they are scared they can duck it! That’s my proposal! And he’ll take it, or Dort and I blow up their ship and the *Llanvabon* blasts what’s left!”
 
-He glared about him while he waited for the translation to reach the tense small stocky figures about him. He could tell when it came because the tenseness changed. The figures stirred. They made gestures. One of them made convulsive movements. It lay down on the soft floor and kicked Others leaned against its walls and shook.
+He glared about him while he waited for the translation to reach the tense small stocky figures about him. He could tell when it came because the tenseness changed. The figures stirred. They made gestures. One of them made convulsive movements. It lay down on the soft floor and kicked. Others leaned against its walls and shook.
 
 The voice in Tommy Dort’s helmet phones had been strictly crisp and professional, before, but now it sounded blankly amazed.
 
-“He says, sir, that it is a good joke. Because the two crew members he sent to our ship, and that you passed on the way, have their spacesuits stuffed with atomic explosive too, sir, and he intended to make the very same offer and threat! Of course he accepts, sir. Your ship is worth more to
-
-<a id="page582"></a>
-
-582
-MURRAY LEINSTER
-
-him than his own, and his is worth more to you than the *Llanvabon*. It appears, sir, to be a deal.”
+“He says, sir, that it is a good joke. Because the two crew members he sent to our ship, and that you passed on the way, have their spacesuits stuffed with atomic explosive too, sir, and he intended to make the very same offer and threat! Of course he accepts, sir. Your ship is worth more to <a id="page582"></a>him than his own, and his is worth more to you than the *Llanvabon*. It appears, sir, to be a deal.”
 
 Then Tommy Dort realized what the convulsive movements of the aliens were. They were laughter.
 
+.space
 It wasn’t quite as simple as the skipper had outlined it. The actual working-out of the proposal was complicated. For three days the crews of the two ships were intermingled, the aliens learning the workings of the *Llanvabon’s* engines, and the men learning the controls of the black spaceship. It was a good joke—but it wasn’t all a joke. There were men on the black ship, and aliens on the *Llanvabon*, ready at an instant’s notice to blow up the vessels in question. And they would have done it in case of need, for which reason the need did not appear. But it was, actually, a better arrangement to have two expeditions return to two civilizations, under the current arrangement, than for either to return alone.
 
 There were differences, though. There was some dispute about the removal of records. In most cases the dispute was settled by the destruction of the records. There was more trouble caused by the *Llanvabon’s* books, and the alien equivalent of a ship’s library, containing works which approximated the novels of Earth. But those items were valuable to possible friendship, because they would show the two cultures, each to the other, from the viewpoint of normal citizens and without propaganda.
@@ -14855,13 +14653,7 @@ The message frame flicked word-cards into position.
 
 “I believe,” it said on the alien skipper’s behalf, “that your ship is just as good. I will hope to meet you here when the double star has turned one turn.”
 
-The last man left the *Llanvabon*. It moved away into the misty nebula before they had returned to the black ship. The vision plates in that vessel had been altered for human eyes, and human crewmen watched jealously for any trace of their former ship as their new craft took a crazy, evading
-
-<a id="page583"></a>
-
-FIRST CONTACT 583
-
-course to a remote part of the nebula. It came to a crevasse of nothingness, leading to the stars. It rose swiftly to clear space. There was the instant of breathlessness which the overdrive field produces as it goes on, and then the black ship whipped away into the void at many times the speed of light.
+The last man left the *Llanvabon*. It moved away into the misty nebula before they had returned to the black ship. The vision plates in that vessel had been altered for human eyes, and human crewmen watched jealously for any trace of their former ship as their new craft took a crazy, evading <a id="page583"></a>course to a remote part of the nebula. It came to a crevasse of nothingness, leading to the stars. It rose swiftly to clear space. There was the instant of breathlessness which the overdrive field produces as it goes on, and then the black ship whipped away into the void at many times the speed of light.
 
 Many days later, the skipper saw Tommy Dort poring over one of the strange objects which were the equivalent of books. It was fascinating to puzzle over. The skipper was pleased with himself. The technicians of the *Llanvabon’s* former crew were finding out desirable things about the ship almost momentarily. Doubtless the aliens were as pleased with their discoveries in the *Llanvabon*. But the black ship would be enormously worth while—and the solution that had been found was by any standard much superior even to combat in which the Earthmen had been overwhelmingly victorious.
 
@@ -14946,17 +14738,13 @@ Hoyland cut in before it could develop into a quarrel. “Shut up, Alan. Maybe h
 
 “Stow it, I said. Dueling is forbidden outside the village. That is the Rule.” They proceeded in silence, running lightly down the stairways until increasing weight on each succeeding level forced them to a more pedestrian pace. Presently they broke through into a level that was quite brilliantly lighted and more than twice as deep between decks as the ones above it. The air was moist and warm; vegetation obscured the view.
 
-<a id="page586"></a>
-
-586
-ROBERT HEINLEIN
-
-“Well, down at last,” said Hugh. “I don’t recognize this farm; we must have come down by a different line than we went up.”
+<a id="page586"></a>“Well, down at last,” said Hugh. “I don’t recognize this farm; we must have come down by a different line than we went up.”
 
 “There’s a farmer,” said Tyler. He put his little fingers to his lips and whistled, then called, “Hey! Shipmate! Where are we?”
 
 The peasant looked them over slowly, then directed them in reluctant monosyllables to the main passageway which would lead them back to their own village.
 
+.space
 A brisk walk of a mile and a half down a wide tunnel moderately crowded with traffic—travelers, porters, an occasional pushcart, a dignified scientist swinging in a litter borne by four husky orderlies and preceded by his master at arms to clear the common crew out of the way—a mile and a half of this brought them to the common of their own village, a spacious compartment three decks high and perhaps ten times as wide. They split up and went their own ways, Hugh to his quarters in the barracks of the cadets—young bachelors who did not live with their parents. He washed himself, and went thence to the compartments of his uncle, for whom he worked for his meals. His aunt glanced up as he came in, but said nothing, as became a woman.
 
 His uncle said, “Hello, Hugh. Been exploring again?”
@@ -14983,11 +14771,7 @@ But he kept his own counsel and went on with his meal. His uncle changed the sub
 
 “Hurry up, then.”
 
-<a id="page587"></a>
-
-UNIVERSE 587
-
-They stopped at the cadets’ barracks, Hugh claiming an errand. The Witness lived in a small, smelly compartment directly across the Common from the barracks, where he would be readily accessible to any who had need of his talents. They found him sitting in his doorway, picking his teeth with a fingernail. His apprentice, a pimply-faced adolescent with an intent nearsighted expression, squatted behind him.
+<a id="page587"></a>They stopped at the cadets’ barracks, Hugh claiming an errand. The Witness lived in a small, smelly compartment directly across the Common from the barracks, where he would be readily accessible to any who had need of his talents. They found him sitting in his doorway, picking his teeth with a fingernail. His apprentice, a pimply-faced adolescent with an intent nearsighted expression, squatted behind him.
 
 “Good eating,” said Hugh’s uncle.
 
@@ -15028,13 +14812,7 @@ Hugh produced a package of tobacco which he had picked up from his locker at the
 
 Hugh told him, and was required to repeat in detail all the incidents of his more recent explorations, the Witness complaining the meanwhile over his inability to remember exactly everything he saw.
 
-“You youngsters have no capacity,” he pronounced. “No capacity. Even that lout”—he jerked his head toward the apprentice—“he has none, though he’s a dozen times better than you. Would you believe it, he can’t soak up a thousand lines a day, yet he expects to sit in my seat when I
-
-<a id="page588"></a>
-
-588 ROBERT HEINLEIN
-
-am gone. Why, when I was apprenticed, I used to sing myself to sleep on a mere thousand lines. Leaky vessels—that’s what you are.”
+“You youngsters have no capacity,” he pronounced. “No capacity. Even that lout”—he jerked his head toward the apprentice—“he has none, though he’s a dozen times better than you. Would you believe it, he can’t soak up a thousand lines a day, yet he expects to sit in my seat when I <a id="page588"></a>am gone. Why, when I was apprenticed, I used to sing myself to sleep on a mere thousand lines. Leaky vessels—that’s what you are.”
 
 Hugh did not dispute the charge, but waited for the old man to go on, which he did in his own time.
 
@@ -15130,6 +14908,7 @@ Blood of martyrs stained the floor plates, Jordan’s Captain made the Trip.
 .revindent
 Darkness swallowed up—”
 
+.space
 The old man gave the boy the back of his hand, sharp across the mouth. “Try again!”
 
 “From the beginning?”
@@ -15138,7 +14917,7 @@ The old man gave the boy the back of his hand, sharp across the mouth. “Try ag
 
 The boy hesitated, then caught his stride:
 
-.revindent
+.space.revindent
 “Darkness swallowed ways of virtue, Sin prevailed throughout the Ship—”
 
 .space
@@ -15189,18 +14968,15 @@ The old man paused and studied his face. Hugh was confused, speechless. Nelson w
 
 “If you want to put it that bluntly—yes. To leave the bright ones among the ranks of the Crew is to breed heresy. We can’t have that. We had it once and it almost destroyed the human race. You have marked yourself out by your exceptional ability; you must now be instructed in right thinking, be initiated into the mysteries, in order that you may be a conserving force rather than a focus of infection and a source of trouble.”
 
-<a id="page591"></a>
-
-UNIVERSE 591
-
-The orderly reappeared loaded down with bundles which he dumped on the deck. Hugh glanced at them, then burst out, “Why, those are my things!”
+<a id="page591"></a>The orderly reappeared loaded down with bundles which he dumped on the deck. Hugh glanced at them, then burst out, “Why, those are my things!”
 
 “Certainly,” acknowledged Nelson. “I sent for them. You’re to sleep here henceforth. I’ll see you later and start you on your studies—unless you have something more on your mind?”
 
 “Why, no, sir, I guess not. I must admit I am a little confused. I suppose . . . I suppose this means you don’t want me to marry?”
 
-“Oh, that,” Nelson answered indifferently. “Take her if you like—her father can’t protest now. But let me warn you you’ll grow tired of her.”
+“Oh, *that*,” Nelson answered indifferently. “Take her if you like—her father can’t protest now. But let me warn you you’ll grow tired of her.”
 
+.space
 Hugh Hoyland devoured the ancient books that his mentor permitted him to read, and felt no desire for many, many sleeps to go climbing, or even to stir out of Nelson’s cabin. More than once he felt that he was on the track of the secret—a secret as yet undefined, even as a question—but again he would find himself more confused than ever. It was evidently harder to reach the wisdom of scientisthood than he had thought.
 
 Once, while he was worrying away at the curious twisted characters of the ancients and trying to puzzle out their odd rhetoric and unfamiliar terms, Nelson came into the little compartment that had been set aside for him, and, laying a fatherly hand on his shoulder, asked, “How goes it, boy?”
@@ -15217,14 +14993,7 @@ Once, while he was worrying away at the curious twisted characters of the ancien
 
 “Well,” said Hugh defensively, “it didn’t seem to mean anything. It just sounded silly, if you will pardon me, sir.”
 
-“That illustrates my point. You were thinking of it in literal terms, like the laws governing electrical devices found elsewhere in this same book. ‘Two bodies attract each other directly as the product of their masses and inversely as the square of their distance.’ It sounds like a rule for simple physical facts, does it not? Yet it is nothing of the sort: it was the poetical
-
-<a id="page592"></a>
-
-592
-ROBERT HEINLEIN
-
-way the old ones had of expressing the rule of propinquity which governs the emotion of love. The bodies referred to are human bodies, mass is their capacity for love. Young people have a greater capacity for love than the elderly; when they are thrown together, they fall in love, yet when they are separated they soon get over it. ‘Out of sight, out of mind.’ It’s as simple as that. But you were seeking some deep meaning for it.”
+“That illustrates my point. You were thinking of it in literal terms, like the laws governing electrical devices found elsewhere in this same book. ‘Two bodies attract each other directly as the product of their masses and inversely as the square of their distance.’ It sounds like a rule for simple physical facts, does it not? Yet it is nothing of the sort: it was the poetical <a id="page592"></a>way the old ones had of expressing the rule of propinquity which governs the emotion of love. The bodies referred to are human bodies, mass is their capacity for love. Young people have a greater capacity for love than the elderly; when they are thrown together, they fall in love, yet when they are separated they soon get over it. ‘Out of sight, out of mind.’ It’s as simple as that. But you were seeking some deep meaning for it.”
 
 Hugh grinned. “I never thought of looking at it that way. I can see that I am going to need a lot of help.”
 
@@ -15240,16 +15009,13 @@ Hugh thought about it for a while, then asked, “Why is it that mutations still
 
 “That is simple. The seed of sin is still in us. From time to time it still shows up, incarnate. In destroying those monsters we help to cleanse the stock and thereby bring closer the culmination of Jordan’s Plan, the end of the Trip at our heavenly home, far Centaurus.”
 
-Hoyland’s brow wrinkled again. “That is another thing that I don’t understand. Many of these ancient writings speak of the Trip as if it were an actual moving, a going-somewhere—as if the Ship itself were no more than a pushcart. How can that be?”
+Hoyland’s brow wrinkled again. “That is another thing that I don’t understand. Many of these ancient writings speak of the Trip as if it were an actual *moving*, a going-somewhere—as if the Ship itself were no more than a pushcart. How can that be?”
 
-Nelson chuckled. “How can it, indeed? How can that move which is the background against which all else moves? The answer, of course, is plain. You have again mistaken allegorical language for the ordinary usage of everyday speech. Of course, the Ship is solid, immovable, in a physical sense. How can the whole universe move? Yet, it does move, in a spiritual sense. With every righteous act we move closer to the sublime destination of Jordan’s Plan.”
+Nelson chuckled. “How can it, indeed? How can that move which is the background against which all else moves? The answer, of course, is plain. You have again mistaken allegorical language for the ordinary usage of everyday speech. Of course, the Ship is solid, immovable, in a physical sense. How can the whole universe move? Yet, it *does* move, in a spiritual sense. With every righteous act we move closer to the sublime destination of Jordan’s Plan.”
 
 Hugh nodded. “I think I see.”
 
-<a id="page593"></a>
-
-UNIVERSE 593
-“Of course, it is conceivable that Jordan could have fashioned the world in some other shape than the Ship, had it suited his purpose. When man was younger and more poetical, holy men vied with one another in inventing fanciful worlds which Jordan might have created. One school invented an entire mythology of a topsy-turvy world of endless reaches of space, empty save for pin points of light and bodyless mythological monsters. They called it the heavenly world, or heaven, as if to contrast it with the solid reality of the Ship. They seemed never to tire of speculating about it, inventing details for it, and of making pictures of what they conceived it to be like. I suppose they did it to the greater glory of Jordan, and who is to say that He found their dreams unacceptable? But in this modern age we have more serious work to do.”
+<a id="page593"></a>“Of course, it is conceivable that Jordan could have fashioned the world in some other shape than the Ship, had it suited his purpose. When man was younger and more poetical, holy men vied with one another in inventing fanciful worlds which Jordan might have created. One school invented an entire mythology of a topsy-turvy world of endless reaches of space, empty save for pin points of light and bodyless mythological monsters. They called it the heavenly world, or heaven, as if to contrast it with the solid reality of the Ship. They seemed never to tire of speculating about it, inventing details for it, and of making pictures of what they conceived it to be like. I suppose they did it to the greater glory of Jordan, and who is to say that He found their dreams unacceptable? But in this modern age we have more serious work to do.”
 
 Hugh was not interested in astronomy. Even his untutored mind had been able to see in its wild extravagance an intention not literal. He returned to problems nearer at hand. “Since the muties are the seed of sin, why do we make no effort to wipe them out? Would not that be an act that would speed the Plan?”
 
@@ -15259,18 +15025,14 @@ The old man considered a while before replying. “That is a fair question and d
 
 It seemed reasonable but Hugh was not sure.
 
+.space
 But when Hugh was transferred to active work as a junior scientist in the operation of the Ship’s functions, he found there were other opinions. As was customary, he put in a period serving the Converter. The work was not onerous; he had principally to check in the waste materials brought in by porters from each of the villages, keep books on their contributions, and make sure that no reclaimable metal was introduced into the first-stage hopper. But it brought him into contact with Bill Ertz, the assistant chief engineer, a man not much older than himself.
 
 He discussed with him the things he had learned from Nelson, and was shocked at Ertz’s attitude.
 
 “Get this through your head, kid,” Ertz told him. “This is a practical job for practical men. Forget all that romantic nonsense. Jordan’s Plan! That stuff is all right to keep the peasants quiet and in their place, but don’t fall for it yourself. There is no Plan—other than our own plans for looking out for ourselves. The Ship has to have light and heat and power for cooking and irrigation. The Crew can’t get along without those things and that makes us boss of the Crew.
 
-<a id="page594"></a>
-
-594
-ROBERT HEINLEIN
-
-“As for this soft-headed tolerance toward the muties, you’re going to see some changes made! Keep your mouth shut and string along with us.”
+<a id="page594"></a>“As for this soft-headed tolerance toward the muties, you’re going to see some changes made! Keep your mouth shut and string along with us.”
 
 It impressed on him that he was expected to maintain a primary loyalty to the bloc of younger men among the scientists. They were a well-knit organization within an organization and were made up of practical, hard-headed men who were working toward improvement of conditions throughout the Ship, as they saw them. They were well-knit because an apprentice who failed to see things their way did not last long. Either he failed to measure up and soon found himself back in the ranks of the peasants, or, as was more likely, suffered some mishap and wound up in the Converter.
 
@@ -15288,12 +15050,8 @@ The project of cleaning out the muties required reconnaissance of the upper leve
 
 This mutie was more accurate with his slingshot. Hoyland’s companions, forced to retreat by superior numbers, left him for dead.
 
-Joe-Jim Gregory was playing himself a game of checkers. Time was when they had played cards together, but Joe, the head on the right, had
-
-<a id="page595"></a>
-
-UNIVERSE 595
-suspected Jim, the left-hand member of the team, of cheating. They had quarreled about it, then given it up, for they had both learned early in their joint career that two heads on one pair of shoulders must necessarily find ways of getting along together.
+.space
+Joe-Jim Gregory was playing himself a game of checkers. Time was when they had played cards together, but Joe, the head on the right, had <a id="page595"></a>suspected Jim, the left-hand member of the team, of cheating. They had quarreled about it, then given it up, for they had both learned early in their joint career that two heads on one pair of shoulders must necessarily find ways of getting along together.
 
 Checkers was better. They could both see the board, and disagreement was impossible.
 
@@ -15313,11 +15071,11 @@ Bobo shook his undersized head.
 
 “Good Bobo,” Joe approved. “Where did you hit him?”
 
-“Bobo hit him there.” The microcephalic shoved a broad thumb against the supine figure in the area between the umbilicus and the breast bone.
+“Bobo hit him *there*.” The microcephalic shoved a broad thumb against the supine figure in the area between the umbilicus and the breast bone.
 
 “Good shot,” Joe approved. “We couldn’t have done better with a knife.”
 
-“Bobo good shot,” the dwarf agreed blandly. “Want see?” He twitched his slingshot invitingly.
+“Bobo *good* shot,” the dwarf agreed blandly. “Want see?” He twitched his slingshot invitingly.
 
 “Shut up,” answered Joe, not unkindly. “No, we don’t want to see; we want to make him talk.”
 
@@ -15331,13 +15089,7 @@ Joe-Jim slapped him away, and applied other methods, painful but considerably le
 
 Bobo shook his head and rubbed his stomach, indicating with graphic pantomime that it had been a long time—too long. Joe-Jim went over to a locker, opened it, and withdrew a haunch of meat. He held it up. Jim smelled it and Joe drew his head away in nose-wrinkling disgust. Joe-Jim threw it to Bobo, who snatched it happily out of the air. “Now, get out,” ordered Jim.
 
-Bobo trotted away, closing the door behind him. Joe-Jim turned to the
-
-<a id="page596"></a>
-
-596 ROBERT HEINLEIN
-
-captive and prodded him with his foot. “Speak up,” said Jim. “Who the Huff are you?”
+Bobo trotted away, closing the door behind him. Joe-Jim turned to the <a id="page596"></a>captive and prodded him with his foot. “Speak up,” said Jim. “Who the Huff are you?”
 
 The young man shivered, put a hand to his head, then seemed suddenly to bring his surroundings into focus, for he scrambled to his feet, moving awkwardly against the low weight conditions of this level, and reached for his knife.
 
@@ -15379,16 +15131,13 @@ Hoyland opened his mouth but no words came out.
 
 Hoyland looked puzzled, then nodded vigorously.
 
-<a id="page597"></a>
-
-UNIVERSE 597
-
-Joe-Jim returned in a moment with a mug of water. Hugh drank greedily, paused, and seemed about to faint.
+<a id="page597"></a>Joe-Jim returned in a moment with a mug of water. Hugh drank greedily, paused, and seemed about to faint.
 
 Joe-Jim took the mug from him. “That’s enough for now,” said Joe. “Tell us about yourself.”
 
 Hugh did so. In detail, being prompted from time to time.
 
+.space
 Hugh accepted a *de facto* condition of slavery with no particular resistance and no great disturbance of soul. The word “slave” was not in his vocabulary, but the condition was a commonplace in everything he had ever known. There had always been those who gave orders and those who carried them out—he could imagine no other condition, no other type of social organization. It was a fact of nature.
 
 Though naturally he thought of escape.
@@ -15425,15 +15174,9 @@ The blade shivered in the target, well centered in the chewed-up area which mark
 
 “I do. Hugh, fetch the knife.”
 
-Hugh did so. It had not occurred to him to turn the knife against
+Hugh did so. It had not occurred to him to turn the knife against <a id="page598"></a>Joe-Jim. The master was the master. For servant to attack master was not simply repugnant to good morals, it was an idea so wild that it did not occur to him at all.
 
-<a id="page598"></a>
-
-598
-ROBERT HEINLEIN
-
-Joe-Jim. The master was the master. For servant to attack master was not simply repugnant to good morals, it was an idea so wild that it did not occur to him at all.
-
+.space
 Hugh had expected that Joe-Jim would be impressed by his learning as a scientist. It did not work out that way. Joe-Jim, especially Jim, loved to argue. They sucked Hugh dry in short order and figuratively cast him aside. Hoyland felt humiliated. After all, was he not a scientist? Could he not read and write?
 
 “Shut up,” Jim told him. “Reading is simple. I could do it before your father was born. D’you think you’re the first scientist that has served me? Scientists—bah! A pack of ignoramuses!”
@@ -15462,10 +15205,7 @@ Joe started to speak; Jim cut in ahead of him. “Why bother with him, Joe? He�
 
 “And what is the accepted meaning?”
 
-<a id="page599"></a>
-
-UNIVERSE 599
-“Well—it’s where you go when you die—or rather what you do. You make the Trip to Centaurus.”
+<a id="page599"></a>“Well—it’s where you go when you die—or rather what you do. You make the Trip to Centaurus.”
 
 “And what is Centaurus?”
 
@@ -15473,19 +15213,19 @@ UNIVERSE 599
 
 Joe snorted. Jim broke the rhythm of his snoring, opened one eye, and settled back again with a grunt. “That’s just what I mean,” Joe went on in a lower whisper. “You don’t use your head. Did it ever occur to you that the Trip was just what the old books said it was—the Ship and all the Crew actually going somewhere, moving?”
 
-Hoyland thought about it. “You don’t mean for me to take you seriously. Physically, it’s an impossibility. The Ship can’t go anywhere. It already is everywhere. We can make a trip through it, but the Trip—that has to have a spiritual meaning, if it has any.”
+Hoyland thought about it. “You don’t mean for me to take you seriously. Physically, it’s an impossibility. The Ship can’t *go* anywhere. It already *is* everywhere. We can make a trip through it, but *the* Trip—that has to have a spiritual meaning, if it has any.”
 
-Joe called on Jordan to support him. “Now, listen,” he said, “get this through that thick head of yours. Imagine a place a lot bigger than the Ship, a lot bigger, with the Ship inside it—moving. D’you get it?”
+Joe called on Jordan to support him. “Now, listen,” he said, “get this through that thick head of yours. Imagine a place a lot bigger than the Ship, a lot bigger, with the Ship inside it—*moving*. D’you get it?”
 
-Hugh tried. He tried very hard. He shook his head. “It doesn’t make sense,” he said. “There can’t be anything bigger than the Ship. There wouldn’t be any place for it to be.”
+Hugh tried. He tried very hard. He shook his head. “It doesn’t make sense,” he said. “There can’t be anything bigger than the Ship. There wouldn’t be any place for it to *be*.”
 
-“Oh, for Huff’s sake! Listen—outside the Ship, get that? Straight down beyond the lowest level in every direction. Emptiness out there. Understand me?”
+“Oh, for Huff’s sake! Listen—*outside* the Ship, get that? Straight down beyond the lowest level in every direction. Emptiness out there. Understand me?”
 
 “But there isn’t anything below the lowest level. That’s why it’s the lowest level.”
 
 “Look. If you took a knife and started digging a hole in the floor of the lowest level, where would it get you?”
 
-“But you can’t. It’s too hard.”
+“But you *can’t*. It’s too hard.”
 
 “But suppose you did and it made a hole. Where would that hole go? Imagine it.”
 
@@ -15493,7 +15233,7 @@ Hugh shut his eyes and tried to imagine digging a hole in the lowest level. Digg
 
 He began to get some glimmering of a possibility, a possibility that was unsettling, soul-shaking. He was falling, falling into a hole that he had dug which had no levels under it. He opened his eyes very quickly. “That’s awful!” he ejaculated. “I won’t believe it.”
 
-Joe-Jim got up. “I’ll make you believe it,” he said grimly, “if I have to break your neck to do it.” He strode over to the outer door and opened it. “Bobo!” he shouted. “Bobo!”
+Joe-Jim got up. “I’ll *make* you believe it,” he said grimly, “if I have to break your neck to do it.” He strode over to the outer door and opened it. “Bobo!” he shouted. “Bobo!”
 
 Jim’s head snapped erect. “Wassa matter? Wha’s going on?”
 
@@ -15505,14 +15245,11 @@ Jim’s head snapped erect. “Wassa matter? Wha’s going on?”
 
 “Some other time.”
 
-<a id="page600"></a>
-
-600 ROBERT HEINLEIN
-
-“No, I want to do it now.”
+<a id="page600"></a>“No, I want to do it now.”
 
 “All right, all right. No need to shout. I’m awake now, anyhow.”
 
+.space
 Joe-Jim Gregory was almost as nearly unique in his, or their, mental ability as he was in his bodily construction. Under any circumstances he would have been a dominant personality; among the muties it was inevitable that he should bully them, order them about, and live on their services. Had he had the will-to-power, it is conceivable that he could have organized the muties to fight and overcome the Crew proper.
 
 But he lacked that drive. He was by native temperament an intellectual, a bystander, an observer. He was interested in the “how” and the “why,” but his will to action was satisfied with comfort and convenience alone.
@@ -15525,13 +15262,14 @@ This led to their one major difference of opinion. Jim regarded Allan Quartermai
 
 They were both inordinately fond of poetry; they could recite page after page of Kipling, and were nearly as fond of Rhysling, “the blind singer of the spaceways.”
 
+.space
 Bobo backed in. Joe-Jim hooked a thumb toward Hugh. “Look,” said Joe, “he’s going out.”
 
 “Now?” said Bobo happily, and grinned, slavering.
 
 “You and your stomach!” Joe answered, rapping Bobo’s pate with his knuckles. “No, you don’t eat him. You and him—blood brothers. Get it?”
 
-“Not eat ‘im?”
+“Not eat ’im?”
 
 “No. Fight for him. He fights for you.”
 
@@ -15541,10 +15279,7 @@ Bobo backed in. Joe-Jim hooked a thumb toward Hugh. “Look,” said Joe, “he�
 
 They climbed in single file, the dwarf running ahead to spot the lay of the land, Hoyland behind him, Joe-Jim bringing up the rear, Joe with eyes to the front, Jim watching their rear, head turned over his shoulder.
 
-<a id="page601"></a>
-
-UNIVERSE 601
-Higher and higher they went, weight slipping imperceptibly from them with each successive deck. They emerged finally into a level beyond which there was no further progress, no opening above them. The deck curved gently, suggesting that the true shape of the space was a giant cylinder, but overhead a metallic expanse which exhibited a similar curvature obstructed the view and prevented one from seeing whether or not the deck in truth curved back on itself.
+<a id="page601"></a>Higher and higher they went, weight slipping imperceptibly from them with each successive deck. They emerged finally into a level beyond which there was no further progress, no opening above them. The deck curved gently, suggesting that the true shape of the space was a giant cylinder, but overhead a metallic expanse which exhibited a similar curvature obstructed the view and prevented one from seeing whether or not the deck in truth curved back on itself.
 
 There were no proper bulkheads; great stanchions, so huge and squat as to give an impression of excessive, unnecessary strength, grew thickly about them, spacing deck and overhead evenly apart.
 
@@ -15562,13 +15297,7 @@ He traced the design on the door without touching it, moving his forefinger thro
 
 Finished, he shoved a palm against the adjacent bulkhead, drifted back from the door, and waited.
 
-A moment later there was a soft, almost inaudible insufflation; the door stirred and moved outward perhaps six inches, then stopped. Joe-Jim
-
-<a id="page602"></a>
-
-602 ROBERT HEINLEIN
-
-appeared puzzled. He ran his hands cautiously into the open crack and pulled. Nothing happened. He called to Bobo, “Open it.”
+A moment later there was a soft, almost inaudible insufflation; the door stirred and moved outward perhaps six inches, then stopped. Joe-Jim <a id="page602"></a>appeared puzzled. He ran his hands cautiously into the open crack and pulled. Nothing happened. He called to Bobo, “Open it.”
 
 Bobo looked the situation over, with a scowl on his forehead which wrinkled almost to his crown. He then placed his feet against the bulkhead, steadying himself by grasping the door with one hand. He took hold of the edge of the door with both hands, settled his feet firmly, bowed his body and strained.
 
@@ -15580,6 +15309,7 @@ Joe-Jim led the way inside, Hugh close behind him. “What is this place?” dem
 
 “The Main Control Room,” said Joe.
 
+.space
 Main Control Room! The most sacred and taboo place in the Ship, its very location a forgotten mystery. In the credo of the young men it was nonexistent. The older scientists varied in their attitude between fundamentalist acceptance and mystical belief. As enlightened as Hugh believed himself to be, the very words frightened him. The Control Room! Why, the very spirit of Jordan was said to reside there.
 
 He stopped.
@@ -15600,12 +15330,7 @@ Joe-Jim stopped and Joe looked around. “Come on,” he said. “What’s the m
 
 They threaded through a passageway just wide enough for two to use the handrails abreast. The passage curved in a wide-sweeping arc of full ninety degrees, then opened into the control room proper. Hugh peered past Joe-Jim’s broad shoulders, fearful but curious.
 
-He stared into a well-lighted room, huge, quite two hundred feet across. It was spherical, the interior of a great globe. The surface of the globe
-
-<a id="page603"></a>
-
-UNIVERSE 603
-was featureless, frosted silver. In the geometrical center of the sphere Hugh saw a group of apparatus about fifteen feet across. To his inexperienced eye, it was completely unintelligible; he could not have described it, but he saw that it floated steadily, with no apparent support.
+He stared into a well-lighted room, huge, quite two hundred feet across. It was spherical, the interior of a great globe. The surface of the globe <a id="page603"></a>was featureless, frosted silver. In the geometrical center of the sphere Hugh saw a group of apparatus about fifteen feet across. To his inexperienced eye, it was completely unintelligible; he could not have described it, but he saw that it floated steadily, with no apparent support.
 
 Running from the end of the passage to the mass at the center of the globe was a tube of metal latticework, wide as the passage itself. It offered the only exit from the passage. Joe-Jim turned to Bobo, and ordered him to remain in the passageway, then entered the tube.
 
@@ -15617,7 +15342,7 @@ He clutched at the control gear, clutched at Joe-Jim.
 
 Joe-Jim let him have one, hard across the mouth with the flat of his hand. “What’s the matter with you?” growled Jim.
 
-“I don’t know,” Hugh presently managed to get out. “I don’t know, but I don’t like this place. Let’s get out of here!”
+“I don’t know,” Hugh presently managed to get out. “I don’t know, but I don’t *like* this place. Let’s get out of here!”
 
 Jim lifted his eyebrows to Joe, looked disgusted, and said, “We might as well. That weak-bellied baby will never understand anything you tell him.”
 
@@ -15627,19 +15352,13 @@ In the meantime, Hugh’s eyes had fallen on the tube whereby they had reached t
 
 The control center consisted of a rigid framework, made up of chairs, or frames, to receive the bodies of the operators, and consolidated instrument and report panels, mounted in such a fashion as to be almost in the laps of the operators, where they were readily visible but did not obstruct the view. The chairs had high supporting sides, or arms, and mounted in these arms were the controls appropriate to each officer on watch—but Hugh was not yet aware of that.
 
-He slid under the instrument panel into his seat and settled back, glad
+He slid under the instrument panel into his seat and settled back, glad <a id="page604"></a>of its enfolding stability. It fitted him in a semireclining position, footrest to head support.
 
-<a id="page604"></a>
-
-604 ROBERT HEINLEIN
-
-of its enfolding stability. It fitted him in a semireclining position, footrest to head support.
-
-But something was happening on the panel in front of Joe-Jim; he caught it out of the corner of his eye and turned to look. Bright-red letters glowed near the top of the board: 2ND ASTROGATOR POSTED. What was a second astrogator? He didn’t know—then he noticed that the extreme top of his own board was labeled 2ND ASTROGATOR and concluded it must be himself, or rather, the man who should be sitting there. He felt momentarily uncomfortable that the proper second astrogator might come in and find him usurping his post, but he put it out of his mind—it seemed unlikely.
+But something was happening on the panel in front of Joe-Jim; he caught it out of the corner of his eye and turned to look. Bright-red letters glowed near the top of the board: <span class="smallcaps">2nd astrogator posted</span>. What was a second astrogator? He didn’t know—then he noticed that the extreme top of his own board was labeled <span class="smallcaps">2nd astrogator</span> and concluded it must be himself, or rather, the man who should be sitting there. He felt momentarily uncomfortable that the proper second astrogator might come in and find him usurping his post, but he put it out of his mind—it seemed unlikely.
 
 But what was a second astrogator, anyhow?
 
-The letters faded from Joe-Jim’s board, a red dot appeared on the left-hand edge and remained. Joe-Jim did something with his right hand; his board reported: ACCELERATION—ZERO, then MAIN DRIVE. The last two words blinked several times, then were replaced with NO REPORT. These words faded out, and a bright-green dot appeared near the right-hand edge.
+The letters faded from Joe-Jim’s board, a red dot appeared on the left-hand edge and remained. Joe-Jim did something with his right hand; his board reported: <span class="smallcaps">acceleration—zero</span>, then <span class="smallcaps">main drive</span>. The last two words blinked several times, then were replaced with <span class="smallcaps">no report</span>. These words faded out, and a bright-green dot appeared near the right-hand edge.
 
 “Get ready,” said Joe, looking toward Hugh; “the light is going out.”
 
@@ -15657,17 +15376,12 @@ Reluctantly, but fascinated, Hugh did as he was directed. He placed a palm over 
 
 In the darkness, Joe-Jim’s right hand slid over another pattern of eight lights.
 
+.space
 Creation.
 
 Faithfully reproduced, shining as steady and serene from the walls of the stellarium as did their originals from the black deeps of space, the mirrored stars looked down on him. Light after jeweled light, scattered in careless bountiful splendor across the simulacrum sky, the countless suns lay before him—before him, over him, under him, behind him, in every direction from him. He hung alone in the center of the stellar universe.
 
-“Oooooh!” It was an involuntary sound, caused by his indrawn breath. He clutched the chair arms hard enough to break fingernails, but he was
-
-<a id="page605"></a>
-
-UNIVERSE 605
-
-not aware of it. Nor was he afraid at the moment; there was room in his being for but one emotion. Life within the Ship, alternately harsh and workaday, had placed no strain on his innate capacity to experience beauty; for the first time in his life he knew the intolerable ecstasy of beauty unalloyed. It shook him and hurt him, like the first trembling intensity of sex.
+“Oooooh!” It was an involuntary sound, caused by his indrawn breath. He clutched the chair arms hard enough to break fingernails, but he was <a id="page605"></a>not aware of it. Nor was he afraid at the moment; there was room in his being for but one emotion. Life within the Ship, alternately harsh and workaday, had placed no strain on his innate capacity to experience beauty; for the first time in his life he knew the intolerable ecstasy of beauty unalloyed. It shook him and hurt him, like the first trembling intensity of sex.
 
 It was some time before Hugh sufficiently recovered from the shock and the ensuing intense preoccupation to be able to notice Jim’s sardonic laugh, Joe’s dry chuckle. “Had enough?” inquired Joe. Without waiting for a reply, Joe-Jim turned the lights back on, using the duplicate controls mounted in the left arm of his chair.
 
@@ -15675,7 +15389,7 @@ Hugh sighed. His chest ached and his heart pounded. He realized suddenly that he
 
 Hugh sighed again, not knowing why. With the lights back on, he felt safe and snug again, but was possessed of a deep sense of personal loss. He knew, subconsciously, that, having seen the stars, he would never be happy again. The dull ache in his breast, the vague inchoate yearning for his lost heritage of open sky and stars was never to be silenced, even though he was yet too ignorant to be aware of it at the top of his mind. “What was it?” he asked in a hushed voice.
 
-“That’s it,” answered Joe. “That’s the world. That’s the universe. That’s what I’ve been trying to tell you about.”
+“That’s *it*,” answered Joe. “That’s the world. That’s the universe. That’s what I’ve been trying to tell you about.”
 
 Hugh tried furiously to force his inexperienced mind to comprehend. “That’s what you mean by Outside?” he asked. “All those beautiful little lights?”
 
@@ -15691,17 +15405,11 @@ Jim tossed his head impatiently and said to Joe, “Wha’ d’ I tell you? You�
 
 “Easy, Jim,” Joe answered mildly; “don’t expect him to run before he can crawl. It took us a long time. I seem to remember that you were a little slow to believe your own eyes.”
 
-“That’s a lie,” said Jim nastily. “You were the one that had to be convinced.”
+“That’s a lie,” said Jim nastily. “*You* were the one that had to be convinced.”
 
 “O. K., O. K.,” Joe conceded, “let it ride. But it was a long time before we both had it all straight.”
 
-Hoyland paid little attention to the exchange between the two brothers.
-
-<a id="page606"></a>
-
-606 ROBERT HEINLEIN
-
-It was a usual thing; his attention was centered on matters decidedly not usual. “Joe,” he asked, “what became of the Ship while we were looking at the stars? Did we stare right through it?”
+Hoyland paid little attention to the exchange between the two brothers. <a id="page606"></a>It was a usual thing; his attention was centered on matters decidedly not usual. “Joe,” he asked, “what became of the Ship while we were looking at the stars? Did we stare right through it?”
 
 “Not exactly,” Joe told him. “You weren’t looking directly at the stars at all, but at kind of a picture of them. It’s like— Well, they do it with mirrors, sort of. I’ve got a book that tells about it.”
 
@@ -15723,39 +15431,28 @@ Joe appeared to be about to agree, but Jim cut in. “Some other time. I want to
 
 They passed back through the tube, woke up Bobo, and made the long trip back down.
 
+.space
 It was long before Hugh could persuade Joe-Jim to take him exploring again, but the time intervening was well spent. Joe-Jim turned him loose on the largest collection of books that Hugh had ever seen. Some of them were copies of books Hugh had seen before, but even these he read with new meanings. He read incessantly, his mind soaking up new ideas, stumbling over them, struggling, striving to grasp them. He begrudged sleep, he forgot to eat until his breath grew sour and compelling pain in his midriff forced him to pay attention to his body. Hunger satisfied, he would be back at it until his head ached and his eyes refused to focus.
 
 Joe-Jim’s demands for service were few. Although Hugh was never off duty, Joe-Jim did not mind his reading as long as he was within earshot and ready to jump when called. Playing checkers with one of the pair when the other did not care to play was the service which used up the most time, and even this was not a total loss, for, if the player were Joe, he could almost always be diverted into a discussion of the Ship, its history, its machinery and equipment, the sort of people who had built it and first manned it—and *their* history, back on Earth, Earth the incredible, that strange place where people had lived on the *outside* instead of the *inside*.
 
 Hugh wondered why they did not fall off.
 
-He took the matter up with Joe and at last gained some notion of gravitation. He never really understood it emotionally—it was too wildly improbable—but as an intellectual concept he was able to accept it and use it, much later, in his first vague glimmerings of the science of ballistics
-
-<a id="page607"></a>
-
-UNIVERSE 607
-
-and the art of astrogation and ship maneuvering. And it led in time to his wondering about weight in the Ship, a matter that had never bothered him before. The lower the level the greater the weight, had been to his mind simply the order of nature, and nothing to wonder at. He was familiar with centrifugal force as it applied to slingshots. To apply it also to the whole Ship, to think of the Ship as spinning like a slingshot and thereby causing weight, was too much of a hurdle—he never really believed it.
+He took the matter up with Joe and at last gained some notion of gravitation. He never really understood it emotionally—it was too wildly improbable—but as an intellectual concept he was able to accept it and use it, much later, in his first vague glimmerings of the science of ballistics <a id="page607"></a>and the art of astrogation and ship maneuvering. And it led in time to his wondering about weight in the Ship, a matter that had never bothered him before. The lower the level the greater the weight, had been to his mind simply the order of nature, and nothing to wonder at. He was familiar with centrifugal force as it applied to slingshots. To apply it also to the whole Ship, to think of the Ship as spinning like a slingshot and thereby causing weight, was too much of a hurdle—he never really believed it.
 
 Joe-Jim took him back once more to the Control Room and showed him what little Joe-Jim knew about the manipulation of the controls and the reading of the astrogation instruments.
 
-The long-forgotten engineer-designers employed by the Jordan Foundation had been instructed to design a ship that would not—could not—wear out, even though the Trip were protracted beyond the expected sixty years. They built better than they knew. In planning the main drive engines and the auxiliary machinery, largely automatic, which would make the Ship habitable, and in designing the controls necessary to handle all machinery not entirely automatic the very idea of moving parts had been rejected. The engines and auxiliary equipment worked on a level below mechanical motion, on a level of pure force, as electrical transformers do. Instead of push buttons, levers, cams, and shafts, the controls and the machinery they served were planned in terms of balance between static fields, bias of electronic flow, circuits broken or closed by a hand placed over a light.
+The long-forgotten engineer-designers employed by the Jordan Foundation had been instructed to design a ship that would not—*could* not—wear out, even though the Trip were protracted beyond the expected sixty years. They built better than they knew. In planning the main drive engines and the auxiliary machinery, largely automatic, which would make the Ship habitable, and in designing the controls necessary to handle all machinery not entirely automatic the very idea of moving parts had been rejected. The engines and auxiliary equipment worked on a level below mechanical motion, on a level of pure force, as electrical transformers do. Instead of push buttons, levers, cams, and shafts, the controls and the machinery they served were planned in terms of balance between static fields, bias of electronic flow, circuits broken or closed by a hand placed over a light.
 
 On this level of action, friction lost its meaning, wear and erosion took no toll. Had all hands been killed in the mutiny, the Ship would still have plunged on through space, still lighted, its air still fresh and moist, its engines ready and waiting. As it was, though elevators and conveyor belts fell into disrepair, disuse, and finally into the oblivion of forgotten function, the essential machinery of the Ship continued its automatic service to its ignorant human freight, or waited, quiet and ready, for someone bright enough to puzzle out its key.
 
 Genius had gone into the building of the Ship. Far too huge to be assembled on Earth, it had been put together piece by piece in its own orbit out beyond the Moon. There it had swung for fifteen silent years while the problems presented by the decision to make its machinery fool-proof and enduring had been formulated and solved. A whole new field of sub-molar action had been conceived in the process, struggled with, and conquered.
 
-So—When Hugh placed an untutored, questing hand over the first of a row of lights marked ACCELERATION, POSITIVE, he got an immediate response, though not in terms of acceleration. A red light at the top of the chief pilot’s board blinked rapidly and the annunciator panel glowed with a message: MAIN ENGINES—NOT MANNED.
+So—When Hugh placed an untutored, questing hand over the first of a row of lights marked <span class="smallcaps">acceleration, positive</span>, he got an immediate response, though not in terms of acceleration. A red light at the top of the chief pilot’s board blinked rapidly and the annunciator panel glowed with a message: <span class="smallcaps">main engines—not manned</span>.
 
 “What does that mean?” he asked Joe-Jim.
 
-“There’s no telling,” said Jim. “We’ve done the same thing in the
-
-<a id="page608"></a>
-
-608 ROBERT HEINLEIN
-
-main engine room,” added Joe. “There, when you try it, it says ‘Control Room Not Manned.’”
+“There’s no telling,” said Jim. “We’ve done the same thing in the <a id="page608"></a>main engine room,” added Joe. “There, when you try it, it says ‘Control Room Not Manned.’”
 
 Hugh thought a moment. “What would happen,” he persisted, “if all the control stations had somebody at ’em at once, and then I did that?”
 
@@ -15763,6 +15460,7 @@ Hugh thought a moment. “What would happen,” he persisted, “if all the cont
 
 Hugh said nothing. A resolve which had been growing, formless, in his mind was now crystallizing into decision. He was busy with it.
 
+.space
 He waited until he found Joe-Jim in a mellow mood, both of him, before broaching his idea. They were in the Captain’s veranda at the time Hugh decided the moment was ripe. Joe-Jim rested gently in the Captain’s easy-chair, his belly full of food, and gazed out through the heavy glass of the view port at the serene stars. Hugh floated beside him. The spinning of the Ship caused the stars to appear to move in stately circles.
 
 Presently he said, “Joe-Jim—”
@@ -15793,12 +15491,9 @@ Jim looked at him, then laughed. Joe shook his head slowly. “Kid,” he said, 
 
 Jim chuckled. “He’s got you, Joe. He’s right.”
 
-Joe brushed it aside. “You overrate our knowledge. Maybe we could operate the Ship, but we wouldn’t get anywhere. We don’t know where we are. The Ship has been drifting for I don’t know how many generations. We don’t know where we’re headed, or how fast we’re going.”
+Joe brushed it aside. “You overrate our knowledge. Maybe we *could* operate the Ship, but we wouldn’t get anywhere. We don’t know where we are. The Ship has been drifting for I don’t know how many generations. We don’t know where we’re headed, or how fast we’re going.”
 
-<a id="page609"></a>
-
-UNIVERSE 609
-“But look,” Hugh pleaded, “there are instruments. You showed them to me. Couldn’t we learn how to use them? Couldn’t you figure them out, Jim, if you really wanted to?”
+<a id="page609"></a>“But look,” Hugh pleaded, “there are instruments. You showed them to me. Couldn’t we learn how to use them? Couldn’t *you* figure them out, Jim, if you really wanted to?”
 
 “Oh, I suppose so,” Jim agreed.
 
@@ -15822,11 +15517,11 @@ The matter rested in délicate balance. Hugh had got them disagreeing among them
 
 Joe cut in. “Take a good look at us, Hugh. What do you see?”
 
-“Why . . . why . . . I see you—Joe-Jim.”
+“Why . . . why . . . I see *you*—Joe-Jim.”
 
-“You see a mutie,” corrected Joe, his voice edged with sarcasm. “We’re a mutie. Get that? Your scientists won’t work with us.”
+“You see a mutie,” corrected Joe, his voice edged with sarcasm. “We’re a *mutie*. Get that? Your scientists won’t work with us.”
 
-“No, no,” protested Hugh, “that’s not true. I’m not talking about peasants. Peasants wouldn’t understand, but these are scientists, and the smartest of the lot. They’ll understand. All you’ll need to do is to arrange safe conduct for them through mutie country. You can do that, can’t you?” he added, instinctively shifting the point of the argument to firmer ground.
+“No, no,” protested Hugh, “that’s not true. I’m not talking about peasants. Peasants wouldn’t understand, but these are *scientists*, and the smartest of the lot. They’ll understand. All you’ll need to do is to arrange safe conduct for them through mutie country. You can do that, can’t you?” he added, instinctively shifting the point of the argument to firmer ground.
 
 “Why, sure,” said Jim.
 
@@ -15836,16 +15531,13 @@ Joe cut in. “Take a good look at us, Hugh. What do you see?”
 
 He could hear Joe-Jim continuing the discussion with himself in low tones. He pretended to ignore it. Joe-Jim had this essential defect in his joint nature: Being a committee, rather than a single individual, he was hardly fitted to be a man of action, since all decisions were necessarily the result of discussion and compromise.
 
-Several moments later Hugh heard Joe’s voice raised. “All right, all right—have it your own way!” He then called out, “Hugh! Come here!”
+Several moments later Hugh heard Joe’s voice raised. “All right, all *right*—have it your own way!” He then called out, “Hugh! Come here!”
 
 Hugh kicked himself away from an adjacent bulkhead and shot over to the immediate vicinity of Joe-Jim, arresting his flight with both hands against the framework of the Captain’s chair.
 
-<a id="page610"></a>
+<a id="page610"></a>“We’ve decided,” said Joe without preliminaries, “to let you go back down to high-weight and try to peddle your goods. But you’re a fool,” he added sourly.
 
-610 ROBERT HEINLEIN
-
-“We’ve decided,” said Joe without preliminaries, “to let you go back down to high-weight and try to peddle your goods. But you’re a fool,” he added sourly.
-
+.space
 Bobo escorted Hugh down through the dangers of the levels frequented by muties and left him in the uninhabited zone above high-weight. “Thanks, Bobo,” Hugh said in parting. “Good eating.” The dwarf grinned, ducked his head, and sped away, swarming up the ladder they had just descended.
 
 Hugh turned and started down, touching his knife as he did so. It was good to feel it against him again. Not that it was his original knife. That had been Bobo’s prize when he was captured, and Bobo had been unable to return it, having inadvertently left it sticking in a big one that got away. But the replacement Joe-Jim had given him was well balanced and quite satisfactory.
@@ -15870,17 +15562,13 @@ Hugh dropped quickly down the remaining levels and found himself in a main passa
 
 “Good eating.”
 
-Hugh was admitted to see Ertz after a short wait. Ertz looked up from his desk as Hugh came in. “Well,” he said, “so you’re back, and not dead after all. This is a surprise. We had written you off, you know, as making the Trip.”
+Hugh was admitted to see Ertz after a short wait. Ertz looked up from his desk as Hugh came in. “Well,” he said, “so you’re back, and not dead after all. This *is* a surprise. We had written you off, you know, as making the Trip.”
 
 “Yes, I suppose so.”
 
 “Well, sit down and tell me about it—I’ve a little time to spare at the moment. Do you know, though, I wouldn’t have recognized you. You’ve changed a lot—all that gray hair. I imagine you had some pretty tough times.”
 
-<a id="page611"></a>
-
-UNIVERSE 611
-
-Gray hair? Was his hair gray? And Ertz had changed a lot, too, Hugh now noticed. He was paunchy and the lines in his face had set. Good Jordan! How long had he been gone?
+<a id="page611"></a>Gray hair? Was his hair gray? And Ertz had changed a lot, too, Hugh now noticed. He was paunchy and the lines in his face had set. Good Jordan! How long had he been gone?
 
 Ertz drummed on his desk top, and pursed his lips. “It makes a problem—your coming back like this. I’m afraid I can’t just assign you to your old job; Mort Tyler has that. But we’ll find a place for you, suitable to your rank.”
 
@@ -15902,13 +15590,7 @@ He watched Ertz’s face as he talked. After the first start of complete surpris
 
 When Hugh concluded, he waited for Ertz’s response. Ertz said nothing at first, simply continued with his annoying habit of drumming on the top of his desk. Finally he said, “These are important matters, Hoyland, much too important to be dealt with casually. I must have time to chew it over.”
 
-“Yes, certainly,” Hugh agreed. “I wanted to add that I’ve made arrange-
-
-<a id="page612"></a>
-
-612 ROBERT HEINLEIN
-
-ments for safe passage up to no-weight. I can take you up and let you see for yourself.”
+“Yes, certainly,” Hugh agreed. “I wanted to add that I’ve made <a id="page612"></a>arrangements for safe passage up to no-weight. I can take you up and let you see for yourself.”
 
 “No doubt that is best,” Ertz replied. “Well—are you hungry?”
 
@@ -15942,17 +15624,13 @@ Ertz seemed momentarily uncertain of his answer, then said, “You’re going be
 
 Ertz was annoyed at his apparent thick-headedness and showed it. “You don’t get the idea,” he growled; “you’re going before the Captain to stand trial—for heresy!”
 
-Hugh considered this as if the idea had not before occurred to him. He answered mildly, “You’re off down the wrong passage, Bill. Perhaps a charge and trial is the best way to get at the matter, but I’m not a peasant.”
-
-<a id="page613"></a>
-
-UNIVERSE 613
-simply to be hustled before the Captain. I must be tried by the council. I am a scientist.”
+Hugh considered this as if the idea had not before occurred to him. He answered mildly, “You’re off down the wrong passage, Bill. Perhaps a charge and trial is the best way to get at the matter, but I’m not a peasant, <a id="page613"></a>simply to be hustled before the Captain. I must be tried by the council. I am a scientist.”
 
 “Are you now?” Ertz said softly. “I’ve had advice about that. You were written off the lists. Just what you are is a matter for the Captain to determine.”
 
 Hugh held his peace. It was against him, he could see, and there was no point in antagonizing Ertz. Ertz made a signal; the two unarmed men each grasped one of Hugh’s arms. He went with them quietly.
 
+.space
 Hugh looked at the Captain with new interest. The old man had not changed much—a little fatter, perhaps.
 
 The Captain settled himself slowly down in his chair, and picked up the memorandum before him. “What’s this all about?” he began irritably. “I don’t understand it.”
@@ -15979,13 +15657,7 @@ Ertz proceeded to give a reasonably correct, but slanted, version of Hoyland’s
 
 When Ertz had concluded, the Captain turned to Hugh. “Humph!” he said.
 
-Hugh spoke immediately. “The gist of my contention, Captain, is that there is a place up at no-weight where you can actually see the truth of our faith that the Ship is moving, where you can actually see Jordan’s
-
-<a id="page614"></a>
-
-614 ROBERT HEINLEIN
-
-Plan in operation. That is not a denial of faith; that affirms it. There is no need to take my word for it. Jordan Himself will prove it.”
+Hugh spoke immediately. “The gist of my contention, Captain, is that there is a place up at no-weight where you can actually *see* the truth of our faith that the Ship is moving, where you can actually see Jordan’s <a id="page614"></a>Plan in operation. That is not a denial of faith; that affirms it. There is no need to take my word for it. Jordan Himself will prove it.”
 
 Seeing that the Captain appeared to be in a state of indecision, Tyler broke in:
 
@@ -16011,15 +15683,12 @@ The Captain paused, looking at him.
 
 “Wait a moment,” Hugh went on, his words spilling out of their own accord. “This won’t make any difference, for you’re all so damn sure you know all the answers that you won’t consider a fair offer to come see with your own eyes. Nevertheless—
 
-“Nevertheless—it still moves!”
+“Nevertheless—it *still* moves!”
 
+.space
 Hugh had plenty of time to think, lying in the compartment where they confined him to await the power needs of the Converter, time to think, and to second-guess his mistakes. Telling his tale to Ertz immediately—that had been mistake No. 1. He should have waited, become reacquainted with the man and felt him out, instead of depending on a friendship which had never been very close.
 
-<a id="page615"></a>
-
-UNIVERSE 615
-
-Second mistake, Mort Tyler. When he heard his name he should have investigated and found out just how much influence the man had with Ertz. He had known him of old, he should have known better.
+<a id="page615"></a>Second mistake, Mort Tyler. When he heard his name he should have investigated and found out just how much influence the man had with Ertz. He had known him of old, he should have known better.
 
 Well, here he was, condemned as a mutant—or maybe as an heretic. It came to the same thing. He considered whether or not he should have tried to explain why mutants happened. He had learned about it himself in some of the old records in Joe-Jim’s possession. No, it wouldn’t wash. How could you explain about radiations from the Outside causing the birth of mutants when the listeners did not believe there was such a place as Outside? No, he had messed it up before he was ever taken before the Captain.
 
@@ -16045,11 +15714,7 @@ Presently the old man got up to leave, the visit having grown unendurable to eac
 
 “I’ll take care of it. Is there anyone you would like to see?”
 
-<a id="page616"></a>
-
-616 ROBERT HEINLEIN
-
-“Why, I was under the impression that I was not permitted visitors—ordinary visitors.”
+<a id="page616"></a>“Why, I was under the impression that I was not permitted visitors—ordinary visitors.”
 
 “You are right, but I think perhaps I may be able to get the rule relaxed. But you will have to give me your promise not to speak of your heresy,” he added anxiously.
 
@@ -16071,7 +15736,7 @@ Alan arrived, nervous, ill at ease, but plainly glad to see Hugh and very much u
 
 “I can’t talk about that, Alan. I promised Lieutenant Nelson that I wouldn’t.”
 
-“Well, what’s a promise—that kind of a promise. You’re in a jam, fellow.”
+“Well, what’s a promise—*that* kind of a promise. You’re in a *jam*, fellow.”
 
 “Don’t I know it!”
 
@@ -16093,13 +15758,9 @@ Presently Alan spoke up: “Look, Hugh. You’re not going to sit here and take 
 
 “I don’t know. Pull a raid, maybe. I guess I could get a few knives to rally round and help us—all good boys, spoiling for a fight.”
 
-<a id="page617"></a>
+<a id="page617"></a>“Then, when it’s over, we’d all be for the Converter. You, me, and your pals. No, it won’t wash.”
 
-UNIVERSE 617
-
-“Then, when it’s over, we’d all be for the Converter. You, me, and your pals. No, it won’t wash.”
-
-“But we’ve got to do something. We can’t just sit here and wait for them to burn you.”
+“But we’ve *got* to do something. We can’t just sit here and wait for them to burn you.”
 
 “I know that.” Hugh studied Alan’s face. Was it a fair thing to ask? He went on, reassured by what he had seen. “Listen. You would do anything you could to get me out of this, wouldn’t you?”
 
@@ -16107,6 +15768,7 @@ UNIVERSE 617
 
 “Very well, then. There is a dwarf named Bobo. I’ll tell you how to find him—”
 
+.space
 Alan climbed, up and up, higher than he had ever been since Hugh had led him, as a boy, into foolhardy peril. He was older now, more conservative; he had no stomach for it. To the very real danger of leaving the well-traveled lower levels was added his superstitious ignorance. But still he climbed.
 
 This should be about the place—unless he had lost count. But he saw nothing of the dwarf.
@@ -16119,7 +15781,7 @@ Bobo backed into Joe-Jim’s compartment and dumped his load at the feet of the 
 
 The dwarf dug a thumb into a twisted ear. “Funny,” he said, “he knows Bobo’s name.”
 
-Joe looked up from the book he was reading—Browning’s Collected Poems, L-Press, New York, London, Luna City, cr. 3/5—”That’s interesting. Hold on a moment.”
+Joe looked up from the book he was reading—Browning’s *Collected Poems*, L-Press, New York, London, Luna City, cr. 3/5—”That’s interesting. Hold on a moment.”
 
 Hugh had prepared Alan for the shock of Joe-Jim’s appearance. In reasonably short order he collected his wits sufficiently to be able to tell his tale. Joe-Jim listened to it without much comment, Bobo with interest but little comprehension.
 
@@ -16135,11 +15797,7 @@ Joe looked puzzled. “Us? Why should we?”
 
 “Why . . . why—” Alan stumbled in the face of such stupidity. “Why, get up a rescue party, of course, and go down and get him out!”
 
-<a id="page618"></a>
-
-618 ROBERT HEINLEIN
-
-“Why should we get ourselves killed in a fight to rescue your friend?”
+<a id="page618"></a>“Why should we get ourselves killed in a fight to rescue your friend?”
 
 Bobo pricked his ears. “Fight?” he inquired eagerly.
 
@@ -16173,6 +15831,7 @@ The dwarf sprang up at once, alert. “Yeah, Boss.”
 
 “Go out and dig up Squatty and Long Arm and Pig.” Joe-Jim got up, went to a locker, and started pulling knives out of their racks.
 
+.space
 Hugh heard the commotion in the passageway outside his prison. It could be the guards coming to take him to the Converter, though they probably wouldn’t be so noisy. Or it could be just some excitement unrelated to him. On the other hand it might be—
 
 It was. The door burst open, and Alan was inside, shouting at him and thrusting a brace of knives into his hands. He was hurried out the door, while stuffing the knives in his belt and accepting two more.
@@ -16183,12 +15842,7 @@ The count does not include still forms on the floor plates.
 
 “Come on!” yelled Alan. “There’ll be more in no time.” He hurried down the passage to the right.
 
-Joe-Jim desisted and followed him. Hugh let one blade go for luck at a
-
-<a id="page619"></a>
-
-UNIVERSE 619
-figure running away to the left. The target was poor, and he had no time to see if he had drawn blood. They scrambled along the passage, Bobo bringing up the rear, as if reluctant to leave the fun, and came to a point where a side passage crossed the main one.
+Joe-Jim desisted and followed him. Hugh let one blade go for luck at a <a id="page619"></a>figure running away to the left. The target was poor, and he had no time to see if he had drawn blood. They scrambled along the passage, Bobo bringing up the rear, as if reluctant to leave the fun, and came to a point where a side passage crossed the main one.
 
 Alan led them to the right again. “Stairs ahead,” he shouted.
 
@@ -16208,7 +15862,7 @@ Bobo measured the distance with his eye. It would be a hard shot under any condi
 
 He did not answer. Hugh felt the wind of his swing but did not see the shot. There was a tinkling crash; the passage became dark.
 
-“Now!” yelled Hugh, and led them away at a run. As they neared the intersection he shouted, “Hold your breaths! Mind the gas!” The radio-active vapor poured lazily out from the broken tube above and filled the crossing with a greenish mist.
+“Now!” yelled Hugh, and led them away at a run. As they neared the intersection he shouted, “Hold your breaths! Mind the gas!” The radioactive vapor poured lazily out from the broken tube above and filled the crossing with a greenish mist.
 
 Hugh ran to the right, thankful for his knowledge as an engineer of the lighting circuits. He had picked the right direction; the passage ahead was black, being serviced from beyond the break. He could hear footsteps around him; whether they were friend or enemy he did not know.
 
@@ -16226,11 +15880,7 @@ The slight delay had enabled one at least to catch up with them. He came plungin
 
 It was Tyler.
 
-<a id="page620"></a>
-
-620 ROBERT HEINLEIN
-
-“Man-fight?” Alan challenged, thumb on his blade.
+<a id="page620"></a>“Man-fight?” Alan challenged, thumb on his blade.
 
 Tyler’s eyes darted from adversary to adversary and accepted the invitation to individual duel by lunging at Alan. The quarters were too cramped for throwing; they closed, each achieving his grab in parry, fist to wrist.
 
@@ -16280,7 +15930,7 @@ Alan looked and clutched at Hugh’s arm. “Jordan!” he moaned. “We’ll fa
 
 Hugh shook him. “It’s all right,” he said. “It’s grand. Open your eyes.”
 
-Joe-Jim touched Hugh’s arm. “What’s it all about?” he demanded. “Why did you bring him up here?” He pointed at Ertz.
+Joe-Jim touched Hugh’s arm. “What’s it all about?” he demanded. “Why did you bring *him* up here?” He pointed at Ertz.
 
 “Oh—him. Well, when he wakes up I’m going to show him the stars, prove to him that the Ship moves.”
 
@@ -16306,22 +15956,24 @@ blind_alley
 .smaller
 Copyright, 1945, by Street & Smith Publications, Inc. Published in *Astounding Science-Fiction*.
 
-.thinner
+.fl.thinner
 *Only once in Galactic History was an intelligent race of non-Humans discovered*—“Essays on History,” *by Ligurn Vier*
 
-**FROM:** Bureau for the Outer Provinces
-**To:** Loodun Antyok, Chief Public Administrator, A-8
-**Subject:** Civilian Supervisor of Cepheus 18, Administrative Position as.
+*FROM:* Bureau for the Outer Provinces
 
-**References:**
+*To:* Loodun Antyok, Chief Public Administrator, A-8
+
+*Subject:* Civilian Supervisor of Cepheus 18, Administrative Position as.
+
+*References:*
 (a) Act of Council 2515, of the year 971 of the Galactic Empire, entitled, “Appointment of Officials of the Administrative Service, Methods for, Revision of.”
 (b) Imperial Directive, Ja 2374, dated 243/975 G.E.
 
-1. By authorization of reference (a) you are hereby appointed to the subject position. The authority of said position as Civilian Supervisor of Cepheus 18 will extend over non-Human subjects of the Emperor living upon the planet under the terms of autonomy set forth in reference (b).
+ 1. By authorization of reference (a) you are hereby appointed to the subject position. The authority of said position as Civilian Supervisor of Cepheus 18 will extend over non-Human subjects of the Emperor living upon the planet under the terms of autonomy set forth in reference (b).
 
-2. The duties of the subject position shall comprise the general supervision of all non-Human internal affairs, co-ordination of authorized government investigating and reporting committees, and the preparation of semiannual reports on all phases of non-Human affairs.
+ 2. The duties of the subject position shall comprise the general supervision of all non-Human internal affairs, co-ordination of authorized government investigating and reporting committees, and the preparation of semiannual reports on all phases of non-Human affairs.
 
-C. MORILY, Chief, BuOuProv,
+<span class="smallcaps">C. Morily</span>, Chief, BuOuProv,
 12/977 G.E.
 
 Loodun Antyok had listened carefully and now he shook his round head mildly. “Friend, I’d like to help you, but you’ve grabbed the wrong dog by the ears. You’d better take this up with the Bureau.”
@@ -16336,7 +15988,7 @@ Antyok’s gaze was level and unruffled. He said, “As I see it—and this is n
 
 “Then what authority have they—”
 
-“Ssh! No use raising your voice. As a matter of fact, His Imperial Majesty is a humanitarian and a disciple of the philosophy of Aurelion. I can tell you quietly that it is pretty well-known that it is the Emperor himself who first suggested that this world be established. You can bet that Bureau policy will stick pretty close to Imperial notions. And you can bet that I can’t paddle my way against that sort of current.”
+“*Ssh!* No use raising your voice. As a matter of fact, His Imperial Majesty is a humanitarian and a disciple of the philosophy of Aurelion. I can tell you quietly that it is pretty well-known that it is the Emperor himself who first suggested that this world be established. You can bet that Bureau policy will stick pretty close to Imperial notions. And you can bet that I can’t paddle my way against *that* sort of current.”
 
 “Well, m’boy,” the physiologist’s fleshy eyelids quivered, “if you take that sort of attitude, you’re going to lose your job. No, I won’t have you kicked out. That’s not what I mean at all. Your job will just fade out from under you, because nothing is going to be accomplished here!”
 
@@ -16352,13 +16004,7 @@ He continued roughly, “There’s no place here for humanitarianism, administra
 
 “Do you propose killing them off?”
 
-“Galaxy, no!” He gestured with his cigar. “I propose we look upon them as objects for study, and only that. We could learn a good deal from these animals if we were allowed to. Knowledge, I might point out, that would be used for the immediate benefit of the human race. There’s
-
-<a id="page624"></a>
-
-624 ISAAC ASIMOV
-
-humanity for you. *There’s* the good of the masses, if it’s this spineless cult of Aurelion that interests you.”
+“Galaxy, no!” He gestured with his cigar. “I propose we look upon them as objects for study, and only that. We could learn a good deal from these animals if we were allowed to. Knowledge, I might point out, that would be used for the immediate benefit of the human race. *There’s* <a id="page624"></a>humanity for you. *There’s* the good of the masses, if it’s this spineless cult of Aurelion that interests you.”
 
 “What, for instance, do you refer to?”
 
@@ -16388,27 +16034,23 @@ Antyok shrugged helplessly.
 
 Zammo continued, “In addition, it is obviously impossible to learn anything of value concerning the brains, physiology, and chemistry of these animals without dissection, dietary experiments, and drugs. You know, administrator, scientific investigation is a hard game. Humanity hasn’t much place in it.”
 
-<a id="page625"></a>
-
-BLIND ALLEY 625
-
-Loodun Antyok tapped his chin with a doubtful finger. “Must it be quite so hard? These are harmless creatures, these non-Humans. Surely, dissection—Perhaps, if you were to approach them a bit differently—I have the idea that you antagonize them. Your attitude might be somewhat overbearing.”
+<a id="page625"></a>Loodun Antyok tapped his chin with a doubtful finger. “Must it be quite so hard? These are harmless creatures, these non-Humans. Surely, dissection—Perhaps, if you were to approach them a bit differently—I have the idea that you antagonize them. Your attitude might be somewhat overbearing.”
 
 “Overbearing! I am not one of these whining social psychologists who are all the fad these days. I don’t believe you can solve a problem that requires dissection by approaching it with what is called the ‘correct personal attitude’ in the cant of the times.”
 
 “I’m sorry you think so. Socio-psychological training is required of all administrators above the grade of A-4.”
 
-Zammo withdrew his cud of a cigar from his mouth and replaced it after a suitably contemptuous interval. “Then you’d better use a bit of your technique on the Bureau. You know, I do have friends at the Imperial court.”
+Zammo withdrew his cud of a cigar from his mouth and replaced it after a suitably contemptuous interval. “Then you’d better use a bit of your technique on the Bureau. You know, I *do* have friends at the Imperial court.”
 
-“Well, now, I can’t take the matter up with them, not baldly. Basic policy does not fall within my cognizance and such things can only be initiated by the Bureau. But, you know, we might try an indirect approach on this.” He smiled faintly, “Strategy.”
+“Well, now, I *can’t* take the matter up with them, not baldly. Basic policy does not fall within my cognizance and such things can only be initiated by the Bureau. But, you know, we might try an indirect approach on this.” He smiled faintly, “Strategy.”
 
 “What sort?”
 
-Antyok pointed a sudden finger, while his other hand fell lightly on the rows of gray-bound reports upon the floor just next his chair. “Now, look, I’ve gone through most of these. They’re dull, but contain some facts. For instance, when was the last non-Human infant born on Cepheus 18?”
+Antyok pointed a sudden finger, while his other hand fell lightly on the rows of gray-bound reports upon the floor just next his chair. “Now, look, I’ve gone through most of these. They’re dull, but contain *some* facts. For instance, when was the last non-Human infant born on Cepheus 18?”
 
 Zammo spent little time in consideration. “Don’t know. Don’t care, either.”
 
-“But the Bureau would. There’s never been a non-Human infant born on Cepheus 18—not in the two years the world has been established. Do you know the reason?”
+“But the Bureau would. There’s *never* been a non-Human infant born on Cepheus 18—not in the two years the world has been established. Do you know the reason?”
 
 The physiologist shrugged. “Too many possible factors. It would take study.”
 
@@ -16424,26 +16066,22 @@ Zammo stared, his eyes dark. “That will swing it?”
 
 “I’ll think about it.” Zammo rose and stalked out of the office. The door slammed behind him.
 
-It was later that Zammo said to a co-worker, “He’s a bureaucrat in the first place. He won’t abandon the orthodoxies of paper work and he won’t
+It was later that Zammo said to a co-worker, “He’s a bureaucrat in the first place. He won’t abandon the orthodoxies of paper work and he won’t <a id="page626"></a>risk sticking his neck out. He’ll accomplish little by himself, yet maybe more than a little, if we work through him.”
 
-<a id="page626"></a>
-
-626 ISAAC ASIMOV
-
-risk sticking his neck out. He’ll accomplish little by himself, yet maybe more than a little, if we work through him.”
-
-From: Administrative Headquarters, Cepheus 18
-To: BuOuProv
-Subject: Outer Province Project 2563, Part II—Scientific Investigations of non-Humans of Cepheus 18, Co-ordination of.
-References:
+.space
+*From:* Administrative Headquarters, Cepheus 18
+*To:* BuOuProv
+*Subject:* Outer Province Project 2563, Part II—Scientific Investigations of non-Humans of Cepheus 18, Co-ordination of.
+*References:*
 (a) BuOuProv letr. Ceph-N-CM/jg, 100132, dated 302/975 G.E.
 (b) AdHQ-Ceph18 letr. AA-LA/mn, dated 140/977 G.E.
-Enclosure:
+*Enclosure:*
 1. SciGroup 10, Physical & Biochemical Division, Report, entitled, “Physiologic Characteristics of non-Humans of Cepheus 18, Part XI,” dated 172/977 G.E.
 1. Enclosure 1, included herewith, is forwarded for the information of the BuOuProv. It is to be noted that Section XII, paragraphs 1–16 of Encl. 1, concern possible changes in present BuOuProv policy with regard to non-Humans with a view to facilitating physical and chemical investigations at present proceeding under authorization of reference (a).
 2. It is brought to the attention of the BuOuProv that reference (b) has already discussed possible changes in investigating methods, and that it remains the opinion of AdHQ-Ceph18 that such changes are as yet premature. It is nevertheless suggested that the question of non-Human birth rate be made the subject of a BuOuProv project assigned to AdHQ-Ceph18, in view of the importance attached by SciGroup 10 to the problem, as evidenced in Section V of Enclosure 1.
 
-L. ANTYOK, Superv. AdHQ-Ceph18, 174/977
+.right
+<span class="smallcaps">l. antyok</span>, Superv. AdHQ-Ceph18, 174/977
 
 From: BuOuProv
 To: AdHQ-Ceph18
@@ -16699,11 +16337,7 @@ The administrator almost wriggled in his difficulty in putting thoughts into wor
 
 “Well, yes, they are kindly. For that reason, they are disturbed over the fact that your people no longer breed.”
 
-<a id="page633"></a>
-
-BLIND ALLEY 633
-
-Antyok paused, and waited with worry for a reaction that did not come. The Cepheid’s face was motionless except for the soft, trembling motion of the wrinkled area that was his deflated drinking tube.
+<a id="page633"></a>Antyok paused, and waited with worry for a reaction that did not come. The Cepheid’s face was motionless except for the soft, trembling motion of the wrinkled area that was his deflated drinking tube.
 
 Antyok continued, “It is a question we have hesitated to bring up because of its extremely personal angles. Noninterference is my government’s prime aim, and we have done our best to investigate the problem quietly and without disturbing your people. But, frankly, we—”
 

@@ -65,7 +65,7 @@ New York, New York, 10016
 
 titlepage
 
-# The Omnibus of SCIENCE FICTION
+# <a id="pagei"></a>The Omnibus of SCIENCE FICTION
 
 .center
 EDITED WITH AN INTRODUCTION BY
@@ -79,7 +79,7 @@ R. SCOTT LATHAM
 
 copyright
 
-Copyright © MCMLII, MCMLXXX by Crown Publishers, Inc.
+<a id="pageiI"></a>Copyright © MCMLII, MCMLXXX by Crown Publishers, Inc.
 All rights reserved.
 
 This edition is published by BONANZA BOOKS,
@@ -106,7 +106,7 @@ ISBN: 0-517-32097-5     80-15314
 
 acknowledgements
 
-# COPYRIGHT ACKNOWLEDGMENTS
+# <a id="pageiii"></a>COPYRIGHT ACKNOWLEDGMENTS
 
 Robert Abernathy, <span class="smallcaps">heritage</span>. Copyright, 1942, by Street and Smith Publications, Inc. Reprinted by permission of the author from *Astounding Science Fiction*, June, 1942.
 
@@ -140,7 +140,7 @@ Will H. Gray, <span class="smallcaps">the bees from borneo</span>. Copyright, 19
 
 Ann Griffith, <span class="smallcaps">zeritsky’s law</span>. Copyright, 1951, by Galaxy Publishing Corporation. Reprinted by permission of the author from *Galaxy Science Fiction*, November, 1951.
 
-David Grinnell, <span class="smallcaps">the rag thing</span>. Copyright, 1951, by Fantasy House, Inc. Reprinted by permission of Forrest J. Ackerman from *The Magazine of Fantasy and Science Fiction*, October, 1951.
+<a id="pageiv"></a>David Grinnell, <span class="smallcaps">the rag thing</span>. Copyright, 1951, by Fantasy House, Inc. Reprinted by permission of Forrest J. Ackerman from *The Magazine of Fantasy and Science Fiction*, October, 1951.
 
 Wyman Guin, <span class="smallcaps">trigger tide</span>. Copyright, 1950, by Street and Smith Publications, Inc. Reprinted by permission of the author from *Astounding Science Fiction*, October, 1950, where it appeared under the pseudonym “Norman Menasco.”
 
@@ -174,7 +174,7 @@ Lewis Padgett, <span class="smallcaps">what you need</span>. Copyright, 1945, by
 
 Fletcher Pratt and B. F. Ruby, <span class="smallcaps">the thing in the woods</span>. Copyright, 1935, by *Amazing Stories*; published by Ziff-Davis Publishing Co., Inc. Reprinted by permission of Fletcher Pratt from *Amazing Stories*, February, 1935.
 
-Ralph Robin, <span class="smallcaps">pleasant dreams</span>. Copyright, 1951, by Galaxy Publishing Corporation. Reprinted by permission of the author from *Galaxy Science Fiction*, October, 1951.
+<a id="pagev"></a>Ralph Robin, <span class="smallcaps">pleasant dreams</span>. Copyright, 1951, by Galaxy Publishing Corporation. Reprinted by permission of the author from *Galaxy Science Fiction*, October, 1951.
 
 Ross Rocklynne, <span class="smallcaps">backfire</span>. Copyright, 1943, by Street and Smith Publications, Inc. Reprinted by permission of Scott Meredith from *Astounding Science Fiction*, January, 1943.
 
@@ -196,7 +196,7 @@ R. R. Winterbotham, <span class="smallcaps">the fourth dynasty</span>. Copyright
 
 foreword
 
-# FOREWORD
+# <a id="pagevii"></a>FOREWORD
 
 To see a favorite book, long unavailable, restored to print is very much like greeting an old friend who has been away on a long journey. Many things have happened since you last met and yet the memories are as vivid as ever. This book is my own personal old friend, the one that introduced me to the world of science fiction, and I’d like to introduce it.
 
@@ -213,7 +213,7 @@ R. Scott Latham
 
 introduction
 
-# INTRODUCTION
+# <a id="pageix"></a>INTRODUCTION
 
 .fl
 In the nearly seven years that have passed since the first of my four Crown collections, *The Best of Science Fiction*, appeared in April, 1946,[^1] at least *fifty* other anthologies in the science fiction field have been published. This is an average of six collections a year, in a highly specialized branch of the short story—something of a record, I am sure.
@@ -224,7 +224,7 @@ Let us admit it: fantasies based upon extrapolation of scientific or quasi-scien
 
 The more difficult question of whether the quality of science fiction has improved during this frantic period of growth can be answered only equivocally. Truly great science fiction tales are little more frequent today than they were a decade or more ago. Greatness in anything is very rare, and science fiction is no exception to the rule. But sterling-quality science fiction stories, the kind that constitute the major attraction for the mature reader, have increased very greatly in number, as the market has expanded and the rewards for the writers have increased.
 
-Ten years ago the mature-appeal science fiction story had only one major outlet—Street and Smith’s *Astounding Science Fiction*, under the creative editorship of John W. Campbell, Jr. Today *Astounding* has very severe competition from three sources, the oldest of which was started as recently as the fall of 1949. This is *The Magazine of Fantasy and Science Fiction*, edited by Anthony Boucher and J. Francis McComas. For some time the Boucher-McComas magazine was a bi-monthly concentrating primarily on fantasy and the supernatural; but by the middle of 1952 it had become a monthly and was more evenly divided between excellent science fiction and equally first-rate fantastic stories.
+Ten years ago the mature-appeal science fiction story had only one major outlet—Street and Smith’s *Astounding Science Fiction*, under the creative editorship of John W. Campbell, Jr. Today *Astounding* has very severe competition from three sources, the oldest of which was started as recently as the fall of 1949. This is *The Magazine of Fantasy and Science Fiction*, edited by Anthony Boucher and J. Francis McComas. For some time the Boucher-McComas magazine was a bi-monthly concentrating primarily on fantasy and the supernatural; but by the middle of 1952 it had <a id="pagex"></a>become a monthly and was more evenly divided between excellent science fiction and equally first-rate fantastic stories.
 
 Second in the group of competitors for *Astounding’s* quality record, in point of time, was *Galaxy Science Fiction*, which started off on a monthly schedule in October, 1950. From the start, H. L. Gold, the editor, set out to take over the lead in the science fiction field, and in the opinion of many readers he has achieved his goal. Emphasizing the sociological and psychological aspects of good science fantasy, and occasionally opening his pages to first-rate satirical stories, Gold has done much to help upgrade science fiction from the gadget-crazy space opera “pulps” to the mature and quasi-literary tales of the present. It is a pointed commentary that there are in this book eighteen stories from sixteen years of *Astounding* (1936-1952), and seven from less than two years of *Galaxy*.
 
@@ -234,7 +234,7 @@ Aside from these four, the current magazine output in the field of science ficti
 
 Sometimes, it is true, even the poorest fly-by-night pulp will publish a first-rate story, for one of the astonishing things about the typical science fiction author is his loyalty to his friends, even when they become editors of *terrible* magazines! Both author and editor probably were nurtured in the frenetic atmosphere of some science fiction fan club, and such ties are hard to break. In addition, of course, a great many top-grade science fiction writers are completely unable to operate themselves efficiently from the business point of view; they will sometimes turn over their best work to the first comer, avid for a sale and constantly remembering those dreadful years when there were so very few outlets for science fiction of any kind.
 
-This helplessness on the part of the writer, this inability to deal with the economic world with any degree of instinct for survival, has brought about another special, though minor, phenomenon in the publishing field—the agent specializing in science fiction and fantasy. As recently as five years ago only one or at most two literary agents could be said to have made science fiction a specialty; and they were not doing too well. Today there are five or six, some of them with astonishingly long lists of clients. Of the forty-four authors represented in this volume, only nine or ten are still operating without agents, and some of them are beginning to wonder whether or not they are being smart.
+This helplessness on the part of the writer, this inability to deal with the economic world with any degree of instinct for survival, has brought about another special, though minor, phenomenon in the publishing field—the agent specializing in science fiction and fantasy. As recently as five years ago only one or at most two literary agents could be said to have made science fiction a specialty; and they were not doing too well. Today <a id="pagexi"></a>there are five or six, some of them with astonishingly long lists of clients. Of the forty-four authors represented in this volume, only nine or ten are still operating without agents, and some of them are beginning to wonder whether or not they are being smart.
 
 Obviously, then, from every point of view the science fiction field has been expanding with almost unbelievable rapidity during the past few years. One of the most exciting aspects of this almost explosive growth in what was only recently an almost non-existent field for the writer is the way in which it has brought forth a host of new talent, young people who are swiftly exploring new horizons in science fiction ideas, and forcing the oldsters to look to their laurels. Of the science fiction writers represented in this book, only thirteen had published anything in the science fiction magazines prior to 1938, according to Donald B. Day’s invaluable *Index to Science Fiction Magazines, 1926-1950*. Twenty-one were first published between 1938 and 1950, and eight in 1950 and 1951.
 
@@ -244,7 +244,7 @@ It would be unwise to say that there are not still some excellent stories from t
 
 Today, however, the short story form is being excellently practiced by the newer crop of writers. Their growing success with tales running from 2,000 to 6,000 words is indicated by the difference in the contents of the present book and of my *Best of Science Fiction*. The *Omnibus*, which you now are reading, has forty-three stories in 560-odd pages—250 *fewer* pages than were needed for the forty stories and 814 pages of *The Best*. And this without trickery or special attempt to select short items, too, although one or two extremely long novelettes were reluctantly omitted, simply because they were nearer novel-length than short-story, and therefore seemed unsuited for anthologizing.[^2]
 
-Whether these particular stories are *better* than those published seven years ago is hard to say. The editor believes that they are, but then he is somewhat prejudiced. And prejudice is an intellectual weakness that has dogged the footsteps of science fiction for years, though a somewhat different type of prejudice than that claimed by the editor.
+Whether these particular stories are *better* than those published seven years ago is hard to say. The editor believes that they are, but then he is somewhat prejudiced. And prejudice is an intellectual weakness that has <a id="pagexii"></a>dogged the footsteps of science fiction for years, though a somewhat different type of prejudice than that claimed by the editor.
 
 For example, the prejudiced uninitiated assume that science fiction is exemplified by flying saucer manias, low-grade television and radio space opera, and an occasional slick magazine fantasy with a “scientific” background. As far as this individual goes, he is right—but he does not go far enough. There is quality science fiction, as this book proves.
 
@@ -257,7 +257,7 @@ As for the actual stories you are about to read in this book, they are put befor
 
 About the book’s arrangement, I have only one remark to make. Sometimes you may cavil at the placing of certain tales in certain sections. It has not always been easy to decide what is the dominant characteristic, subject-wise, of a given story. One so complex as Ross Rocklynne’s “Backfire” (merely to use an example) could have safely been included in any one of three sections—time travel, tales of tomorrow, or dangerous inventions. I chose the latter in this instance mainly because of the oddly brilliant way in which the author has pointed out the relativity of “dangerous” inventions: in this story immortality, an explosively dangerous invention in itself, is made nearly impossible by another, much less tangible, much more dangerous invention, in a world of the not-too-distant future.
 
-Similar choices have had to be made in a number of instances. You may be sure that the editor always had a good reason for placing the stories where they are, even though it may not be obvious upon first glance. And in any event, it is the stories—not their arrangement—that count in this book. Skip the section headings, if you wish, and you will avoid all argument and just have a fine time reading good tales!
+Similar choices have had to be made in a number of instances. You may be sure that the editor always had a good reason for placing the stories where they are, even though it may not be obvious upon first glance. And in any event, it is the stories—not their arrangement—that count in this <a id="pagexiii"></a>book. Skip the section headings, if you wish, and you will avoid all argument and just have a fine time reading good tales!
 
 .space
 An exhaustive effort has been made to locate all persons having any rights or interests in the stories appearing in this book, and to clear reprint permissions with them. If any required acknowledgments have been omitted, or any rights overlooked, it is by inadvertence, and forgiveness is requested therefor.
@@ -281,7 +281,7 @@ New York, New York
 
 contents
 
-# CONTENTS
+# <a id="page1"></a>CONTENTS
 
 [Foreword](foreword) *R. Scott Latham*
 
@@ -347,7 +347,7 @@ contents
 
 [<span class="smallcaps">Trigger Tide</span>](trigger_tide) *Wyman Guin*
 
-[<span class="smallcaps">Plague</span>](plague) *Murray Leinster*
+<a id="page2"></a>[<span class="smallcaps">Plague</span>](plague) *Murray Leinster*
 
 [<span class="smallcaps">Winner Lose All</span>](winner_lose_all) *Jack Vance*
 
@@ -393,7 +393,7 @@ contents
 
 part_1
 
-# PART I
+# <a id="page3"></a>PART I
 
 .h2
 *Wonders of Earth and of Man*
@@ -408,7 +408,7 @@ john_thomass_cube
 <span class="smallcaps">John Leimert</span>
 
 .fl
-<a id="page3" /><span class="smallcaps">John Thomas Thompson</span>, aged eight years and nine months, lived in a house with an old, warped, but extremely large and fruitful apple tree in the back yard. Beneath this tree, leaning with his back against the trunk, or in it, wedged between forking limbs, John Thomas often took refuge. Here he came to escape the turmoil of his expanding world and to dream the dreams and think the thoughts important to a boy aged eight years and nine months.
+<span class="smallcaps">John Thomas Thompson</span>, aged eight years and nine months, lived in a house with an old, warped, but extremely large and fruitful apple tree in the back yard. Beneath this tree, leaning with his back against the trunk, or in it, wedged between forking limbs, John Thomas often took refuge. Here he came to escape the turmoil of his expanding world and to dream the dreams and think the thoughts important to a boy aged eight years and nine months.
 
 John Thomas went out to visit this tree at seven-thirty o’clock of the morning of September 30. He didn’t even wait for his breakfast. He just tumbled out of bed, threw his clothes on, and dashed out. He wasn’t much more than past the door when he set up a clamor for his mother to come and see what he had found. His mother, however, was busy making toast, and frying bacon, and pouring John’s father’s coffee. She called to him to hurry back into the house and eat his breakfast, and to be sure his hands and face were clean, or else he would be late for school.
 
@@ -426,7 +426,7 @@ By this time Mr. Thompson had come out to see what was going on, and he, too, tr
 
 “Why don’t you get a shovel and see whether it’s buried?” Mrs. Thompson asked reasonably.
 
-“I believe I will,” Mr. Thompson said. He got a garden spade from the <a id="page4" />garage and shoved it into the ground at an angle under the metal cube. The spade cut easily into the soft earth without striking an obstruction.
+“I believe I will,” Mr. Thompson said. He got a garden spade from the <a id="page4"></a>garage and shoved it into the ground at an angle under the metal cube. The spade cut easily into the soft earth without striking an obstruction.
 
 “You see,” Mrs. Thompson said, “it isn’t buried.”
 
@@ -446,7 +446,7 @@ Five minutes later, when the city editor of the largest daily heard an excited a
 
 The hole had been enlarged by succeeding workers, who had the same idea as John Thomas’s father, to a diameter of four feet and a depth of two. The reporter surveyed the hole, the block of metal suspended above it, and a branch of the apple tree directly above the cube. Then he said knowingly, “Which is the kid who found it?”
 
-<a id="page5" />“I am,” John Thomas said.
+<a id="page5"></a>“I am,” John Thomas said.
 
 “Quite a magician, ain’t you?” the reporter said, and taking off his hat, he swung it vigorously above the cube. The hat met nothing more resistant than air, and therewith the reporter became the first of a series of professional gentlemen who came to scoff and stayed to wonder.
 
@@ -465,7 +465,7 @@ When Mr. Thompson had finished, the president of the university went on. “I ha
 
 “This particular object, moving freely at tremendous velocity through space, entered into the gravitational field of the earth and was pulled from its course. As it hurtled through the atmosphere that envelops us, it became increasingly hot from friction, with the result that its molecular activity was distorted in such a way as to set up within the structure of the cube itself a force that neutralizes the force of gravity.
 
-“The result we all see. The cube is at rest in a perfect state of equilibrium. Centrifugal force plus the gravity-resistant force within the material itself exactly equals the force of gravity. In a moment I shall prove my <a id="page6" />contention by lifting upward against the cube, thus giving it an impetus that will destroy its perfect balance and send it flying back into the void from whence it came. Before I do so, does anyone question the accuracy of my hypothesis?”
+“The result we all see. The cube is at rest in a perfect state of equilibrium. Centrifugal force plus the gravity-resistant force within the material itself exactly equals the force of gravity. In a moment I shall prove my <a id="page6"></a>contention by lifting upward against the cube, thus giving it an impetus that will destroy its perfect balance and send it flying back into the void from whence it came. Before I do so, does anyone question the accuracy of my hypothesis?”
 
 The various scientists present remained silent, but John Thomas said, “I don’t think it will fly away.”
 
@@ -485,7 +485,7 @@ It proved to be a nonconductor of electricity and had neither a positive nor a n
 
 Their places were taken by a delegation from the principal churches of the town headed by the president of the local theological seminary. “Mr. Mayor,” this gentleman said, “we believe that further scientific inquiry into the nature of this object will prove fruitless. It belongs not to man but to God. What we witness is a veritable and unquestioned miracle.
 
-“No material description of this block is possible, since it is not material, but spiritual. Science, in its search for a purely mechanistic explanation of reality, sooner or later comes up against an irreducible minimum which <a id="page7" />remains as unfathomable and mysterious as the larger conglomerate it was intended to explain.
+“No material description of this block is possible, since it is not material, but spiritual. Science, in its search for a purely mechanistic explanation of reality, sooner or later comes up against an irreducible minimum which <a id="page7"></a>remains as unfathomable and mysterious as the larger conglomerate it was intended to explain.
 
 “What we now have before us is a corporeal representation of this irreducible minimum. God in His wisdom has chosen to send us a reminder made manifest that, though men can tinker with the building blocks of nature, they cannot explain them.”
 
@@ -502,7 +502,7 @@ They stated that since the metal cube had been shown in certain respects to poss
 To this the churchmen dissented. They did not deny that the block was a Johanssen Block if Mr. Heartly said it was, nor that it possessed some of the attributes of a Johanssen Block. But it did not possess all of those attributes, and the Divine purpose was to make the basic contradiction more clear. The shiny cube was sent to demonstrate that the fundamental mystery can never be discovered with man-made measuring sticks, not even that incorporeal measuring stick, the higher mathematics.
 
 .space
-By now it was past noon and John Thomas suddenly realized that he <a id="page8" />was hungry. Not only that, but most of the discussions he had been hearing were totally without meaning for him. He recognized a word here and there, but that was all. It is true that the general feeling of excitement and wonder had communicated itself to him and he had enjoyed being the center, directly and indirectly, of so much attention. But at last he was bored and wanted his lunch.
+By now it was past noon and John Thomas suddenly realized that he <a id="page8"></a>was hungry. Not only that, but most of the discussions he had been hearing were totally without meaning for him. He recognized a word here and there, but that was all. It is true that the general feeling of excitement and wonder had communicated itself to him and he had enjoyed being the center, directly and indirectly, of so much attention. But at last he was bored and wanted his lunch.
 
 His mother took him into the house and made him a peanut butter and jelly sandwich and gave him a glass of milk. While he was eating, he said to her, “Mother, do you like having that funny block in our back yard and all those queer people?”
 
@@ -530,7 +530,7 @@ Actually, being only eight years old, John Thomas had forgotten about the block.
 
 When confronted with this partly right guess, John Thomas supposed that everything was known and that the best thing was to confess his crime in detail.
 
-“It wasn’t my fault,” he said. “Billy Dixon kept whispering to me and <a id="page9" />writing notes and I couldn’t get my work done. When I woke up this morning, I thought wouldn’t it be swell if I didn’t have to go to school. And then I thought that if there was a shiny little cube in the back yard that nobody could lift or move, maybe everyone would get so interested that I wouldn’t have to go. Then I got to thinking there was such a cube, and when I went out to see, it was there.”
+“It wasn’t my fault,” he said. “Billy Dixon kept whispering to me and <a id="page9"></a>writing notes and I couldn’t get my work done. When I woke up this morning, I thought wouldn’t it be swell if I didn’t have to go to school. And then I thought that if there was a shiny little cube in the back yard that nobody could lift or move, maybe everyone would get so interested that I wouldn’t have to go. Then I got to thinking there was such a cube, and when I went out to see, it was there.”
 
 The next morning John Thomas’s father and mother took him to Dr. Emanuel Klein, the famous psychiatrist with offices in the Rookery Building. Like nearly everyone else in town, Dr. Klein was familiar with the facts in the case, and indeed had spent the previous evening discussing it with members of the committee of inquiry from the university. However, he was devoted to his profession and conscientious in the practice of it, and therefore first listened to a detailed account of the events as described by the Thompsons, and then proceeded with a careful examination of the boy.
 
@@ -549,7 +549,7 @@ Mr. and Mrs. Thompson, relieved that it was no worse, agreed to this program. Th
 
 hyperpilosity
 
-# <a id="page10" />HYPERPILOSITY
+# <a id="page10"></a>HYPERPILOSITY
 
 .author
 <span class="smallcaps">L. Sprague de Camp</span>
@@ -576,7 +576,7 @@ The fun came when he put the end of his stethoscope on Oliveira’s chest.
 
 “That’s funny—” Fogarty said.
 
-I spoke up: “Say, Dr. Fogarty, it’s more than that. I had my flu a month ago, and the same thing’s been happening to me. I’ve always felt <a id="page11" />like a sissy because of not having any hair on my torso to speak of. Now I’ve got a crop that’s almost long enough to braid. I didn’t think anything especial about it—”
+I spoke up: “Say, Dr. Fogarty, it’s more than that. I had my flu a month ago, and the same thing’s been happening to me. I’ve always felt <a id="page11"></a>like a sissy because of not having any hair on my torso to speak of. Now I’ve got a crop that’s almost long enough to braid. I didn’t think anything especial about it—”
 
 I don’t remember what was said next, because we all talked at once. But when we got calmed down there didn’t seem to be anything we could do without some systematic investigation, and I promised Fogarty to come around to his place so he could look me over.
 
@@ -598,7 +598,7 @@ Roman Oliveira was a glutton for work, and with the hours he made me keep I bega
 
 We worked and worked over our guinea-pigs and rats, but didn’t get anywhere. Oliveira got a bunch of hairless Chihuahua dogs and tried assorted gunks on them, but nothing happened. He even got a pair of East African sand rats—*Heterocephalus*—hideous-looking hairless things—but that was a blank, too.
 
-Then the business got into the papers. I noticed a little article in the New York *Times*, on an inside page. A week later there was a full-column story on page 1 of the second part. Then it was on the front page. It <a id="page12" />was mostly “Dr. So-and-so says he thinks this nation-wide attack of hyperpilosity” (swell word, huh? Wish I could remember the name of the doc who invented it) “is due to this, that, or the other thing.”
+Then the business got into the papers. I noticed a little article in the New York *Times*, on an inside page. A week later there was a full-column story on page 1 of the second part. Then it was on the front page. It <a id="page12"></a>was mostly “Dr. So-and-so says he thinks this nation-wide attack of hyperpilosity” (swell word, huh? Wish I could remember the name of the doc who invented it) “is due to this, that, or the other thing.”
 
 Our usual February dance had to be called off because almost none of the students could get their girls to go. Attendance at the movie houses had fallen off pretty badly for much the same reason. It was a cinch to get a good seat, even if you arrived around 8:00 P. M. I noticed one funny little item in the paper, to the effect that the filming of “Tarzan and the Octopus-Men” had been called off because the actors were supposed to go running around in G-strings. The company had found that they had to clip and shave the whole cast all over every few days if they didn’t want the actors and the gorillas confused.
 
@@ -616,7 +616,7 @@ All this time Oliveira, more or less assisted by me, was working night and day o
 
 You couldn’t hear anything on the radio in the building where I lived, because of the interference from the big, powerful electric clippers that everybody had installed and kept going all the time.
 
-It’s an ill wind, as the prophet saith, and Bert Kafket got some good out of it. His girl, whom he had been pursuing for some years, had been <a id="page13" />making a good salary as a model at Josephine Lyon’s exclusive dress establishment on Fifth Avenue, and she had been leading Bert a dance. But now all of a sudden the Lyon place folded up, as nobody seemed to be buying any clothes, and the girl was only too glad to take Bert as her lawful wedded husband. Not much hair was grown on the women’s faces, fortunately for them or God knows what would have become of the race. Bert and I flipped a coin to see which of us should move, and I won.
+It’s an ill wind, as the prophet saith, and Bert Kafket got some good out of it. His girl, whom he had been pursuing for some years, had been <a id="page13"></a>making a good salary as a model at Josephine Lyon’s exclusive dress establishment on Fifth Avenue, and she had been leading Bert a dance. But now all of a sudden the Lyon place folded up, as nobody seemed to be buying any clothes, and the girl was only too glad to take Bert as her lawful wedded husband. Not much hair was grown on the women’s faces, fortunately for them or God knows what would have become of the race. Bert and I flipped a coin to see which of us should move, and I won.
 
 Congress finally passed a bill setting up a reward of a million dollars for whoever should find a permanent cure for hyperpilosity, and then adjourned, having, as usual, left a flock of important bills not acted upon.
 
@@ -632,7 +632,7 @@ But we didn’t get anywhere at all during the summer. When classes started we h
 
 It was funny to read the editorials in the papers. The Chicago *Tribune* even suspected a Red Plot. You can imagine the time that the cartoonists for the *New Yorker* and *Esquire* had.
 
-With the drop in the price of cotton, the South was really flat on its back this time. I remember when the Harwick bill was introduced in Congress, to require every citizen over the age of five to be clipped at least once a week. A bunch of Southerners were back of it, of course. <a id="page14" />When that was defeated, largely on the argument of unconstitutionality, the you-alls put forward one requiring every person to be clipped before he’d be allowed to cross a state line. The theory was that human hair is a commodity—which it is sometimes—and that crossing a state line with a coat of the stuff, whether your own or someone else’s, constituted interstate commerce, and brought you under control of the Federal Government. It looked for a while as though it would pass, but the Southerners finally accepted a substitute bill requiring all Federal employees, and cadets at the military and naval academies, to be clipped.
+With the drop in the price of cotton, the South was really flat on its back this time. I remember when the Harwick bill was introduced in Congress, to require every citizen over the age of five to be clipped at least once a week. A bunch of Southerners were back of it, of course. <a id="page14"></a>When that was defeated, largely on the argument of unconstitutionality, the you-alls put forward one requiring every person to be clipped before he’d be allowed to cross a state line. The theory was that human hair is a commodity—which it is sometimes—and that crossing a state line with a coat of the stuff, whether your own or someone else’s, constituted interstate commerce, and brought you under control of the Federal Government. It looked for a while as though it would pass, but the Southerners finally accepted a substitute bill requiring all Federal employees, and cadets at the military and naval academies, to be clipped.
 
 The destitution in the South intensified the ever-present race problem, and led eventually to the Negro revolt in Alabama and Mississippi, which was put down only after some pretty savage fighting. Under the agreement that ended that little civil war the Negroes were given the present Pale, a sort of reservation with considerable local autonomy. They haven’t done as well as they claimed they were going to under that arrangement, but they’ve done better than the Southern whites said they would. Which I suppose is about what you’d expect. But, boy, just let a white man visiting their territory get uppity, and see what happens to him! They won’t take any lip.
 
@@ -644,7 +644,7 @@ We became a nation of confirmed near-nudists, just as did everybody else sooner 
 
 The winter was a bad one for flu, and everybody who hadn’t caught it the preceding winter got it now. Soon a hairless person became such a rarity that one wondered if the poor fellow had the mange.
 
-In May of 1972 we finally began to get somewhere. Oliveira had the bright idea—which both of us ought to have thought of sooner—of examining ectogenic babies. Up to now, nobody had noticed that they began <a id="page15" />to develop hair a little later than babies born the normal way. You remember that human ectogenesis was just beginning to be worked about then. Test tube babies aren’t yet practical for large-scale production by a long shot, but we’ll get there some day.
+In May of 1972 we finally began to get somewhere. Oliveira had the bright idea—which both of us ought to have thought of sooner—of examining ectogenic babies. Up to now, nobody had noticed that they began <a id="page15"></a>to develop hair a little later than babies born the normal way. You remember that human ectogenesis was just beginning to be worked about then. Test tube babies aren’t yet practical for large-scale production by a long shot, but we’ll get there some day.
 
 Well, Oliveira found that if the ectogens were subjected to a really rigid quarantine, they never developed hair at all—at least not in more than the normal quantities. By really rigid quarantine, I mean that the air they breathed was heated to 800° C., then liquefied, run through a battery of cyclones, and washed with a dozen disinfectants. Their food was treated in a comparable manner. I don’t quite see how the poor little fellows survived such unholy sanitation, but they did, and didn’t grow hair—until they were brought in contact with other human beings, or were injected with sera from the blood of hairy babies.
 
@@ -658,9 +658,9 @@ Then one morning I found Oliveira at his desk looking like a medieval monk who h
 
 “Huh?” was the brightest remark I could think of.
 
-“Look here,” he said, going to the blackboard. It was covered with chalk diagrams of protein molecules. “We have three proteins, alpha, beta, and gamma. No alphas have exeeded for thousands of years. Now, you will note that the only deefference between the alpha and the beta is that these nitrogens”—he pointed—“are hooked onto *thees* chain instead of that one. You will also observe, from the energy relations wreeten down here, that if one beta is eentroduced eento a set of alphas, all the alphas will presently turn into betas.
+“Look here,” he said, going to the blackboard. It was covered with chalk diagrams of protein molecules. “We have three proteins, alpha, beta, and gamma. No alphas have exeested for thousands of years. Now, you will note that the only deefference between the alpha and the beta is that these nitrogens”—he pointed—“are hooked onto *thees* chain instead of that one. You will also observe, from the energy relations wreeten down here, that if one beta is eentroduced eento a set of alphas, all the alphas will presently turn into betas.
 
-“Now, we know now that all sorts of protein molecules are being assembled inside us all the time. Most of them are unstable and break up <a id="page16" />again, or are inert and harmless, or lack the power of self-production—anyway, nothing happens because of them. But, because they are so beeg and complicated, the possible forms they take are very many, and it is possible that once in a long time some new kind of protein appears with self-reproducing qualities; in other words, a virus. Probably that’s how the various disease viruses got started, all because something choggled an ordinary protein molecule that was chust being feenished and got the nitrogens hooked on the wrong chains.
+“Now, we know now that all sorts of protein molecules are being assembled inside us all the time. Most of them are unstable and break up <a id="page16"></a>again, or are inert and harmless, or lack the power of self-production—anyway, nothing happens because of them. But, because they are so beeg and complicated, the possible forms they take are very many, and it is possible that once in a long time some new kind of protein appears with self-reproducing qualities; in other words, a virus. Probably that’s how the various disease viruses got started, all because something choggled an ordinary protein molecule that was chust being feenished and got the nitrogens hooked on the wrong chains.
 
 “My idea is thees: The alpha protein, which I have reconstructed from what we know about its descendants beta and gamma, once exeested as a harmless and inert protein molecule in the human body. Then one day somebody heecuped as one of them was being formed, and presto! We had a beta. But the beta is not harmless. It reproduces itself fast, and it inheebits the growth of hair on most of our bodies. So presently all our species—wheech at the time was pretty apish—catch this virus, and lose their hair. Moreover, it is one of the viruses that is transmeeted to the embryo, so the new babies don’t have hair, either.
 
@@ -678,7 +678,7 @@ Well, it nearly did kill him. But after three days he was more or less back to n
 
 But then our real surprise came, and it wasn’t a pleasant one!
 
-We expected to be more or less swamped by publicity, and had made our preparations accordingly. I remember staring into Oliveira’s face for a <a id="page17" />full minute and then reassuring him that he had trimmed his mustache to exact symmetry, and getting him to straighten my new necktie.
+We expected to be more or less swamped by publicity, and had made our preparations accordingly. I remember staring into Oliveira’s face for a <a id="page17"></a>full minute and then reassuring him that he had trimmed his mustache to exact symmetry, and getting him to straighten my new necktie.
 
 Our epoch-making announcement dug up two personal calls from bored reporters, a couple of ‘phone interviews from science editors, and not one photographer! We did make the science section of the New York *Times*, but with only about twelve lines of type—the paper merely stated that Professor Oliveira and his assistant—not named—had found the cause and cure of hyperpilosity. Not a word about the possible effects of the discovery.
 
@@ -694,7 +694,7 @@ Oliveira and I left, sagging in the breeches a bit. We inquired of people we kne
 
 We did. I was up at his apartment, and we were talking about nothing in particular, when Mrs. O. rushed in with the letter, squeaking, “Open eet! Open eet, Román!”
 
-He opened it without hurry, spread the sheet of paper out, and read it. <a id="page18" />Then he frowned and read it again. Then he laid it down, very carefully took out and lit the wrong end of a cork-tipped cigarette, and said in his levellest voice, “I have been esstupid again, Pat. I never thought that there might be a time-leemit on that reward offer. Now it seems that some crafty *sanamagoon* in Congress poot one een, so that the offer expired on May first. You remember, I mailed the claim on the nineteenth, and they got it on the twenty-first. Three weeks too late!”
+He opened it without hurry, spread the sheet of paper out, and read it. <a id="page18"></a>Then he frowned and read it again. Then he laid it down, very carefully took out and lit the wrong end of a cork-tipped cigarette, and said in his levellest voice, “I have been esstupid again, Pat. I never thought that there might be a time-leemit on that reward offer. Now it seems that some crafty *sanamagoon* in Congress poot one een, so that the offer expired on May first. You remember, I mailed the claim on the nineteenth, and they got it on the twenty-first. Three weeks too late!”
 
 I looked at Oliveira, and he looked at me and then at his wife. And she looked at him and then went without a word to the cabinet and got out two large bottles of *tequila* and three tumblers.
 
@@ -730,7 +730,7 @@ the_thing_in_the_woods
 The opening paragraphs of this story have been rewritten by Fletcher Pratt especially for this collection. Thanks are due him for this extra labor, which has markedly improved the tale. *G. C.*
 
 .fl
-<a id="page19" /><span class="smallcaps">Ralph Parker rubbed</span> his fingers across goggled eyes. It looked as though it had moved. He bent more closely over the fungus bed and twisted his head to cut out the annoying refractions. The thing was certainly out of alignment with the other four mutants.
+<a id="page19"></a><span class="smallcaps">Ralph Parker rubbed</span> his fingers across goggled eyes. It looked as though it had moved. He bent more closely over the fungus bed and twisted his head to cut out the annoying refractions. The thing was certainly out of alignment with the other four mutants.
 
 From the other side of the room Barkeley said, “What is it now? Another case of *Agaricus giganteus*?”
 
@@ -760,7 +760,7 @@ He held the cardboard in front of the pea-like object at a slight angle so that 
 
 “But what will it do for nitrogen? See any sign of roots?”
 
-<a id="page20" />“No-o-o; unless . . . There’s a tiny green line around its middle, almost as though it really were a pea. May be an atrophied or vestigial root. I hope it isn’t a fatal mutation.”
+<a id="page20"></a>“No-o-o; unless . . . There’s a tiny green line around its middle, almost as though it really were a pea. May be an atrophied or vestigial root. I hope it isn’t a fatal mutation.”
 
 “So do I,” said Barkeley devoutly. “If this thing lives, it’s going to be worth observing. Say, I have an idea. It seems to go for light, and your little green plume would indicate that it can use it. Why not build a special pen for it on the roof, where it can get sunlight?”
 
@@ -784,7 +784,7 @@ When they arrived at the roof, Barkeley began snatching handfuls of empty air wi
 
 “Well, I’ll be dumb-jiggered!” Ralph exclaimed as he saw the fungus shoot out a tentacle from its middle and sweep the fly into its equatorial pouch. “It’s insectivorous!”
 
-After that Ralph realized that its nitrogen supply was acquired in this way and he kept Barkeley busy supplying the fungus with insects and caterpillars. It seemed to have an insatiable appetite for them and it now began to have an odor of strongly ammoniacal character. From this fact Ralph concluded that it probably could not digest proteins like an animal; they were evidently merely split up by putrefaction in the pouch and the <a id="page21" />thing just soaked up the ammonia and other soluble compounds produced, just as a plant would.
+After that Ralph realized that its nitrogen supply was acquired in this way and he kept Barkeley busy supplying the fungus with insects and caterpillars. It seemed to have an insatiable appetite for them and it now began to have an odor of strongly ammoniacal character. From this fact Ralph concluded that it probably could not digest proteins like an animal; they were evidently merely split up by putrefaction in the pouch and the <a id="page21"></a>thing just soaked up the ammonia and other soluble compounds produced, just as a plant would.
 
 Every day Ralph measured its growth and, so far, he could see no reason to revise his startling prediction. It was now as big as the fruit of an egg plant and while its actual size was not alarming, its *rate* of growth was astonishing. And those central tentacles—
 
@@ -808,7 +808,7 @@ Before starting on Thursday, however, they loaded up the trough with meat scraps
 
 This was Ralph’s explanation. But he wasn’t at all sure it was right. There were so many things about this carnivorous fungus he didn’t as yet understand. It was mysterious. Yes, and a little alarming.
 
-The manager was a perfect host and ordinarily Ralph and Barkeley would have had a gloriously hectic time. But all the time while they were <a id="page22" />taking a dip, or playing tennis, or sipping iced tea on the cool terrace, they were thinking of the strange thing back there on the roof.
+The manager was a perfect host and ordinarily Ralph and Barkeley would have had a gloriously hectic time. But all the time while they were <a id="page22"></a>taking a dip, or playing tennis, or sipping iced tea on the cool terrace, they were thinking of the strange thing back there on the roof.
 
 “Will it never end?” Ralph thought wearily, as he and Barkeley endured the pleasures provided for them. They held out nobly until Sunday night. Then, after several hands of bridge, Ralph yawned and suggested that they had better turn in, as it was essential they get to the lab early next morning. He looked significantly at Barkeley, who took the hint and seconded the suggestion strongly.
 
@@ -844,7 +844,7 @@ Both knew well enough what that meant and they mounted the stairs quickly in sil
 
 “Well, it’s gone all right!” Barkeley exclaimed.
 
-“Yeah, of course,” replied Ralph, as he surveyed the wreck of the pen. <a id="page23" />“But how did it get the penthouse door open? And where in hell is the watchman?”
+“Yeah, of course,” replied Ralph, as he surveyed the wreck of the pen. <a id="page23"></a>“But how did it get the penthouse door open? And where in hell is the watchman?”
 
 “Shhh—! What was that?” Barkeley whispered.
 
@@ -876,7 +876,7 @@ When Barkeley came up from the lab, Ralph met him at the ground floor, watch in 
 
 “You jump in the car, Bark, and drive to the police station, while I wait for the ambulance. You’ve got a good chance of catching it if you sort of spiral out from the building—if this all happened at 4:30 it can’t be far away. And don’t tell the cop it’s a wild mushroom that’s escaped, because they’ll put you in a padded cell.”
 
-<a id="page24" />At the police station Barkeley found a sleepy desk-sergeant who wanted to write things on a large white sheet of paper, names, addresses and other “red tape.”
+<a id="page24"></a>At the police station Barkeley found a sleepy desk-sergeant who wanted to write things on a large white sheet of paper, names, addresses and other “red tape.”
 
 “My God, man!” Barkeley cried explosively. “Do you realize that thing’s loose on the street now? It may be crushing women and children to death right this minute!”
 
@@ -906,7 +906,7 @@ He strained his eyes and the next moment shouted to the driver:
 
 The little car bounced over the rough road as it shot ahead when the driver jammed his foot down on the gas. Leaning out the side, Barkeley was ready to jump when they got near enough.
 
-<a id="page25" />“Here!” Barkeley shouted. “Stop her here!”
+<a id="page25"></a>“Here!” Barkeley shouted. “Stop her here!”
 
 He leapt from the car and all three stood petrified for a moment by the ghastly spectacle they witnessed.
 
@@ -930,7 +930,7 @@ Would it hurl them to the ground and crunch out their lives too?
 
 Barkeley did not wait to see—
 
-Leaping into the scout car, he threw it into reverse and backed up to <a id="page26" />get a start. Then, putting it into first gear, he jammed down the accelerator and let the clutch in. For one sickening instant as the car plunged forward, the front wheels dug into the mud of the ditch and the rear wheels began to spin. The fungus still dangled the helpless policemen in the air but any minute it might dash them to the ground and roll them to death.
+Leaping into the scout car, he threw it into reverse and backed up to <a id="page26"></a>get a start. Then, putting it into first gear, he jammed down the accelerator and let the clutch in. For one sickening instant as the car plunged forward, the front wheels dug into the mud of the ditch and the rear wheels began to spin. The fungus still dangled the helpless policemen in the air but any minute it might dash them to the ground and roll them to death.
 
 Then the rear wheels began to take hold again. The car jerked forward up the banks of the ditch and through the fence opening—
 
@@ -958,7 +958,7 @@ Barkeley and the policemen told their exciting story while police reporters inte
 
 “No good!” exclaimed Ralph. “You ought to know from your experience policemen and guns are no good against that thing. We’ve got to wait for it to return and when it does I’m ready for it!”
 
-His remark was overheard by Chief of Police, Harry Parsons, who had <a id="page27" />listened with a fishy eye to Barkeley’s and the policemen’s tale. Ralph had gone over the Chief’s head in asking the Mayor to send the radio-warning and Harry Parsons was plenty sore. It was plain he thought the whole thing much ado about nothing.
+His remark was overheard by Chief of Police, Harry Parsons, who had <a id="page27"></a>listened with a fishy eye to Barkeley’s and the policemen’s tale. Ralph had gone over the Chief’s head in asking the Mayor to send the radio-warning and Harry Parsons was plenty sore. It was plain he thought the whole thing much ado about nothing.
 
 “Listen, Parker,” he said, with an undisguised sneer. “When the police department needs your help I’ll ask for it. Now get out of here and stay out or I’ll lock you up.”
 
@@ -1002,7 +1002,7 @@ He scribbled a chemical formula on a piece of paper and passed it over to Ralph.
 
 As he finished speaking, the man at the switchboard looked up.
 
-<a id="page28" />“McNamara just phoned,” he informed Ralph. “The Chief’s got men out with riot guns, going through the woods.”
+<a id="page28"></a>“McNamara just phoned,” he informed Ralph. “The Chief’s got men out with riot guns, going through the woods.”
 
 In view of the fact that the woods referred to consisted of a thin strip of grove dividing the farm lands from a newly developed residential section to the north of the town, this seemed particularly idiotic to Ralph.
 
@@ -1040,7 +1040,7 @@ As the long tentacles stretched out toward the little girl, Ralph heard the hoar
 
 “Aim at the head,” he called to the firemen. “That fan-like thing.” 
 
-<a id="page29" />Amazement was written on the faces of the policemen as they saw the stream of blue-black fluid hit the fan-like head.
+<a id="page29"></a>Amazement was written on the faces of the policemen as they saw the stream of blue-black fluid hit the fan-like head.
 
 Before their eyes, they saw it melt, dissolving in the dark liquid. And as it did so, the tentacles suddenly ceased their movement. The direction of the powerful stream was altered now at Ralph’s direction, attacking its middle, and gradually the whole thing melted like a lump of ice cream on a hot day, dwindling until there was nothing left but a pile of nauseous jelly.
 
@@ -1086,7 +1086,7 @@ and_be_merry
 .fl
 <span class="smallcaps">It was afternoon</span>. The walls of the room glared back the white sunlight, their smooth plaster coating concealing the rickety bones of the building. Through the barred window drifted miasmic vapors, laden with microscopic living things that could turn food to poison while one ate, bacteria that could find root in lungs or skin, and multiply, swarming through the blood.
 
-And yet it seemed to be a nice day. A smoky hint of burning leaves blurred the other odors into a pleasant autumn tang, and sunlight streaming in the windows reflected brightly from the white walls. The surface <a id="page30" />appearance of things was harmless enough. The knack of staying calm was to think only of the surface, never of the meaning, to try to ignore what could not be helped. After all, one cannot refuse to eat, one cannot refuse to breathe. There was nothing to be done.
+And yet it seemed to be a nice day. A smoky hint of burning leaves blurred the other odors into a pleasant autumn tang, and sunlight streaming in the windows reflected brightly from the white walls. The surface <a id="page30"></a>appearance of things was harmless enough. The knack of staying calm was to think only of the surface, never of the meaning, to try to ignore what could not be helped. After all, one cannot refuse to eat, one cannot refuse to breathe. There was nothing to be done.
 
 One of her feet had gone to sleep. She shifted her elbow to the other knee and leaned her chin in her hand again, feeling the blood prickling back into her toes. It was not good to sit on the edge of the bed too long without moving. It was not good to think too long. Thinking opened the gates to fear. She looked at her fingernails. They were pale, cyanotic. She had been breathing reluctantly, almost holding her breath. Fear is impractical. One cannot refuse to breathe.
 
@@ -1115,7 +1115,7 @@ Helen Berent was missing.
 
 In the corner cages the guinea pigs whistled and chirred for food, and the rabbits snuffled and tried to shove their pink noses through the grille. They looked gaunt. He fed them and refilled their water bottles automatically.
 
-There was something different about the laboratory. It was not the way he had left it. Naturally after five months of the stupendous deserts and mountains of Tibet any room seemed small and cramped and artificial, but there were other changes. The cot had been dragged away from the wall, towards the icebox. Beside the cot was a wastebasket and a small table that used to be in the living room. On top of the table were the telephone and the dictation recorder surrounded by hypodermics, small <a id="page31" />bottles cryptically labeled with a red pencil scrawl, and an alcohol jar with its swab of cotton still in it. Alec touched the cotton. It was dusty to his fingers, and completely dry.
+There was something different about the laboratory. It was not the way he had left it. Naturally after five months of the stupendous deserts and mountains of Tibet any room seemed small and cramped and artificial, but there were other changes. The cot had been dragged away from the wall, towards the icebox. Beside the cot was a wastebasket and a small table that used to be in the living room. On top of the table were the telephone and the dictation recorder surrounded by hypodermics, small <a id="page31"></a>bottles cryptically labeled with a red pencil scrawl, and an alcohol jar with its swab of cotton still in it. Alec touched the cotton. It was dusty to his fingers, and completely dry.
 
 The dictation recorder and the telephone had been oddly linked into one circuit with a timer clock, but the connections were open, and when he picked up the receiver the telephone buzzed as it should.
 
@@ -1144,7 +1144,7 @@ New York seems twice as hot and sticky now that the plane has taken you away. Ho
 What you forget is that besides being your wife, I am an endocrinologist, and an expert. If you can cheerfully expose me to cliffs, swamps, man-eating tigers and malarial mosquitoes, all in the name of Archeology, I have an even better right to stick hypodermics in myself in the name of Endocrinology.
 
 .thin
-You know my experiments in cell metabolism. Well naturally the <a id="page32" />next step in the investigation is to try something on myself to see how it works. But for ten years, ever since you caught me with that hypodermic and threw such a fit, I have given up the personal guinea pig habit so as to save you worry. Mosquitoes can beat hypos any day, but there is no use trying to argue with a husband.
+You know my experiments in cell metabolism. Well naturally the <a id="page32"></a>next step in the investigation is to try something on myself to see how it works. But for ten years, ever since you caught me with that hypodermic and threw such a fit, I have given up the personal guinea pig habit so as to save you worry. Mosquitoes can beat hypos any day, but there is no use trying to argue with a husband.
 
 .thin
 So I pretended to have broken one of the small phalanges of my foot instead. Much simpler.
@@ -1175,7 +1175,7 @@ After the letter there were just two voice records in envelopes. The oldest was 
 
 “It’s hard to organize my words. I’m not used to talking at a faceless dictaphone. A typewriter is more my style, but I can’t type lying down, and every time I try writing with a pen, I guess I get excited, and clutch too hard, and my finger bones start bending, and I have to stop and straighten them out. Bending one’s finger bones is no fun. The rubbery feel of them bothers me, and if I get scared enough, the adrenaline will upset my whole endocrine balance and set me back a week’s work.
 
-“Let’s see: Introduction. Official purpose of experiment—to investigate the condition of old age. Aging is a progressive failure of anabolism. Old age is a disease. No one has ever liked growing old, so when you write <a id="page33" />this into beautiful prose you can call it—’The Age-Old Old-Age problem.’
+“Let’s see: Introduction. Official purpose of experiment—to investigate the condition of old age. Aging is a progressive failure of anabolism. Old age is a disease. No one has ever liked growing old, so when you write <a id="page33"></a>this into beautiful prose you can call it—‘The Age-Old Old-Age problem.’
 
 “Nowadays there is no evolutionary reason why we should be built to get old. Since we are learning animals, longevity is a survival factor. It should be an easy conquest, considering that each cell is equipped to duplicate itself and leave a couple of young successor cells to carry on the good work. The trouble is, some of them just *don’t*. Some tissues brace themselves to hang on fifty years, and you have to get along with the same deteriorating cells until death do you part.
 
@@ -1197,7 +1197,7 @@ After the letter there were just two voice records in envelopes. The oldest was 
 
 “This winter I bred a special strain of mold from some hints I had found in the wartime research reports on the penicillia. The mold makes an art of carrying on most of the processes of life outside of itself. Digestion and even most of the resynthesis of assimilation is finished before the food touches the plant. Its roots secrete enzymes that attack protein, dismantle it neatly down to small soluble molecules, and leave them linked to catalytic hooks, ready to be reassembled like the parts of a prefabricated house.
 
-<a id="page34" />“The food below the mold becomes a pool. The mold plants draw the liquid up through their roots, give it the last touch that converts it to protoplasm, provide it with nucleus and throw it up in a high waving fur of sporangia.
+<a id="page34"></a>“The food below the mold becomes a pool. The mold plants draw the liquid up through their roots, give it the last touch that converts it to protoplasm, provide it with nucleus and throw it up in a high waving fur of sporangia.
 
 “But that liquid is magic. It could become the protoplasm of any creature with the same ease and speed. It could be put into the bloodstream and be as harmless as the normal rough aminos, and yet provide for an almost instantaneous regrowth of missing flesh, a regrowth complete enough, I hope, to allow the drastic destruction and replacement I need.
 
@@ -1211,7 +1211,7 @@ After the letter there were just two voice records in envelopes. The oldest was 
 
 “Williams is the same irresponsible old goat he always was. There was an ancient patient dying of everything in the book, including a gangrenous leg. Williams shot the whole tube of juice into the leg at once, just to see what would happen. Of course it made a sloppy mess that he had to clean up himself. It served him right. He said that the surprise simply turned his stomach, but the stuff fixed the gangrene all right, just as I said it would. It was as close and clean as a surgical amputation. Nevertheless he came back with what was left of the sample and was glad to be rid of it. He guessed it to be a super catalyst, somehow trained to be selective, and he wanted to get rid of it before it forgot its training.
 
-“When I asked about the old patient later, they said that he woke up <a id="page35" />very hungry, and demanded a steak, so they satisfied him with intravenous amino acids, and he lived five days longer than expected.
+“When I asked about the old patient later, they said that he woke up <a id="page35"></a>very hungry, and demanded a steak, so they satisfied him with intravenous amino acids, and he lived five days longer than expected.
 
 “That was not a conclusive check, but it was enough. I labeled the juice ‘H’ for the acid ion. ‘H’ seemed a good name somehow.
 
@@ -1237,7 +1237,7 @@ Helen said cheerfully:
 
 “Hello, Alec. This is a week later. I took a chance today and walked. Flat on my back again now, just a bit winded, but unbowed.
 
-“Remember the time the obelisk fell on me? They set my arm badly, <a id="page36" />and it healed crooked with a big bump in the bones where the broken ends knitted. That bump made a good test to check the amount of chromosome control in this replacement business. If it approaches true regeneration, the bump should be noticeably reduced, and the knitting truer, to conform better to the gene blueprint of how an arm should be.
+“Remember the time the obelisk fell on me? They set my arm badly, <a id="page36"></a>and it healed crooked with a big bump in the bones where the broken ends knitted. That bump made a good test to check the amount of chromosome control in this replacement business. If it approaches true regeneration, the bump should be noticeably reduced, and the knitting truer, to conform better to the gene blueprint of how an arm should be.
 
 “The minute I thought of that test I had to try it. Risking flattened arches I got up and took the elevator down to the second floor office of Dr. Stanton, and walked right through an anteroom of waiting patients to the consulting room, where I promptly lay down on his examination table.
 
@@ -1259,7 +1259,7 @@ Helen said cheerfully:
 
 “This means that cells retain wider gene blueprints than they need. And they just need a little encouragement to rebuild injuries according to specifications. Regeneration must be an unused potential of the body. I don’t see why. We can’t evolve *unused* abilities. Natural selection only works in life and death trials—probably evolution had no part in this. It is just a lucky break from being fetal apes, a hang-over bit of arrested development.
 
-“I wonder how wide a blueprint each cell retains. Can a hand sprout <a id="page37" />new fingers, a wrist a new hand, a shoulder a new arm? Where does the control stop?
+“I wonder how wide a blueprint each cell retains. Can a hand sprout <a id="page37"></a>new fingers, a wrist a new hand, a shoulder a new arm? Where does the control stop?
 
 “The problem is a natural for the data I am getting now. Next winter when I am through with this silly rejuvenation business I’ll get down to some solid work on regeneration, and try sprouting new arms on amputees. Maybe we can pry a grant from the Government, through that military bureau for the design of artificial limbs. After all, new legs would be the artificial limbs to end all artificial limbs.
 
@@ -1285,7 +1285,7 @@ Helen started speaking without any introduction, her voice clearer and more dist
 
 “If I am talking disjointedly it is because I am trying hard not to get to the point. The point is too big to be said easily.
 
-“Of course you know that I started this experimenting just to check my theoretical understanding of cell metabolism. Even the best available theory is sketchy, and my own guesses are doubtful and tentative. I never could be sure whether a patient recovered because of my treatment, in <a id="page38" />spite of my treatment—or just reacted psychosomatically to the size of my consultant fee.
+“Of course you know that I started this experimenting just to check my theoretical understanding of cell metabolism. Even the best available theory is sketchy, and my own guesses are doubtful and tentative. I never could be sure whether a patient recovered because of my treatment, in <a id="page38"></a>spite of my treatment—or just reacted psychosomatically to the size of my consultant fee.
 
 “The best way to correct faulty theory is to carry it to its logical absurdity, and then to use the silliness as a clue to the initial fault.
 
@@ -1311,7 +1311,7 @@ Helen started speaking without any introduction, her voice clearer and more dist
 
 “But meanwhile, what if one of our friends happens to see me on the street looking like eighteen years old? What am I supposed to say?
 
-“It is hard to be practical, darling. My imagination keeps galloping off <a id="page39" />in all directions. Did you know your hair is getting thin in back? Another two years with that crew cut and you would have begun to look like a monk.
+“It is hard to be practical, darling. My imagination keeps galloping off <a id="page39"></a>in all directions. Did you know your hair is getting thin in back? Another two years with that crew cut and you would have begun to look like a monk.
 
 “I know, I know, you’ll tell me it is not fair for you to be a juvenile when every one else is gray, but what is fair? To be fair at all everyone will have to have the treatment available free, for *nothing*. And I mean *everyone*. We can leave it to an economist to worry out how. Meanwhile we will have to change our names and move to California. You don’t want people to recognize you, and wonder who I am, do you? You don’t want to go around looking twice as old as your wife and having people calling you a cradle snatcher, now do you?
 
@@ -1329,7 +1329,7 @@ Helen started speaking without any introduction, her voice clearer and more dist
 
 (There was a silence, and then a shaky laugh.)
 
-“I forgot. I said, ‘Take us for example,’ as if we weren’t examples <a id="page40" />already. Research is supposed to be for other people. This is for us. It is a shock. Funny—funny how it keeps taking me by surprise.
+“I forgot. I said, ‘Take us for example,’ as if we weren’t examples <a id="page40"></a>already. Research is supposed to be for other people. This is for us. It is a shock. Funny—funny how it keeps taking me by surprise.
 
 “It shouldn’t make that much difference. After all one lifetime is like another. We’ll be the same people on the same job—with more time. Time enough to see the sequoias grow, and watch the ripening of the race. A long time.
 
@@ -1349,7 +1349,7 @@ On the bedroom vanity table there was a tablet of white paper, and beside it an 
 
 It began “Dear Alec” and then there were words crossed and blotted out. “Dear Alec” was written again halfway down the sheet, and the letters absently embroidered into elaborate script. Under it were a few doodles, and then a clear surrealistic sketch of a wisdom tooth marked with neat dental work, lying on its side in the foreground of a desert. Subscribed was the title “TIME”, and beside it was written critically, “Derivative: The lone and level sands stretch far away.” Doodles and vague figures and faces covered the bottom of the page and extended over the next page. In the midst of them was written the single stark thought “There is something wrong.”
 
-That was all. Numbly Alec folded the two sheets and put them into the envelope of the record. A tooth and a triangle. It should have been funny, but he could not laugh. He took the record out and considered it. <a id="page41" />There was another concentric ribbon of sound on the face of the disk. Helen had used it again, but the needle had balked at a narrow blank line where she had restarted the recorder and placed the stylus a little too far in.
+That was all. Numbly Alec folded the two sheets and put them into the envelope of the record. A tooth and a triangle. It should have been funny, but he could not laugh. He took the record out and considered it. <a id="page41"></a>There was another concentric ribbon of sound on the face of the disk. Helen had used it again, but the needle had balked at a narrow blank line where she had restarted the recorder and placed the stylus a little too far in.
 
 He put the record back on the turntable and placed the needle by hand.
 
@@ -1371,7 +1371,7 @@ He put the record back on the turntable and placed the needle by hand.
 
 “I had better go to bed now and see if I can get some sleep.”
 
-Automatically Alec took the record off and slid it back into its envelope. The penciled triangle caught his eye, and his hands slowed and stopped. For a long time he looked at it without moving—the pyramids, the tombs of kings. An ancient religion that taught that one of a man’s souls lived in his mummy, a ghostly spark that vanished if the human form was lost. A whisper of immortality on earth. Cheops, spending the <a id="page42" />piled treasures of his kingdom and the helpless lives of slaves merely for a tomb to shield his corpse, building a pitiful mountain of rock to mock his name down the centuries. Hope—and fear.
+Automatically Alec took the record off and slid it back into its envelope. The penciled triangle caught his eye, and his hands slowed and stopped. For a long time he looked at it without moving—the pyramids, the tombs of kings. An ancient religion that taught that one of a man’s souls lived in his mummy, a ghostly spark that vanished if the human form was lost. A whisper of immortality on earth. Cheops, spending the <a id="page42"></a>piled treasures of his kingdom and the helpless lives of slaves merely for a tomb to shield his corpse, building a pitiful mountain of rock to mock his name down the centuries. Hope—and fear.
 
 There are wells of madness in us never tapped.
 
@@ -1402,7 +1402,7 @@ Alec interrupted with a slight edge to his voice.
 
 “Drugs,” said Alec coldly. “I suppose you have been psychoanalyzing her, trying to trace her trouble back to some time when her mother slapped her with a lollypop, eh? Or shock treatment perhaps, burning out the powers of imagination, eh?”
 
-The young psychiatrist let his annoyance show. “We know our jobs, sir. Sedatives and analysis, without them she would be screaming the roof off. She’s too suspicious to consciously confide her warp to us, but under scopolamine she seems to think she is a middle-aged woman. How rational is *that?*” With an effort he regained his professional blandness. “She <a id="page43" />has not said much so far, but we expect to learn more after the next treatment. Of course being told her family history will help us immeasurably. We would like to meet her father and mother.”
+The young psychiatrist let his annoyance show. “We know our jobs, sir. Sedatives and analysis, without them she would be screaming the roof off. She’s too suspicious to consciously confide her warp to us, but under scopolamine she seems to think she is a middle-aged woman. How rational is *that?*” With an effort he regained his professional blandness. “She <a id="page43"></a>has not said much so far, but we expect to learn more after the next treatment. Of course being told her family history will help us immeasurably. We would like to meet her father and mother.”
 
 “I’ll do everything in my power to help,” Alec replied. “Where there is life there is hope.” He laughed harshly, on a note that drew a keen professional glance from the doctor. The young man put his hand to the knob, his face bland.
 
@@ -1436,7 +1436,7 @@ Alec swung his clenched fist into the babbling white face. The jolt on his knuck
 
 “Helen,” Alec called clearly, “Helen, you are dying. You have cancer.”
 
-<a id="page44" />She answered only with a wordless animal whimper. Alec looked away. The gleaming white walls began to lean at crazy angles. He shut his eyes and thought of darkness and silence. Presently the whimpering stopped. A voice faltered: “No, I am never going to d—No, I am not.”
+<a id="page44"></a>She answered only with a wordless animal whimper. Alec looked away. The gleaming white walls began to lean at crazy angles. He shut his eyes and thought of darkness and silence. Presently the whimpering stopped. A voice faltered: “No, I am never going to d—No, I am not.”
 
 “Yes,” he said firmly, “you are.” The darkness ebbed. Alec opened his eyes. Helen had turned around and was watching him, a line of puzzlement on her forehead. “Really?” she asked childishly.
 
@@ -1469,7 +1469,7 @@ And now there was no space or time separating them and she was warm and alive in
 He could hear the doctor padding up the hall with a squad of husky attendants, but he didn’t care. Helen was back.
 
 .fl.thin
-<a id="page45" />*From too much love of living*
+<a id="page45"></a>*From too much love of living*
 *From hope and fear set free*
 *We thank with brief thanksgiving*
 *Whatever gods may be*
@@ -1502,7 +1502,7 @@ Silas was a keen student of biology besides an expert beekeeper. He had tried al
 
 Although he had achieved commercial success, he still found the experimental side most fascinating, especially with regard to artificial fertilization of drone eggs—a comparatively simple matter, only requiring a little care. His greatest ambition was to cross-breed different species and even different genera. From his studies he found out that the freaks exhibited in side shows were not crosses between dog and rabbit or cat and dog, as advertised, such things being impossible, owing, it is thought, to chemical differences in the life germs.
 
-Every beekeeper knows that the queen bee lays fertile or unfertile eggs at will. One mating is sufficient for life, and after it the queen can lay a million or more fertile eggs at the rate of as many as two thousand a day in summer. The fertile eggs become females, either workers or queens, depending on how they are fed, while the unfertile eggs hatch out into drones, which are the big, clumsy, stingless males. For the most part they are useless, for they require the labor of five workers to keep them fed, and only a very few ever perform the services for which they were created. <a id="page46" />Nature is very bounteous when it comes to reproduction, but seems to desert her children once they are safely ushered into this wicked world.
+Every beekeeper knows that the queen bee lays fertile or unfertile eggs at will. One mating is sufficient for life, and after it the queen can lay a million or more fertile eggs at the rate of as many as two thousand a day in summer. The fertile eggs become females, either workers or queens, depending on how they are fed, while the unfertile eggs hatch out into drones, which are the big, clumsy, stingless males. For the most part they are useless, for they require the labor of five workers to keep them fed, and only a very few ever perform the services for which they were created. <a id="page46"></a>Nature is very bounteous when it comes to reproduction, but seems to desert her children once they are safely ushered into this wicked world.
 
 All might have gone well if someone had not sent Silas Donaghy a queen bee from the wilds of Borneo. After careful examination, he introduced it to one of his hives which he had just deprived of its own queen. In a month’s time the new brood had hatched and were on the wing; pretty bees they were with a red tuft on the abdomen and long, graceful bodies with strong wings. Soon the honey began to come in and pile up on that hive, which was mounted on a weighing scale. Up and up crept the weight until Silas saw that he had something as far beyond his own strain as his own were above the ordinary black bee. In his enthusiasm for these new and beautiful creatures, he overlooked the source of their honey. Not alone did they gather from the flowers but from every plant that had sweet juice in its stems or leaves, and they did not hesitate to enter other hives and rob them of their stores. In fact, wherever there was a sign of sugar, they seemed to find it and carry it off. When that hive had piled up a thousand pounds of honey, Silas took eggs from it and put them in every hive he had. Risking everything, he bought extra hives and equipment and raised five thousand of the new queens, which he sold for five dollars each. Soon his mail was flooded with letters of two kinds: one lot praising his queens as the most wonderful honey gatherers in the world, the other abusing him for scattering a race of robbers that were ruining crops and cleaning out all other hives within a radius of five miles.
 
@@ -1512,7 +1512,7 @@ By means of influence at Washington, and without consulting the Bureau of Entomo
 
 It was with an ordinary wasp or yellow jacket that he succeeded in producing a creature that soon turned the continent upside down.
 
-Under his super-microscope he was looking at an unfertile egg of a Borneo queen. Something buzzed into the room and flew around the microscope, making a breeze that threatened to blow away the delicate egg from its glass slide. Impatiently he put out his hand and to his surprise caught something between his fingers. It was a drone wasp and he had partly crushed it. An idea suddenly struck him; he took a fine camel’s-hair brush and touched it to the fluid containing the microscopic spermatozoa or life germs exuding from the dead wasp. With infinite care he applied the brush to the large end of the tiny, cucumber-shaped egg on <a id="page47" />the stage of the microscope. Presently he saw several minute, eel-like creatures burrowing into the egg. One outswam the others; its long tail was replaced by protoplasmic radiations and it united with the female pronucleus. With a tense look, the experimenter sat on with his eye rigidly glued to the microscope.
+Under his super-microscope he was looking at an unfertile egg of a Borneo queen. Something buzzed into the room and flew around the microscope, making a breeze that threatened to blow away the delicate egg from its glass slide. Impatiently he put out his hand and to his surprise caught something between his fingers. It was a drone wasp and he had partly crushed it. An idea suddenly struck him; he took a fine camel’s-hair brush and touched it to the fluid containing the microscopic spermatozoa or life germs exuding from the dead wasp. With infinite care he applied the brush to the large end of the tiny, cucumber-shaped egg on <a id="page47"></a>the stage of the microscope. Presently he saw several minute, eel-like creatures burrowing into the egg. One outswam the others; its long tail was replaced by protoplasmic radiations and it united with the female pronucleus. With a tense look, the experimenter sat on with his eye rigidly glued to the microscope.
 
 Had he succeeded? Would cleavage take place? He was called to lunch, but the call went unheeded. At last the pronucleus elongated, became narrow in the middle and finally split into two.
 
@@ -1536,7 +1536,7 @@ It was a month or so later that young Silas came running into his father’s stu
 
 “Well, Father, it’s enormous, anyway.”
 
-When Silas, senior, went down to investigate he found his son’s description not in the least exaggerated. If anything, the size was <a id="page48" />underestimated. There, to his astonishment, hung the largest wasp’s nest he had ever seen or heard about. The insects going in and out seemed different from the ordinary yellow jackets. Walking over to investigate, he received a sting that temporarily knocked him out. He was well inoculated to bee stings and they hardly affected him, but this was something quite different. Some way or other he reached the house and collapsed on the door-step.
+When Silas, senior, went down to investigate he found his son’s description not in the least exaggerated. If anything, the size was <a id="page48"></a>underestimated. There, to his astonishment, hung the largest wasp’s nest he had ever seen or heard about. The insects going in and out seemed different from the ordinary yellow jackets. Walking over to investigate, he received a sting that temporarily knocked him out. He was well inoculated to bee stings and they hardly affected him, but this was something quite different. Some way or other he reached the house and collapsed on the door-step.
 
 It was three days before he was about again, feeling very shaky on his legs. He did not lack courage, for he took a butterfly net and veil and went down to see how the new insects were getting along. The nest was bigger still and the numbers of bees coming in and out had greatly increased. He managed to capture one before he was chased home, and a sting on the hand, though very painful, did not incapacitate him so badly as the first had done.
 
@@ -1555,7 +1555,7 @@ It was getting late in the season and the new strain of insects did not make muc
 
 Early the next spring the country papers began to complain of the prevalence of deaths from bee or wasp stings. Every year some people die of stings, but now the number was greatly increased. Animals also were frequently found dead without apparent reason. Many people got stung and recovered after a week in bed.
 
-In the cities these constant accounts from the country became a sort of joke. The words “stung,” “sting” and “stings” were used on every <a id="page49" />occasion, in season and out. When a man was away from work without permission, instead of saying he was burying his grandmother he said he had been laid up with a bee sting.
+In the cities these constant accounts from the country became a sort of joke. The words “stung,” “sting” and “stings” were used on every <a id="page49"></a>occasion, in season and out. When a man was away from work without permission, instead of saying he was burying his grandmother he said he had been laid up with a bee sting.
 
 At last official notice was taken of the new menace and they were recognized as being descended from the famous Borneo queens. The bees from Borneo were now discussed in every state in the Union. The cities were still joking, but the country people were getting desperate. Many had sold out for what they could get and had moved to parts not yet infested with the new pest. Those that remained wore special clothes, had all doors and windows carefully screened, and took every precaution not to let the insects into the house. It was soon discovered that even the chimneys had to be covered when fires were not burning. The new insects had to have sugar as well as insect or flesh diet, but they preferred to get their sweets in any other way rather than from the flowers. All beehives were quickly robbed and the bees killed off. Soon it was realized that there would be no fruit crop in many districts, for even if pickers could be found who would run the risk of being stung, the insects were always ahead of them devouring the fruit as soon as ripe.
 
@@ -1565,7 +1565,7 @@ All the leading scientists and doctors were working hard to devise a serum or an
 
 A dreadful catastrophe raised the menace of the bees to an importance exceeding everything else.
 
-A trainload of molasses was entering a suburb of a great city where the bees had obtained quite a foothold. The engineer was stung in the face and staggered back into the arms of the fireman. A lurch and both fell out on the track. On rushed the heavy train with throttle open. Soon it <a id="page50" />entered the yards at great speed, jumped the switches and collided with an outgoing passenger train. Sounds of rending steel and splintering wood filled the air. Roaring, hissing steam drowned the cries of the injured. Over track and wreckage spread a turgid mass of strong-smelling molasses.
+A trainload of molasses was entering a suburb of a great city where the bees had obtained quite a foothold. The engineer was stung in the face and staggered back into the arms of the fireman. A lurch and both fell out on the track. On rushed the heavy train with throttle open. Soon it <a id="page50"></a>entered the yards at great speed, jumped the switches and collided with an outgoing passenger train. Sounds of rending steel and splintering wood filled the air. Roaring, hissing steam drowned the cries of the injured. Over track and wreckage spread a turgid mass of strong-smelling molasses.
 
 Before the work of rescue was half completed the air was swarming with millions of buzzing insects. Doctors, nurses, railway workers, policemen and ambulance drivers were stung into insensibility and death. To complete the awful drama some well-intentioned persons bravely started smudge fires, hoping to smoke away the bees. Now fire was added and the flames licked through the seething, treacly mass, converting it into a holocaust such as had not been witnessed since the days of the Great War. Five hundred persons lost their lives through accident, fire and stings. Thirty or forty casualties, at the most, would have been the total if it had not been for the bees.
 
@@ -1577,7 +1577,7 @@ The national capital proved a specially happy hunting ground for the bees. The p
 
 Many new industries sprang into being, for anything advertised to combat the pests found a ready sale. Traps of every size, shape and description were sold; many of them more ingenious to look at than practical in use. Poison baits were sold and used by the ton, many harmless animals and not a few children fell victims to their use.
 
-In spite of everything the pests went on increasing in numbers until the country seemed on the verge of bankruptcy. When farm mortgages, considered so safe, fell due, it was not worth while foreclosing them, for the land was useless. The new insects did not pollinate the fruit, but they destroyed the insects that did. Farm produce rose to unheard-of prices. Passenger traffic was reduced to a minimum, for nobody traveled who <a id="page51" />could possibly avoid it. Excursions and pleasure trips seemed to be a thing of the past. Even free insurance against stings did not stimulate travel, for no one seemed keen on being stung, however big the compensation to their heirs!
+In spite of everything the pests went on increasing in numbers until the country seemed on the verge of bankruptcy. When farm mortgages, considered so safe, fell due, it was not worth while foreclosing them, for the land was useless. The new insects did not pollinate the fruit, but they destroyed the insects that did. Farm produce rose to unheard-of prices. Passenger traffic was reduced to a minimum, for nobody traveled who <a id="page51"></a>could possibly avoid it. Excursions and pleasure trips seemed to be a thing of the past. Even free insurance against stings did not stimulate travel, for no one seemed keen on being stung, however big the compensation to their heirs!
 
 When fruit reached a certain price, large syndicates bought up fertile stretches for almost nothing and screened them in at enormous cost. In these enclosures the most intensive culture known was practiced with very profitable results. Not alone were there gardeners, but numerous guards patrolled the high framework with shotguns charged with salt ready to shoot any bee that should find its way in. Common bees had to be introduced from great distances for pollination purposes.
 
@@ -1586,7 +1586,7 @@ Silas Donaghy gibbered and raved in the state asylum; when he saw anyone stung h
 
 In his sane moments he begged for his beloved microscope and experimental equipment. At last, to humor him and incidentally save themselves unlimited trouble, they gave him a little hut in the grounds where he could do as he liked so long as he did not annoy anyone. The first thing he did was to tear off all the screen wire and let the bees have free access to his living and sleeping rooms. He even let them share his meals and they sat in rows on the edge of his plate. It wasn’t long before there was a nest right above his bed; it remained there undisturbed, for no one went near his little abode. The official bee swatters kept clear of Silas, for they had their dignity to uphold and Silas made fun of their bee-tight costumes and elaborate equipment. He could kill more bees in a day, if he wanted to, than they could in a week.
 
-The Government was still busy working out methods to control the plague. One that seemed to promise some success was the introduction of a large fly belonging to the hawk-like family that prey on honey bees, catching them on the wing and tearing them asunder to feed on the <a id="page52" />sweet juices within. These flies were bred in great numbers and distributed over the country. Spiders and bee-eating birds were also extensively tried out.
+The Government was still busy working out methods to control the plague. One that seemed to promise some success was the introduction of a large fly belonging to the hawk-like family that prey on honey bees, catching them on the wing and tearing them asunder to feed on the <a id="page52"></a>sweet juices within. These flies were bred in great numbers and distributed over the country. Spiders and bee-eating birds were also extensively tried out.
 
 With the first days of autumn the nation breathed more freely, for the Borneo bees were even more sensitive to cold than the ordinary hive bees. So great was the relief that all the activities of summer began to take place in the winter. People went visiting and the railways ran excursions. Such is the spirit of the people that they quickly forget their troubles and trust that the past will bury its past. But the entomologists of the country knew and trembled at the thought of spring when the fine weather would entice from their wintering places thousands and millions of queens that would quickly construct nests and raise broods that would far exceed anything that had yet gone before. A bounty of ten cents a queen was offered and thousands of people collected the dormant insects from their hiding places. Special instructors visited all the schools, telling of the dangers that awaited them if the queens were not destroyed now.
 
@@ -1600,7 +1600,7 @@ The State Lunatic Asylum collapsed with all the rest of society and patients wan
 
 Silas was undecided what to do at first. Then he thought it would be a good plan to put the screen wire back on his shack. The bees objected to the hammering, so he waited until night and did it then. He was rather disappointed at having to destroy the nest inside, but it could not be helped. Several visits to the storeroom of the asylum yielded all the food he needed. For a few days he remained in solitude, then he packed his beloved microscope, put on a light bee veil and started home over the deserted roads. He was careful not to annoy the insects in any way. He never batted at them or made quick, jerky movements and he avoided going near their nests. He took it very easy so that he would not perspire, for bees hate the smell of sweat.
 
-<a id="page53" />Sad sights met his gaze as he trudged along. The whitened bones of cows and horses and smaller animals littered the fields, for the insects picked their victims clean, requiring as they did a partly animal diet like ordinary wasps. A disabled truck stood by the roadside and sitting in the driver’s seat was a grim skeleton. Further on a cheap touring car lay on its side and four skeletons, two large and two small, told the sad tale of a family wiped out in a few minutes. These sights did not seem to affect Silas at all; he was more interested in the nests that hung from every tree and telegraph pole and from the gables and eaves of houses and barns. Once he was overtaken by an armored and screened military ambulance. He refused their aid and they hurried on, the wheels crushing a bee at every turn. A crushed bee is smelled by the other bees and they are immediately on the warpath, so Silas had to leave the road and take to the fields.
+<a id="page53"></a>Sad sights met his gaze as he trudged along. The whitened bones of cows and horses and smaller animals littered the fields, for the insects picked their victims clean, requiring as they did a partly animal diet like ordinary wasps. A disabled truck stood by the roadside and sitting in the driver’s seat was a grim skeleton. Further on a cheap touring car lay on its side and four skeletons, two large and two small, told the sad tale of a family wiped out in a few minutes. These sights did not seem to affect Silas at all; he was more interested in the nests that hung from every tree and telegraph pole and from the gables and eaves of houses and barns. Once he was overtaken by an armored and screened military ambulance. He refused their aid and they hurried on, the wheels crushing a bee at every turn. A crushed bee is smelled by the other bees and they are immediately on the warpath, so Silas had to leave the road and take to the fields.
 
 When he reached home he found his wife alone in the well-screened house. She had been ostracized by all the neighbors long before they had left, and but for Silas’ letters of instruction, she could not have carried on single-handed. Somehow she had expected Silas. He entered by the cellar steps and slipped through so dexterously that only seven bees got in with him. They flew to a window, where he quickly killed them, for Mrs. Donaghy, strange to say, had never been stung. He took off his outer-clothing and found five more. Disposing of these, he went upstairs and carried his microscope to the study, where he carefully unpacked it and put a glass cover over it. He fussed about the study in an absent-minded way until Mrs. Donaghy called him to supper. Sitting down, he looked at the place where little Silas used to sit.
 
@@ -1620,7 +1620,7 @@ Silas collapsed on the table. Covering his face with his hands, great sobs wrack
 
 Presently he was in his study again, looking at everything with a new light in his eyes. He was alert and methodical now, and there was a set appearance about his jaw that had not been there for a long, long while.
 
-Taking the plug out of the keyhole, he waited till a bee came in and dexterously catching it by the wings, brought it to his study. His tired eyes were bright now and he appeared to be looking at something he had never seen before. Frequently he came to the living-room to ask his wife <a id="page54" />questions about what had happened in the last year or so. He seemed appalled, but a glance from any window verified all she said.
+Taking the plug out of the keyhole, he waited till a bee came in and dexterously catching it by the wings, brought it to his study. His tired eyes were bright now and he appeared to be looking at something he had never seen before. Frequently he came to the living-room to ask his wife <a id="page54"></a>questions about what had happened in the last year or so. He seemed appalled, but a glance from any window verified all she said.
 
 That night he visited a deep bee cellar constructed underground where he used to winter some of his colonies. He found that it had been used as an ice house while he had been away. Seeing an old hive in the corner, he went over and lifted the lid. To his utter astonishment a faint buzz greeted him that was quite different from the high note of the all-pervading pest outside. Here was the remnant of a colony of honey bees that had been forgotten. How could they have survived all this time? He didn’t know, unless it was the ice making a continuous winter for two years. Shouldering the hive, he carried it out and placed it in a little screened chicken yard where Mrs. Donaghy had endeavored to raise a few vegetables. Next morning the survivors were buzzing about getting their bearings, though there wasn’t much fear of their straying very far in the little enclosure.
 
@@ -1634,7 +1634,7 @@ Setting to work in his little enclosure, he bred drones in large numbers and lib
 
 In a day or so he was sending the drones off on the wind by the dozen together, hoping that they would seek out the young queens wherever they went and father a new race of harmless bees that would die out entirely in the winter.
 
-In a month he noticed young queens without the familiar red tuft on their tails. Capturing a few, he put them in his enclosure and fed them carefully, even opening a precious tin of meat to help them along; but they did not respond and some died. They were incapable of living alone. However, those put into nests flourished and outdid their vicious half-sister. It was a treat to see the new drones on the wing rushing about in <a id="page55" />their wild search for virgin queens. The workers of the new breed had barbed stings and died on using them. It was not very painful either.
+In a month he noticed young queens without the familiar red tuft on their tails. Capturing a few, he put them in his enclosure and fed them carefully, even opening a precious tin of meat to help them along; but they did not respond and some died. They were incapable of living alone. However, those put into nests flourished and outdid their vicious half-sister. It was a treat to see the new drones on the wing rushing about in <a id="page55"></a>their wild search for virgin queens. The workers of the new breed had barbed stings and died on using them. It was not very painful either.
 
 Every day now Silas was in his garden getting things to rights, planting and harvesting. He smiled now at the millions of bees, for they were all different from the old race that was quickly dying off.
 
@@ -1663,7 +1663,7 @@ She shouldn’t have been in such a hurry to turn the heat off so early in March
 
 As a matter of fact, one could well wonder what she was doing using such a rag anyway. Polishing furniture doesn’t require a clean rag to start with, certainly not the rag you stick into the furniture polish, that’s going to be greasy anyway—but she didn’t have to use that particular rag. The one that had so much dried blood on it from the meat that had been lying on it in the kitchen.
 
-On top of that, it is probable that she had spit into the filthy thing, too. Mrs. Larch was no prize package. Gross, dull, unkempt, widowed and careless, she fitted into the house—one of innumerable other brownstone fronts in the lower sixties of New York. Houses that in former days, fifty or sixty years ago, were considered the height of fashion and the <a id="page55" />residences of the well-to-do, now reduced to dingy rooming places for all manner of itinerants, lonely people with no hope in life other than dreary jobs, or an occasional young and confused person from the hinterland seeking fame and fortune in a city which rarely grants it.
+On top of that, it is probable that she had spit into the filthy thing, too. Mrs. Larch was no prize package. Gross, dull, unkempt, widowed and careless, she fitted into the house—one of innumerable other brownstone fronts in the lower sixties of New York. Houses that in former days, fifty or sixty years ago, were considered the height of fashion and the <a id="page56"></a>residences of the well-to-do, now reduced to dingy rooming places for all manner of itinerants, lonely people with no hope in life other than dreary jobs, or an occasional young and confused person from the hinterland seeking fame and fortune in a city which rarely grants it.
 
 So it was not particularly odd that when she accidentally dropped the filthy old rag behind the radiator in the room on the third floor front late in November, she had simply left it there and forgotten to pick it up.
 
@@ -1679,7 +1679,7 @@ Which is why it probably would have been all right if spring had never come. Bec
 
 Anyway Skelty was found dead in bed the next morning. Mrs. Larch knocked on his door when he failed to come down to breakfast and when he hadn’t answered, she turned the knob and went in. He was lying in bed, blue and cold, and he had been smothered in his sleep.
 
-<a id="page57" />There was quite a to-do about the whole business but nothing came of it. A few stupid detectives blundered around the room, asked silly questions, made a few notes, and then left the matter to the coroner and the morgue. Skelty was a nobody, no one cared whether he lived or died, he had no enemies and no friends, there were no suspicious visitors, and he had probably smothered accidentally in the blankets. Of course the body was unusually cold when Mrs. Larch found it, as if the heat had been sucked out of him, but who notices a thing like that? They also discounted the grease smudge on the top sheet, the grease stains on the floor, and the slime on his face. Probably some grease he might have been using for some imagined skin trouble, though Mrs. Larch had not heard of his doing so. In any case, no one really cared.
+<a id="page57"></a>There was quite a to-do about the whole business but nothing came of it. A few stupid detectives blundered around the room, asked silly questions, made a few notes, and then left the matter to the coroner and the morgue. Skelty was a nobody, no one cared whether he lived or died, he had no enemies and no friends, there were no suspicious visitors, and he had probably smothered accidentally in the blankets. Of course the body was unusually cold when Mrs. Larch found it, as if the heat had been sucked out of him, but who notices a thing like that? They also discounted the grease smudge on the top sheet, the grease stains on the floor, and the slime on his face. Probably some grease he might have been using for some imagined skin trouble, though Mrs. Larch had not heard of his doing so. In any case, no one really cared.
 
 Mrs. Larch wore black for a day and then advertised in the papers. She made a perfunctory job of cleaning the room. Skelty’s possessions were taken away by a drab sister-in-law from Brooklyn who didn’t seem to care much either, and Mrs. Larch was all ready to rent the room to someone else.
 
@@ -1695,7 +1695,7 @@ The next time a warm day came, Mrs. Larch left the radiators on because she was 
 
 When the March weather turned about suddenly again and became chilly about nine at night, Mrs. Larch was going to bed and figured that no one would complain that it would be warm again the next day. Which may or may not be true, it does not matter.
 
-Gorman got home about ten, opened the window, got undressed, moved <a id="page58" />a pack of cigarettes and an ash tray next to his bed on the floor, got into bed, turned out the light and started to smoke.
+Gorman got home about ten, opened the window, got undressed, moved <a id="page58"></a>a pack of cigarettes and an ash tray next to his bed on the floor, got into bed, turned out the light and started to smoke.
 
 He stared at the ceiling, blowing smoke upwards into the darkened room trying to see its outlines in the dim light coming in from the street. When he finished one cigarette, he let his hand dangle out the side of the bed and picked up another cigarette from the pack on the floor, lit it from the butt in his mouth, and dropped the butt into the ash tray on the floor.
 
@@ -1729,7 +1729,7 @@ FACTS ON THE CULTURE OF DAHLIAS:
 1. The dahlia does not breed true from seed. Every seedling is a mutant.
 2. A favorable mutant is propagated by tuber division, and as such remains reasonably fast.
 3. It is possible to average ten plants from one each year. In twelve years one could have a hundred billion plants from one mutation.
-4. <a id="page59" />Every gardener who grows dahlias throws away bushels of unwanted tubers. He has speculated numerous times on what a bountiful food supply they would make if they were only edible.
+4. <a id="page59"></a>Every gardener who grows dahlias throws away bushels of unwanted tubers. He has speculated numerous times on what a bountiful food supply they would make if they were only edible.
 5. The dahlia is not too fussy about its soil, and with proper selection and care it may be matured from the equator to the arctic.
 6. The dahlia grows wild in Guatemala, and through the centuries has self-seeded into endless mutations. It is reasonable to assume that one of these mutations might have peculiar properties—most peculiar indeed.
 
@@ -1746,7 +1746,7 @@ But most of the time he dreamed much grander dreams than that. He dreamed of bei
 
 Then there would be plenty of tortillas and beans always. Everyone could pack his belly so tight it would glisten like a shining gourd in the sun. No, that was not too much for such a powerful político as he would be. To all the world he would become even as a father. It would be necessary for him first to conquer the world, and perhaps he would have to punish people a little to make them respect him, but then he would give it of all these things.
 
-<a id="page60" />Such were the dreams of Pepe, christened Juan Rafael de la Medina Torres.
+<a id="page60"></a>Such were the dreams of Pepe, christened Juan Rafael de la Medina Torres.
 
 So it was until one day.
 
@@ -1766,7 +1766,7 @@ Now with care the three of them uprooted all the other dahlias in the glade besi
 
 Mama handled her machete as skillfully as a surgeon’s scalpel when she split the crown again and again, so that each bud had one tuber hanging below it for stored food to grow upon. While Pepe and his sister stood by and watched, she planted the ten tubers in the rich volcanic earth close by the doorway of their hut. There she could watch and care for them tenderly.
 
-Papa would think she had gone sick in the head if he knew she was <a id="page61" />growing the dahlia, so she cut a small bit from the end of one of the tubers and saved it for him.
+Papa would think she had gone sick in the head if he knew she was <a id="page61"></a>growing the dahlia, so she cut a small bit from the end of one of the tubers and saved it for him.
 
 All through the rest of the day, she and her children worked peacefully and industriously together. So long as he could return frequently to look upon the place where the tubers had been planted, Pepe was happy. He gathered more grass to weave than ever before.
 
@@ -1790,7 +1790,7 @@ The pale and succulent shoots came to the surface of the ground and grew with gr
 
 In two months the dahlias began to bloom, and the Torres family knew that under the cover of the soil new clusters of tubers were forming. The leaves, the petals of the flower, these were not good of the taste, but when the blossoms opened there was a delicate perfume which wafted through the doorway of the hut and around the yard.
 
-Again, in the fragrance, the Torres family became peaceful and good. <a id="page62" />Now there was no harsh word spoken. Now papa was no longer to be found lying in the perfume of the suquinay tree drinking of his chica where one minute he would threaten his friends with the machete and the next he would weep with remorse. Marguerita no longer teased Pepe but spent her days crooning monotonously at her weaving. No longer did Pepe fashion of the traps to catch and torture the parrots.
+Again, in the fragrance, the Torres family became peaceful and good. <a id="page62"></a>Now there was no harsh word spoken. Now papa was no longer to be found lying in the perfume of the suquinay tree drinking of his chica where one minute he would threaten his friends with the machete and the next he would weep with remorse. Marguerita no longer teased Pepe but spent her days crooning monotonously at her weaving. No longer did Pepe fashion of the traps to catch and torture the parrots.
 
 No longer were there the many and many sins to confess to Padre Tomás.
 
@@ -1814,7 +1814,7 @@ Long since, Padre Tomás had sent tubers of the plant to other villages and miss
 
 It had been well known to everyone that the military was carefully plotting the overthrow of el Presidente, *mañana*, and some day they might even be moved to do so. So well along was the plot that another plot back of that was formed to overthrow that dictatorship in its turn.
 
-Now one by one the leaders of the revolution, and the second revolution, found they preferred to cultivate their gardens of the dahlia. They found they preferred to spend long hours and many successful conferences with <a id="page63" />one another in determining new ways by which they could save money for the taxed, even to send the soldiers to help the citizens in peaceful pursuits.
+Now one by one the leaders of the revolution, and the second revolution, found they preferred to cultivate their gardens of the dahlia. They found they preferred to spend long hours and many successful conferences with <a id="page63"></a>one another in determining new ways by which they could save money for the taxed, even to send the soldiers to help the citizens in peaceful pursuits.
 
 The politicos stopped robbing the treasury and sending monies to banks in foreign lands to live in luxury after the revolutions they engineered to give them excuse to leave the country had succeeded. They began to build of the schools and roads for the people instead.
 
@@ -1832,7 +1832,7 @@ Moscow, ever wary in its inferiority complex, and never ceasing to jockey for po
 
 The embassy took with it a plentiful supply of the tubers of the dahlia and ate heavily of them. It had been learned that the human body could store the food value of the dahlia for months and they were taking no chances. Throughout the routine of their torture, they maintained their rapture. Finally their inquisitors had no course left but to taste of the dahlia itself to check these fantastic tales and so give the lie to the diplomats.
 
-Then the inquisitors in turn must endure the torture, for they no longer wished to carry forth their duties, and in turn their questioners ate. It became that there were none left but the Politbureau itself to carry on the <a id="page64" />torture since there were none others to be trusted to carry out the true democratic blessings upon their fellow men.
+Then the inquisitors in turn must endure the torture, for they no longer wished to carry forth their duties, and in turn their questioners ate. It became that there were none left but the Politbureau itself to carry on the <a id="page64"></a>torture since there were none others to be trusted to carry out the true democratic blessings upon their fellow men.
 
 So it came about that one by one the members of the Politbureau tasted of the dahlia, even to the leader himself.
 
@@ -1863,7 +1863,7 @@ He laughed joyously and threw his shoulders back and breathed the mountain air o
 
 part_2
 
-# <a id="page65" />PART II
+# <a id="page65"></a>PART II
 
 .h2
 *Inventions, Dangerous and Otherwise*
@@ -1896,7 +1896,7 @@ Lucinda laughed good-naturedly. “Of course, darling. Where would you like me t
 
 “No indeed,” said Lucinda, and smiled. “Not as long as I can get your full attention when I want it. And I can.”
 
-Dr. Lefferts chewed her statement with his muffin. At last he said, “I admit that in your inimitable—uh—I think one calls it *female* way, you can. At least in regard to small issues. Now do me the kindness to explain <a id="page66" />to me what stimuli could cause you to”—his voice supplied the punctuation—“feel ‘quite angry’ and ‘delighted’ simultaneously.”
+Dr. Lefferts chewed her statement with his muffin. At last he said, “I admit that in your inimitable—uh—I think one calls it *female* way, you can. At least in regard to small issues. Now do me the kindness to explain <a id="page66"></a>to me what stimuli could cause you to”—his voice supplied the punctuation—“feel ‘quite angry’ and ‘delighted’ simultaneously.”
 
 Lucinda leaned forward to pour fresh coffee into his cooling cup. She was an ample woman, with an almost tailored combination of sveltness and relaxation. Her voice was like sofa-pillows and her eyes like blued steel. “It was on the Boulevard,” she said. “I was waiting to cross when this girl drove through a red light right under the nose of a policeman. It was like watching a magazine illustration come to life—the bright-yellow convertible and the blazing blonde in the bright-yellow dress . . . darling, I do think you should call in this year’s bra manufacturers for consultation in your Anti-Gravity Research Division. They achieve the most baffling effects . . . anyway, there she was and there by the car was the traffic-cop, as red-faced and Hibernian a piece of type-casting as you could wish. He came blustering over to her demanding to know begorry—I think he actually did say begorry—was she color-blind, now, or did she perhaps not give a care this marnin’?”
 
@@ -1918,7 +1918,7 @@ She stretched easily and half-closed her eyes. “The—what you have called the
 
 “I quarrel with your use of the term ‘skillfully,’” he said, folding his napkin. “Her ‘skill’ is analogous to an odor of musk or other such exudation in the lower animals.”
 
-<a id="page67" />“It is *not*,” she said flatly. “With the lower animals, bait of that kind means one thing and one thing only, complete and final. With a woman, it means nothing of the kind. Never mind what it *might* mean; consider what it *does* mean. Do you think for a moment that the blonde in the convertible was making herself available to the policeman?”
+<a id="page67"></a>“It is *not*,” she said flatly. “With the lower animals, bait of that kind means one thing and one thing only, complete and final. With a woman, it means nothing of the kind. Never mind what it *might* mean; consider what it *does* mean. Do you think for a moment that the blonde in the convertible was making herself available to the policeman?”
 
 “She was hypothesizing a situation in which—”
 
@@ -1951,7 +1951,7 @@ She darted in past Lucinda, a small, wiry, vibrant girl with sunlit hair and moo
 
 “Thank you, you doll.” Lucinda took down a shallow glass bowl for the violets.
 
-Jenny busily ran hot water into the sink. “I couldn’t help seeing,” she <a id="page68" />said. “Your big picture window . . . Lucinda, you *never* leave the breakfast dishes. I keep telling Bob, some day I’ll have the routines you have, everything always so neat, never running out of anything, never in a hurry, never surprised . . . anyway, all the way over I could see you just sitting by the table there, and the dishes not done and all . . . is everything all right? I mean, don’t tell me if I shouldn’t ask, but I couldn’t help . . .” Her voice trailed off into an ardent and respectful mumble.
+Jenny busily ran hot water into the sink. “I couldn’t help seeing,” she <a id="page68"></a>said. “Your big picture window . . . Lucinda, you *never* leave the breakfast dishes. I keep telling Bob, some day I’ll have the routines you have, everything always so neat, never running out of anything, never in a hurry, never surprised . . . anyway, all the way over I could see you just sitting by the table there, and the dishes not done and all . . . is everything all right? I mean, don’t tell me if I shouldn’t ask, but I couldn’t help . . .” Her voice trailed off into an ardent and respectful mumble.
 
 “You’re such a sweetheart,” Lucinda said mistily. She came over to the sink carrying clean dishtowels and stood holding them, staring out past Jenny’s head to the level lawns of the village. “Actually, I did have something on my mind . . . something . . .”
 
@@ -1975,7 +1975,7 @@ Lucinda patted her shoulder. “The older I get, the more I feel that among wome
 
 “Well, it’s like with Bob. When he gets masterful and lays down the law I just agree with him. He forgets about it soon enough. If you agree with men all the time they can’t get stubborn about anything.”
 
-Lucinda laughed aloud. “There’s the wisdom!” she cried. Sobering, she shook her head. “You don’t know the doctor the way I do. He’s a great man—a truly great one, with a great mind. It’s great in a way no other mind has ever been. He’s—different. Jenny, I know how people talk, and <a id="page69" />what a lot of them say. People wonder why I married him, why I’ve stayed with him all these years. They say he’s stuffy and didactic and that he has no sense of humor. Well, to them he may be; but to me he is a continual challenge. The rules-of-thumb that keep most men in line don’t apply to him.
+Lucinda laughed aloud. “There’s the wisdom!” she cried. Sobering, she shook her head. “You don’t know the doctor the way I do. He’s a great man—a truly great one, with a great mind. It’s great in a way no other mind has ever been. He’s—different. Jenny, I know how people talk, and <a id="page69"></a>what a lot of them say. People wonder why I married him, why I’ve stayed with him all these years. They say he’s stuffy and didactic and that he has no sense of humor. Well, to them he may be; but to me he is a continual challenge. The rules-of-thumb that keep most men in line don’t apply to him.
 
 “And if he says he can do something, he can. If he says he will do something, he will.”
 
@@ -1993,7 +1993,7 @@ Jenny dried her hands and sat down slowly. “He meant,” she said positively, 
 
 “I never knew that’s what he did,” breathed Jenny. “I never knew that’s what . . . *who* he is.”
 
-<a id="page70" />“That’s who he is.”
+<a id="page70"></a>“That’s who he is.”
 
 “But what can he change?” Jenny burst out. “What can he change in us, in all men, in all women? What is the power he’s talking about, and where does it come from, and what would . . . will . . . happen if it’s changed?”
 
@@ -2030,7 +2030,7 @@ Unexpectedly, Jenny giggled. “You don’t plan those things. You just do them.
 
 “I want a fur coat with the fur outside, where it shows.”
 
-<a id="page71" />“I understand and at times admire the decorative compulsions,” said the doctor, rising from the adjusted cube he used for an easy chair, “but not when they are unhealthy, uneconomical, and inefficient. My dear, vanity does not become you.”
+<a id="page71"></a>“I understand and at times admire the decorative compulsions,” said the doctor, rising from the adjusted cube he used for an easy chair, “but not when they are unhealthy, uneconomical, and inefficient. My dear, vanity does not become you.”
 
 “A thing that has always fascinated me,” said Lucinda in a dangerously quiet voice, “in rabbits, weasels, skunks, pumas, pandas, and mink, and all other known mammals and marsupials, is their huge vanity. They *all* wear their fur outside.”
 
@@ -2060,7 +2060,7 @@ Because she was Lucinda, she laughed. “No, darling, I wasn’t.” She went to
 
 He said solemnly, “There are moments of exhilaration, even of glory, in every great conflict. But such conflicts tear down so much more than they build.”
 
-<a id="page72" />“What’s been so damaging about the war between the sexes?”
+<a id="page72"></a>“What’s been so damaging about the war between the sexes?”
 
 “Though it has been the women who made men, it has been largely men who have made the world as we know it. However, they have had to do so against a truly terrible obstacle: the emotional climate created by women. Only by becoming an ascetic can a man avoid the oscillations between intoxication and distrust instilled into him by women. And ascetics usually are already insane or rapidly become so.”
 
@@ -2086,7 +2086,7 @@ He raised his eyebrows, but continued. “In virtually all species but ours, the
 
 “May I then ask what effect you expect this development to have?”
 
-“Obvious, isn’t it? The source of woman’s persistent and effective control over man, the thing that makes him subject to all her intolerances, whims, and bewildering coyness, is the simple fact of her perennial availability. She has no regular and predictable cycle of desire. The lower animals have. During the brief time that a female mouse, a marten, or a mare is approachable, every male of her species in the vicinity will know of it and seek her out; will, in effect, drop everything to answer a basic call. But unless and until that call occurs, the male is free to think of other things. With the human female, on the other hand, the call is mildly present at all times, and the male is *never* completely free to think of other things. It is natural for this drive to be strong. It is unnatural indeed for it to be constant. In this respect Freud was quite correct; nearly every neurosis has a sexual basis. We are a race of neurotics, and the great wonder is that we have retained any of the elements of sanity at all. I shall liberate humanity from this curse. I shall restore the natural alternations of drive <a id="page73" />and rest. I shall free men to think and women to take their rightful places as thinking individuals beside them, rather than be the forced-draft furnaces of sexual heat they have become.”
+“Obvious, isn’t it? The source of woman’s persistent and effective control over man, the thing that makes him subject to all her intolerances, whims, and bewildering coyness, is the simple fact of her perennial availability. She has no regular and predictable cycle of desire. The lower animals have. During the brief time that a female mouse, a marten, or a mare is approachable, every male of her species in the vicinity will know of it and seek her out; will, in effect, drop everything to answer a basic call. But unless and until that call occurs, the male is free to think of other things. With the human female, on the other hand, the call is mildly present at all times, and the male is *never* completely free to think of other things. It is natural for this drive to be strong. It is unnatural indeed for it to be constant. In this respect Freud was quite correct; nearly every neurosis has a sexual basis. We are a race of neurotics, and the great wonder is that we have retained any of the elements of sanity at all. I shall liberate humanity from this curse. I shall restore the natural alternations of drive <a id="page73"></a>and rest. I shall free men to think and women to take their rightful places as thinking individuals beside them, rather than be the forced-draft furnaces of sexual heat they have become.”
 
 “Are you telling me,” said Lucinda in a small, shocked voice, “that you have found a way to—to neuterize women except for a few hours a month?”
 
@@ -2121,7 +2121,7 @@ Five minutes later Jenny asked dazedly, “You mean—if this crazy thing happen
 
 “They’ll tie us up in the house the way I do Mitzi-poodle,” said Jenny in an awed tone.
 
-“They’ll leave us smugly alone with easy minds for three weeks out of <a id="page74" />four,” said Lucinda, “and stand guard over us like bull elks the rest of the time, to keep other men away.”
+“They’ll leave us smugly alone with easy minds for three weeks out of <a id="page74"></a>four,” said Lucinda, “and stand guard over us like bull elks the rest of the time, to keep other men away.”
 
 “Lucinda!” Jenny squeaked and covered her face in horror. “What about other women? How can we compete with another woman when she’s—she’s—and we’re not?”
 
@@ -2160,7 +2160,7 @@ Lucinda planted herself in front of him and put her hands on her hips. “You li
 
 Dr. Lefferts looked at his watch. “At two o’clock this afternoon. Seven hours ago.”
 
-<a id="page75" />“I think,” said Lucinda quietly, “that you had better tell us just exactly what you did, and what we can expect.”
+<a id="page75"></a>“I think,” said Lucinda quietly, “that you had better tell us just exactly what you did, and what we can expect.”
 
 “I told you it is a security matter.”
 
@@ -2178,7 +2178,7 @@ Lucinda clasped her hands in a slow, controlled way, as if one of them planned t
 
 “And is there any substance . . . I’m still asking hypothetical questions, you understand—is there anything which could be added to the hydrogen fusion reaction which might bring about these—these new cycles in women?”
 
-“They are not new cycles,” said the doctor flatly. “They are as old as the development of warm-blooded animals. The lack of them is, in biological terms, a very recent development in an atypical mammal; so recent and so small that it is subject to adjustment. As to your hypothetical question”—he smiled—”I should judge that such an effect is perfectly possible. Within the extremes of temperature, pressure, and radiation which takes place in a fusion reaction, many things are possible. A minute quantity of certain alloys, for example, introduced into the shell of the bomb itself, or perhaps in the structure of a supporting tower or even a nearby temporary shed, might key a number of phenomenal reaction chains. Such a chain might go through several phases and result in certain subtle isotopic alterations in one of the atmosphere’s otherwise inert gases, say xenon. And this <a id="page76" />isotope, acting upon the adrenal cortex and the parathyroid, which are instrumental in controlling certain cycles in the human body, might very readily bring about the effect we are discussing in an atypical species.”
+“They are not new cycles,” said the doctor flatly. “They are as old as the development of warm-blooded animals. The lack of them is, in biological terms, a very recent development in an atypical mammal; so recent and so small that it is subject to adjustment. As to your hypothetical question”—he smiled—”I should judge that such an effect is perfectly possible. Within the extremes of temperature, pressure, and radiation which takes place in a fusion reaction, many things are possible. A minute quantity of certain alloys, for example, introduced into the shell of the bomb itself, or perhaps in the structure of a supporting tower or even a nearby temporary shed, might key a number of phenomenal reaction chains. Such a chain might go through several phases and result in certain subtle isotopic alterations in one of the atmosphere’s otherwise inert gases, say xenon. And this <a id="page76"></a>isotope, acting upon the adrenal cortex and the parathyroid, which are instrumental in controlling certain cycles in the human body, might very readily bring about the effect we are discussing in an atypical species.”
 
 Lucinda threw up her hands and turned to Jenny. “Then that’s it,” she said wearily.
 
@@ -2200,7 +2200,7 @@ He rose and stood by the mantel, pince-nez in hand, the perfect picture of the P
 
 “Where are you going.”
 
-<a id="page77" />She faced him, her blued-steel eyes blazing. “Away from you. And I—I think I have a warning to give to the women.”
+<a id="page77"></a>She faced him, her blued-steel eyes blazing. “Away from you. And I—I think I have a warning to give to the women.”
 
 “I wouldn’t do that,” he said dryly. “They’ll find out in time. All you’ll succeed in doing is to alert many women to the fact that they will be unattractive to their husbands at times when other women may seem more desirable. Women will not unite with one another, my dear, even to unite against men.”
 
@@ -2241,7 +2241,7 @@ Over the phone she heard Jenny’s answering laughter. “The poor things,” sh
 
 “Yes, honey.”
 
-<a id="page78" />“I know how to handle this, now. But I don’t really understand it. Do you?”
+<a id="page78"></a>“I know how to handle this, now. But I don’t really understand it. Do you?”
 
 “Yes, I think I do.”
 
@@ -2286,7 +2286,7 @@ the_doorbell
 <span class="smallcaps">David H. Keller</span>
 
 .fl
-<span class="smallcaps">Two men stood</span> on the suspension bridge that hung over the trackage of the largest steel works in America. They were watching the crane and <a id="page79" />an electro-magnet load scrap-iron from the ground to small freight cars. The crane swung the magnet over the hill of scrap; several tons of iron moved up to meet the magnet; then the crane carried the magnet and the mass of attracted metal to a position above a car, where the load of iron fell.
+<span class="smallcaps">Two men stood</span> on the suspension bridge that hung over the trackage of the largest steel works in America. They were watching the crane and <a id="page79"></a>an electro-magnet load scrap-iron from the ground to small freight cars. The crane swung the magnet over the hill of scrap; several tons of iron moved up to meet the magnet; then the crane carried the magnet and the mass of attracted metal to a position above a car, where the load of iron fell.
 
 “Rather clever!” exclaimed one of the men. “I see it every day but never fail to think it clever. Man throws a switch and the magnet starts pulling, throws another switch and it stops pulling. Does the work of twenty men and does it better. I own this place and am extremely busy, but almost every day I walk out on this bridge and watch the thing work. It’s been a big help to me.”
 
@@ -2310,7 +2310,7 @@ The author blushed.
 
 Even Mrs. Hubler admitted Jacob Hubler had done Henry Cecil a genuine service, though she raised her eyebrows when her husband explained that it was to be a stag party for two. At any rate, the appointment was kept.
 
-The trip through New York and into Canada was long and tiresome. <a id="page80" />Hubler lost all sense of direction. The chauffeur was a better driver than a conversationalist and most of the time simply grunted. Hubler tired of the grunted answers and stopped asking questions. The last fifteen minutes, they drove through a forest of heavy pine. At last they arrived at the house.
+The trip through New York and into Canada was long and tiresome. <a id="page80"></a>Hubler lost all sense of direction. The chauffeur was a better driver than a conversationalist and most of the time simply grunted. Hubler tired of the grunted answers and stopped asking questions. The last fifteen minutes, they drove through a forest of heavy pine. At last they arrived at the house.
 
 “There’s the door,” announced the chauffeur. “I go back to town.”
 
@@ -2326,7 +2326,7 @@ Hubler wanted suddenly to escape, to run down the dark road, to plunge into the 
 
 Then the door was flung open, lights blazed in all the windows of the house. A stately butler bade him enter. Cecil came to meet him—Cecil the steel man, in evening clothes, with a friendly smile, and a warm greeting.
 
-<a id="page81" />“You are five minutes late,” he scolded laughingly. “You were due at nine. Hurry to your room and clean up. Then join me as soon as you can. Supper’s ready and I’m sure you’re hungry.”
+<a id="page81"></a>“You are five minutes late,” he scolded laughingly. “You were due at nine. Hurry to your room and clean up. Then join me as soon as you can. Supper’s ready and I’m sure you’re hungry.”
 
 Everything seemed different. Hubler wondered if he had been the victim of auditory hallucinosis. Here were light, warmth, good fellowship, and the cheer of a fireplace. Supper was served before the glowing fire instead of in a formal dining room—a supper of roast duck in front of the cheery fireplace. Henry Cecil made a charming host; the butler was everything a butler should be; there was a quiet charm in the atmosphere of the room. Gradually, Hubler relaxed; by the time the meal was over, he was silently laughing at his former fears. The table was removed, the butler withdrew, and then the author asked the steel millionaire the question that had been bothering him for several days.
 
@@ -2350,7 +2350,7 @@ Hubler stared at him. Doorbell? Suddenly a memory which he had almost thrust int
 
 “We lived in a house in the country that formerly had been the home of a rich man. Beside the front door was a doorbell. It was the old-fashioned pull-bell kind. A wire ran from the door to the kitchen, and when the knob was pulled, the bell *tingled-tangled* in the kitchen. Mother kept it in repair, saying it was a symbol of former greatness and something for us boys to try to grow up to. She wanted us to become real men. The bell was seldom rung because we had few visitors and mostly they, being neighbors, just came around the back way, like neighbors would.
 
-“Father had enemies. There were four brothers who claimed they owned our farm, but Mother declared that she had a clear title to it. One <a id="page82" />day I was away hunting, like any shaver will do, and when I came home toward dusk, I noticed that the front door was open. Brother was dead and Mother was almost dead, but she managed to gasp out what had happened. From the way she was shot, I don’t see how she lived as long as she did, but she had Fanning blood in her and the Fannings die hard. Anyway, I sat down on the floor and put her head in my lap and wiped the blood from her lips while she told me what had happened. Perhaps this is not interesting you, Mr. Hubler?”
+“Father had enemies. There were four brothers who claimed they owned our farm, but Mother declared that she had a clear title to it. One <a id="page82"></a>day I was away hunting, like any shaver will do, and when I came home toward dusk, I noticed that the front door was open. Brother was dead and Mother was almost dead, but she managed to gasp out what had happened. From the way she was shot, I don’t see how she lived as long as she did, but she had Fanning blood in her and the Fannings die hard. Anyway, I sat down on the floor and put her head in my lap and wiped the blood from her lips while she told me what had happened. Perhaps this is not interesting you, Mr. Hubler?”
 
 “On the contrary, I find it more than interesting. Please go on with it.”
 
@@ -2366,7 +2366,7 @@ Hubler stared at him. Doorbell? Suddenly a memory which he had almost thrust int
 
 Cecil smiled.
 
-“There would have been no originality in it. A thousand mountain boys would have done that, but as far as I know, I am the only mountain boy who become interested in steel and electricity. I had to be different in every way. You see, I was just a lad when Mother died with her head on my lap, and when I wasn’t looking at her face, I kept looking at the doorbell. She always said that the doorbell was a symbol; that <a id="page83" />rich people had doorbells, that the Worths and Fannings and Stills in Georgia always had doorbells and if Brother and I kept that in mind, we would grow up to live with doorbells, have servants in the kitchen and everything that went with doorbells. But instead of bringing joy and happiness and prosperity into her life, it had been the signal of death to Brother and her.
+“There would have been no originality in it. A thousand mountain boys would have done that, but as far as I know, I am the only mountain boy who become interested in steel and electricity. I had to be different in every way. You see, I was just a lad when Mother died with her head on my lap, and when I wasn’t looking at her face, I kept looking at the doorbell. She always said that the doorbell was a symbol; that <a id="page83"></a>rich people had doorbells, that the Worths and Fannings and Stills in Georgia always had doorbells and if Brother and I kept that in mind, we would grow up to live with doorbells, have servants in the kitchen and everything that went with doorbells. But instead of bringing joy and happiness and prosperity into her life, it had been the signal of death to Brother and her.
 
 “So I have never been able to forget the doorbell.”
 
@@ -2386,7 +2386,7 @@ Cecil smiled.
 
 “All for tonight, and it’s enough for you to work on as you drift into the land of dreams. Will you go with me? Often before I go to bed, I go out to the front door. It makes me think of Mother and the brother who died so unnecessarily in his early manhood. Come.”
 
-<a id="page84" />It was a command rather than an invitation. Opening the door, Henry Cecil turned a switch and the house darkened—all except the light over the front door. The two men stood on the landing out in the night air. The darkness was like velvet silence.
+<a id="page84"></a>It was a command rather than an invitation. Opening the door, Henry Cecil turned a switch and the house darkened—all except the light over the front door. The two men stood on the landing out in the night air. The darkness was like velvet silence.
 
 “Often we hear a great horned owl, and occasionally a wildcat. Did you ever hear a wildcat, Hubler? At times they sound like a child crying—and again—”
 
@@ -2418,7 +2418,7 @@ At two, as Cecil entered the billiard room, the butler left silently. Commonplac
 
 The rich man interrupted him.
 
-<a id="page85" />“Tut, tut! You have nothing to worry about. You’re doing as well as any other doctor could. Let me make the situation clear to you, Mr. Hubler. I have recently had four guests, one at a time. They came at my invitation to enjoy my hospitality and fatten their purses on my bounty. Each became mysteriously ill, went into a stupor which, of course, may have been caused by drinking too much. They were taken to our little hospital room, and Doctor Murdock took charge of them. Each patient’s symptoms were the same, occasional pains of a terrifying nature at irregular intervals accompanied by a progressive anemia. Three of my guests died, and the doctor now states that the last one is going rapidly. He’s a good physician and I have the greatest confidence in him. There’s no occasion for him to worry. Everything is perfectly regular and each man has had a legal death certificate and a simple, but satisfactory, burial. Of course, it is to be greatly regretted. It may make other guests, like yourself, feel ill at ease, but I don’t think there’ll be any more such cases. Are you still giving the capsules, Doctor?”
+<a id="page85"></a>“Tut, tut! You have nothing to worry about. You’re doing as well as any other doctor could. Let me make the situation clear to you, Mr. Hubler. I have recently had four guests, one at a time. They came at my invitation to enjoy my hospitality and fatten their purses on my bounty. Each became mysteriously ill, went into a stupor which, of course, may have been caused by drinking too much. They were taken to our little hospital room, and Doctor Murdock took charge of them. Each patient’s symptoms were the same, occasional pains of a terrifying nature at irregular intervals accompanied by a progressive anemia. Three of my guests died, and the doctor now states that the last one is going rapidly. He’s a good physician and I have the greatest confidence in him. There’s no occasion for him to worry. Everything is perfectly regular and each man has had a legal death certificate and a simple, but satisfactory, burial. Of course, it is to be greatly regretted. It may make other guests, like yourself, feel ill at ease, but I don’t think there’ll be any more such cases. Are you still giving the capsules, Doctor?”
 
 “Yes. It’s a favorite prescription of mine and one that should be good for cholera.”
 
@@ -2436,7 +2436,7 @@ Through the dying day they rode, and at last, almost in the darkness, returned t
 
 Inside the house again, Cecil became proud and boastfully expansive. He delighted in showing Hubler through the different rooms, the library, the picture gallery, and a small, but complete, laboratory for electrical experimentation. At last, they came to a little room. It was empty except for a large mass of wire and iron in the center of the room, reaching from floor to ceiling.
 
-“That’s something of which I’m especially proud,” said Cecil. “It’s an electromagnet—probably as large and powerful a magnet as there is in the world. If it could touch iron, it would probably be able to attract a <a id="page86" />load of four tons. It can attract iron particles at a distance of twenty feet. In fact, I had to have this part of the house built without iron nails; otherwise it would have pulled the place apart. It’s very simple in construction and most of the time is inert, dead. But if a button is pressed at a distant part of the house and the electric current turned on, it becomes instantly alive and functions perfectly. It’s very similar to the electromagnet I have at the mills, but this one is much more powerful. I thought you might like to see it. Perhaps it may help you with the story you came up here to write. Have you started it yet?”
+“That’s something of which I’m especially proud,” said Cecil. “It’s an electromagnet—probably as large and powerful a magnet as there is in the world. If it could touch iron, it would probably be able to attract a <a id="page86"></a>load of four tons. It can attract iron particles at a distance of twenty feet. In fact, I had to have this part of the house built without iron nails; otherwise it would have pulled the place apart. It’s very simple in construction and most of the time is inert, dead. But if a button is pressed at a distant part of the house and the electric current turned on, it becomes instantly alive and functions perfectly. It’s very similar to the electromagnet I have at the mills, but this one is much more powerful. I thought you might like to see it. Perhaps it may help you with the story you came up here to write. Have you started it yet?”
 
 “Yes—a dozen times this morning, but I tell you frankly—I can’t write it. It doesn’t make sense; none of it. I feel there’s a story here but it doesn’t click as yet.”
 
@@ -2468,7 +2468,7 @@ They entered the room. Sharp shadows were thrown by a burning candle in a glass 
 
 “We’ll wait till then. We left our watches upstairs. Will you tell us when it’s nearly nine?”
 
-<a id="page87" />They sat down and waited. The doctor went over, looked at the hour-glasses steadily pouring their golden sands.
+<a id="page87"></a>They sat down and waited. The doctor went over, looked at the hour-glasses steadily pouring their golden sands.
 
 “Only a few second now. The hour-glass is nearly empty,” he soon said.
 
@@ -2482,7 +2482,7 @@ They were back in the living room in front of the fireplace. Hubler had taken th
 
 “And now for the story.” The steel man sighed. “I realize that you must get this story settled in your mind or you won’t sleep tonight, and tomorrow we’ll leave early for the city, so you’d better have your rest. You’ve seen the electromagnet. Now I’ll tell you that the four men who have died in our little hospital room were the four brothers who murdered my mother and brother. And as there was a doorbell in our home in Carolina, it seemed best to have a doorbell here. Of course, I had to have a doorbell. Every house, especially a house of wealth, has a doorbell, and you remember that my mother thought it a very important symbol. Of course, it’s important for you to know that the doorbell was connected with the electromagnet. When it was pressed, the magnet started to work. Now the first brother who came was drunk; he just would not stop drinking, so we put him in the hospital. Then I had the second one come here and he pressed the doorbell a number of times. You see, I was giving him a lot of money and he wanted to please me. Later he became ill and took his brother’s place. Then the third brother came, and did the same thing. Finally the last brother, who was the man you saw die tonight, came. Of course, when he became sick, there was no one to press the button but the butler and myself and so I asked you to come up so you could have a hand in it. And now, since the last of the four brothers has died from this strange disease, I won’t use the electromagnet any more but will connect the push-button with a sweet, musical bell which will welcome guests with the true sound of hospitality. Now you can write the story about the doorbell.”
 
-<a id="page88" />Hubler protested. “There’s still something left out. What had the magnet to do with it? Doctor Murdock took care of all these men, and he did not die. Evidently he didn’t have even a bit of pain. You’re leaving something out! What it is? I *have to know*. It’s not fair to tell me so much and still tell me so little.”
+<a id="page88"></a>Hubler protested. “There’s still something left out. What had the magnet to do with it? Doctor Murdock took care of all these men, and he did not die. Evidently he didn’t have even a bit of pain. You’re leaving something out! What it is? I *have to know*. It’s not fair to tell me so much and still tell me so little.”
 
 “Perhaps you’re right,” answered Cecil. “But even after I tell you, you won’t be able to sell the story, because no one will believe you. It was the capsules that did the trick.”
 
@@ -2507,7 +2507,7 @@ a_subway_named_mobius
 
 There were two hundred twenty-seven trains running the subways every weekday, and they carried about a million and a half passengers. The Cambridge-Dorchester train that disappeared on March 4th was Number 86. Nobody missed it at first. During the evening rush, the traffic was a little heavier than usual on that line. But a crowd is a crowd. The ad posters at the Forest Hills yards looked for 86 about 7:30, but neither of them mentioned its absence until three days later. The controller at the Milk Street Cross-Over called the Harvard checker for an extra train after the hockey game that night, and the Harvard checker relayed the call to the yards. The dispatcher there sent out 87, which had been put to bed at ten o’clock, as usual. He didn’t notice that 86 was missing.
 
-<a id="page89" />It was near the peak of the rush the next morning that Jack O’Brien, at the Park Street Control, called Warren Sweeney at the Forest Hills yards and told him to put another train on the Cambridge run. Sweeney was short, so he went to the board and scanned it for a spare train and crew. Then, for the first time, he noticed that Gallagher had not checked out the night before. He put the tag up and left a note. Gallagher was due on at ten. At ten-thirty, Sweeney was down looking at the board again, and he noticed Gallagher’s tag still up, and the note where he had left it. He groused to the checker and asked if Gallagher had come in late. The checker said he hadn’t seen Gallagher at all that morning. Then Sweeney wanted to know who was running 86? A few minutes later he found that Dorkin’s card was still up, although it was Dorkin’s day off. It was 11:30 before he finally realized that he had lost a train.
+<a id="page89"></a>It was near the peak of the rush the next morning that Jack O’Brien, at the Park Street Control, called Warren Sweeney at the Forest Hills yards and told him to put another train on the Cambridge run. Sweeney was short, so he went to the board and scanned it for a spare train and crew. Then, for the first time, he noticed that Gallagher had not checked out the night before. He put the tag up and left a note. Gallagher was due on at ten. At ten-thirty, Sweeney was down looking at the board again, and he noticed Gallagher’s tag still up, and the note where he had left it. He groused to the checker and asked if Gallagher had come in late. The checker said he hadn’t seen Gallagher at all that morning. Then Sweeney wanted to know who was running 86? A few minutes later he found that Dorkin’s card was still up, although it was Dorkin’s day off. It was 11:30 before he finally realized that he had lost a train.
 
 Sweeney spent the next hour and a half on the phone, and he quizzed every dispatcher, controller, and checker on the whole system. When he finished his lunch at 1:30, he covered the whole net again. At 4:40, just before he left for the day, he reported the matter, with some indignation, to Central Traffic. The phones buzzed through the tunnels and shops until nearly midnight before the general manager was finally notified at his home.
 
@@ -2522,7 +2522,7 @@ Whyte was an intelligent man, a good organizer, and not without imagination. “
 
 Tupelo was resolved to be patient. “This is a very hard thing for *anybody* to understand, Mr. Whyte,” he said. “I can see why you are puzzled. But it’s the only explanation. The train has vanished, and the people on it. But the System is closed. Trains are conserved. It’s somewhere on the System!”
 
-Whyte’s voice grew louder again. “And I tell you, Dr. Tupelo, that <a id="page90" />train is *not* on the System! It is *not!* You can’t overlook a seven-car train carrying four hundred passengers. The System has been combed. Do you think I’m trying to *hide* the train?”
+Whyte’s voice grew louder again. “And I tell you, Dr. Tupelo, that <a id="page90"></a>train is *not* on the System! It is *not!* You can’t overlook a seven-car train carrying four hundred passengers. The System has been combed. Do you think I’m trying to *hide* the train?”
 
 “Of course not. Now look, let’s be reasonable. We know the train was en route to Cambridge at 8:40 a.m. on the 4th. At least twenty of the missing people probably boarded the train a few minutes earlier at Washington, and forty more at Park Street Under. A few got off at both stations. And that’s the last. The ones who were going to Kendall, to Central, to Harvard—they never got there. The train did not get to Cambridge.”
 
@@ -2546,7 +2546,7 @@ Whyte gripped the edge of his desk and prowled silently through his vocabulary u
 
 Whyte sat back in his chair and stared wordlessly at the mathematician. Three emotions marched across his face in quick succession—anger, bewilderment, and utter dejection. Tupelo went on.
 
-“Mr. Whyte, the System is a network of amazing topological complexity. It was already complex before the Boylston shuttle was installed, <a id="page91" />and of a high order of connectivity. But this shuttle makes the network absolutely unique. I don’t fully understand it, but the situation seems to be something like this: the shuttle has made the connectivity of the whole System of an order so high that I don’t know how to calculate it. I suspect the connectivity has become infinite.”
+“Mr. Whyte, the System is a network of amazing topological complexity. It was already complex before the Boylston shuttle was installed, <a id="page91"></a>and of a high order of connectivity. But this shuttle makes the network absolutely unique. I don’t fully understand it, but the situation seems to be something like this: the shuttle has made the connectivity of the whole System of an order so high that I don’t know how to calculate it. I suspect the connectivity has become infinite.”
 
 The general manager listened as though in a daze. He kept his eyes glued to the little Klein bottle.
 
@@ -2582,7 +2582,7 @@ There was a long silence. Whyte looked alternately at Tupelo and at the glass ob
 
 Tupelo shrugged. “The train has no real ‘where.’ The whole System is without real ‘whereness.’ It’s double-valued, or worse.”
 
-<a id="page92" />“How can we find it?”
+<a id="page92"></a>“How can we find it?”
 
 “I don’t think we can,” Tupelo said.
 
@@ -2604,7 +2604,7 @@ Tupelo agreed readily. He felt none of the satisfaction he had anticipated. He c
 
 “How do you do,” said Tupelo. “Any results, Mr. Whyte?”
 
-<a id="page93" />The general manager exchanged embarrassed glances with his companions. “Well . . . yes, Dr. Tupelo,” he finally answered. “I think we do have some results, of a kind.”
+<a id="page93"></a>The general manager exchanged embarrassed glances with his companions. “Well . . . yes, Dr. Tupelo,” he finally answered. “I think we do have some results, of a kind.”
 
 “Has the train been seen?”
 
@@ -2650,7 +2650,7 @@ Tupelo interrupted the general manager. “Did you see the train at 2:15?”
 
 Whyte’s words trailed off into silence, and his right hand went up in a peremptory gesture for quiet. In the distance, the low metallic thunder of a fast-rolling train swelled up suddenly into a sharp, shrill roar of wheels below. The platform vibrated perceptibly as the train passed.
 
-“Now we’ve got it!” Whyte exclaimed. “Right past the men on the <a id="page94" />platform below!” He broke into a run towards the stairs to the lower level. All the others followed him, except Tupelo. He thought he knew what was going to happen. It did. Before Whyte reached the stairs, a policeman bounded up to the top.
+“Now we’ve got it!” Whyte exclaimed. “Right past the men on the <a id="page94"></a>platform below!” He broke into a run towards the stairs to the lower level. All the others followed him, except Tupelo. He thought he knew what was going to happen. It did. Before Whyte reached the stairs, a policeman bounded up to the top.
 
 “Did you see it, now?” he shouted.
 
@@ -2692,7 +2692,7 @@ Whyte squirmed in his seat and exchanged glances with the chief engineer. “Not
 
 “As a matter of fact, Dr. Tupelo,” Wilson broke in, “several dozen men have seen lights go red, or have heard the train, or both, inside of the last four hours. The thing acts as though it can be in several places at once.”
 
-<a id="page95" />“It can,” Tupelo said.
+<a id="page95"></a>“It can,” Tupelo said.
 
 “We keep getting reports of watchers seeing the thing,” the engineer added. “Well, not exactly seeing it, either, but everything except that. Sometimes at two or even three places, far apart, at the same time. It’s sure to be on the tracks. Maybe the cars are uncoupled.”
 
@@ -2732,7 +2732,7 @@ The physician cleared his throat. “Now about the passengers,” he began. “H
 
 Wilson took the bit in his teeth. “In this case, gentlemen,” he said, “our course is clear. First, we must close off the new shuttle, so this fantastic thing can never happen again. Then, since the missing train is really gone, in spite of all these red lights and noises, we can resume normal operation of the System. At least there will be no danger of collision—which has worried you so much, Whyte. As for the missing train and the people on it—” He gestured them into infinity. “Do you agree, Dr. Tupelo?” he asked the mathematician.
 
-Tupelo shook his head slowly. “Not entirely, Mr. Wilson,” he <a id="page96" />responded. “Now, please keep in mind that I don’t fully comprehend what has happened. It’s unfortunate that you won’t find anybody who can give a good explanation. The one man who might have done so is Professor Turnbull, of Tech, and he was on the train. But in any case, you will want to check my conclusions against those of some competent topologists. I can put you in touch with several.
+Tupelo shook his head slowly. “Not entirely, Mr. Wilson,” he <a id="page96"></a>responded. “Now, please keep in mind that I don’t fully comprehend what has happened. It’s unfortunate that you won’t find anybody who can give a good explanation. The one man who might have done so is Professor Turnbull, of Tech, and he was on the train. But in any case, you will want to check my conclusions against those of some competent topologists. I can put you in touch with several.
 
 “Now, with regard to the recovery of the missing train, I can say that I think this is not hopeless. There is a finite probability, as I see it, that the train will eventually pass from the nonspatial part of the network, which it now occupies, back to the spatial part. Since the nonspatial part is wholly inaccessible, there is unfortunately nothing we can do to bring about this transition, or even to predict when or how it will occur. But the possibility of the transition will vanish if the Boylston shuttle is taken out. It is just this section of the track that gives the network its essential singularities. If the singularities are removed, the train can never reappear. Is this clear?”
 
@@ -2746,7 +2746,7 @@ The engineer asked: “To rule out this possibility, Dr. Tupelo, couldn’t we l
 
 “There is one question more you will want answered. If you decide to go on operating the System, with the Boylston shuttle left in until the train reappears, can this happen again, to another train? I am not certain of the answer, but I think it is: No. I believe an exclusion principle operates here, such that only one train at a time can occupy the nonspatial network.”
 
-<a id="page97" />The physician rose from his seat. “Dr. Tupelo,” he began, timorously, “when the train does reappear, will the passengers—?”
+<a id="page97"></a>The physician rose from his seat. “Dr. Tupelo,” he began, timorously, “when the train does reappear, will the passengers—?”
 
 “I don’t know about the people on the train,” Tupelo cut in. “The topological theory does not consider such matters.” He looked quickly at each of the seven tired, querulous faces before him. “I am sorry, gentlemen,” he added, somewhat more gently. “I simply do not know.” To Whyte, he added: “I think I can be of no more help tonight. You know where to reach me.” And, turning on his heel, he left the car and climbed the stairs. He found dawn spilling over the street, dissolving the shadows of night.
 
@@ -2757,7 +2757,7 @@ But the more deeply Tupelo analyzed the problem, the more fully he was convinced
 
 Meanwhile, the System was operated as though nothing untoward had happened. The general manager and the mayor’s representative had somehow managed to forget the night of the search, or at least to reinterpret what they had seen and not seen. The newspapers and the public at large speculated wildly, and they kept continuing pressure on Whyte. A number of suits were filed against the System on behalf of persons who had lost a relative. The State stepped into the affair and prepared its own thorough investigation. Recriminations were sounded in the halls of Congress. A garbled version of Tupelo’s theory eventually found its way into the press. He ignored it, and it was soon forgotten.
 
-The weeks passed, and then a month. The State’s investigation was <a id="page98" />completed. The newspaper stories moved from the first page to the second; to the twenty-third; and then stopped. The missing persons did not return. In the large, they were no longer missed.
+The weeks passed, and then a month. The State’s investigation was <a id="page98"></a>completed. The newspaper stories moved from the first page to the second; to the twenty-third; and then stopped. The missing persons did not return. In the large, they were no longer missed.
 
 One day in mid-April, Tupelo traveled by subway again, from Charles Street to Harvard. He sat stiffly in the front of the first car, and watched the tracks and gray tunnel walls hurl themselves at the train. Twice the train stopped for a red light, and Tupelo found himself wondering whether the other train was really just ahead, or just beyond space. He half-hoped, out of curiosity, that his exclusion principle was wrong, that the train might make the transition. But he arrived at Harvard on time. Only he among the passengers had found the trip exciting.
 
@@ -2771,7 +2771,7 @@ He looked again at the man two seats ahead and fought down the terror within. He
 
 Tupelo’s eyes swiveled to the man beside him. Below his lunch pail was a paper. Today’s. He turned in his seat and looked behind him. A young man held the *Transcript* open to the sports pages. The date was March 4th. Tupelo’s eyes raced up and down the aisle. There were a dozen passengers carrying papers ten weeks old.
 
-<a id="page99" />Tupelo lunged out of his seat. The man on the aisle muttered a curse as the mathematician crowded in front of him. He crossed the aisle in a bound and pulled the cord above the windows. The brakes sawed and screeched at the tracks, and the train ground to a stop. The startled passengers eyed Tupelo with hostility. At the rear of the car, the door flew open and a tall, thin man in a blue uniform burst in. Tupelo spoke first.
+<a id="page99"></a>Tupelo lunged out of his seat. The man on the aisle muttered a curse as the mathematician crowded in front of him. He crossed the aisle in a bound and pulled the cord above the windows. The brakes sawed and screeched at the tracks, and the train ground to a stop. The startled passengers eyed Tupelo with hostility. At the rear of the car, the door flew open and a tall, thin man in a blue uniform burst in. Tupelo spoke first.
 
 “Mr. Dorkin?” he called, vehemently.
 
@@ -2809,7 +2809,7 @@ There was a delay. He heard voices rising from the train beside him. The sound w
 
 The man at the other end gulped hard enough to carry over the telephone. “The passengers?” he croaked.
 
-<a id="page100" />“All right, the ones that are left,” Tupelo said. “Some must have got off already at Kendall and Central.”
+<a id="page100"></a>“All right, the ones that are left,” Tupelo said. “Some must have got off already at Kendall and Central.”
 
 “Where have they been?”
 
@@ -2864,7 +2864,7 @@ Bruce smiled. “By whose authority, Jan?”
 
 “I don’t follow you.”
 
-“By the authority,” said the other patiently, “of one Thomas Q. Greeley. You’re the only one in full possession of the facts of the case. He knows the law. He knows he can demand a hearing any time he wants it. He’s <a id="page101" />over eighteen and he says that he’s eligible for immediate decision. He wants his immortality. He says he’s been here six weeks, under observation like a guinea pig. He’s been wearing the hypnobioscope every night and he’s learned the language. He says he’s going to have a hearing or else. What the ‘or else’ means I don’t know. Does that sound like a threat to you?”
+“By the authority,” said the other patiently, “of one Thomas Q. Greeley. You’re the only one in full possession of the facts of the case. He knows the law. He knows he can demand a hearing any time he wants it. He’s <a id="page101"></a>over eighteen and he says that he’s eligible for immediate decision. He wants his immortality. He says he’s been here six weeks, under observation like a guinea pig. He’s been wearing the hypnobioscope every night and he’s learned the language. He says he’s going to have a hearing or else. What the ‘or else’ means I don’t know. Does that sound like a threat to you?”
 
 Jan said it simply, without alarm. In all the twenty-one years of his life, he had never had cause for alarm. Nor had Bruce. Both, although Bruce had been born five hundred thirteen years ago, were cut to a pattern, black of hair and brow, straight-nosed; beneath smooth skin glowed the subtle radiance of immortality. They were dressed loosely, in heavy, patterned silks. This was the year 3555 A.D. and Kearney Field was but one of the many spaceports outside New York State City.
 
@@ -2880,7 +2880,7 @@ Jan reached forward and touched certain controls. The ship slanted, hovered, and
 
 A big man with tousled hair was sitting on the edge of a couch when they came into the room. He had a finely patterned robe wrapped around his body. Items of his clothing littered the floor. A cigar stuck at an acute angle from the corner of his lips, which were sensuously thick. Smoke was drifting away in layers to be swallowed by the ventilator. When he saw the two men, he put two heavily ringed, beefy hands on the edge of the couch and shoved himself energetically erect and came forward with long, pounding strides.
 
-His eyes flickered over Bruce. “You’re the guy that’s been studying me, eh? Here. Have a cigar. Sit down,” he said when Bruce shook his head. He threw items of clothing off the chair. “Sit down. Damn! Is it true that <a id="page102" />tobacco’s gone out? What will I do *now?* My record’s a cigar every two hours.” He grinned suddenly, as suddenly stopped grinning. A mocking expression changed his face subtly. “Sorry I interrupted your joy jaunt. Sit down.”
+His eyes flickered over Bruce. “You’re the guy that’s been studying me, eh? Here. Have a cigar. Sit down,” he said when Bruce shook his head. He threw items of clothing off the chair. “Sit down. Damn! Is it true that <a id="page102"></a>tobacco’s gone out? What will I do *now?* My record’s a cigar every two hours.” He grinned suddenly, as suddenly stopped grinning. A mocking expression changed his face subtly. “Sorry I interrupted your joy jaunt. Sit down.”
 
 Bruce and Jan sat down without saying anything, and Greeley paced back and forth, exuding smoke, turning his head with quick, birdlike glances, keeping his shrewd, small eyes on Bruce. Bruce crossed his legs, and let his personality dwindle away to a shadow as Greeley, alive with an inductive animal magnetism which showed in every gesture, every tone, every subtle change of expression, went on talking.
 
@@ -2898,7 +2898,7 @@ Greeley slid to the very edge of the couch, eyes squinted up against the smoke f
 
 Bruce said, “No.”
 
-The big man rose with an oath and threw his cigar violently against the wall. “I thought <a id="page103" />so,” he shouted, his face turning slowly red. “I thought so when you began stalling me three or four weeks ago. All that bunk about studying me. You decided then that I didn’t ‘fit’ into your namby-pamby silk civilization where everybody falls into a mold and too bad for them if they don’t.
+The big man rose with an oath and threw his cigar violently against the wall. “I thought <a id="page103"></a>so,” he shouted, his face turning slowly red. “I thought so when you began stalling me three or four weeks ago. All that bunk about studying me. You decided then that I didn’t ‘fit’ into your namby-pamby silk civilization where everybody falls into a mold and too bad for them if they don’t.
 
 “You’re all eighteen years old, and polite and noble and gentle. You work every other year for four hours a day. The rest of the time, you parasitize off of machines. You’re so damned superior you stink. You haven’t got an ounce of charity in you. You can’t appreciate a man from the twentieth century, born in an age when you had to work your guts out to get any place. When you had to harden up like steel and knock the other guy down before he took you over the ropes. So now I don’t ‘fit’ and you won’t give me immortality.”
 
@@ -2915,7 +2915,7 @@ Bruce Cort, Administrator of the Terrestrial Physico-Stasis Application Bureau, 
 
 He was vaguely surprised that the decks were empty. Ordinarily, youngsters, both in the changed and unchanged classification, would have been scattered along the transparency of the observation ports goggling at the pure blackness behind and the blackness in front; and stumbling with the difficult explanation of the rainbow ring perpendicular to the ship’s course, and of which the ship was ever the center. The ship was traveling at several times the speed of light.
 
-<a id="page104" />There was no one on deck. Bruce started toward the lower deck, and ran into the captain.
+<a id="page104"></a>There was no one on deck. Bruce started toward the lower deck, and ran into the captain.
 
 “Hi there, Bruce. Did you hear him?”
 
@@ -2949,7 +2949,7 @@ Greeley was talking again, however. “Civilization! Putrefaction, you mean. Why
 
 The crowd was quiet, tense, as he told a long story of a canary that became involved in a badminton game.
 
-Lasser opened his mouth and bellowed. Bruce hardly heard him above a similarly loud indication of amusement from the crowd. There were tears <a id="page105" />running down Lasser’s cheeks. “A riot, isn’t he?” Lasser choked. “What’s badminton, anyway?”
+Lasser opened his mouth and bellowed. Bruce hardly heard him above a similarly loud indication of amusement from the crowd. There were tears <a id="page105"></a>running down Lasser’s cheeks. “A riot, isn’t he?” Lasser choked. “What’s badminton, anyway?”
 
 “Why,” asked Bruce, “are you laughing if you don’t know that?”
 
@@ -2990,7 +2990,7 @@ Bruce thought that over. “No reason,” he said slowly. “Not in our civiliza
 Lasser looked at his watch. “Hard to believe he wants immortality,” he muttered, chewing at his upper lip. Then suddenly, “Well, I have to be getting back to the bridge. We’re due in at Centauri I in seven hours. Be seeing you.” He went clicking away briskly, head down.
 
 .space
-Bruce Cort had a ranch on Centauri I. He stayed there three days, but <a id="page106" />his mind wasn’t on his thoroughbred *centaurs*, which weren’t really centaurs at all, but six-legged, high-spirited animals indigenous to Centauri I. He found himself tuning in on Greeley’s Hour. The man’s voice came from Earth at almost infinite velocity, carried through light rays the way electrons are transmitted through a copper wire. He discovered that everybody else on the ranch was listening, too.
+Bruce Cort had a ranch on Centauri I. He stayed there three days, but <a id="page106"></a>his mind wasn’t on his thoroughbred *centaurs*, which weren’t really centaurs at all, but six-legged, high-spirited animals indigenous to Centauri I. He found himself tuning in on Greeley’s Hour. The man’s voice came from Earth at almost infinite velocity, carried through light rays the way electrons are transmitted through a copper wire. He discovered that everybody else on the ranch was listening, too.
 
 Bruce tried to listen without prejudice, which meant that by autohypnosis he had to rid his mind of memory associations of Greeley. He succeeded partly. Greeley’s voice was a song, plucking at the emotional centers of his brain. There was no logic in what he said, but it didn’t matter. Greeley’s was a voice which commanded humor and pathos. He damned civilization and aroused no rancor.
 
@@ -3008,7 +3008,7 @@ Bruce stopped in midstride. The question was strange, since age was of little mo
 
 “How many children?
 
-<a id="page107" />Bruce thought, “Good heavens!” Out loud, he said, “I’ve really lost track.”
+<a id="page107"></a>Bruce thought, “Good heavens!” Out loud, he said, “I’ve really lost track.”
 
 He escaped them with a curiously unsettled state of mind. “They’re looking at my hair,” he thought in astonishment. He found the stable keeper, and jerked his head.
 
@@ -3035,7 +3035,7 @@ Bruce shot him a quick glance. “You mean you’ve been rejecting applicants?�
 
 There was something sharp and stabbing in Bruce’s brain. He snatched up half a dozen letters, passed his eyes over them. He made a sound in his throat, and dropped the letters with a little thrust of his hand. “Humph.”
 
-<a id="page108" />He sat down behind the desk, leaned back and crossed his legs, fondling slowly at his chin. A slow, crooked, bitter smile grew on his lips. He nodded his head toward the near wall, where a radio and television utility was built in.
+<a id="page108"></a>He sat down behind the desk, leaned back and crossed his legs, fondling slowly at his chin. A slow, crooked, bitter smile grew on his lips. He nodded his head toward the near wall, where a radio and television utility was built in.
 
 “Greeley comes on in one minute. Put him on.” And, as Jan made the necessary adjustments and the screen lighted, “You’ve been listening to Greeley?”
 
@@ -3065,7 +3065,7 @@ Jan’s head shot up. “That’s just it,” he said tinnily. “I don’t unde
 
 Jan sat stone still, face pale and drawn.
 
-<a id="page109" />“Before it’s over?” he jerked out. “When?”
+<a id="page109"></a>“Before it’s over?” he jerked out. “When?”
 
 Bruce riffled his hand absently through stacks of letters. “I don’t know—yet. I do know that we’ll need—a serum.”
 
@@ -3087,7 +3087,7 @@ After Jan had gone, Bruce sat still, frowning, his lips hovering over the word �
 
 But presently, he moved, and switched in the televisor, leaving the radio off. The screen lighted, swirled, and the pieces of the picture fell into place. It was seven minutes after three. Greeley was talking.
 
-The pickup took in the Square at the heart of the city. Low buildings bounded it. The square was jam-packed, and Greeley stood on the platform at the center, facing a microphone and the scanning apparatus. Greeley was talking, throwing his head to the left in little emphatic <a id="page110" />movements, now and then using his hands, his expression changing subtly and astonishingly with every word. He was a big man, with a little extra fat, and a broad face bisected with a great blade of a nose. He was thirty-two years of age.
+The pickup took in the Square at the heart of the city. Low buildings bounded it. The square was jam-packed, and Greeley stood on the platform at the center, facing a microphone and the scanning apparatus. Greeley was talking, throwing his head to the left in little emphatic <a id="page110"></a>movements, now and then using his hands, his expression changing subtly and astonishingly with every word. He was a big man, with a little extra fat, and a broad face bisected with a great blade of a nose. He was thirty-two years of age.
 
 Bruce figured there must be twenty or twenty-five thousand of the Unchanged listening. There were probably some five thousand of the Changed, these latter all being under twenty-five. Bruce diagnosed the situation. Men as old as himself, or in the same magnitude of age, would listen, but they would be resentful. They might even feel shame. Captain Iowa Lasser was two hundred years. The stable keeper was about that. It was likely that the majority of men in that age group felt as they did. Changed and Unchanged they would be affected. Diseased.
 
@@ -3107,7 +3107,7 @@ Bruce turned the radio on, and as Greeley’s voice swelled, cut down for volume
 
 After this broadcast, Bruce sat still, waiting. The waiting was not long. The girl in the outer office stuck her head in the door. She was stuttering, a phenomenon which Bruce had heard of, but not heard. She announced one Thomas Q. Greeley.
 
-Greeley came pounding into the office with long strides, shoving the <a id="page111" />door shut behind him without a break in his motion. There was a glitter deep beneath his eyes.
+Greeley came pounding into the office with long strides, shoving the <a id="page111"></a>door shut behind him without a break in his motion. There was a glitter deep beneath his eyes.
 
 “Hello, Cort,” he said jovially. “Man, did I panic ’em today? I’ve got ’em groveling. They worship me.” His hand plunged into his pocket and came out with a cigar as he sat down, stretching long legs out before him. He held the cigar up, a grieved expression on his broad face.
 
@@ -3131,7 +3131,7 @@ Bruce’s eyes lidded. He swung one foot slowly back and forth. “What makes yo
 
 “Because I know the law.” Greeley’s massive head jutted forward. “You can’t stop me, nobody can. I’m not telling lies. I’m giving off good, sound opinions. And I’ll have the Square every day because that’s what the Square is for. Only nobody has ever used it lately because everybody’s got the same opinions as everybody else, and who wants to listen to somebody spout off their own thoughts?
 
-“I’ve got *new* thoughts, Cort. New for this day and age, anyway.” He leered. “More, I know mob psychology. I’ll whip them to fever heat. All over the Universe. Nobody listens to the regular broadcasts any more when they can tune in on Greeley’s Hour. It’s something new. It’s wild and rugged and shocking and it’s the truth. So help me, it’s the truth. And they know it. Everybody knows it. Everywhere, the Unchanged are sending in rejection letters, saying they don’t want immortality. That’s only the beginning—if you let me go on. Physico-Stasis Administrators will be <a id="page112" />affected, too. They don’t want their children growing up to become Immortal. Laws will be made banishing immortality.
+“I’ve got *new* thoughts, Cort. New for this day and age, anyway.” He leered. “More, I know mob psychology. I’ll whip them to fever heat. All over the Universe. Nobody listens to the regular broadcasts any more when they can tune in on Greeley’s Hour. It’s something new. It’s wild and rugged and shocking and it’s the truth. So help me, it’s the truth. And they know it. Everybody knows it. Everywhere, the Unchanged are sending in rejection letters, saying they don’t want immortality. That’s only the beginning—if you let me go on. Physico-Stasis Administrators will be <a id="page112"></a>affected, too. They don’t want their children growing up to become Immortal. Laws will be made banishing immortality.
 
 “Think I can’t do it, Cort?”
 
@@ -3171,7 +3171,7 @@ Bruce’s face showed his relief. He launched into an account of his connection 
 
 “Our peculiar system of law—peculiar from the standpoint of the twentieth century, that is—will let him get away with it, as long as he wants to carry on. We can’t stop him, not by direct action. But he has to be stopped.”
 
-<a id="page113" />Seryn said dryly, “You admit the man has us in a trap we can’t escape from. In the same breath, you say we have to escape. Where’s the logic?”
+<a id="page113"></a>Seryn said dryly, “You admit the man has us in a trap we can’t escape from. In the same breath, you say we have to escape. Where’s the logic?”
 
 Bruce was patient. “In all my four hundred years taking care of the Bureau in the City, Greeley is the first I’ve ever refused immortality. But now—” He stopped, and went on with difficulty, his face whitening imperceptibly. He talked for several minutes, while the other man listened.
 
@@ -3198,7 +3198,7 @@ Bruce said, “We’re due at the Radiogen Laboratories at four o’clock.”
 
 Greeley looked at him admiringly. “I’ll be damned if I don’t think you would have made a good politician. You’re smart. It don’t pay to buck the current, Cort,” he said in satisfaction. “Let’s go.”
 
-“It’s a simple process,” Bruce explained to Greeley’s avid, yet somewhat apprehensive questions as they sped along comfortably high above the city. “At the core of body cells there are what are known as radiogens—the real life principle. Only they’re also inverted with the properties of death. Sooner or later they deteriorate. A new cell has been developed by biologists. They remove the deteriorating elements, then remake an old body out of them. You’ll live seven years in the radiogen chamber, and <a id="page114" />quite literally you’ll come out a new body. A complete new body. It’ll really take only a couple hours, but you won’t know anything from the minute you go in to the minute you come out.”
+“It’s a simple process,” Bruce explained to Greeley’s avid, yet somewhat apprehensive questions as they sped along comfortably high above the city. “At the core of body cells there are what are known as radiogens—the real life principle. Only they’re also inverted with the properties of death. Sooner or later they deteriorate. A new cell has been developed by biologists. They remove the deteriorating elements, then remake an old body out of them. You’ll live seven years in the radiogen chamber, and <a id="page114"></a>quite literally you’ll come out a new body. A complete new body. It’ll really take only a couple hours, but you won’t know anything from the minute you go in to the minute you come out.”
 
 “You’ve got a good civilization here,” said Greeley, nodding his heavy head in satisfaction.
 
@@ -3219,7 +3219,7 @@ The luxury of integrity! Tomorrow, if he failed, he would have loosed upon human
 .space
 Half an hour before Greeley was due on the air, Bruce called Jan Tomaz. The recently Changed man came into the office slowly, hesitantly, as if in shame for his partial breakdown. The lines of strain were somewhat gone from his face. Bruce was almost jovial when he spoke, but it was evident to him that that was a symptom of hysteria.
 
-He said, watching Jan narrowly, “I’ve purposely put off telling you this to the last minute, because I saw nothing to be gained by giving you time <a id="page115" />to think. There’s no one else for the job, though. I’ll have to send you to the infected area, Jan.”
+He said, watching Jan narrowly, “I’ve purposely put off telling you this to the last minute, because I saw nothing to be gained by giving you time <a id="page115"></a>to think. There’s no one else for the job, though. I’ll have to send you to the infected area, Jan.”
 
 A pathetic despair tugged suddenly at Jan’s face. Bruce winced. He said patiently, “I mean that I want you to use your prerogative on the Square.”
 
@@ -3247,7 +3247,7 @@ Bruce saw Jan in the fore of the mob now. He was working his way toward one of t
 
 Jan’s desperate voice blasted out. “Citizens! Behind you stands the man who has showed you the truth about immortality.”
 
-<a id="page116" />There were some half-hearted cheers of agreement. Bruce slowly, helplessly, shook his head back and forth.
+<a id="page116"></a>There were some half-hearted cheers of agreement. Bruce slowly, helplessly, shook his head back and forth.
 
 “He has showed you the *sins* of immortality!”
 
@@ -3269,7 +3269,7 @@ Bruce felt an inner convulsion. He had broken no law, not a legal law. Greeley h
 
 “We’re both patients for the Psychiatry Department, Jan,” he said grimly. “Looked at that way, my actions are justified. We found a serum and administered it. The corpuscles in the area of infection received the strength they needed to overthrow the disease. The wound will, therefore, heal and the body will eventually rid itself of the toxic substances the disease left behind.
 
-“Greeley, I think, realized he was a disease, even if he didn’t think of <a id="page117" />that exact metaphor. What he overlooked was the fact that he might disease *me*. He did. When one wishes to discommode, or otherwise render one’s enemies impotent, one stoops to a trick. So Greeley taught me, not realizing that since I’m considered an authority on the twentieth century, I was extremely susceptible to contamination from his brand of ethics, and, therefore, no longer incapable of deceit. I applied the principal of trickery to Greeley, administering a body blow below the belt. Place the blame on him, Jan, not me. He backfired on himself!”
+“Greeley, I think, realized he was a disease, even if he didn’t think of <a id="page117"></a>that exact metaphor. What he overlooked was the fact that he might disease *me*. He did. When one wishes to discommode, or otherwise render one’s enemies impotent, one stoops to a trick. So Greeley taught me, not realizing that since I’m considered an authority on the twentieth century, I was extremely susceptible to contamination from his brand of ethics, and, therefore, no longer incapable of deceit. I applied the principal of trickery to Greeley, administering a body blow below the belt. Place the blame on him, Jan, not me. He backfired on himself!”
 
 .space.center
 ![horizontal divider](divider.jpg)
@@ -3298,7 +3298,7 @@ The alarm had run down.
 
 This was obviously ridiculous. The clock was wrong. He put it back on the table and turned on the little radio. After a moment it responded with a terrific thrumming, as if a vacuum cleaner were imprisoned in its workings.
 
-<a id="page118" />“B-flat,” Meister thought automatically. He had only one good ear, but he still had perfect pitch—a necessity for a resonance engineer. He shifted the setting. The hum got louder. Hastily he reversed the dial. Around 830 Kc, where WNYC came in, the hum was almost gone, but of course it was too early yet for the city station to be on the air—
+<a id="page118"></a>“B-flat,” Meister thought automatically. He had only one good ear, but he still had perfect pitch—a necessity for a resonance engineer. He shifted the setting. The hum got louder. Hastily he reversed the dial. Around 830 Kc, where WNYC came in, the hum was almost gone, but of course it was too early yet for the city station to be on the air—
 
 “. . . in your homes,” a voice struck in clearly above the humming. “We are awaiting a report from Army headquarters. In the meantime, any crowding at the boundaries of the barrier will interrupt the work of the Mayor’s inquiry commission. . . . Here’s a word just in from the Port Authority: all ferry service has been suspended until further notice. Subways and tubes are running outbound trains only; however, local service remains about normal so far.”
 
@@ -3314,7 +3314,7 @@ Meister left the radio on while he dressed. The alarming pronouncements kept on,
 
 The radio voice continued to reel off special notices, warnings, new bulletins. The announcer sounded as if he were on the thin edge of hysteria; evidently he had not yet been told what it was all about. Meister was tying his left shoe when he realized that the reports were beginning to sound much worse.
 
-“From LaGuardia Field we have just been notified that an experimental plane had been flown through the barrier at a point over the jammed Triboro Bridge. It has not appeared over the city and is presumed lost. On the *Miss New York* disaster early this morning we still have no complete report. Authorities on Staten Island say the ferry <a id="page119" />ordinarily carried less than two hundred passengers at that hour, but thus far only eleven have been picked up. One of these survivors was brought in to a Manhattan slip by the tug *Marjorie Q*; he is still in a state of extreme shock and Bellevue Hospital says no statement can be expected from him until tomorrow. It appears, however, that he swam *under* the barrier.”
+“From LaGuardia Field we have just been notified that an experimental plane had been flown through the barrier at a point over the jammed Triboro Bridge. It has not appeared over the city and is presumed lost. On the *Miss New York* disaster early this morning we still have no complete report. Authorities on Staten Island say the ferry <a id="page119"></a>ordinarily carried less than two hundred passengers at that hour, but thus far only eleven have been picked up. One of these survivors was brought in to a Manhattan slip by the tug *Marjorie Q*; he is still in a state of extreme shock and Bellevue Hospital says no statement can be expected from him until tomorrow. It appears, however, that he swam *under* the barrier.”
 
 His voice carried the tension he evidently felt. “Outside the screen a heavy fog still prevails—the same fog which hid the barrier from the ferry captain until his ship was destroyed almost to the midpoint. The Police Department has again requested that all New Yorkers stay—”
 
@@ -3350,7 +3350,7 @@ There was a faint sound at the other end of the line, as if the girl had taken a
 
 Meister felt the hairs on the back of his neck stirring; it was as if he were back in the tunnels of Concentration Camp Dora again. He swallowed and said, “But it is the antibomb screen?”
 
-<a id="page120" />“The very thing,” Schafer’s tinny voice said bitterly. “Only somebody else has beat us to it—and we’re trapped under it.”
+<a id="page120"></a>“The very thing,” Schafer’s tinny voice said bitterly. “Only somebody else has beat us to it—and we’re trapped under it.”
 
 “It’s really bombproof—you’re sure of that?”
 
@@ -3379,7 +3379,7 @@ The message reported that oxygen was diffusing inward through the barrier at abo
 
 “No, it’s so. And New York is entirely too big a cell to live, Jake. If we’re getting oxygen only osmotically, we’ll be suffocated in a week. And did you ever hear of a semipermeable membrane passing a lump of coal, or a tomato? Air, heat, food—all cut off.”
 
-<a id="page121" />“What does the Army say?”
+<a id="page121"></a>“What does the Army say?”
 
 “What they usually say: ‘Do something, on the double!’ We’re lucky we’re civilians, or we’d be court-martialed for dying!” Schafer laughed angrily and pitched the art gum away. “It’s a very pretty problem, in a way,” he said. “We have our antibomb screen. Now we have to find how to make ourselves *vulnerable* to the bomb—or cash in our chips. And in six days—”
 
@@ -3401,7 +3401,7 @@ Ellen was probably in “The Box”—the current dome. That meant something, wh
 
 *“Entdecken,”* he murmured.
 
-<a id="page122" />Schafer looked up at him, his blue eyes snapping sparks. Schafer certainly didn’t look like one of the world’s best nuclear physicists: Schafer was a sandy-haired runt—with the bomb hung over his head by a horse-hair.
+<a id="page122"></a>Schafer looked up at him, his blue eyes snapping sparks. Schafer certainly didn’t look like one of the world’s best nuclear physicists: Schafer was a sandy-haired runt—with the bomb hung over his head by a horse-hair.
 
 “What’s that?” he said.
 
@@ -3430,7 +3430,7 @@ The dim city stank of ozone. The street lights were still on, and despite the ra
 
 The New York Central and Long Island Railroads, whose tracks were above ground where the screen cut across them, were shut down, as were the underground lines which came to the surface inside The Box. Special trains were running every three minutes from Pennsylvania Station, with passengers jamming the aisles and platforms.
 
-In the Hudson Tubes the situation was worse. So great was the crush of fleeing humans there, they could hardly operate at all. The screen drew a lethal line between Hoboken and Newark, so that the Tube trains <a id="page123" />had to make the longer of the two trips to get their passengers out of The Box. A brief power interruption stopped one train in complete darkness for ten minutes beneath the Hudson River, and terror and madness swept through it.
+In the Hudson Tubes the situation was worse. So great was the crush of fleeing humans there, they could hardly operate at all. The screen drew a lethal line between Hoboken and Newark, so that the Tube trains <a id="page123"></a>had to make the longer of the two trips to get their passengers out of The Box. A brief power interruption stopped one train in complete darkness for ten minutes beneath the Hudson River, and terror and madness swept through it.
 
 Queens and Brooklyn subways siphoned off a little pressure from the others, but only a little. In a major disaster the normal human impulse is to go north, on the map-fostered myth that north is “up.” Navy launches were readied to ferry as many as cared to make the try out to where The Box lay over the harbor and the rivers but thus far there were no such swimmers. Very few people can swim twenty feet under water, and coming up for air short of that twenty feet would be disastrous.
 
@@ -3456,7 +3456,7 @@ Meister whistled. “So low! Yet there is a steady supply of calories in the wat
 
 “What about the Empire State Building?”
 
-“Not a thing. We ran soap bubbles along the power leads, to see if something was tapping some of WNBT’s power, but there isn’t a break in <a id="page124" />them anywhere. Maybe you’d better go over there when you’re through at the barrier. There’s some things we can’t make sense of.”
+“Not a thing. We ran soap bubbles along the power leads, to see if something was tapping some of WNBT’s power, but there isn’t a break in <a id="page124"></a>them anywhere. Maybe you’d better go over there when you’re through at the barrier. There’s some things we can’t make sense of.”
 
 “I shall,” Meister said. “I will leave here as soon as I start a fire.”
 
@@ -3483,7 +3483,7 @@ He stopped suddenly. Not so difficult. The city was enclosed; it was, in effect,
 
 “Between—” Meister stepped quickly over to the instrument. Sure enough, the black needle was wavering, so rapidly as to be only a fan-shaped blur between the two figures. “This is ridiculous! Is that instrument reliable?”
 
-<a id="page125" />“I just took the underwriters’ seal off it,” the technician said. “Did you figure this much ozone could be fixed out without any alternation?”
+<a id="page125"></a>“I just took the underwriters’ seal off it,” the technician said. “Did you figure this much ozone could be fixed out without any alternation?”
 
 “Yes, I had presupposed the equivalent of UV bombardment. This changes things. No wonder there is light leaking through that screen! Sergeant—”
 
@@ -3521,7 +3521,7 @@ Meister grinned. “That is what I meant. The radio sound was a fundamental B-fl
 
 Bringing over the camera, the other man set it up. They worked rapidly, oppressed by the unnatural pearly glimmer, the masks, the stink of ozone which crept in at the sides of the treated cloth, the electrical prickling—above all by the silent terror of any trapped animal.
 
-<a id="page126" />While they worked, the cop came back and stood silently by, watching. The gas mask gave no indication of his expression, but Meister could feel the pressure of faith radiating from the man. Doubtless these bits of equipment were meaningless to him—but bits of equipment like these had put up The Box, beyond the powers of policemen or presidents to take it down again. Men who knew about such things were as good as gods, now.
+<a id="page126"></a>While they worked, the cop came back and stood silently by, watching. The gas mask gave no indication of his expression, but Meister could feel the pressure of faith radiating from the man. Doubtless these bits of equipment were meaningless to him—but bits of equipment like these had put up The Box, beyond the powers of policemen or presidents to take it down again. Men who knew about such things were as good as gods, now.
 
 Unless they failed.
 
@@ -3557,7 +3557,7 @@ Meister picked up the radio-phone. “Schafer?” he called—this to the Empire
 
 “I don’t think so,” Meister said. “Is that foil you have around the tower mast?”
 
-<a id="page127" />“Yes, but it’s only a precaution. The whole tower’s radiating. The foil radiates, too, now that we’ve got it up. See you later.”
+<a id="page127"></a>“Yes, but it’s only a precaution. The whole tower’s radiating. The foil radiates, too, now that we’ve got it up. See you later.”
 
 The other ’copter stirred and swooped away.
 
@@ -3586,7 +3586,7 @@ Meister stiffened. “I? That’s idiotic!”
 
 The mayor coughed. He was obviously tired, and the taint of ozone did not make breathing very comfortable.
 
-<a id="page128" />“I’m afraid there’s more to it than that, Dr. Meister,” he added. “Mr. Dean here has insisted upon an arrest. I’d like to say for myself that I think it all quite stupid.”
+<a id="page128"></a>“I’m afraid there’s more to it than that, Dr. Meister,” he added. “Mr. Dean here has insisted upon an arrest. I’d like to say for myself that I think it all quite stupid.”
 
 “Thank you,” Meister said. “What is Mr. Dean’s interest in this?”
 
@@ -3618,7 +3618,7 @@ Schafer sighed gustily. “I should have guessed. A neat scheme, Jake—but what
 
 “In that case, I’m afraid you’ll have to consider yourself under arrest—”
 
-“See here, Colonel!” Schafer surged to his feet, his face flushed. “Don’t you know that he’s the only man in The Box who can crack it? <a id="page129" />That fire was good common sense. If you arrest my men for *not* doing anything, we’ll never get anything done!”
+“See here, Colonel!” Schafer surged to his feet, his face flushed. “Don’t you know that he’s the only man in The Box who can crack it? <a id="page129"></a>That fire was good common sense. If you arrest my men for *not* doing anything, we’ll never get anything done!”
 
 “I am not exactly stupid, Dr. Schafer,” the colonel said harshly. “I have no interest in Mr. Dean’s tenements, and if the mayor is forced to jail Dr. Meister we will spring him at once. All I’m interested in is the chance that Dr. Meister may be *maintaining* The Box instead of trying to *crack it*.”
 
@@ -3644,7 +3644,7 @@ The colonel shook his head. “We have rocket emplacements of our own, and they 
 
 “Certainly—but who’s doing the attacking?” the colonel demanded. “We can guess, but we don’t know. And I doubt very much that the enemy has left any traces.”
 
-<a id="page130" />Meister stiffened suddenly, a thrill of astonishment shooting up his backbone. Schafer stared at him.
+<a id="page130"></a>Meister stiffened suddenly, a thrill of astonishment shooting up his backbone. Schafer stared at him.
 
 “Traces!” Meister said. “Of course! That is what has been stopping us all along. Naturally there would be no traces; we have been wasting time looking for them. Frank, the generator is not in the Empire State Building. *It is not even in The Box!*”
 
@@ -3673,7 +3673,7 @@ And in the big lab at the Team Office, Meister, Schafer and the two technicians 
 
 “Now we know,” he said. “Frank, you can turn on the light now.”
 
-<a id="page131" />The desk lamp clicked on. In the shaded glow, Meister saw that tears were trickling down Schafer’s cheeks.
+<a id="page131"></a>The desk lamp clicked on. In the shaded glow, Meister saw that tears were trickling down Schafer’s cheeks.
 
 “No, no, don’t weep yet, the job is not quite done!” Meister cried. “But see—so simple, so beautiful!” He gestured at the lump of metal in the exact center of the Boxed area. “Here we are—four men, a bit of metallic trash, an empty desk, a lamp, a cup of foil. Where is the screen generator? Outside!”
 
@@ -3691,7 +3691,7 @@ He grinned ruefully. “Here I am explaining it as if I understood it. You’re 
 
 “Feedback,” Meister said. “There must be an enormous back EMF in the incoming beam. And whether it is converted and put back into the system again at the source, or just efficiently wasted, we can burn it out.” He consulted a chalk line which ran along the floor from the edge of the little Box to the lump of iron, and then picked up the cup of foil and pointed it along the mark away from the lump. “The trick,” he said soberly, “is not to nullify, but to amplify—”
 
-The glare of the overheads burst in upon them. The lab was jammed with soldiers, all with rifles at the ready and all the rifles pointing in at <a id="page132" />them. The smell of burned insulation curled from an apparatus at the other end of the chalkline.
+The glare of the overheads burst in upon them. The lab was jammed with soldiers, all with rifles at the ready and all the rifles pointing in at <a id="page132"></a>them. The smell of burned insulation curled from an apparatus at the other end of the chalkline.
 
 “Oh,” said Schafer. “We forgot the most important thing! Which way does our chalk line run from the Empire State, I wonder?”
 
@@ -3729,7 +3729,7 @@ zeritskys_law
 <span class="smallcaps">Ann Griffith</span>
 
 .fl
-<span class="smallcaps">Somebody someday will</span> make a study of the influence of animals on history. Although not as famous as Mrs. O’Leary’s cow, Mrs. Graham’s cat should certainly be included in any such study. It has now been <a id="page133" />definitely established that the experiences of this cat led to the idea of quick-frozen people, which, in turn, led to the passage of Zeritsky’s Law.
+<span class="smallcaps">Somebody someday will</span> make a study of the influence of animals on history. Although not as famous as Mrs. O’Leary’s cow, Mrs. Graham’s cat should certainly be included in any such study. It has now been <a id="page133"></a>definitely established that the experiences of this cat led to the idea of quick-frozen people, which, in turn, led to the passage of Zeritsky’s Law.
 
 We must go back to the files of the Los Angeles newspapers for 1950 to find the story. In brief, a Mrs. Fred C. Graham missed her pet cat on the same day that she put a good deal of food down in her home deep-freeze unit. She suspected no connection between the two events. The cat was not to be found until six days later, when its owner went to fetch something from the deep-freeze. Much as she loved her pet, we may imagine that she was more horror- than grief-stricken at her discovery. She lifted the little ice-encased body out of the deep-freeze and set it on the floor. Then she managed to run as far as the next door neighbor’s house before fainting.
 
@@ -3741,7 +3741,7 @@ Perhaps it is unfair to put all the responsibility on one luckless cat. Had such
 
 How shall we regard the Zeritsky Brothers? As archvillains or pioneers? In support of the latter view, it must be admitted that the spirit of inquiry and the willingness to risk the unknown were indisputably theirs. However, their pioneering—if we agree to call it that—was, equally indisputably, bound up with the quest for a fast buck.
 
-Some of their first clients paid as high as $15,000 for the initial freezing, and the exorbitant rate of $1,000 per year as a storage charge. The Zeritsky Brothers owned and managed one of the largest quick-freezing plants in the world, and it was their claim that converting the <a id="page134" />freezing equipment and storage facilities to accommodate humans was extremely expensive, hence the high rates.
+Some of their first clients paid as high as $15,000 for the initial freezing, and the exorbitant rate of $1,000 per year as a storage charge. The Zeritsky Brothers owned and managed one of the largest quick-freezing plants in the world, and it was their claim that converting the <a id="page134"></a>freezing equipment and storage facilities to accommodate humans was extremely expensive, hence the high rates.
 
 When the early clients who paid these rates were defrosted years later, and found other clients receiving the same services for as little as $3,000, they threatened a row and the Zeritskys made substantial refunds. By that time they could easily afford it, and since any publicity about their enterprise was unwelcome to them, all refunds were made without a whimper. $3,000 became the standard rate, with $100 per year the storage charge, and no charge for defrosting.
 
@@ -3757,7 +3757,7 @@ He, poor fellow, spent the rest of his life, including the best years, paying of
 
 Criminals were the first to apply for quick-freezing, and formed the mainstay of the Zeritskys’ business through the years. What more easy than to rob, hide the loot (except for that all-important advance payment), present yourself to the Zeritskys and remain in their admirable chambers for five or ten years, emerge to find the hue and cry long since died down and the crime forgotten, recover your haul and live out your life in luxury?
 
-Due to the shady character of most of their patrons, the Zeritskys kept <a id="page135" />all records by a system of numbers. Names never appeared on the books, and anonymity was guaranteed.
+Due to the shady character of most of their patrons, the Zeritskys kept <a id="page135"></a>all records by a system of numbers. Names never appeared on the books, and anonymity was guaranteed.
 
 Law enforcement agents, looking for fugitives from justice, found no way to break down this system, nor any law which they could interpret as making it illegal to quick-freeze. Perhaps the truth is that they did not search too diligently for a law that could be made to apply. As long as the Zeritskys kept things quiet and did not advertise or attract public attention, they could safely continue their bizarre business.
 
@@ -3771,7 +3771,7 @@ Soon after Monahan’s great exposure rocked the nation, however, many of these 
 
 One of the most poignant stories came from the daughter of a Zeritsky client. Her father was still, at the age of one hundred and two, passionately interested in politics, but the chances of his lasting until the next election were not good. The daughter herself suggested the deep freeze, and he welcomed the idea. He decided on a twenty year stay because, in his own words, “If the Republicans can’t get into the White House in twenty years, I give up.” Upon his return, he found that his condition had not been fulfilled. His daughter described him as utterly baffled by the new world. He lived in it just a week before he left it, this time for good. She states his last words were, “How do you people stand it?”
 
-Some professional people patronized the Zeritskys, chiefly movie stars. After the expose, fan magazines were filled with accounts of how the stars had kept youthful. The more zealous ones had prolonged their screen lives for years by the simple expedient of storing themselves away between pictures. We may imagine the feelings of their public upon discovering that the seemingly eternal youth of their favorites was due to the Zeritskys and not, as they had been led to believe, to expensive creams, lotions, diet and exercise. There was a distinctly unfavorable reaction, and <a id="page136" />the letter columns of the fan magazines bristled with angry charges of cheating.
+Some professional people patronized the Zeritskys, chiefly movie stars. After the expose, fan magazines were filled with accounts of how the stars had kept youthful. The more zealous ones had prolonged their screen lives for years by the simple expedient of storing themselves away between pictures. We may imagine the feelings of their public upon discovering that the seemingly eternal youth of their favorites was due to the Zeritskys and not, as they had been led to believe, to expensive creams, lotions, diet and exercise. There was a distinctly unfavorable reaction, and <a id="page136"></a>the letter columns of the fan magazines bristled with angry charges of cheating.
 
 But next to criminals, the majority of people who applied for quick-freezing seems to have been husbands or wives caught in insupportable marital situations. Their experiences were subsequently written up in the confession magazines. It was usually the husband who fled to Los Angeles and incarcerated himself for an appropriate number of years, at the end of which time his unamiable spouse would have died or made other arrangements. If we can believe the magazines, this scheme worked out very well in most cases.
 
@@ -3787,7 +3787,7 @@ The story appeared in a national magazine, every copy of which was sold an hour 
 
 “She told me,” he wrote, “to come back in five years, and that started me thinking. In five years I’d be 42, and what would a girl of 21 want with a man twice as old as her?”
 
-John Monahan moved in circles where the work of the Zeritskys was well known. Not only did he see an opportunity of being still only 35 when his darling reached 21, but he foresaw a painless way of passing the years which he must endure without her. Accordingly, he presented himself for the deep-freeze, paid his $3,000 and the $500 storage charge in <a id="page137" />advance, and left, he claimed, “written instructions to let me out in five years, so there’d be no mistakes.”
+John Monahan moved in circles where the work of the Zeritskys was well known. Not only did he see an opportunity of being still only 35 when his darling reached 21, but he foresaw a painless way of passing the years which he must endure without her. Accordingly, he presented himself for the deep-freeze, paid his $3,000 and the $500 storage charge in <a id="page137"></a>advance, and left, he claimed, “written instructions to let me out in five years, so there’d be no mistakes.”
 
 Nobody knows how the slip happened, but somehow John A. Monahan, or rather the number assigned to him, was entered on the books for 25 years instead of five years. Upon being defrosted, and discovering that a quarter of a century had elapsed, his rage was awesome. Along with everything else, his love for his sweetheart had been perfectly preserved, but she had given up waiting for him and was a happy mother of two boys and six girls.
 
@@ -3817,7 +3817,7 @@ the_fourth_dynasty
 
 *THIS MANUSCRIPT was found in a tomb of unbelievable antiquity in the year 2,678,203, near the excavations in the Panhandle strata at Dusterium. Archæologists date the narrative at circa 1,500,000 A. D. from citations in the text and from certain implements found with prehistoric remains in the tomb.*
 
-*There are certain inconsistencies in the remains. Even the great antiquarian, Jone Smeet, who championed the authenticity of the document, admits the skeletons found were fossilized remains of the true homo <a id="page138" />sapiens, a type which did not exist later than 50,445 A. D. Besides, the manuscript is written in the dead language, English, which is still translatable by some of the great scholars of our time, and which was the scientific language of the world until nearly 100,000 years ago, but in the dialect form as written in the manuscript is known only in a few fragments, now preserved in the Continental Museum of Antiquity, dating back to the Golden Age of homo sapiens—the Twentieth Century.*
+*There are certain inconsistencies in the remains. Even the great antiquarian, Jone Smeet, who championed the authenticity of the document, admits the skeletons found were fossilized remains of the true homo <a id="page138"></a>sapiens, a type which did not exist later than 50,445 A. D. Besides, the manuscript is written in the dead language, English, which is still translatable by some of the great scholars of our time, and which was the scientific language of the world until nearly 100,000 years ago, but in the dialect form as written in the manuscript is known only in a few fragments, now preserved in the Continental Museum of Antiquity, dating back to the Golden Age of homo sapiens—the Twentieth Century.*
 
 *But Dr. Smeet pointed out that these inconsistencies are adequately explained in the narrative itself, and science is rapidly discarding the theory that it is a hoax, perpetrated by a practical joker. It is believed to be a key to secrets of the past. The story of two bewildered primitive beings in a modern world is set forth in the text. As folklore of the 1500th millennium it is probably unequaled. But science is beginning to realize that it is probably much more than a myth.*
 
@@ -3830,7 +3830,7 @@ He was 27 years old, he said, when he undertook the experiment that brought him 
 
 Assisting Victor in his work was a female *homo sapiens*, Georgiana Jonson, also of Viking ancestry. We may suppose that these primitive creatures had a certain lack of the emotional balance that is the characteristic of the Koro race, and between the two developed a type of mania which Victor termed love. The word appears frequently in old manuscripts which have been recovered from ruins, but a true definition has never been given to us by scientists of our time. Victor, when he was informed of this, said that no true definition had been given in his time, either.
 
-<a id="page139" />The mental state may be described as a mania for a creature of the opposite sex. The scientific mating of our own age has made such a mania obsolete.
+<a id="page139"></a>The mental state may be described as a mania for a creature of the opposite sex. The scientific mating of our own age has made such a mania obsolete.
 
 In Victor’s age, however, the mania was prevalent, and he was seized with a severe case. He became restless. His natural psychology was disturbed. The disease even affected Victor’s appetite. From the symptoms, some of our modern physicians diagnosed the case as a sort of mental paresis, affecting Victor after a fashion that certain lower-type Korans are afflicted when exposed too long to the sun’s rays in the stratosphere. It can be cured by several known drugs.
 
@@ -3852,7 +3852,7 @@ Meanwhile, Georgiana had contracted the love disease from Victor. Unbeknownst to
 
 But she did not do so at once. First she read the message he left behind. Learning that Victor was not dead, but preserved for one hundred years or more, she resolved to join him.
 
-She used her savings to build a ventilated tomb in a cavern in some rocky mountains. A mineral spring was diverted into the tomb to work a mechanism cleverly devised by the young woman. Small deposits of the mineral would be left behind as the water flowed across the floor of the <a id="page140" />tomb. Georgiana arranged that when the deposits reached a certain amount, they would trip a lever which would plunge a hypodermic into Victor’s shoulder. At Victor’s side she placed a glass tube, containing food and an additional supply of antidote. A note in the tube confessed her love and pleaded with Victor to awaken her so that they could enter quarantine together.
+She used her savings to build a ventilated tomb in a cavern in some rocky mountains. A mineral spring was diverted into the tomb to work a mechanism cleverly devised by the young woman. Small deposits of the mineral would be left behind as the water flowed across the floor of the <a id="page140"></a>tomb. Georgiana arranged that when the deposits reached a certain amount, they would trip a lever which would plunge a hypodermic into Victor’s shoulder. At Victor’s side she placed a glass tube, containing food and an additional supply of antidote. A note in the tube confessed her love and pleaded with Victor to awaken her so that they could enter quarantine together.
 
 Near the close of the hundred years in which Victor and Georgiana slept in the mountain, the geological forces that caused the lowering of the entire range in that vicinity, which is a short distance west of the Panhandle region, began working. The spring ceased to flow. Victor and Georgiana, forgotten by the world, slept on.
 
@@ -3870,7 +3870,7 @@ Victor and Georgiana slept through the close of the Third Dynasty. The Fourth Dy
 
 Just before Xubra was fought, an earthquake shook the region. In some manner the hypodermic needle was thrust into the skin of Victor Hansen. Enough of the fluid entered his veins to cause him to awaken.
 
-He found the sealed container left at his side by Georgiana and he discovered her sleeping body. Who could describe that reunion? They broke <a id="page141" />their fast with the food preserved at their side for thousands of centuries and stepped forth into a new and vastly changed world.
+He found the sealed container left at his side by Georgiana and he discovered her sleeping body. Who could describe that reunion? They broke <a id="page141"></a>their fast with the food preserved at their side for thousands of centuries and stepped forth into a new and vastly changed world.
 
 Instead of mountains, they found a vast plain outside their tomb. Above even the stars had changed. New stars had appeared. Old stars had faded. Constellations had lost their shape. Even the Moon seemed farther away. They knew that their sleep had not been a short one. It had lasted more than a million years.
 
@@ -3887,7 +3887,7 @@ Since the day when our first ancestors sprang from primitive man, we have known 
 
 “When the two armies approached near enough for me to see the individuals, I was horrified and frightened beyond my wits,” Victor states in his account of the battle. “Georgiana swooned at my side. Men of both armies looked like fiends. The specialized fighters of Xubra, with savage claws, leathery hides and wings, looked like fiends incarnate. The Korans, eyeless, earless and noseless, seeing, hearing and smelling through sensitive skins, looked like nothing I had ever seen before. Both had human resemblances, yet neither race was human. Then when men began to fall on both sides without apparent cause, I knew great forces were at work.”
 
-Tulor, a captain of our forces, spotted the rock behind which Victor and Georgiana hid. Realizing its strategical value, he set out with a party of soldiers to capture the place. The withering fire of the Xubrans killed <a id="page142" />all the men, excepting Tulor himself, who reached the rock badly wounded.
+Tulor, a captain of our forces, spotted the rock behind which Victor and Georgiana hid. Realizing its strategical value, he set out with a party of soldiers to capture the place. The withering fire of the Xubrans killed <a id="page142"></a>all the men, excepting Tulor himself, who reached the rock badly wounded.
 
 Victor did not know what to expect from this creature who appeared suddenly at his side, raving like a madman. To Victor’s surprise, the man spoke in English—the language that has been spoken for untold ages on the Earth.
 
@@ -3922,7 +3922,7 @@ But the Xubrans were demoralized. Throwing down their weapons, they ran screamin
 The suicidal mania of a lovesick swain of the Twentieth Century had changed the history of the world in the 1501st millennium.
 
 .space
-The two “living fossils” were carried to our capital, Koropolis, in royal <a id="page143" />state. They were fêted and honored throughout the kingdom. Emperor Chrubo gave them rights of full citizenship, an honor which had never before been conferred upon a lower animal.
+The two “living fossils” were carried to our capital, Koropolis, in royal <a id="page143"></a>state. They were fêted and honored throughout the kingdom. Emperor Chrubo gave them rights of full citizenship, an honor which had never before been conferred upon a lower animal.
 
 Our scientists began their controversy as to the authenticity of the two. Many of them doubted that a man and a woman could survive 1,500,000 years in a state of suspended animation. An inquiry was held. The following is a transcript of the record of the inquisition:
 
@@ -3974,7 +3974,7 @@ During the inquiry our scientists were considerably amused at Victor’s primiti
 
 *Answer:* I’m afraid I can’t; I’m not familiar enough with mathematics.
 
-*Question:* We can prove that two and three make three and one half. <a id="page144" />Each numeral in our system, beginning with two, is double the number preceding it. If two twos are three; three and two would be three twos, or three and a half of three.
+*Question:* We can prove that two and three make three and one half. <a id="page144"></a>Each numeral in our system, beginning with two, is double the number preceding it. If two twos are three; three and two would be three twos, or three and a half of three.
 
 *Answer:* Your numerical system is different than mine. I’ll stick to mine.
 
@@ -3998,7 +3998,7 @@ From that day to this, Victor and Georgiana have never been seen in our land. On
 .space
 *But the true history of Victor and Georgiana needs a note for its completion. The manuscript discloses that, beyond a doubt, they were misunderstood by people of the Fourth Dynasty, even the people of Xubra, who were the true dominant types of the dynasty. The Korans and Xubrans, like fish, reptiles and men, had their undoing in sophistry. Fish believed that truth lay in life and reproduction, and they were wrong. Reptiles were wrong even when they added struggle to their aims of life. Mankind, in seeking to correlate facts and figures with all-embracing knowledge, lost its race in domination. The Korans sought to legislate truth into being, when truth can only exist with a lie by its side.*
 
-*When Victor and Georgiana came to live with the Xubrans, they did <a id="page145" />not seek life; they did not seek children; they did not want strife; they did not want knowledge, nor did they want truth. They gained all of these things.*
+*When Victor and Georgiana came to live with the Xubrans, they did <a id="page145"></a>not seek life; they did not seek children; they did not want strife; they did not want knowledge, nor did they want truth. They gained all of these things.*
 
 *Their children married Xubrans, who were not so fearful to look upon as the Korans claimed, but who were only slightly developed beyond the human stage.*
 
@@ -4011,7 +4011,7 @@ From that day to this, Victor and Georgiana have never been seen in our land. On
 
 part_3
 
-# <a id="page146" />PART III
+# <a id="page146"></a>PART III
 
 .h2
 *From Outer Space*
@@ -4032,25 +4032,25 @@ The old folk have gone away, and foreigners do not like to live there. French-Ca
 
 There was once a road over the hills and through the valleys, that ran straight where the blasted heath is now; but people ceased to use it and a new road was laid curving far toward the south. Traces of the old one can still be found amidst the wheels of a returning wilderness, and some of them will doubtless linger even when half the hollows are flooded for the new reservoir. Then the dark woods will be cut down and the blasted heath will slumber far below blue waters whose surface will mirror the sky and ripple in the sun. And the secrets of the strange days will be one with the deep’s secrets; one with the hidden lore of old ocean, and all the mystery of primal earth.
 
-When I went into the hills and vales to survey for the new reservoir they told me the place was evil. They told me this in Arkham, and because that is a very old town full of witch legends I thought the evil must be something which grandmas had whispered to children through centuries. The name “blasted heath” seemed to me very odd and theatrical, and I wondered how it had come into the folklore of a Puritan people. Then I <a id="page147" />saw that dark westward tangle of glens and slopes for myself, and ceased to wonder at anything besides it own elder mystery. It was morning when I saw it, but shadow lurked always there. The trees grew too thickly, and their trunks were too big for any healthy New England wood. There was too much silence in the dim alleys between them, and the floor was too soft with the dank moss and mattings of infinite years of decay.
+When I went into the hills and vales to survey for the new reservoir they told me the place was evil. They told me this in Arkham, and because that is a very old town full of witch legends I thought the evil must be something which grandmas had whispered to children through centuries. The name “blasted heath” seemed to me very odd and theatrical, and I wondered how it had come into the folklore of a Puritan people. Then I <a id="page147"></a>saw that dark westward tangle of glens and slopes for myself, and ceased to wonder at anything besides it own elder mystery. It was morning when I saw it, but shadow lurked always there. The trees grew too thickly, and their trunks were too big for any healthy New England wood. There was too much silence in the dim alleys between them, and the floor was too soft with the dank moss and mattings of infinite years of decay.
 
 In the open spaces, mostly along the line of the old road, there were little hillside farms; sometimes with all the buildings standing, sometimes with only one or two, and sometimes with only a lone chimney or fast-filling cellar. Weeds and briers reigned, and furtive wild things rustled in the undergrowth. Upon everything was a haze of restlessness and oppression; a touch of the unreal and the grotesque, as if some vital element of perspective or chiaroscuro were awry. I did not wonder that the foreigners would not stay, for this was no region to sleep in. It was too much like a landscape of Salvator Rosa; too much like some forbidden woodcut in a tale of terror.
 
 But even all this was not so bad as the blasted heath. I knew it the moment I came upon it at the bottom of a spacious valley; for no other name could fit such thing, or any other thing fit such a name. It was as if the poet had coined the phrase from having seen this one particular region. It must, I thought as I viewed it, be the outcome of a fire; but why had nothing new ever grown over those five acres of grey desolation that sprawled open to the sky like a great spot eaten by acid in the woods and fields? It lay largely to the north of the ancient road line, but encroached a little on the other side. I felt an odd reluctance about approaching, and did so at last only because my business took me through and past it. There was no vegetation of any kind on that broad expanse, but only a fine grey dust or ash which no wind seemed ever to blow about. The trees near it were sickly and stunted, and many dead trunks stood or lay rotting at the rim. As I walked hurriedly by I saw the tumbled bricks and stones of an old chimney and cellar on my right, and the yawning black maw of an abandoned well whose stagnant vapours played strange tricks with the hues of the sunlight. Even the long, dark, woodland climb beyond seemed welcome in contrast, and I marvelled no more at the frightened whispers of Arkham people. There had been no house or ruin near; even in the old days the place must have been lonely and remote. And at twilight, dreading to repass that ominous spot, I walked circuitously back to the town by the curving road on the south. I vaguely wished some clouds would gather, for an odd timidity about the deep skyey voids above had crept into my soul.
 
-In the evening I asked old people in Arkham about the blasted heath, and what was meant by that phrase “strange days” which so many evasively muttered. I could not, however, get any good answers, except that all the mystery was much more recent than I had dreamed. It was not a matter of old legendry at all, but something within the lifetime of those who spoke. It had happened in the ’eighties, and a family had disappeared <a id="page148" />or was killed. Speakers would not be exact; and because they all told me to pay no attention to old Ammi Pierce’s crazy tales, I sought him out the next morning, having heard that he lived alone in the ancient tottering cottage where the trees first begin to get very thick. It was a fearsomely ancient place, and had begun to exude the faint miasmal odour which clings about houses that have stood too long. Only with persistent knocking could I rouse the aged man, and when he shuffled timidly to the door I could tell he was not glad to see me. He was not so feeble as I had expected; but his eyes drooped in a curious way, and his unkempt clothing and white beard made him seem very worn and dismal.
+In the evening I asked old people in Arkham about the blasted heath, and what was meant by that phrase “strange days” which so many evasively muttered. I could not, however, get any good answers, except that all the mystery was much more recent than I had dreamed. It was not a matter of old legendry at all, but something within the lifetime of those who spoke. It had happened in the ’eighties, and a family had disappeared <a id="page148"></a>or was killed. Speakers would not be exact; and because they all told me to pay no attention to old Ammi Pierce’s crazy tales, I sought him out the next morning, having heard that he lived alone in the ancient tottering cottage where the trees first begin to get very thick. It was a fearsomely ancient place, and had begun to exude the faint miasmal odour which clings about houses that have stood too long. Only with persistent knocking could I rouse the aged man, and when he shuffled timidly to the door I could tell he was not glad to see me. He was not so feeble as I had expected; but his eyes drooped in a curious way, and his unkempt clothing and white beard made him seem very worn and dismal.
 
 Not knowing just how he could best be launched on his tales, I feigned a matter of business; told him of my surveying, and asked vague questions about the district. He was far brighter and more educated than I had been led to think, and before I knew it had grasped quite as much of the subject as any man I had talked with in Arkham. He was not like other rustics I had known in the sections where reservoirs were to be. From him there were no protests at the miles of old wood and farmland to be blotted out, though perhaps there would have been had not his home lain outside the bounds of the future lake. Relief was all that he showed; relief at the doom of the dark ancient valleys through which he had roamed all his life. They were better under water now—better under water since the strange days. And with this opening his husky voice sank low, while his body leaned forward and his right forefinger began to point shakily and impressively.
 
 It was then that I heard the story, and as the rambling voice scraped and whispered on I shivered again and again despite the summer day. Often I had to recall the speaker from ramblings, piece out scientific points which he knew only by a fading parrot memory of professors’ talk, or bridge over gaps, where his sense of logic and continuity broke down. When he was done I did not wonder that his mind had snapped a trifle, or that the folk of Arkham would not speak much of the blasted heath. I hurried back before sunset to my hotel, unwilling to have the stars come out above me in the open; and the next day returned to Boston to give up my position. I could not go into that dim chaos of old forest and slope again, or face another time that grey blasted heath where the black well yawned deep beside the tumbled bricks and stones. The reservoir will soon be built now, and all those elder secrets will lie safe forever under watery fathoms. But even then I do not believe I would like to visit that country by night—at least not when the sinister stars are out; and nothing could bribe me to drink the new city water of Arkham.
 
-It all began, old Ammi said, with the meteorite. Before that time there had been no wild legends at all since the witch trials, and even then these western woods were not feared half so much as the small island in the Miskatonic where the devil held court beside a curious stone altar older than the Indians. These were not haunted woods, and their fantastic dusk was never terrible till the strange days. Then there had come that white <a id="page149" />noontide cloud, that string of explosions in the air, and that pillar of smoke from the valley far in the wood. And by night all Arkham had heard of the great rock that fell out of the sky and bedded itself in the ground beside the well at the Nahum Gardner place. That was the house which had stood where the blasted heath was to come—the trim white Nahum Gardner house amidst its fertile gardens and orchards.
+It all began, old Ammi said, with the meteorite. Before that time there had been no wild legends at all since the witch trials, and even then these western woods were not feared half so much as the small island in the Miskatonic where the devil held court beside a curious stone altar older than the Indians. These were not haunted woods, and their fantastic dusk was never terrible till the strange days. Then there had come that white <a id="page149"></a>noontide cloud, that string of explosions in the air, and that pillar of smoke from the valley far in the wood. And by night all Arkham had heard of the great rock that fell out of the sky and bedded itself in the ground beside the well at the Nahum Gardner place. That was the house which had stood where the blasted heath was to come—the trim white Nahum Gardner house amidst its fertile gardens and orchards.
 
 Nahum had come to town to tell people about the stone, and had dropped in at Ammi Pierce’s on the way. Ammi was forty then, and all the queer things were fixed very strongly in his mind. He and his wife had gone with the three professors from Miskatonic University who hastened out the next morning to see the weird visitor from unknown stellar space, and had wondered why Nahum had called it so large the day before. It had shrunk, Nahum said as he pointed out the big brownish mound above the ripped earth and charred grass near the archiac well-sweep in his front yard; but the wise men answered that stones do not shrink. Its heat lingered persistently, and Nahum declared it had glowed faintly in the night. The professors tried it with a geologist’s hammer and found it was oddly soft. It was, in truth, so soft as to be almost plastic; and they gouged rather than chipped a specimen to take back to the college for testing. They took it in an old pail borrowed from Nahum’s kitchen, for even the small piece refused to grow cool. On the trip back they stopped at Ammi’s to rest, and seemed thoughtful when Mrs. Pierce remarked that the fragment was growing smaller and burning the bottom of the pail. Truly, it was not large, but perhaps they had taken less than they thought.
 
 The day after that—all this was in June of ’82—the professors had trooped out again in a great excitement. As they passed Ammi’s they told him what queer things the specimen had done, and how it had faded wholly away when they put it in a glass beaker. The beaker had gone, too, and the wise men talked of the strange stone’s affinity for silicon. It had acted quite unbelievably in that well-ordered laboratory; doing nothing at all and showing no occluded gases when heated on charcoal, being wholly negative in the borax bead, and soon proving itself absolutely non-volatile at any producible temperature, including that of the oxy-hydrogen blow-pipe. On an anvil it appeared highly malleable, and in the dark its luminosity was very marked. Stubbornly refusing to grow cool, it soon had the college in a state of real excitement; and when upon heating before the spectroscope it displayed shining bands unlike any known colours of the normal spectrum there was much breathless talk of new elements, bizarre optical properties, and other things which puzzled men of science are wont to say when faced by the unknown.
 
-Hot as it was, they tested it in a crucible with all the proper reagents. Water did nothing. Hydrochloric acid was the same. Nitric acid and even aqua regia merely hissed and spattered against its torrid invulnerability. Ammi had difficulty in recalling all these things, but recognized some solvents as I mentioned them in the usual order of use. There were <a id="page150" />ammonia and caustic soda, alcohol and ether, nauseous carbon disulphide and a dozen others; but although the weight grew steadily less as time passed, and the fragment seemed to be slightly cooling, there was no change in the solvents to show that they had attacked the substance at all. It was a metal, though, beyond a doubt. It was magnetic, for one thing; and after its immersion in the acid solvents there seemed to be faint traces of the Widmänstätten figures found on meteoric iron. When the cooling had grown very considerable, the testing was carried on in glass; and it was in a glass beaker that they left all the chips made of the original fragment during the work. The next morning both chips and beaker were gone without trace, and only a charred spot marked the place on the wooden shelf where they had been.
+Hot as it was, they tested it in a crucible with all the proper reagents. Water did nothing. Hydrochloric acid was the same. Nitric acid and even aqua regia merely hissed and spattered against its torrid invulnerability. Ammi had difficulty in recalling all these things, but recognized some solvents as I mentioned them in the usual order of use. There were <a id="page150"></a>ammonia and caustic soda, alcohol and ether, nauseous carbon disulphide and a dozen others; but although the weight grew steadily less as time passed, and the fragment seemed to be slightly cooling, there was no change in the solvents to show that they had attacked the substance at all. It was a metal, though, beyond a doubt. It was magnetic, for one thing; and after its immersion in the acid solvents there seemed to be faint traces of the Widmänstätten figures found on meteoric iron. When the cooling had grown very considerable, the testing was carried on in glass; and it was in a glass beaker that they left all the chips made of the original fragment during the work. The next morning both chips and beaker were gone without trace, and only a charred spot marked the place on the wooden shelf where they had been.
 
 All this the professors told Ammi as they paused at his door, and once more he went with them to see the stony messenger from the stars, though this time his wife did not accompany him. It had now most certainly shrunk, and even the sober professors could not doubt the truth of what they saw. All around the dwindling brown lump near the well was a vacant space, except where the earth had caved in; and whereas it had been a good seven feet across the day before, it was now scarcely five. It was still hot, and the sages studied its surface curiously as they detached another and larger piece with hammer and chisel. They gouged deeply this time, and as they pried away the smaller mass they saw that the core of the thing was not quite homogeneous.
 
@@ -4058,43 +4058,43 @@ They had uncovered what seemed to be the side of a large coloured globule embedd
 
 Conjecture was vain; so after a futile attempt to find additional globules by drilling, the seekers left again with their new specimen—which proved, however, as baffling in the laboratory as its predecessor. Aside from being almost plastic, having heat, magnetism, and slight luminosity, cooling slightly in powerful acids, possessing an unknown spectrum, wasting away in air, and attacking silicon compounds with mutual destruction as a result, it presented no indentifying features whatsoever; and at the end of the tests the college scientists were forced to own that they could not place it. It was nothing of this earth, but a piece of the great outside; and as such dowered with outside properties and obedient to outside laws.
 
-That night there was a thunderstorm, and when the professors went out to Nahum’s the next day they met with a bitter disappointment. The stone, magnetic as it had been, must have had some peculiar electrical <a id="page151" />property; for it had “drawn the lightning,” as Nahum said, with a singular persistence. Six times within an hour the farmer saw the lightning strike the furrow in the front yard, and when the storm was over nothing remained but a ragged pit by the ancient well-sweep, half-choked with caved-in earth. Digging had borne no fruit, and the scientists verified the fact of the utter vanishment. The failure was total; so that nothing was left to do but go back to the laboratory and test again the disappearing fragment left carefully cased in lead. That fragment lasted a week, at the end of which nothing of value had been learned of it. When it had gone, no residue was left behind, and in time the professors felt scarcely sure they had indeed seen with waking eyes that cryptic vestige of the fathomless gulfs outside; that lone, weird message from other universes and other realms of matter, force, and entity.
+That night there was a thunderstorm, and when the professors went out to Nahum’s the next day they met with a bitter disappointment. The stone, magnetic as it had been, must have had some peculiar electrical <a id="page151"></a>property; for it had “drawn the lightning,” as Nahum said, with a singular persistence. Six times within an hour the farmer saw the lightning strike the furrow in the front yard, and when the storm was over nothing remained but a ragged pit by the ancient well-sweep, half-choked with caved-in earth. Digging had borne no fruit, and the scientists verified the fact of the utter vanishment. The failure was total; so that nothing was left to do but go back to the laboratory and test again the disappearing fragment left carefully cased in lead. That fragment lasted a week, at the end of which nothing of value had been learned of it. When it had gone, no residue was left behind, and in time the professors felt scarcely sure they had indeed seen with waking eyes that cryptic vestige of the fathomless gulfs outside; that lone, weird message from other universes and other realms of matter, force, and entity.
 
 As was natural, the Arkham papers made much of the incident with its collegiate sponsoring, and sent reporters to talk with Nahum Gardner and his family. At least one Boston daily also sent a scribe, and Nahum quickly became a kind of local celebrity. He was a lean, genial person of about fifty, living with his wife and three sons on the pleasant farmstead in the valley. He and Ammi exchanged visits frequently, as did their wives; and Ammi had nothing but praise for him after all these years. He seemed slightly proud of the notice his place had attracted, and talked often of the meteorite in the succeeding weeks. That July and August were hot; and Nahum worked hard at his haying in the ten-acre pasture across Chapman’s Brook; his rattling wain wearing deep ruts in the shadowy lanes between. The labour tired him more than it had in other years, and he felt that age was beginning to tell on him.
 
 Then fell the time of fruit and harvest. The pears and apples slowly ripened, and Nahum vowed that his orchards were prospering as never before. The fruit was growing to phenomenal size and unwonted gloss, and in such abundance that extra barrels were ordered to handle the future crop. But with the ripening came sore disappointment, for of all that gorgeous array of specious lusciousness not one single jot was fit to eat. Into the fine flavour of the pears and apples had crept a stealthy bitterness and sickishness, so that even the smallest of bites induced a lasting disgust. It was the same with the melons and tomatoes, and Nahum sadly saw that his entire crop was lost. Quick to connect events, he declared that the meteorite had poisoned the soil, and thanked Heaven that most of the other crops were in the upland lot along the road.
 
-Winter came early, and was very cold. Ammi saw Nahum less often than usual, and observed that he had begun to look worried. The rest of his family too, seemed to have grown taciturn; and were far from steady in their churchgoing or their attendance at the various social events of the countryside. For this reserve or melancholy no cause could be found, though all the household confessed now and then to poorer health and a feeling of vague disquiet. Nahum himself gave the most definite statement of anyone when he said he was disturbed about certain footprints <a id="page152" />in the snow. They were the usual winter prints of red squirrels, white rabbits, and foxes, but the brooding farmer professed to see something not quite right about their nature and arrangement. He was never specific, but appeared to think that they were not as characteristic of the anatomy and habits of squirrels and rabbits and foxes as they ought to be. Ammi listened without interest to this talk until one night when he drove past Nahum’s house in his sleigh on the way back from Clark’s Corners. There had been a moon, and a rabbit had run across the road; and the leaps of that rabbit were longer than either Ammi or his horse liked. The latter, indeed, had almost run away when brought up by a firm rein. Thereafter Ammi gave Nahum’s tales more respect, and wondered why the Gardner dogs seemed so cowed and quivering every morning. They had, it developed, nearly lost the spirit to bark.
+Winter came early, and was very cold. Ammi saw Nahum less often than usual, and observed that he had begun to look worried. The rest of his family too, seemed to have grown taciturn; and were far from steady in their churchgoing or their attendance at the various social events of the countryside. For this reserve or melancholy no cause could be found, though all the household confessed now and then to poorer health and a feeling of vague disquiet. Nahum himself gave the most definite statement of anyone when he said he was disturbed about certain footprints <a id="page152"></a>in the snow. They were the usual winter prints of red squirrels, white rabbits, and foxes, but the brooding farmer professed to see something not quite right about their nature and arrangement. He was never specific, but appeared to think that they were not as characteristic of the anatomy and habits of squirrels and rabbits and foxes as they ought to be. Ammi listened without interest to this talk until one night when he drove past Nahum’s house in his sleigh on the way back from Clark’s Corners. There had been a moon, and a rabbit had run across the road; and the leaps of that rabbit were longer than either Ammi or his horse liked. The latter, indeed, had almost run away when brought up by a firm rein. Thereafter Ammi gave Nahum’s tales more respect, and wondered why the Gardner dogs seemed so cowed and quivering every morning. They had, it developed, nearly lost the spirit to bark.
 
 In February the McGregor boys from Meadow Hill were out shooting woodchucks, and not far from the Gardner place bagged a very peculiar specimen. The proportions of its body seemed slightly altered in a queer way impossible to describe, while its face had taken on an expression which no one ever saw in a woodchuck before. The boys were genuinely frightened, and threw the thing away at once, so that only their grotesque tales of it ever reached the people of the countryside. But the shying of horses near Nahum’s house had now become an acknowledged thing, and all the basis for a cycle of whispered legend was fast taking form.
 
 People vowed that the snow melted faster around Nahum’s than it did anywhere else, and early in March there was an awed discussion in Potter’s general store at Clark’s Corners. Stephen Rice had driven past Gardner’s in the morning, and had noticed the skunk-cabbages coming up through the mud by the woods across the road. Never were things of such size seen before, and they held strange colours that could not be put into any words. Their shapes were monstrous, and the horse had snorted at an odour which struck Stephen as wholly unprecedented. That afternoon several persons drove past to see the abnormal growth, and all agreed that plants of that kind ought never to sprout in a healthy world. The bad fruit of the fall before was freely mentioned, and it went from mouth to mouth that there was poison in Nahum’s ground. Of course it was the meteorite; and remembering how strange the men from the college had found that stone to be, several farmers spoke about the matter to them.
 
-One day they paid Nahum a visit; but having no love of wild tales and folklore were very conservative in what they inferred. The plants were certainly odd, but all skunk-cabbages are more or less odd in shape and hue. Perhaps some mineral element from the stone had entered the soil, but it would soon be washed away. And as for the footprints and frightened horses—of course this was mere country talk which such a phenomenon as the aerolite would be certain to start. There was really nothing for serious men to do in cases of wild gossip, for superstitious rustics will say and believe anything. And so all through the strange days the professors <a id="page153" />stayed away in contempt. Only one of them, when given two phials of dust for analysis in a police job over a year and a half later, recalled that the queer colour of that skunk-cabbage had been very like one of the anomalous bands of light shown by the meteor fragment in the college spectroscope, and like the brittle globule found imbedded in the stone from the abyss. The samples in this analysis case gave the same odd bands at first, though later they lost the property.
+One day they paid Nahum a visit; but having no love of wild tales and folklore were very conservative in what they inferred. The plants were certainly odd, but all skunk-cabbages are more or less odd in shape and hue. Perhaps some mineral element from the stone had entered the soil, but it would soon be washed away. And as for the footprints and frightened horses—of course this was mere country talk which such a phenomenon as the aerolite would be certain to start. There was really nothing for serious men to do in cases of wild gossip, for superstitious rustics will say and believe anything. And so all through the strange days the professors <a id="page153"></a>stayed away in contempt. Only one of them, when given two phials of dust for analysis in a police job over a year and a half later, recalled that the queer colour of that skunk-cabbage had been very like one of the anomalous bands of light shown by the meteor fragment in the college spectroscope, and like the brittle globule found imbedded in the stone from the abyss. The samples in this analysis case gave the same odd bands at first, though later they lost the property.
 
 The trees budded prematurely around Nahum’s, and at night they swayed ominously in the wind. Nahum’s second son Thaddeus, a lad of fifteen, swore that they swayed also when there was no wind; but even the gossips would not credit this. Certainly, however, restlessness was in the air. The entire Gardner family developed the habit of stealthy listening, though not for any sound which they could consciously name. The listening was, indeed, rather a product of moments when consciousness seemed half to slip away. Unfortunately such moments increased week by week, till it became common speech that “something was wrong with all Nahum’s folks.” When the early saxifrage came out it had another strange colour; not quite like that of the skunk-cabbage, but plainly related and equally unknown to anyone who saw it. Nahum took some blossoms to Arkham and showed them to the editor of the *Gazette*, but that dignitary did no more than write a humorous article about them, in which the dark fears of rustics were held up to polite ridicule. It was a mistake of Nahum’s to tell a stolid city man about the way the great, overgrown mourning-cloak butterflies behaved in connection with these saxifrages.
 
 April brought a kind of madness to the country folk, and began that disuse of the road past Nahum’s which led to its ultimate abandonment. It was next the vegetation. All the orchard trees blossomed forth in strange colours, and through the stony soil of the yard and adjacent pasturage there sprang up a bizarre growth which only a botanist could connect with the proper flora of the region. No sane wholesome colours were anywhere to be seen except in the green grass and leafage; but everywhere were those hectic and prismatic variants of some diseased, underlying primary tone without a place among the known tints of earth. The “Dutchman’s breeches” became a thing of sinister menace, and the bloodroots grew insolent in their chromatic perversion. Ammi and the Gardners thought that most of the colours had a sort of haunting familiarity, and decided that they reminded one of the brittle globule in the meteor. Nahum ploughed and sowed the ten-acre pasture and the upland lot, but did nothing with the land around the house. He knew it would be of no use, and hoped that the summer’s strange growths would draw all the poison from the soil. He was prepared for almost anything now, and had grown used to the sense of something near him waiting to be heard. The shunning of his house by neighbours told on him, of course; but it told on his wife more. The boys were better off, being at school each day; but they could not help being frightened by the gossip. Thaddeus, an especially sensitive youth, suffered the most.
 
-<a id="page154" />In May the insects came, and Nahum’s place became a nightmare of buzzing and crawling. Most of the creatures seemed not quite usual in their aspects and motions, and their nocturnal habits contradicted all former experience. The Gardners took to watching at night—watching in all directions at random for something they could not tell what. It was then that they all owned that Thaddeus had been right about the trees. Mrs. Gardner was the next to see it from the window as she watched the swollen boughs of a maple against a moonlit sky. The boughs surely moved, and there was no wind. It must be the sap. Strangeness had come into everything growing now. Yet it was none of Nahum’s family at all who made the next discovery. Familiarity had dulled them, and what they could not see was glimpsed by a timid windmill salesman from Bolton who drove by one night in ignorance of the country legends. What he told in Arkham was given a short paragraph in the *Gazette*; and it was there that all the farmers, Nahum included, saw it first. The night had been dark and the buggy-lamps faint, but around a farm in the valley which everyone knew from the account must be Nahum’s, the darkness had been less thick. A dim though distinct luminosity seemed to inhere in all the vegetation, grass, leaves, and blossoms alike, while at one moment a detached piece of the phosphorescence appeared to stir furtively in the yard near the barn.
+<a id="page154"></a>In May the insects came, and Nahum’s place became a nightmare of buzzing and crawling. Most of the creatures seemed not quite usual in their aspects and motions, and their nocturnal habits contradicted all former experience. The Gardners took to watching at night—watching in all directions at random for something they could not tell what. It was then that they all owned that Thaddeus had been right about the trees. Mrs. Gardner was the next to see it from the window as she watched the swollen boughs of a maple against a moonlit sky. The boughs surely moved, and there was no wind. It must be the sap. Strangeness had come into everything growing now. Yet it was none of Nahum’s family at all who made the next discovery. Familiarity had dulled them, and what they could not see was glimpsed by a timid windmill salesman from Bolton who drove by one night in ignorance of the country legends. What he told in Arkham was given a short paragraph in the *Gazette*; and it was there that all the farmers, Nahum included, saw it first. The night had been dark and the buggy-lamps faint, but around a farm in the valley which everyone knew from the account must be Nahum’s, the darkness had been less thick. A dim though distinct luminosity seemed to inhere in all the vegetation, grass, leaves, and blossoms alike, while at one moment a detached piece of the phosphorescence appeared to stir furtively in the yard near the barn.
 
 The grass had so far seemed untouched, and the cows were freely pastured in the lot near the house, but toward the end of May the milk began to be bad. Then Nahum had the cows driven to the uplands, after which this trouble ceased. Not long after this the change in grass and leaves became apparent to the eye. All the verdure was going grey, and was developing a highly singular quality of brittleness. Ammi was now the only person who ever visited the place, and his visits were becoming fewer and fewer. When school closed the Gardners were virtually cut off from the world, and sometimes let Ammi do their errands in town. They were failing curiously both physically and mentally, and no one was surprised when the news of Mrs. Gardner’s madness stole around.
 
-It happened in June, about the anniversary of the meteor’s fall, and the poor woman screamed about things in the air which she could not describe. In her raving there was not a single specific noun, but only verbs and pronouns. Things moved and changed and fluttered, and ears tingled to impulses which were not wholly sounds. Something was taken away—she was being drained of something—something was fastening itself on her that ought not to be—someone must make it keep off—nothing was ever still in the night—the walls and windows shifted. Nahum did not send her to the county asylum, but let her wander about the house as long as she was harmless to herself and others. Even when her expression changed he did nothing. But when the boys grew afraid of her, and Thaddeus nearly fainted at the way she made faces at him, he decided to keep her locked in the attic. By July she had ceased to speak and crawled on all fours, and before that month was over Nahum got the mad notion that <a id="page155" />she was slightly luminous in the dark, as he now clearly saw was the case with the nearby vegetation.
+It happened in June, about the anniversary of the meteor’s fall, and the poor woman screamed about things in the air which she could not describe. In her raving there was not a single specific noun, but only verbs and pronouns. Things moved and changed and fluttered, and ears tingled to impulses which were not wholly sounds. Something was taken away—she was being drained of something—something was fastening itself on her that ought not to be—someone must make it keep off—nothing was ever still in the night—the walls and windows shifted. Nahum did not send her to the county asylum, but let her wander about the house as long as she was harmless to herself and others. Even when her expression changed he did nothing. But when the boys grew afraid of her, and Thaddeus nearly fainted at the way she made faces at him, he decided to keep her locked in the attic. By July she had ceased to speak and crawled on all fours, and before that month was over Nahum got the mad notion that <a id="page155"></a>she was slightly luminous in the dark, as he now clearly saw was the case with the nearby vegetation.
 
 It was a little before this that the horses had stampeded. Something had aroused them in the night, and their neighing and kicking in their stalls had been terrible. There seemed virtually nothing to do to calm them, and when Nahum opened the stable door they all bolted out like frightened woodland deer. It took a week to track all four, and when found they were seen to be quite useless and unmanageable. Something had snapped in their brains, and each one had to be shot for its own good. Nahum borrowed a horse from Ammi for his haying, but found it would not approach the barn. It shied, balked, and whinnied, and in the end he could do nothing but drive it into the yard while the men used their own strength to get the heavy wagon near enough the hayloft for convenient pitching. And all the while the vegetation was turning grey and brittle. Even the flowers whose hues had been so strange were greying now, and the fruit was coming out grey and dwarfed and tasteless. The asters and goldenrod bloomed grey and distorted, and the roses and zinneas and holly-hocks in the front yard were such blasphemous-looking things that Nahum’s oldest boy Zenas cut them down. The strangely puffed insects died about that time, even the bees that had left their hives and taken to the woods.
 
 By September all the vegetation was fast crumbling to a greyish powder, and Nahum feared that the trees would die before the poison was out of the soil. His wife now had spells of terrific screaming, and he and the boys were in a constant state of nervous tension. They shunned people now, and when school opened the boys did not go. But it was Ammi, on one of his rare visits, who first realized that the well water was no longer good. It had an evil taste that was not exactly fetid nor exactly salty, and Ammi advised his friend to dig another well on higher ground to use till the soil was good again. Nahum, however, ignored the warning, for he had by that time become calloused to strange and unpleasant things. He and the boys continued to use the tainted supply, drinking it as listlessly and mechanically as they ate the meagre and ill-cooked meals and did their thankless and monotonous chores through the aimless days. There was something of stolid resignation about them all, as if they walked half in another world between lines of nameless guards to a certain and familiar doom.
 
-Thaddeus went mad in September after a visit to the well. He had gone with a pail and had come back empty-handed, shrieking and waving his arms, and sometimes lapsing into an inane titter or a whisper about “the moving colours down there.” Two in one family was pretty bad, but Nahum was very brave about it. He let the boy run about for a week until he began stumbling and hurting himself, and then he shut him in an attic room across the hall from his mother’s. The way they screamed at each other from behind their locked doors was very terrible, especially to little Merwin, who fancied they talked in some terrible language that was <a id="page156" />not of earth. Merwin was getting frightfully imaginative, and his restlessness was worse after the shutting away of the brother who had been his greatest playmate.
+Thaddeus went mad in September after a visit to the well. He had gone with a pail and had come back empty-handed, shrieking and waving his arms, and sometimes lapsing into an inane titter or a whisper about “the moving colours down there.” Two in one family was pretty bad, but Nahum was very brave about it. He let the boy run about for a week until he began stumbling and hurting himself, and then he shut him in an attic room across the hall from his mother’s. The way they screamed at each other from behind their locked doors was very terrible, especially to little Merwin, who fancied they talked in some terrible language that was <a id="page156"></a>not of earth. Merwin was getting frightfully imaginative, and his restlessness was worse after the shutting away of the brother who had been his greatest playmate.
 
 Almost at the same time the mortality among the livestock commenced. Poultry turned greyish and died very quickly, their meat being found dry and noisome upon cutting. Hogs grew inordinately fat, then suddenly began to undergo loathsome changes which no one could explain. Their meat was of course useless, and Nahum was at his wit’s end. No rural veterinary would approach his place, and the city veterinary from Arkham was openly baffled. The swine began growing grey and brittle and falling to pieces before they died, and their eyes and muscles developed singular alterations. It was very inexplicable, for they had never been fed from the tainted vegetation. Then something struck the cows. Certain areas or sometimes the whole body would be uncannily shrivelled or compressed, and atrocious collapses or disintegrations were common. In the last stages—and death was always the result—there would be a greying and turning brittle like that which beset the hogs. There could be no question of poison, for all the cases occurred in a locked and undisturbed barn. No bites of prowling things could have brought the virus, for what live beast of earth can pass through solid obstacles? It must be only natural disease—yet what disease could wreak such results was beyond any mind’s guessing. When the harvest came there was not an animal surviving on the place, for the stock and poultry were dead and the dogs had run away. These dogs, three in number, had all vanished one night and were never heard of again. The five cats had left some time before, but their going was scarcely noticed since there now seemed to be no mice, and only Mrs. Gardner had made pets of the graceful felines.
 
-On the nineteenth of October Nahum staggered into Ammi’s house with hideous news. The death had come to poor Thaddeus in his attic room, and it had come in a way which could not be told. Nahum had dug a grave in the railed family plot behind the farm, and had put therein what he found. There could have been nothing from outside, for the small barred window and locked door were intact; but it was much as it had been in the barn. Ammi and his wife consoled the stricken man as best they could, but shuddered as they did so. Stark terror seemed to cling around the Gardners and all they touched, and the very presence of one in the house was a breath from regions unnamed and unnamable. Ammi accompanied Nahum home with the greatest reluctance, and did what he might to calm the hysterical sobbing of little Merwin. Zenas needed no calming. He had come of late to do nothing but stare into space and obey what his father told him; and Ammi thought that his fate was very merciful. Now and then Merwin’s screams were answered faintly from the attic, and in response to an inquiring look Nahum said that his wife was getting very feeble. When night approached, Ammi managed to get away; for not even friendship could make him stay in that spot when the faint glow of the vegetation began and the trees may or may not have swayed <a id="page157" />without wind. It was really lucky for Ammi that he was not more imaginative. Even as things were, his mind was bent ever so slightly; but had he been able to connect and reflect upon all the portents around him he must inevitably have turned a total maniac. In the twilight he hastened home, the screams of the mad woman and the nervous child ringing horrible in his ears.
+On the nineteenth of October Nahum staggered into Ammi’s house with hideous news. The death had come to poor Thaddeus in his attic room, and it had come in a way which could not be told. Nahum had dug a grave in the railed family plot behind the farm, and had put therein what he found. There could have been nothing from outside, for the small barred window and locked door were intact; but it was much as it had been in the barn. Ammi and his wife consoled the stricken man as best they could, but shuddered as they did so. Stark terror seemed to cling around the Gardners and all they touched, and the very presence of one in the house was a breath from regions unnamed and unnamable. Ammi accompanied Nahum home with the greatest reluctance, and did what he might to calm the hysterical sobbing of little Merwin. Zenas needed no calming. He had come of late to do nothing but stare into space and obey what his father told him; and Ammi thought that his fate was very merciful. Now and then Merwin’s screams were answered faintly from the attic, and in response to an inquiring look Nahum said that his wife was getting very feeble. When night approached, Ammi managed to get away; for not even friendship could make him stay in that spot when the faint glow of the vegetation began and the trees may or may not have swayed <a id="page157"></a>without wind. It was really lucky for Ammi that he was not more imaginative. Even as things were, his mind was bent ever so slightly; but had he been able to connect and reflect upon all the portents around him he must inevitably have turned a total maniac. In the twilight he hastened home, the screams of the mad woman and the nervous child ringing horrible in his ears.
 
 Three days later Nahum burst into Ammi’s kitchen in the early morning, and in the absence of his host stammered out a desperate tale once more, while Mrs. Pierce listened in a clutching fright. It was little Merwin this time. He was gone. He had gone out late at night with a lantern and pail for water, and had never come back. He’d been going to pieces for days, and hardly knew what he was about. Screamed at everything. There had been a frantic shriek from the yard then, but before the father could get to the door the boy was gone. There was no glow from the lantern he had taken, and of the child himself no trace. At the time Nahum thought the lantern and pail were gone too; but when the dawn came, and the man had plodded back from his all-night search of the woods and fields, he had found some very curious things near the well. There was a crushed and apparently somewhat melted mass of iron which had certainly been the lantern; while a bent pail and twisted iron hoops beside it, both half-fused, seemed to hint at the remnant of the pail. That was all. Nahum was past imagining, Mrs. Pierce was blank, and Ammi, when he had reached home and heard the tale, could give no guess. Merwin was gone, and there would be no use in telling the people around, who shunned all Gardeners now. No use, either, in telling the city people at Arkham who laughed at everything. Thad was gone, and now Merwin was gone. Something was creeping and creeping and waiting to be seen and heard. Nahum would go soon, and he wanted Ammi to look after his wife and Zenas if they survived him. It must all be a judgment of some sort; though he could not fancy what for, since he had always walked uprightly in the Lord’s ways so far as he knew.
 
-For over two weeks Ammi saw nothing of Nahum; and then, worried about what might have happened, he overcame his fears and paid the Gardner place a visit. There was no smoke from the great chimney, and for a moment the visitor was apprehensive of the worst. The aspect of the whole farm was shocking—greyish withered grass and leaves on the ground, vines falling in brittle wreckage from archaic walls and gables, and great bare trees clawing up at the grey November sky with a studied malevolence which Ammi could not but feel had come from some subtle change in the tilt of the branches. But Nahum was alive, after all. He was weak, and lying in a couch in the low-ceiled kitchen, but perfectly conscious and able to give simple orders to Zenas. The room was deadly cold; and as Ammi visibly shivered, the host shouted huskily to Zenas for more wood. Wood, indeed, was sorely needed; since the cavernous fireplace was unlit and empty, with a cloud of soot blowing about in the chill wind that came down the chimney. Presently Nahum asked him if the extra wood <a id="page158" />had made him any more comfortable, and then Ammi saw what had happened. The stoutest cord had broken at last, and the hapless farmer’s mind was proof against more sorrow.
+For over two weeks Ammi saw nothing of Nahum; and then, worried about what might have happened, he overcame his fears and paid the Gardner place a visit. There was no smoke from the great chimney, and for a moment the visitor was apprehensive of the worst. The aspect of the whole farm was shocking—greyish withered grass and leaves on the ground, vines falling in brittle wreckage from archaic walls and gables, and great bare trees clawing up at the grey November sky with a studied malevolence which Ammi could not but feel had come from some subtle change in the tilt of the branches. But Nahum was alive, after all. He was weak, and lying in a couch in the low-ceiled kitchen, but perfectly conscious and able to give simple orders to Zenas. The room was deadly cold; and as Ammi visibly shivered, the host shouted huskily to Zenas for more wood. Wood, indeed, was sorely needed; since the cavernous fireplace was unlit and empty, with a cloud of soot blowing about in the chill wind that came down the chimney. Presently Nahum asked him if the extra wood <a id="page158"></a>had made him any more comfortable, and then Ammi saw what had happened. The stoutest cord had broken at last, and the hapless farmer’s mind was proof against more sorrow.
 
 Questioning tactfully, Ammi could get no clear data at all about the missing Zenas. “In the well—he lives in the well—” was all that the clouded father would say. Then there flashed across the visitor’s mind a sudden thought of the mad wife, and he changed his line of inquiry. “Nabby? Why, here she is!” was the surprised response of poor Nahum, and Ammi soon saw that he must search for himself. Leaving the harmless babbler on the couch, he took the keys from their nail beside the door and climbed the creaking stairs to the attic. It was very close and noisome up there, and no sound could be heard from any direction. Of the four doors in sight, only one was locked, and on this he tried various keys on the ring he had taken. The third key proved the right one, and after some fumbling Ammi threw open the low white door.
 
@@ -4102,55 +4102,55 @@ It was quite dark inside, for the window was small and half-obscured by the crud
 
 Ammi would give me no added particulars of this scene, but the shape in the corner does not reappear in his tale as a moving object. There are things which cannot be mentioned, and what is done in common humanity is sometimes cruelly judged by the law. I gathered that no moving thing was left in that attic room, and that to leave anything capable of motion there would have been a deed so monstrous as to damn any accountable being to eternal torment. Anyone but a stolid farmer would have fainted or gone mad, but Ammi walked conscious through that low doorway and locked the accursed secret behind him. There would be Nahum to deal with now; he must be fed and tended, and removed to some place where he could be cared for.
 
-Commencing his descent of the dark stairs, Ammi heard a thud below him. He even thought a scream had been suddenly choked off, and recalled nervously the clammy vapour which had brushed by him in that frightful room above. What presence had his cry and entry started up? <a id="page159" />Halted by some vague fear, he heard still further sounds below. Indubitably there was a sort of heavy dragging, and a most detestably sticky noise as of some fiendish and unclean species of suction. With an associative sense goaded to feverish heights, he thought unaccountably of what he had seen upstairs. Good God! What eldritch dream-world was this into which he had blundered? He dared move neither backward nor forward, but stood there trembling at the black curve of the boxed-in staircase. Every trifle of the scene burned itself into his brain. The sounds, the sense of dread expectancy, the darkness, the steepness of the narrow steps—and merciful Heaven!—the faint but unmistakable luminosity of all the woodwork in sight; steps, sides, exposed laths, and beams alike.
+Commencing his descent of the dark stairs, Ammi heard a thud below him. He even thought a scream had been suddenly choked off, and recalled nervously the clammy vapour which had brushed by him in that frightful room above. What presence had his cry and entry started up? <a id="page159"></a>Halted by some vague fear, he heard still further sounds below. Indubitably there was a sort of heavy dragging, and a most detestably sticky noise as of some fiendish and unclean species of suction. With an associative sense goaded to feverish heights, he thought unaccountably of what he had seen upstairs. Good God! What eldritch dream-world was this into which he had blundered? He dared move neither backward nor forward, but stood there trembling at the black curve of the boxed-in staircase. Every trifle of the scene burned itself into his brain. The sounds, the sense of dread expectancy, the darkness, the steepness of the narrow steps—and merciful Heaven!—the faint but unmistakable luminosity of all the woodwork in sight; steps, sides, exposed laths, and beams alike.
 
 Then there burst forth a frantic whinny from Ammi’s horse outside, followed at once by a clatter which told of a frenzied runaway. In another moment horse and buggy had gone beyond earshot, leaving the frightened man on the dark stairs to guess what had sent them. But that was not all. There had been another sound out there. A sort of liquid splash—water—it must have been the well. He had left Hero untied near it, and a buggy-wheel must have brushed the coping and knocked in a stone. And still the pale phosphorescence glowed in that detestably ancient woodwork. God! how old the house was! Most of it built before 1700.
 
 A feeble scratching on the floor downstairs now sounded distinctly, and Ammi’s grip tightened on a heavy stick he had picked up in the attic for some purpose. Slowly nerving himself, he finished his descent and walked boldly toward the kitchen. But he did not complete the walk, because what he sought was no longer there. It had come to meet him, and it was still alive after a fashion. Whether it had crawled or whether it had been dragged by any external forces, Ammi could not say; but the death had been at it. Everything had happened in the last half-hour, but collapse, greying, and disintegration were already far advanced. There was a horrible brittleness, and dry fragments were scaling off. Ammi could not touch it, but looked horrifiedly into the distorted parody that had been a face. “What was it, Nahum—what was it?” He whispered, and the cleft, bulging lips were just able to crackle out a final answer.
 
-“Nothin’ . . . nothin’ . . . the colour . . . it burns . . . cold an’ wet, but it burns . . . it lived in the well . . . I seen it . . . a kind o’ smoke . . . jest like the flowers last spring . . . the well shone at night . . . Thad an’ Merwin an’ Zenas . . . everything alive . . . suckin’ the life out of everything . . . in that stone . . . it must o’ come in that stone . . . pizened the whole place . . . dun’t know what it wants . . . that round thing them men from the college dug outen the stone . . . they smashed it . . . it was that same colour . . . jest the same, like the flowers an’ plants . . . must a’ ben more of ’em . . . seeds . . . seeds . . . they growed . . . I seen it the fust time this week . . . must a’ got strong on Zenas . . . he was a big boy, full o’ life . . . it beats down your mind an’ then gits ye . . . burns ye up . . . in the well water . . . you was right about <a id="page160" />that . . . evil water . . . Zenas never come back from the well . . . can’t git away . . . draws ye . . . ye know summ’at’s comin’, but ‘tain’t no use . . . I seen it time an’ agin Zenas was took . . . whar’s Nabby, Ammi? . . . my head’s no good . . . dun’t know how long sence I fed her . . . it’ll git her ef we ain’t keerful . . . just a colour . . . her face is gittin’ to hev that colour sometimes towards night . . . an’ it burns an’ sucks . . . it come from some place whar things ain’t as they is here . . . one o’ them professors said so . . . he was right . . . look out, Ammi, it’ll do suthin’ more . . . sucks the life out. . . .”
+“Nothin’ . . . nothin’ . . . the colour . . . it burns . . . cold an’ wet, but it burns . . . it lived in the well . . . I seen it . . . a kind o’ smoke . . . jest like the flowers last spring . . . the well shone at night . . . Thad an’ Merwin an’ Zenas . . . everything alive . . . suckin’ the life out of everything . . . in that stone . . . it must o’ come in that stone . . . pizened the whole place . . . dun’t know what it wants . . . that round thing them men from the college dug outen the stone . . . they smashed it . . . it was that same colour . . . jest the same, like the flowers an’ plants . . . must a’ ben more of ’em . . . seeds . . . seeds . . . they growed . . . I seen it the fust time this week . . . must a’ got strong on Zenas . . . he was a big boy, full o’ life . . . it beats down your mind an’ then gits ye . . . burns ye up . . . in the well water . . . you was right about <a id="page160"></a>that . . . evil water . . . Zenas never come back from the well . . . can’t git away . . . draws ye . . . ye know summ’at’s comin’, but ‘tain’t no use . . . I seen it time an’ agin Zenas was took . . . whar’s Nabby, Ammi? . . . my head’s no good . . . dun’t know how long sence I fed her . . . it’ll git her ef we ain’t keerful . . . just a colour . . . her face is gittin’ to hev that colour sometimes towards night . . . an’ it burns an’ sucks . . . it come from some place whar things ain’t as they is here . . . one o’ them professors said so . . . he was right . . . look out, Ammi, it’ll do suthin’ more . . . sucks the life out. . . .”
 
 But that was all. That which spoke could speak no more because it had completely caved in. Ammi laid a red checked tablecloth over what was left and reeled out the back door into the fields. He climbed the slope to the ten-acre pasture and stumbled home by the north road and the woods. He could not pass that well from which his horses had run away. He had looked at it through the window, and had seen that no stone was missing from the rim. Then the lurching buggy had not dislodged anything after all—the splash had been something else—something which went into the well after it had done with poor Nahum. . . .
 
 When Ammi reached his house the horses and buggy had arrived before him and thrown his wife into fits of anxiety. Reassuring her without explanations, he set out at once for Arkham and notified the authorities that the Gardner family was no more. He indulged in no details, but merely told of the deaths of Nahum and Nabby, that of Thaddeus being already known, and mentioned that the cause seemed to be the same strange ailment which had killed the livestock. He also stated that Merwin and Zenas had disappeared. There was considerable questioning at the police station, and in the end Ammi was compelled to take three officers to the Gardner farm, together with the coroner, the medical examiner, and the veterinary who had treated the diseased animals. He went much against his will, for the afternoon was advancing and he feared the fall of night over that accursed place, but it was some comfort to have so many people with him.
 
-The six men drove out in a democrat-wagon, following Ammi’s buggy, and arrived at the pest-ridden farmhouse about four o’clock. Used as the officers were to gruesome experiences, not one remained unmoved at what was found in the attic and under the red checked tablecloth on the floor below. The whole aspect of the farm with its grey desolation was terrible enough, but those two crumbling objects were beyond all bounds. No one could look long at them, and even the medical examiner admitted that there was very little to examine. Specimens could be analysed, of course, so he busied himself in obtaining them—and here it develops that a very puzzling aftermath occurred at the college laboratory where the two phials of dust were finally taken. Under the spectroscope both samples gave off an unknown spectrum, in which many of the baffling bands were precisely like those which the strange meteor had yielded in the previous year. The property of emitting this spectrum vanished in a <a id="page161" />month, the dust thereafter consisting mainly of alkaline phosphates and carbonates.
+The six men drove out in a democrat-wagon, following Ammi’s buggy, and arrived at the pest-ridden farmhouse about four o’clock. Used as the officers were to gruesome experiences, not one remained unmoved at what was found in the attic and under the red checked tablecloth on the floor below. The whole aspect of the farm with its grey desolation was terrible enough, but those two crumbling objects were beyond all bounds. No one could look long at them, and even the medical examiner admitted that there was very little to examine. Specimens could be analysed, of course, so he busied himself in obtaining them—and here it develops that a very puzzling aftermath occurred at the college laboratory where the two phials of dust were finally taken. Under the spectroscope both samples gave off an unknown spectrum, in which many of the baffling bands were precisely like those which the strange meteor had yielded in the previous year. The property of emitting this spectrum vanished in a <a id="page161"></a>month, the dust thereafter consisting mainly of alkaline phosphates and carbonates.
 
 Ammi would not have told the men about the well if he had thought they meant to do anything then and there. It was getting toward sunset, and he was anxious to be away. But he could not help glancing nervously at the stony curb by the great sweep, and when a detective questioned him he admitted that Nahum had feared something down there—so much so that he had never even thought of searching it for Merwin or Zenas. After that nothing would do but that they empty and explore the well immediately, so Ammi had to wait trembling while pail after pail of rank water was hauled up and splashed on the soaking ground outside. The men sniffed in disgust at the fluid, and toward the last held their noses against the foetor they were uncovering. It was not so long a job as they had feared it would be, since the water was phenomenally low. There is no need to speak too exactly of what they found. Merwin and Zenas were both there, in part, though the vestiges were mainly skeletal. There were also a small deer and a large dog in about the same state, and a number of bones of smaller animals. The ooze and slime at the bottom seemed inexplicably porous and bubbling, and a man who descended on hand-holds with a long pole found that he could sink the wooden shaft to any depth in the mud of the floor without meeting any solid obstruction.
 
 Twilight had now fallen, and lanterns were brought from the house. Then, when it was seen that nothing further could be gained from the well, everyone went indoors and conferred in the ancient sitting-room while the intermittent light of a spectral half-moon played wanly on the grey desolation outside. The men were frankly nonplussed by the entire case, and could find no convincing common element to link the strange vegetable conditions, the unknown disease of livestock and humans, and the unaccountable deaths of Merwin and Zenas in the tainted well. They had heard the common country talk, it is true; but could not believe that anything contrary to natural law had occurred. No doubt the meteor had poisoned the soil, but the illness of person and animals who had eaten nothing grown in that soil was another matter. Was it the well water? Very possibly. It might be a good idea to analyse it. But what peculiar madness could have made both boys jump into the well? Their deeds were so similar—and the fragments showed that they had both suffered from the grey brittle death. Why was everything so grey and brittle?
 
-It was the coroner, seated near a window overlooking the yard, who first noticed the glow about the well. Night had fully set in, and all the abhorrent grounds seemed faintly luminous with more than the fitful moonbeams; but this new glow was something definite and distinct, and appeared to shoot up from the black pit like a softened ray from a search-light, giving dull reflections in the little ground pools where the water had been emptied. It had a very queer colour, and as all the men clustered <a id="page162" />round the window Ammi gave a violent start. For this strange beam of ghastly miasma was to him of no unfamiliar hue. He had seen that colour before, and feared to think what it might mean. He had seen it in the nasty brittle globule in that aerolite two summers ago, had seen it in the crazy vegetation of the springtime, and had thought he had seen it for an instant that very morning against the small barred window of that terrible attic room where nameless things had happened. It had flashed there a second, and a clammy and hateful current of vapour had brushed past him—and then poor Nahum had been taken by something of that colour. He had said so at the last—said it was like the globule and the plants. After that had come the runaway in the yard and the splash in the well—and now that well was belching forth to the night a pale insidious beam of the same demoniac tint.
+It was the coroner, seated near a window overlooking the yard, who first noticed the glow about the well. Night had fully set in, and all the abhorrent grounds seemed faintly luminous with more than the fitful moonbeams; but this new glow was something definite and distinct, and appeared to shoot up from the black pit like a softened ray from a search-light, giving dull reflections in the little ground pools where the water had been emptied. It had a very queer colour, and as all the men clustered <a id="page162"></a>round the window Ammi gave a violent start. For this strange beam of ghastly miasma was to him of no unfamiliar hue. He had seen that colour before, and feared to think what it might mean. He had seen it in the nasty brittle globule in that aerolite two summers ago, had seen it in the crazy vegetation of the springtime, and had thought he had seen it for an instant that very morning against the small barred window of that terrible attic room where nameless things had happened. It had flashed there a second, and a clammy and hateful current of vapour had brushed past him—and then poor Nahum had been taken by something of that colour. He had said so at the last—said it was like the globule and the plants. After that had come the runaway in the yard and the splash in the well—and now that well was belching forth to the night a pale insidious beam of the same demoniac tint.
 
 It does credit to the alertness of Ammi’s mind that he puzzled even at that tense moment over a point which was essentially scientific. He could not but wonder at his gleaning of the same impression from a vapour glimpsed in the daytime, against a window opening in the morning sky, and from a nocturnal exhalation seen as a phosphorescent mist against the black and blasted landscape. It wasn’t right—it was against Nature—and he thought of those terrible last words of his stricken friend, “It come from some place whar things ain’t as they is here . . . one o’ them professors said so. . . .”
 
 All three horses outside, tied to a pair of shrivelled saplings by the road, were now neighing and pawing frantically. The wagon driver started for the door to do something, but Ammi laid a shaky hand on his shoulder. “Dun’t go out thar,” he whispered. “They’s more to this nor what we know. Nahum said somethin’ lived in the well that sucks your life out. He said it must be some’at growed from a round ball like one we all seen in the meteor stone that fell a year ago June. Sucks an’ burns, he said, an’ is jest a cloud of colour like that light out thar now, that ye can hardly see an’ can’t tell what it is. Nahum thought it feeds on everything livin’ an’ gits stronger all the time. He said he seen it this last week. It must be somethin’ from away off in the sky like the men from the college last year says the meteor stone was. The way it’s made an’ the way it works ain’t like no way o’ God’s world. It’s some’at from beyond.”
 
-So the men paused indecisively as the light from the well grew stronger and the hitched horses pawed and whinnied in increasing frenzy. It was truly an awful moment; with terror in that ancient and accursed house itself, four monstrous sets of fragments—two from the house and two from the well—in the woodshed behind, and that shaft of unknown and unholy iridescence from the slimy depths in front. Ammi had restrained the driver on impulse, forgetting how uninjured he himself was after the clammy brushing of that coloured vapour in the attic room, but perhaps it is just as well that he acted as he did. No one will ever know what was abroad that night; and though the blasphemy from <a id="page163" />beyond had not so far hurt any human of unweakened mind, there is no telling what it might not have done at that last moment, and with its seemingly increased strength and the special signs of purpose it was soon to display beneath the half-clouded moonlit sky.
+So the men paused indecisively as the light from the well grew stronger and the hitched horses pawed and whinnied in increasing frenzy. It was truly an awful moment; with terror in that ancient and accursed house itself, four monstrous sets of fragments—two from the house and two from the well—in the woodshed behind, and that shaft of unknown and unholy iridescence from the slimy depths in front. Ammi had restrained the driver on impulse, forgetting how uninjured he himself was after the clammy brushing of that coloured vapour in the attic room, but perhaps it is just as well that he acted as he did. No one will ever know what was abroad that night; and though the blasphemy from <a id="page163"></a>beyond had not so far hurt any human of unweakened mind, there is no telling what it might not have done at that last moment, and with its seemingly increased strength and the special signs of purpose it was soon to display beneath the half-clouded moonlit sky.
 
 All at once one of the detectives at the window gave a short, sharp gasp. The others looked at him, and then quickly followed his own gaze upward to the point at which its idle straying had been suddenly arrested. There was no need for words. What had been disputed in country gossip was disputable no longer, and it is because of the thing which every man of that party agreed in whispering later on, that strange days are never talked about in Arkham. It is necessary to premise that there was no wind at that hour of the evening. One did arise not long afterward, but there was absolutely none then. Even the dry tips of the lingering hedge-mustard, grey and blighted, and the fringe on the roof of the standing democrat-wagon were unstirred. And yet amid that tense, godless calm the high bare boughs of all the trees in the yard were moving. They were twitching morbidly and spasmodically, clawing in convulsive and epileptic madness at the moonlit clouds; scratching impotently in the noxious air as if jerked by some allied and bodiless line of linkage with subterrene horrors writhing and struggling below the black roots.
 
 Not a man breathed for several seconds. Then a cloud of darker depth passed over the moon, and the silhouette of clutching branches faded out momentarily. At this there was a general cry; muffled with awe, but husky and almost identical from every throat. For the terror had not faded with the silhouette, and in a fearsome instant of deeper darkness the watchers saw wriggling at the treetop height a thousand tiny points of faint and unhaloed radiance, tipping each bough like the fire of St. Elmo or the flames that come down on the apostles’ heads at Pentecost. It was a monstrous constellation of unnatural light, like a glutted swarm of corpse-fed fireflies dancing hellish sarabands over an accursed marsh; and its colour was that same nameless intrusion which Ammi had come to recognise and dread. All the while the shaft of phosphorescence from the well was getting brighter and brighter, bringing to the minds of the huddled men, a sense of doom and abnormality which far outraced any image their conscious minds could form. It was no longer shining out; it was pouring out; and as the shapeless stream of unplaceable colour left the well it seemed to flow directly into the sky.
 
-The veterinary shivered, and walked to the front door to drop the heavy extra bar across it. Ammi shook no less, and had to tug and point for lack of a controllable voice when he wished to draw notice to the growing luminosity of the trees. The neighing and stamping of the horses had become utterly frightful, but not a soul of that group in the old house would have ventured forth for any earthly reward. With the moments the shining of the trees increased, while their restless branches seemed to strain more and more toward verticality. The wood of the well-<a id="page164" />sweep was shining now, and presently a policeman dumbly pointed to some wooden sheds and beehives near the stone wall on the west. They were commencing to shine, too, though the tethered vehicles of the visitors seemed so far unaffected. Then there was a wild commotion and clopping in the road, and as Ammi quenched the lamp for better seeing they realized that the span of frantic grays had broken their sapling and run off with the democrat-wagon.
+The veterinary shivered, and walked to the front door to drop the heavy extra bar across it. Ammi shook no less, and had to tug and point for lack of a controllable voice when he wished to draw notice to the growing luminosity of the trees. The neighing and stamping of the horses had become utterly frightful, but not a soul of that group in the old house would have ventured forth for any earthly reward. With the moments the shining of the trees increased, while their restless branches seemed to strain more and more toward verticality. The wood of the well-<a id="page164"></a>sweep was shining now, and presently a policeman dumbly pointed to some wooden sheds and beehives near the stone wall on the west. They were commencing to shine, too, though the tethered vehicles of the visitors seemed so far unaffected. Then there was a wild commotion and clopping in the road, and as Ammi quenched the lamp for better seeing they realized that the span of frantic grays had broken their sapling and run off with the democrat-wagon.
 
 The shock served to loosen several tongues, and embarrassed whispers were exchanged. “It spreads on everything organic that’s been around here,” muttered the medical examiner. No one replied, but the man who had been in the well gave a hint that his long pole must have stirred up something intangible. “It was awful,” he added. “There was no bottom at all. Just ooze and bubbles and the feeling of something lurking under there.” Ammi’s horse still pawed and screamed deafeningly in the road outside, and nearly drowned its owner’s faint quaver as he mumbled his formless reflections. “It come from that stone—it growed down thar—it got everything livin’—it fed itself on ’em, mind and body—Thad an’ Merwin, Zenas an’ Nabby—Nahum was the last—they all drunk the water—it got strong on ’em—it come from beyond, whar things ain’t like they be here—now it’s goin’ home—”
 
 At this point, as the column of unknown colour flared suddenly stronger and began to weave itself into fantastic suggestions of shape which each spectator later described differently, there came from poor tethered Hero such a sound as no man before or since ever heard from a horse. Every person in that low-pitched sitting room stopped his ears, and Ammi turned away from the window in horror and nausea. Words could not convey it—when Ammi looked out again the hapless beast lay huddled inert on the moonlit ground between the splintered shafts of the buggy. That was the last of Hero till they buried him next day. But the present was no time to mourn, for almost at this instant a detective silently called attention to something terrible in the very room with them. In the absence of the lamplight it was clear that a faint phosphorescence had begun to pervade the entire apartment. It glowed on the broad-planked floor where the rag carpet left it bare, and shimmered over the sashes of the small-paned windows. It ran up and down the exposed corner-posts, coruscated about the shelf and mantel, and infected the very doors and furniture. Each minute saw it strengthen, and at last it was very plain that healthy living things must leave that house.
 
-Ammi showed them the back door and the path up through the fields to the ten-acre pasture. They walked and stumbled as in a dream, and did not dare look back till they were far away on the high ground. They were glad of the path, for they could not have gone the front way, by that well. It was bad enough passing the glowing barn and sheds, and those shining orchard trees with their gnarled, fiendish contours; but thank Heaven the branches did their worst twisting high up. The moon went <a id="page165" />under some very black clouds as they crossed the rustic bridge over Chapman’s Brook, and it was blind groping from there to the open meadows.
+Ammi showed them the back door and the path up through the fields to the ten-acre pasture. They walked and stumbled as in a dream, and did not dare look back till they were far away on the high ground. They were glad of the path, for they could not have gone the front way, by that well. It was bad enough passing the glowing barn and sheds, and those shining orchard trees with their gnarled, fiendish contours; but thank Heaven the branches did their worst twisting high up. The moon went <a id="page165"></a>under some very black clouds as they crossed the rustic bridge over Chapman’s Brook, and it was blind groping from there to the open meadows.
 
 When they looked back toward the valley and the distant Gardner place at the bottom they saw a fearsome sight. All the farm was shining with the hideous unknown blend of colour; trees, buildings, and even such grass and herbage as had not been wholly changed to lethal grey brittleness. The boughs were all straining skyward, tipped with tongues of foul flame, and lambent tricklings of the same monstrous fire were creeping about the ridgepoles of the house, barn and sheds. It was a scene from a vision of Fuseli, and over all the rest reigned that riot of luminous amorphousness, that alien and undimensioned rainbow of cryptic poison from the well—seething, feeling, lapping, reaching, scintillating, straining, and malignly bubbling in its cosmic and unrecognizable chromaticism.
 
 Then without warning the hideous thing shot vertically up toward the sky like a rocket or meteor, leaving behind no trail and disappearing through a round and curiously regular hole in the clouds before any man could gasp or cry out. No watcher can ever forget that sight, and Ammi stared blankly at the stars of Cyngus, Deneb twinkling above the others, where the unknown colour had melted into the Milky Way. But his gaze was the next moment called swiftly to earth by the crackling in the valley. It was just that. Only a wooden ripping and crackling, and not an explosion, as so many others of the party vowed. Yet the outcome was the same, for in one feverish kaleidoscopic instant there burst up from that doomed and accursed farm a gleamingly eruptive cataclysm of unnatural sparks and substance; blurring the glance of the few who saw it, and sending forth to the zenith a bombarding cloudburst of such coloured and fantastic fragments as our universe must needs disown. Through quickly re-closing vapours they followed the great morbidity that had vanished, and in another second they had vanished too. Behind and below was only a darkness to which the men dared not return, and all about was a mounting wind which seemed to sweep down in black, frore gusts from interstellar space. It shrieked and howled, and lashed the fields and distorted woods in a mad cosmic frenzy, till soon the trembling party realized it would be no use waiting for the moon to show what was left down there at Nahum’s.
 
-Too awed even to hint theories, the seven shaking men trudged back toward Arkham by the north road. Ammi was worse than his fellows, and begged them to see him inside his own kitchen, instead of keeping straight on to town. He did not wish to cross the blighted, wind-whipped woods alone to his home on the main road. For he had had an added shock that the others were spared, and was crushed for ever with a brooding fear he dared not even mention for many years to come. As the rest of the watchers on that tempestuous hill had stolidly set their faces toward the road, Ammi had looked back an instant at the shadowed valley of desolation so lately sheltering his ill-starred friend. And from that stricken, far-away spot he had seen something feebly rise, only to sink <a id="page166" />down again upon the place from which the great shapeless horror had shot into the sky. It was just a colour—but not any colour of our earth or heavens. And because Ammi recognized that colour, and knew that this last faint remnant must still lurk down there in the well, he has never been quite right since.
+Too awed even to hint theories, the seven shaking men trudged back toward Arkham by the north road. Ammi was worse than his fellows, and begged them to see him inside his own kitchen, instead of keeping straight on to town. He did not wish to cross the blighted, wind-whipped woods alone to his home on the main road. For he had had an added shock that the others were spared, and was crushed for ever with a brooding fear he dared not even mention for many years to come. As the rest of the watchers on that tempestuous hill had stolidly set their faces toward the road, Ammi had looked back an instant at the shadowed valley of desolation so lately sheltering his ill-starred friend. And from that stricken, far-away spot he had seen something feebly rise, only to sink <a id="page166"></a>down again upon the place from which the great shapeless horror had shot into the sky. It was just a colour—but not any colour of our earth or heavens. And because Ammi recognized that colour, and knew that this last faint remnant must still lurk down there in the well, he has never been quite right since.
 
 Ammi would never go near the place again. It is forty-four years now since the horror happened, but he has never been there, and will be glad when the new reservoir blots it out. I shall be glad, too, for I do not like the way the sunlight changed colour around the mouth of that abandoned well I passed. I hope the water will always be very deep—but even so, I shall never drink it. I do not think I shall visit the Arkham country hereafter. Three of the men who had been with Ammi returned the next morning to see the ruins by daylight, but there were not any real ruins. Only the bricks of the chimney, the stones of the cellar, some mineral and metallic litter here and there, and the rim of that nefandous well. Save for Ammi’s dead horse, which they towed away and buried, and the buggy which they shortly returned to him, everything that had ever been living had gone. Five eldritch acres of dusty grey desert remained, nor has anything ever grown there since. To this day it sprawls open to the sky like a great spot eaten by acid in the woods and fields, and the few who have ever dared glimpse it in spite of the rural tales have named it “the blasted heath.”
 
 The rural tales are queer. They might be even queerer if city men and college chemists could be interested enough to analyse the water from that disused well, or the grey dust that no wind seems ever to disperse. Botanists, too, ought to study the stunted flora on the borders of that spot, for they might shed light on the country notion that the blight is spreading—little by little, perhaps an inch a year. People say the colour of the neighboring herbage is not quite right in the spring, and that wild things leave queer prints in the light winter snow. Snow never seems quite so heavy on the blasted heath as it is elsewhere. Horses—the few that are left in this motor age—grow skittish in the silent valley; and hunters cannot depend on their dogs too near the splotch of greyish dust.
 
-They say the mental influences are very bad, too; numbers went queer in the years after Nahum’s taking, and always they lacked the power to get away. Then the stronger-minded folk all left the region, and only the foreigners tried to live in crumbling old homesteads. They could not stay, though; and one sometimes wonders what insight beyond ours their wild, weird stories of whispered magic have given them. Their dreams at night, they protest, are very horrible in that grotesque country; and surely the very look of the dark realm is enough to stir a morbid fancy. No traveler has ever escaped a sense of strangeness in those deep ravines, and artists shiver as they paint thick woods whose mystery is as much of the spirits as of the eye. I myself am curious about the sensation I derived from my one lone walk before Ammi told me his tale. When <a id="page167" />twilight came I had vaguely wished some clouds would gather, for odd timidity about the deep skyey voids above had crept into my soul.
+They say the mental influences are very bad, too; numbers went queer in the years after Nahum’s taking, and always they lacked the power to get away. Then the stronger-minded folk all left the region, and only the foreigners tried to live in crumbling old homesteads. They could not stay, though; and one sometimes wonders what insight beyond ours their wild, weird stories of whispered magic have given them. Their dreams at night, they protest, are very horrible in that grotesque country; and surely the very look of the dark realm is enough to stir a morbid fancy. No traveler has ever escaped a sense of strangeness in those deep ravines, and artists shiver as they paint thick woods whose mystery is as much of the spirits as of the eye. I myself am curious about the sensation I derived from my one lone walk before Ammi told me his tale. When <a id="page167"></a>twilight came I had vaguely wished some clouds would gather, for odd timidity about the deep skyey voids above had crept into my soul.
 
 Do not ask me for my opinion. I do not know—that is all. There was no one but Ammi to question; for Arkham people will not talk about the strange days, and all three professors who saw the aerolite and its coloured globule are dead. There were other globules—depend upon that. One must have fed itself and escaped, and probably there was another which was too late. No doubt it is still down the well—I know there was something wrong with the sunlight I saw above that miasmal brink. The rustics say the blight creeps an inch a year, so perhaps there is a kind of growth or nourishment even now. But whatever demon hatchling is there, it must be tethered to something or else it would quickly spread. Is it fastened to the roots of those trees that claw the air? One of the current Arkham tales is about fat oaks that shine and move as they ought not to do at night.
 
@@ -4171,7 +4171,7 @@ the_head hunters
 <span class="smallcaps">Ralph Williams</span>
 
 .fl
-<span class="smallcaps">The man crouched</span> shuddering in the sparse shelter of the spruce clump, flattening himself into the ground, holding moveless, guarding even the <a id="page168" />terrified thoughts which flitted through his mind. He was gaunt and unshaven, and the knife-sharp mountain wind whipped through the tattered remnants of his clothing. He drew it closer about him—not for warmth, it was past providing warmth—but so the ragged flutter would not betray him.
+<span class="smallcaps">The man crouched</span> shuddering in the sparse shelter of the spruce clump, flattening himself into the ground, holding moveless, guarding even the <a id="page168"></a>terrified thoughts which flitted through his mind. He was gaunt and unshaven, and the knife-sharp mountain wind whipped through the tattered remnants of his clothing. He drew it closer about him—not for warmth, it was past providing warmth—but so the ragged flutter would not betray him.
 
 In the dry wash below, the thing that hunted him rustled and muttered to itself. Once it seemed to come his way, and he froze even stiller, striving to quiet the beating of his heart, desperately blanking his mind. It passed and moved on up the valley, and he relaxed slightly; still fearful, but with hope beginning to grow. Half an hour passed, and the thing did not return, and he stretched and burrowed in the moss, making himself comfortable, but still he did not move from his hiding place. For the rest of the afternoon he remained in the shelter of the spruce clump, not moving, not even thinking, simply waiting.
 
@@ -4184,7 +4184,7 @@ When he first saw the fire winking and flaring on the far side of a little mount
 .space
 Neely had been hunting sheep, and he had not been finding them. Or rather, though he had seen sheep, he had seen none with the head he wanted, a head which would put his name well up in the record book. Consequently, he was not in a charitable mood.
 
-He was a short, choleric, self-assured man, carrying forty pounds of suet on a frame which had once been muscular; and he had a short, bristly pepper-and-salt mustache and light-blue, unfriendly eyes. He <a id="page169" />was accustomed to command, to pay well for service and receive it. In this case, he did not think he was getting what he had paid for, and he made no attempt to conceal his displeasure.
+He was a short, choleric, self-assured man, carrying forty pounds of suet on a frame which had once been muscular; and he had a short, bristly pepper-and-salt mustache and light-blue, unfriendly eyes. He <a id="page169"></a>was accustomed to command, to pay well for service and receive it. In this case, he did not think he was getting what he had paid for, and he made no attempt to conceal his displeasure.
 
 Perhaps he was right. Halvarsen had not shown him the sheep he wanted, and it is a guide’s business to satisfy his sport’s wants within reason—and this was not an unreasonable want. A man does not pay good money for a trip to Alaska, hire airplanes and outfits and the best sheep hunter in the country, spend perhaps one or two thousand dollars, because he has a taste for wild mutton.
 
@@ -4206,7 +4206,7 @@ The fire was crackling and snapping, and the ripples stirred by the breeze lappe
 
 “Might be,” Halvarsen said doubtfully. “Sounded funny, though.” He listened a few moments longer and then went back to his pots and pans. He thought Neely might be right, but did not believe it. A man long alone in the woods gets away from logical thinking, he grows to depend on feeling and knowledge which comes without conscious thought. He hears a stick crack back in the woods, and he does not think: That might be a moose. Instead, his memory ties instantaneously back to the seen but unnoticed dung half a mile away, the almost invisible hoof prints on a gravel bar, the clipped willow-tips the corner of his eye telegraphed in and stored as he looked at something else; and he *knows* that *is* a moose, a picture of a bull sneaking around through the trees to get down-wind of him comes into his mind.
 
-<a id="page170" />The noise Halvarsen had heard brought no such picture into his mind, nor any other picture, it was simply a funny noise. Probably, in the subconscious part of his mind which stored and collated the material out of which these pictures were built, there was also filed under “Unidentifiable” certain unnoticed traces of whatever it was that had driven the sheep away, and the absence of the sheep themselves; and this little store of uncertainty may have made him doubly sensitive to further false notes.
+<a id="page170"></a>The noise Halvarsen had heard brought no such picture into his mind, nor any other picture, it was simply a funny noise. Probably, in the subconscious part of his mind which stored and collated the material out of which these pictures were built, there was also filed under “Unidentifiable” certain unnoticed traces of whatever it was that had driven the sheep away, and the absence of the sheep themselves; and this little store of uncertainty may have made him doubly sensitive to further false notes.
 
 A little later, as he was unrolling the sleeping bags and arranging Neely’s pneumatic mattress, he heard a faint splash from the bottom end of the lake. He knew this was not a beaver, nor a moose, nor anything else that should have been there, but he did not mention either the noise or this knowledge to Neely.
 
@@ -4236,7 +4236,7 @@ Neely was studying the man closely, noticing the heavy growth of beard and the t
 
 “What happened?” he asked. “You look like you’ve had a tough time. Lose your outfit?”
 
-The whisky had brightened the man. He sat up now and crouched <a id="page171" />closer to the fire. “It was the panda,” he said. “I was running away from him. He thought he had me in the cage, but I got away, picked the lock and got away.” The stranger giggled. “I foxed him, he killed Joe, but I got away, clear away.” He glanced nervously at Halvarsen and Neely. “You fellows won’t let him get me, will you? You get me out of here, I’ll make it worth your while. Wilson’s my name, Steve Wilson. I’ve got plenty of money. I can pay whatever you think it’s worth.”
+The whisky had brightened the man. He sat up now and crouched <a id="page171"></a>closer to the fire. “It was the panda,” he said. “I was running away from him. He thought he had me in the cage, but I got away, picked the lock and got away.” The stranger giggled. “I foxed him, he killed Joe, but I got away, clear away.” He glanced nervously at Halvarsen and Neely. “You fellows won’t let him get me, will you? You get me out of here, I’ll make it worth your while. Wilson’s my name, Steve Wilson. I’ve got plenty of money. I can pay whatever you think it’s worth.”
 
 “Panda?” Neely said irritably. “What are you talking about? There’re no pandas around here.”
 
@@ -4249,7 +4249,7 @@ Worse yet, he had lost his best specimen, a live mammal showing definite signs o
 
 And what cleverness to wait for one of his attacks, to trip the door catch and sneak quietly out during his paralysis, switch off the protective field outside the cave entrance, and scamper away! He moaned inwardly, feeling a loss like a vacuum in his belly, at the thought of this engaging animal escaping him, and regretting that he had been too busy to properly evaluate and study it before.
 
-Well, he thought resignedly, what can’t be helped must be borne. He went about preparing his evening meal, moving with the puttering fussiness of a very old bachelor. Afterward, he plodded wearily up the ramp to his bed in the ship. His bones ached—he had gone far afield that day, trying to track down the runaway. Ordinarily, he worked deliberately and methodically, husbanding his strength, plotting out the ranges of the <a id="page172" />specimens he sought, feeling them out with his mind, patiently nudging them toward him with carefully disguised mental impulses, till they came within range of his anaesthetic darts. This scurrying and running after a panicky quarry was not to his taste nor best abilities, and the exertion had taken its toll.
+Well, he thought resignedly, what can’t be helped must be borne. He went about preparing his evening meal, moving with the puttering fussiness of a very old bachelor. Afterward, he plodded wearily up the ramp to his bed in the ship. His bones ached—he had gone far afield that day, trying to track down the runaway. Ordinarily, he worked deliberately and methodically, husbanding his strength, plotting out the ranges of the <a id="page172"></a>specimens he sought, feeling them out with his mind, patiently nudging them toward him with carefully disguised mental impulses, till they came within range of his anaesthetic darts. This scurrying and running after a panicky quarry was not to his taste nor best abilities, and the exertion had taken its toll.
 
 Still, he paused for a moment in the storeroom to gloat over his loot—the carefully cleaned and preserved skins, skeletons, and heads, all neatly packed; the bundles of meticulous notes, sketches, and films; and best of all, on the wrapping bench, still unpacked, the twin to the specimen he had lost. He picked up the head and turned it gently in his tentacles, admiring again the regularity of features; the noble height and breadth of forehead, the wisp of black mustache; the lifelike plastic eyes, with their bold, bright, fierce stare.
 
@@ -4272,7 +4272,7 @@ Neely had no picture and he did not believe what he had heard, but he had come t
 
 Halvarsen nodded gloomily. “That’s right. This panda thing scared them away.”
 
-<a id="page173" />Neely eyed him sharply. “You think that’s why they’ve left?”
+<a id="page173"></a>Neely eyed him sharply. “You think that’s why they’ve left?”
 
 “Sure,” Halvarsen said. “Sheep, they’re pretty particular what comes around them.”
 
@@ -4289,7 +4289,7 @@ Snrr was feeling better today. He had started out on a halfhearted continuation 
 
 He followed their progress avidly, his pleasure mounting as he became aware they were consciously seeking him, out of curiosity stirred by knowledge of the escaped animal. He stimulated this curiosity gently, and showed himself to them at the moment they were almost ready to turn back. Now he squatted in the entrance to his cave, feeling them hidden on the ridge across, studying him in their turn. Their wariness and curiosity made them easy subjects; their high-keyed nervous systems reacting beautifully to the slightest mental touch. He let them stay there for a while, wondering how best to ambush them.
 
-Across the narrow valley, Neely lay flat on his stomach just under the ridge, his glasses now glued to his eyes. The light was fading fast, but Snrr’s cave was on the westerly slope, and he showed clearly in the glasses. His huge, benign face was turned ruminatively down the valley, <a id="page174" />and the white markings like spectacles about his eyes, the white-banded muzzle and lower jaw and belly, did make him look startlingly like a huge toy panda. Only the tentacles, coiled idly along his forelegs, were out of place.
+Across the narrow valley, Neely lay flat on his stomach just under the ridge, his glasses now glued to his eyes. The light was fading fast, but Snrr’s cave was on the westerly slope, and he showed clearly in the glasses. His huge, benign face was turned ruminatively down the valley, <a id="page174"></a>and the white markings like spectacles about his eyes, the white-banded muzzle and lower jaw and belly, did make him look startlingly like a huge toy panda. Only the tentacles, coiled idly along his forelegs, were out of place.
 
 “I can’t believe it,” Neely whispered. “Here, you look. See what you think.”
 
@@ -4316,7 +4316,7 @@ Halvarsen shrugged. “Might be.”
 
 “We could try one and see,” Neely said thoughtfully. “But then we might spoof him. No, we’ve got to either catch him outside or get him to turn it off.”
 
-“Well,” Halvarsen said, “let’s eat now, we can figure on it later.” He split the beans and bacon carefully between the two pans, whacked off a huge slice of bread with his knife, buttered it and passed the loaf and the butter to Neely. For a while both were too busy to talk, it had <a id="page175" />been a long time since lunch, and the whisky had sharpened their appetites.
+“Well,” Halvarsen said, “let’s eat now, we can figure on it later.” He split the beans and bacon carefully between the two pans, whacked off a huge slice of bread with his knife, buttered it and passed the loaf and the butter to Neely. For a while both were too busy to talk, it had <a id="page175"></a>been a long time since lunch, and the whisky had sharpened their appetites.
 
 After dinner, over their third cup of tea, they returned to the subject. It did not take them long to work out the possibilities, the object of this hunt was an unusual one, but the principles remained unchanged.
 
@@ -4337,7 +4337,7 @@ Snrr thought they had better be careful, too. In the mid-morning he waited confi
 
 At the lower end of the valley the men separated, one going along the ridge they had followed the day before, the other two coming straight up the valley toward his cave. This was fine, Snrr thought, he had prepared for either route, this way he could take them one at a time without alarming them. His former captive, he noted, was one of the two coming up the valley, and was now beginning to show signs of panic, which might not be so good, but probably would not frighten the other two seriously, since they had expected this.
 
-The ragged man had been preoccupied before, following the big blond man without paying particular attention to his surroundings, but now he <a id="page176" />suddenly began to orient himself, and he did not like it. He hung back and remonstrated, and the big man took his arm and pulled him along, and this frightened him more. The big man pulled him around and shoved him ahead up the valley. He screamed then, in a high piercing voice, and ran a little way, then looked wildly around and ran off to one side, apparently with the intent of ducking past. The big man lifted something to his shoulder, dirt spurted in front of the ragged man, there was a sharp crash, and he paused, then began to run blindly up the valley. The big man stopped and calmly watched him go.
+The ragged man had been preoccupied before, following the big blond man without paying particular attention to his surroundings, but now he <a id="page176"></a>suddenly began to orient himself, and he did not like it. He hung back and remonstrated, and the big man took his arm and pulled him along, and this frightened him more. The big man pulled him around and shoved him ahead up the valley. He screamed then, in a high piercing voice, and ran a little way, then looked wildly around and ran off to one side, apparently with the intent of ducking past. The big man lifted something to his shoulder, dirt spurted in front of the ragged man, there was a sharp crash, and he paused, then began to run blindly up the valley. The big man stopped and calmly watched him go.
 
 Snrr began to have doubts. He had lost track of the third man, and the running man’s horrible fright was blanking out what the big man was thinking, but there was an unmistakable aura of menace in the air which Snrr found confusing—something intent and calculating, quite unlike the usual brainless rage of cornered animals.
 
@@ -4348,7 +4348,7 @@ After leaving Halvarsen and Wilson, Neely moved up the ridge toward a spot oppos
 
 Neely came up the far side of the knob and eased around its base until he had a good view of both the valley and the cave. Carefully, he measured the distance with his eye. Two hundred—no, nearer two fifty. Close enough, even if three hundred yards. His sights were set at two fifty, at two hundred yards the bullet would rise one inch. At three hundred it would drop three inches. Dead on would kill, at either range.
 
-Experimentally, he dropped his eye and sighted, his cheek nestling <a id="page177" />comfortably against the warm walnut stock, right hand automatically bringing the butt tight against his shoulder. In the thrice magnified field of the scope the beast stood sharp and clear, faced a quarter toward him, intently studying something it held in its tentacles, apparently unaware of either Neely or the other two. The picket point rested like a finger against the forward point of its right shoulder.
+Experimentally, he dropped his eye and sighted, his cheek nestling <a id="page177"></a>comfortably against the warm walnut stock, right hand automatically bringing the butt tight against his shoulder. In the thrice magnified field of the scope the beast stood sharp and clear, faced a quarter toward him, intently studying something it held in its tentacles, apparently unaware of either Neely or the other two. The picket point rested like a finger against the forward point of its right shoulder.
 
 But was that right? Where would the vital organs of a beast such as this be? The head, perhaps, since its eyes were in its head, and its ears, as in other animals. But suppose its brain was in its belly, as he vaguely thought he remembered some reptiles’ was said to be? In the chest then? What if the heart, or what served for a heart, the lungs and blood vessels, were in the abdomen? It must be the neck, for the neck would logically carry communications between the head and body, must be one of the most vulnerable points. Low down in the neck, where the muscles of chest and shoulder would give something for the bullet to work on, give it a chance to open properly, and two hundred and twenty grains of lead and copper alloy, arriving at its destination with a force of slightly better than two tons, would take care of the rest.
 
@@ -4362,7 +4362,7 @@ But there was nothing to shoot at, nothing to see, except one black and white pa
 
 He met Halvarsen at the bottom of the hill and they climbed up to the cave together. Halvarsen stared around in awe at the ship, the strange implements and instruments, but Neely had eyes only for Snrr.
 
-He smoothed the soft, woolly fur, noting what a beautiful pelt the thing had, and turned the head so the light struck it. Already he could see it mounted on a pedestal, holding something, perhaps a smaller animal, <a id="page178" />in its curious tentacles, peering nearsightedly off into the middle distance, exactly as it had appeared in his scope.
+He smoothed the soft, woolly fur, noting what a beautiful pelt the thing had, and turned the head so the light struck it. Already he could see it mounted on a pedestal, holding something, perhaps a smaller animal, <a id="page178"></a>in its curious tentacles, peering nearsightedly off into the middle distance, exactly as it had appeared in his scope.
 
 And underneath, the plaque: “Contributed by S. W. Neely, from his Alaskan hunt; *ursus*—no, new species; *Neeliana* (better yet) *Martianus*—? *Venusian*—? or simply *extraterrestrialis*?”
 
@@ -4400,7 +4400,7 @@ Paul groaned in the darkness. “It’s more than that. It’s something *outsid
 “Occam’s razor,” the Paulist murmured. “With your fondness for science fiction, you’ll appreciate that. See if the simplest answer works. If it doesn’t, we can discuss less materialistic causes. See an analyst. And perhaps you needn’t offend the good doctor by telling him that I also advise prayer along with his treatment.”
 
 .space
-“. . . and I see no reason,” the eminent analyst concluded, “why we should not dispel your demon in a relatively brief time. In fact, young man, we’ll leave you in better shape than when you started having these hallucinations. Your choice of profession is of course highly symptomatic. <a id="page179" />A predilection for ventriloquism clearly indicates a basically schizoid personality, which chooses to externalize one portion of itself.”
+“. . . and I see no reason,” the eminent analyst concluded, “why we should not dispel your demon in a relatively brief time. In fact, young man, we’ll leave you in better shape than when you started having these hallucinations. Your choice of profession is of course highly symptomatic. <a id="page179"></a>A predilection for ventriloquism clearly indicates a basically schizoid personality, which chooses to externalize one portion of itself.”
 
 Paul brought his attention back from the splendid view of the Bay. “And you’ll fix that up?”
 
@@ -4429,7 +4429,7 @@ Somehow he was on the sidewalk in front of the office building, shaking so viole
 Fortunately, this was San Francisco, where no one is ever far from a bar. When he was capable again of freeing one hand from the standard, he made the sign of the cross and moved off. A brief wordless prayer and two wordless straight bourbons later he knew, since he could not return to the room where the wood lay, the best place for him that afternoon.
 
 .space
-The zoo is a perfect place for relaxation, for undoing internal knots. Paul had often found it so when baffled by script problems, or by the idiosyncrasies of agencies and sponsors. Here are minds of a different <a id="page180" />order, a cleaner, freer creation to which you can abandon yourself, oblivious of human complexities.
+The zoo is a perfect place for relaxation, for undoing internal knots. Paul had often found it so when baffled by script problems, or by the idiosyncrasies of agencies and sponsors. Here are minds of a different <a id="page180"></a>order, a cleaner, freer creation to which you can abandon yourself, oblivious of human complexities.
 
 He knew most of the animals by sight as individuals, and he had even acquired a better-than-nodding acquaintance with many of the attendants. It was one of these who literally bumped into him as he stood in front of the parrot cage, and proceeded to make the afternoon far more distracting than he had ever anticipated.
 
@@ -4455,7 +4455,7 @@ But it was not what it was so much as what it was doing that fascinated Paul. It
 
 “When the other boys saw it,” Paul asked, “what was it doing then?”
 
-“It’s funny you ask that, Mr. Peters, on account of that’s one of the <a id="page181" />things that’s funny about it. What it was doing, I mean. One time when it was in with the llamas it was doing like this, just playing in the dirt.”
+“It’s funny you ask that, Mr. Peters, on account of that’s one of the <a id="page181"></a>things that’s funny about it. What it was doing, I mean. One time when it was in with the llamas it was doing like this, just playing in the dirt.”
 
 “Playing?” Paul wondered softly.
 
@@ -4481,7 +4481,7 @@ The creature held up two fingers and made an odd squiggle. Paul held up two fing
 
 At the squiggle shape 5, the creature looked at Paul’s five fingers, hesitated, then advanced by a daring step. It held up both its hands, each with its six digits, and made a straight line followed by an S-shaped curve.
 
-Paul thought frantically, and wished that he had majored in mathematics. He held up his ten fingers, then marked down a straight line <a id="page182" />followed by a circle. The creature paused a moment, as if rapidly calculating. Then it nodded, looked carefully at Paul’s *2* squiggle, held up its own twelve fingers again, and wrote down *12*.
+Paul thought frantically, and wished that he had majored in mathematics. He held up his ten fingers, then marked down a straight line <a id="page182"></a>followed by a circle. The creature paused a moment, as if rapidly calculating. Then it nodded, looked carefully at Paul’s *2* squiggle, held up its own twelve fingers again, and wrote down *12*.
 
 Paul sank back on his heels. This twelve-fingered being had, as was plausible, a duodecimal system, based on twelve as our decimal system is on ten. And it had almost instantaneously grasped the human ten-system so well as to write down its *twelve* in our method.
 
@@ -4508,7 +4508,7 @@ The pause was a long one—long enough for Paul to think of all the vile weaknes
 And the wood was silent even in memory.
 
 .space
-Never, Paul felt, had he invested twenty dollars more wisely. And never had he discovered such unsuspected inborn acting talent as Tim’s. There was something approaching genius, in a pure vein of Stanislavsky realism, in Tim’s denunciation of Paul as a publicity-seeker—in his explanation to the crowd that the koala-like object was a highly ingenious mechanical dummy planted here by a venal ventriloquist who had planned to “discover” it as some strange being and trade on the good name of the Zoo itself for his own selfish promotional advancement. Bitter lashings of <a id="page183" />denunciation followed Paul and the creature as they departed—a matter of minutes, Tim confessed *sotto voce*, before the professors from across the Bay were due.
+Never, Paul felt, had he invested twenty dollars more wisely. And never had he discovered such unsuspected inborn acting talent as Tim’s. There was something approaching genius, in a pure vein of Stanislavsky realism, in Tim’s denunciation of Paul as a publicity-seeker—in his explanation to the crowd that the koala-like object was a highly ingenious mechanical dummy planted here by a venal ventriloquist who had planned to “discover” it as some strange being and trade on the good name of the Zoo itself for his own selfish promotional advancement. Bitter lashings of <a id="page183"></a>denunciation followed Paul and the creature as they departed—a matter of minutes, Tim confessed *sotto voce*, before the professors from across the Bay were due.
 
 Now they were parked by the beach in Paul’s convertible. Sensibly, he felt he should head for home and privacy; but he still could not quite bring himself to enter that room where Chuck Woodchuck waited.
 
@@ -4542,7 +4542,7 @@ Two minutes later Paul repeated the question.
 
 “I’ve been thinking,” said Tarvish. “Trying to find the words in your mind. But they aren’t there. Your words make too sharp a distinction between matter and energy. If I say ‘a spaceship,’ you will think of a metal structure. If I say ‘a force field,’ you will picture me traveling in something immaterial. Both are wrong.”
 
-<a id="page184" />“Let’s try again. Why did you—” Paul stopped abruptly.
+<a id="page184"></a>“Let’s try again. Why did you—” Paul stopped abruptly.
 
 The nose twitched. “No,” said Tarvish gently, “I am not the advance guard of an invasion and you are not betraying your race by being human to me. Please forget your science-fiction friends. We men of Earth have no desire to take over any of the planets of this star; ever since our terrible experience with the—” it sounded a little like *Khrj* “—we have made it a firm rule never to land on an inhabited planet.”
 
@@ -4568,7 +4568,7 @@ By the next morning Paul Peters had learned a number of things.
 
 He had learned that men of Tarvish’s race are, as they choose, bipeds or quadrupeds. When they entered the Montgomery Block, that sprawling warren of odd studios where Paul lived, Tarvish had trotted behind him on all fours “because,” he said, “it would be less conspicuous,” as indeed was true. He was only by a small margin the most unusual of the animal and human companions whom Montgomery Block denizens had brought home, few of whom—including the humans—were at the moment functionally bipedal. But once inside the studio apartment, he seemed to prefer the erect posture.
 
-<a id="page185" />Between them they had worked out the problem of feeding. The proboscidiferous Tarvish was of course edentate, and accustomed to subsisting on liquids and pap. Milk, raw eggs and tomato juice sufficed him for the time being—a surprisingly simple diet to contain most of the requisite vitamins and proteins. Later Paul planned to lay in a supply of prepared baby foods, and looked forward to the astonishment of the clerk at the nearby chain store who knew him as a resolute bachelor.
+<a id="page185"></a>Between them they had worked out the problem of feeding. The proboscidiferous Tarvish was of course edentate, and accustomed to subsisting on liquids and pap. Milk, raw eggs and tomato juice sufficed him for the time being—a surprisingly simple diet to contain most of the requisite vitamins and proteins. Later Paul planned to lay in a supply of prepared baby foods, and looked forward to the astonishment of the clerk at the nearby chain store who knew him as a resolute bachelor.
 
 Paul had also learned an astonishing amount, considering the relative brevity of the conversation, concerning the planet which was to Tarvish *the earth*—from its socio-economic systems to the fascinating fact that at present fine full, ripe ears were, as any man would prefer, in style, whereas only a generation ago they had been unaccountably minimized and even strapped down. Paul’s amused explanation of the analogy on this earth served perhaps as much as anything to establish an easy man-to-man intimacy. Tarvish went so far as to elaborate a plan for introducing gradually inflatable false earlobes on his earth. It was never quite clear to Paul how an edentate being could speak so easily, but he imagined that the power resembled his own professional skill.
 
@@ -4588,7 +4588,7 @@ Tarvish rubbed the tip of his large nose. “I should think so.”
 
 “All right. Restate the restatement. (A), get word to Vishta. (B), without revealing your interplanetary presence to the world at large. Both because it’s against your mores and because I think it’ll cause just too damned much trouble. Agreed?”
 
-<a id="page186" />“Agreed.”
+<a id="page186"></a>“Agreed.”
 
 The two sat in silence for perhaps five minutes. Paul alternately cudgeled his brains, and addressed brief prayers to the Holy Ghost for assistance in helping this other creature of God. Meanwhile, his eyes drifted around the apartment, and for a moment rested on the noble two-volume Knopf edition of Poe.
 
@@ -4624,7 +4624,7 @@ Paul rubbed his head. “Doesn’t mean a thing to me. Sounds like some kind of 
 
 “But indeed you do know it. You were drinking it at breakfast. And I must say I admired the ease with which you put away so much strong liquor so early in the day.”
 
-<a id="page187" />Hastily Paul checked in a dictionary. *“Caffein,”* he groaned. “And what do you use to sober up? A few cups of good straight alcohol, no cream?”
+<a id="page187"></a>Hastily Paul checked in a dictionary. *“Caffein,”* he groaned. “And what do you use to sober up? A few cups of good straight alcohol, no cream?”
 
 And in copious shots of C₂H₅OH and C₈H₁₀N₄O₂ the two men pledged the future of <span class="smallcaps">the star dummy</span>.
 
@@ -4649,7 +4649,7 @@ Once he had been introduced to Vishta (and so close had he come, in weeks of pre
 
 “And you have waves?” Paul marveled. It was about the only thing which she did not obviously have on first glance.
 
-“I guess maybe it’s because I write fantasy and s.f. Oh, I don’t sell <a id="page188" />much, but a little. And I’m not too sure that there’s *anything* that can’t happen. So when I was walking through the San Diego zoo and I saw something in with the koalas that was making diagrams . . . Well, I couldn’t help remembering Joe’s story about inter-cultural communication—”
+“I guess maybe it’s because I write fantasy and s.f. Oh, I don’t sell <a id="page188"></a>much, but a little. And I’m not too sure that there’s *anything* that can’t happen. So when I was walking through the San Diego zoo and I saw something in with the koalas that was making diagrams . . . Well, I couldn’t help remembering Joe’s story about inter-cultural communication—”
 
 “Joe Henderson? You know old Joe?”
 
@@ -4686,7 +4686,7 @@ And the lovers recited:
 
 Then they were gone, off down the beach.
 
-<a id="page189" />Marcia sniffled away a tear. “It is *not* the prayer,” she protested indignantly. “But they were so nice. . . .”
+<a id="page189"></a>Marcia sniffled away a tear. “It is *not* the prayer,” she protested indignantly. “But they were so nice. . . .”
 
 .space
 “Yes,” said the Paulist at Old St. Mary’s, “you may tell your fiancée to come in next Thursday at three to start her pre-marital instruction.”
@@ -4724,7 +4724,7 @@ In fact, she couldn’t feel the floor, just some kind of rubbery stuff that see
 
 Everything was dead still. She could hear her own breathing, and the gulp when she swallowed that last mouthful, and her heart beating if she listened close. That was all. When she got up and went out, she didn’t step on anybody’s feet—and she tried to.
 
-<a id="page190" />Of course I asked her who was sitting next to her when it happened, but she doesn’t remember. She didn’t notice. It was like that with everybody.
+<a id="page190"></a>Of course I asked her who was sitting next to her when it happened, but she doesn’t remember. She didn’t notice. It was like that with everybody.
 
 Not to keep you in suspense, the Martian did it. We figured that out, later, and there still isn’t any proof but it has to be that way. This Martian, the way it figures, looks just like anybody else. He could be the little guy with the derby hat and the sour expression, or the girl with the china-blue eyes, or the old gent with the chin spinach and glasses on a string—or anybody.
 
@@ -4742,7 +4742,7 @@ The other two were sailors. They were out in the harbor, walking on water and th
 
 The first eight patrolmen who reported all this got told they would be fired if they ever came on duty drunk again. But by ten-thirty it was on the radio, and then WPIX sent a camera crew up, and by the time the afternoon papers came out there were so many people in Times Square that we had to put a cordon around the ghosts and divert traffic.
 
-The delicatessen window up on Amsterdam got busted from the crowd leaning against it, or some guy trying to put his hand through the way the <a id="page191" />three ghosts did, we never figured out which. There were about sixty tugs, launches and rowboats in the harbor, trying to get close enough to the sailors—and three helicopters.
+The delicatessen window up on Amsterdam got busted from the crowd leaning against it, or some guy trying to put his hand through the way the <a id="page191"></a>three ghosts did, we never figured out which. There were about sixty tugs, launches and rowboats in the harbor, trying to get close enough to the sailors—and three helicopters.
 
 One thing we know, the Martian must have been in that crowd on Times Square, because between one and one-thirty P.M., seven more ghosts wandered through the barrier and joined the other ones. You could tell they were mad, but of course you couldn’t tell what they were saying.
 
@@ -4764,7 +4764,7 @@ I knew better than to mention this to Captain Rifkowicz. All I would have to do 
 
 So I was on my own. And that evening, when they started announcing the rewards, I knew I had to get the Martians. There was fifteen hundred dollars, voted by the City Council that afternoon, for whoever would find out what was making the ghosts and stop it. Because if it didn’t stop, there would be eighteen thousand ghosts in a month, and over two hundred thousand in a year.
 
-Then there was a bunch of private rewards, running from twenty-five bucks to five hundred, offered by people that had relatives among the <a id="page192" />departed. There was a catch to those, though—you had to get the relatives back.
+Then there was a bunch of private rewards, running from twenty-five bucks to five hundred, offered by people that had relatives among the <a id="page192"></a>departed. There was a catch to those, though—you had to get the relatives back.
 
 All together, they added up to nearly five thousand. With that dough, I could afford to hire somebody to take care of Ma and maybe have some private life of my own. There was a cute waitress down on Varick Street, where I had lunch every day, and for a long time I had been thinking if I asked her to go out, maybe she would say yes. But what was the use of me asking her, if all I could do was have her over to listen to Ma talk?
 
@@ -4782,7 +4782,7 @@ Ma has funny ideas about a lot of things. She came over here from England when s
 
 So what I did next, I took the bull by the horns. I waited till Ma went to sleep and then I just walked out and hopped an uptown bus on Seventh Avenue. If I couldn’t get off during the daytime, I would cut down my sleep for a while, that was all.
 
-I was heading for Times Square, but at 27th I saw a crowd on the sidewalk. I got out and ran over there. Sure enough, in the middle of the crowd was two of the ghosts, a fat man with a soupstrainer mustache and a skinny woman with cherries on her hat. You could tell they were ghosts <a id="page193" />because the people were waving their hands through them. Aside from that, there was no difference.
+I was heading for Times Square, but at 27th I saw a crowd on the sidewalk. I got out and ran over there. Sure enough, in the middle of the crowd was two of the ghosts, a fat man with a soupstrainer mustache and a skinny woman with cherries on her hat. You could tell they were ghosts <a id="page193"></a>because the people were waving their hands through them. Aside from that, there was no difference.
 
 I took the lady first, to be polite. I flashed the badge, and then I hauled out my notebook and wrote, “Name and address please,” and shoved it at her.
 
@@ -4808,7 +4808,7 @@ First, the radio and TV. I ate lunch in a saloon so as to catch the latest news,
 
 That made things twice as bad, of course, because anybody was liable to try to touch one of these ghost things and jump to the conclusion they were a ghost, themselves.
 
-Two, the TV reporters were interviewing the ghosts, the same way I <a id="page194" />did, with paper and pencil. I picked up four more sets of questions and answers just while I was eating lunch.
+Two, the TV reporters were interviewing the ghosts, the same way I <a id="page194"></a>did, with paper and pencil. I picked up four more sets of questions and answers just while I was eating lunch.
 
 The ghosts came over fine on TV, by the way. Somehow it looked even creepier on the screen, when you saw somebody’s hand disappear into them, than it did when you saw it with your own eyes.
 
@@ -4828,7 +4828,7 @@ There it was—I as good as had him. Then I got another idea and went back throu
 
 The little guy was nearsighted.
 
-That’s the way I was thinking about him now—a little nearsighted <a id="page195" />guy who liked music better than Westerns, and was used to some place where everybody’s careful not to bother anybody else. It was hard not to feel sorry for him; after all, some people that come from places closer than Mars have a hard time in New York.
+That’s the way I was thinking about him now—a little nearsighted <a id="page195"></a>guy who liked music better than Westerns, and was used to some place where everybody’s careful not to bother anybody else. It was hard not to feel sorry for him; after all, some people that come from places closer than Mars have a hard time in New York.
 
 But it was me against him. That night the total rewards were up to almost twenty thousand dollars.
 
@@ -4852,7 +4852,7 @@ My eyes were beginning to bother me a little from sitting so close to the screen
 
 I had seen plenty of ghosts standing around on the streets, but they were all just standing there looking kind of lost and bewildered, the way they did after a while. You could tell a new victim because he would be rushing here and there, shoving his hands through things, trying to talk to people, and so on.
 
-One thing I forgot to mention. Everybody was wondering now how these ghosts got along without eating. In this dimension where they were, <a id="page196" />there wasn’t any food—there wasn’t *anything*, just the stuff like rubbery clouds that they were standing on. But they all claimed they weren’t hungry or thirsty, and they all seemed to be in good shape. Even the ones that had been ghosts now for four days.
+One thing I forgot to mention. Everybody was wondering now how these ghosts got along without eating. In this dimension where they were, <a id="page196"></a>there wasn’t any food—there wasn’t *anything*, just the stuff like rubbery clouds that they were standing on. But they all claimed they weren’t hungry or thirsty, and they all seemed to be in good shape. Even the ones that had been ghosts now for four days.
 
 When I got out of that last movie, it was about eight in the evening. I was feeling low in my mind, but I still had a healthy appetite. I started wandering around the side streets of Broadway, looking for a restaurant that wasn’t too crowded or too expensive. I passed a theater that was on my list, except I knew I was too late to get a ticket for it. It was the premiere of the newest Rodgers and Hammerstein show, and the lobby and half the sidewalk were full of customers.
 
@@ -4876,7 +4876,7 @@ There was a million people running back there behind the curtain, actors and cho
 
 It took about a century, but finally the actors took their places, and the band suddenly started playing, and the curtain went up.
 
-I understand that show is still playing to standing room only, even with <a id="page197" />all the trouble that’s happened since then, but I didn’t pay any attention to it and I couldn’t even tell you what it was about. I was watching the front four rows, trying to memorize every face I saw.
+I understand that show is still playing to standing room only, even with <a id="page197"></a>all the trouble that’s happened since then, but I didn’t pay any attention to it and I couldn’t even tell you what it was about. I was watching the front four rows, trying to memorize every face I saw.
 
 Right in the middle there were three that I paid more attention to than the rest. One of them was a young blonde girl with blue eyes like the color of Ma’s fancy china that she brought with her from the old country. Another was an old gent with chin spinach and glasses on a string. The third was a little guy with a sour expression and a derby hat.
 
@@ -4898,7 +4898,7 @@ I felt cold all over. I didn’t even stop to remember that I didn’t have to g
 
 I had worse luck than that, even. I landed smack in the middle of the bass drum.
 
-<a id="page198" />You never heard such a sound in your life. It sounded like the ceiling caved in. Sitting there, with my legs and arms sticking out of that drum, I saw the people turn around and look at me like they had been shot. I saw them all, the girl with the china-blue eyes, the old gent with the whiskers, the little guy with the derby, and a lot more. And then, suddenly, all the sounds stopped like when you turn off a radio.
+<a id="page198"></a>You never heard such a sound in your life. It sounded like the ceiling caved in. Sitting there, with my legs and arms sticking out of that drum, I saw the people turn around and look at me like they had been shot. I saw them all, the girl with the china-blue eyes, the old gent with the whiskers, the little guy with the derby, and a lot more. And then, suddenly, all the sounds stopped like when you turn off a radio.
 
 The guy who owned the drum leaned over and tried to pull me out of it. He couldn’t.
 
@@ -4925,7 +4925,7 @@ He pursed his lips and frowned like he was thinking it over, and then said that 
 
 “Well,” he said, “eventually, if he keeps it up long enough, we’ll *all* be over here.”
 
-I hope he’s right. Now that I come to think of it, that cute waitress I <a id="page199" />mentioned has a habit of setting down a coffee cup so half of it slops into the saucer. . . .
+I hope he’s right. Now that I come to think of it, that cute waitress I <a id="page199"></a>mentioned has a habit of setting down a coffee cup so half of it slops into the saucer. . . .
 
 If he’s right, all I’ve got to do is wait.
 
@@ -4982,7 +4982,7 @@ I smiled. Wanly.
 
 “Okay,” she said with a surrendering gesture. “Okay, if you don’t want to face facts.”
 
-<a id="page200" />“Which are?” I prodded. I decided it was best to get it out of her before it burned a hole in her mind.
+<a id="page200"></a>“Which are?” I prodded. I decided it was best to get it out of her before it burned a hole in her mind.
 
 Her eyes narrowed. “You listen to me. That man has some reason for being here. He’s no janitor. I wouldn’t be surprised if . . .”
 
@@ -5045,7 +5045,7 @@ While I squeezed out another page, I heard her muttering to herself in the kitch
 
 I grinned at Phil and he grinned back.
 
-“I think so, too,” Marge agreed. “Whoever heard of charging only sixty-<a id="page201" />five a month for a five-room apartment, furnished? Stove, refrigerator, washer—it’s fantastic!”
+“I think so, too,” Marge agreed. “Whoever heard of charging only sixty-<a id="page201"></a>five a month for a five-room apartment, furnished? Stove, refrigerator, washer—it’s fantastic!”
 
 “Girls,” I said, “let’s not quibble. Let’s take advantage.”
 
@@ -5089,7 +5089,7 @@ Phil and Marge and Ruth and I were the first tenants. The next day was like the 
 
 “What if there are designs on us?” Ruth demanded.
 
-<a id="page202" />“What designs, hon?” I asked.
+<a id="page202"></a>“What designs, hon?” I asked.
 
 “I don’t know,” she said. “But I sense something.”
 
@@ -5146,7 +5146,7 @@ I grinned. “She thinks the rent is too cheap. Everybody around here, she claim
 
 “Yeah,” I said, punching his arm. “Don’t *you* tell anybody. I don’t want to lose a good deal.”
 
-<a id="page203" />Then I went to the store.
+<a id="page203"></a>Then I went to the store.
 
 .space
 Ruth said, “I knew it. I *knew* it.”
@@ -5213,7 +5213,7 @@ I didn’t say it. I just stood there watching her.
 
 “Lose something?”
 
-<a id="page204" />The janitor’s voice behind us *was* sort of like Lorre’s, low and insinuating.
+<a id="page204"></a>The janitor’s voice behind us *was* sort of like Lorre’s, low and insinuating.
 
 Ruth gasped, caught way off guard. I jumped a bit myself.
 
@@ -5272,7 +5272,7 @@ She was shaking. Her face was white. She stared at me like a kid who’s read he
 
 I didn’t say anything at first. What can you say when your wife comes up with something like that?
 
-<a id="page205" />She shook a long time. Then she spoke in a quiet voice, a timid voice. “You don’t believe me.”
+<a id="page205"></a>She shook a long time. Then she spoke in a quiet voice, a timid voice. “You don’t believe me.”
 
 I swallowed. “Baby,” I said helplessly.
 
@@ -5328,7 +5328,7 @@ I sat there numbly. I patted her hand without even knowing I was doing it.
 
 “How, hon?” I heard myself asking her.
 
-<a id="page206" />“There was an eye in the back of his head.”
+<a id="page206"></a>“There was an eye in the back of his head.”
 
 *“Hon!”* I said.
 
@@ -5389,7 +5389,7 @@ He looked at me in a funny way. I saw his throat move.
 
 He glanced around. Then he turned back.
 
-<a id="page207" />“Marge told me the same thing,” he added. “She said the janitor has three eyes.”
+<a id="page207"></a>“Marge told me the same thing,” he added. “She said the janitor has three eyes.”
 
 .space
 I went out after supper for some ice cream. Johnson was still walking around.
@@ -5449,7 +5449,7 @@ I felt her hand on my arm.
 
 “Nothing,” she said. “We’d better go.”
 
-<a id="page208" />The house was dead quiet as we went into the hall. We were halfway to the elevator when I remembered Phil and Marge. I told her.
+<a id="page208"></a>The house was dead quiet as we went into the hall. We were halfway to the elevator when I remembered Phil and Marge. I told her.
 
 “We can’t wait,” she said. “It’ll be light soon.”
 
@@ -5509,7 +5509,7 @@ We stopped at the bottom and just stared.
 
 Engines, all right. Fantastic engines. And, as I looked at them, their structure, it occurred to me what kind of engines they were. I’d written some science articles and read a lot more.
 
-<a id="page209" />I felt dizzy. You can’t adapt quickly to something like that, to be plunged from a stone apartment house basement into this . . . this storehouse of energy.
+<a id="page209"></a>I felt dizzy. You can’t adapt quickly to something like that, to be plunged from a stone apartment house basement into this . . . this storehouse of energy.
 
 It got me.
 
@@ -5562,7 +5562,7 @@ I put my arm around her for comfort. But I was scared, too.
 
 *“They?”* she interrupted.
 
-<a id="page210" />Why had I said that? But it had to be a group. The janitor couldn’t have made or even assembled those engines all by himself.
+<a id="page210"></a>Why had I said that? But it had to be a group. The janitor couldn’t have made or even assembled those engines all by himself.
 
 I think it was the third eye that cemented my theory. And when we stopped in to see Phil and Marge and they asked us what happened, I told them what I thought. I don’t think it surprised Ruth much. She probably had decided the same herself. What I said was:
 
@@ -5614,7 +5614,7 @@ I didn’t. I felt uneasy about sticking around. I thought we should grab our ha
 
 “Hon,” I contributed weakly, “you’ve been reading too many science fiction magazines.”
 
-Her lips drew together. “You thought I was crazy when I suspected this <a id="page211" />place. You thought so when I told you I saw those engines. You thought so when I told you the janitor had three eyes. Well, I was right every time. Now, lay off the imagination business. You need to do some guessing to explain all those things. Even you’ll admit they don’t happen every day—as far as we know.”
+Her lips drew together. “You thought I was crazy when I suspected this <a id="page211"></a>place. You thought so when I told you I saw those engines. You thought so when I told you the janitor had three eyes. Well, I was right every time. Now, lay off the imagination business. You need to do some guessing to explain all those things. Even you’ll admit they don’t happen every day—as far as we know.”
 
 I shut up.
 
@@ -5658,7 +5658,7 @@ We were quiet.
 
 “Listen,” Ruth said.
 
-<a id="page212" />“No,” I cut in. “You listen. I think maybe we’re going overboard on this thing. But there *are* engines in the basement and the janitor *does* have three eyes. On the basis of that, I think we have enough reason to clear out. Tonight.”
+<a id="page212"></a>“No,” I cut in. “You listen. I think maybe we’re going overboard on this thing. But there *are* engines in the basement and the janitor *does* have three eyes. On the basis of that, I think we have enough reason to clear out. Tonight.”
 
 We all agreed on that anyway.
 
@@ -5710,7 +5710,7 @@ They cast a frightened glance over their shoulders.
 
 Ruth looked back at me. “Are you coming?” she asked quickly, her voice between a sob and a scream.
 
-<a id="page213" />“I’m here,” I said breathlessly. I felt as if I were going to collapse on the steps.
+<a id="page213"></a>“I’m here,” I said breathlessly. I felt as if I were going to collapse on the steps.
 
 They seemed to go on forever.
 
@@ -5767,7 +5767,7 @@ And then the rockets started.
 
 homo_sol
 
-# <a id="page214" />HOMO SOL
+# <a id="page214"></a>HOMO SOL
 
 .author
 <span class="smallcaps">Isaac Asimov</span>
@@ -5796,7 +5796,7 @@ He paused, and from two hundred and eighty-eight throats came the stentorian sho
 It was the traditional welcome of the Federation for all new worlds.
 
 .space
-Tan Porus raised himself to his full height of five feet two—he was <a id="page215" />tall for a Rigellian—and his sharp, green eyes snapped with annoyance.
+Tan Porus raised himself to his full height of five feet two—he was <a id="page215"></a>tall for a Rigellian—and his sharp, green eyes snapped with annoyance.
 
 “There it is, Lo-fan. For six months that damned freak squid from Beta Draconis IV has stumped me.”
 
@@ -5830,7 +5830,7 @@ Lo-fan said nothing, but pushed the center bar of the rule back and forth carefu
 
 Finally he stopped. “It doesn’t make sense,” he said helplessly.
 
-“I know that! I’ve tried six times in six different ways to explain that reaction—and I failed each time. Even if I rig up a system that will <a id="page216" />explain its going to sleep, I can’t get it to explain the specificity of the stimulus.”
+“I know that! I’ve tried six times in six different ways to explain that reaction—and I failed each time. Even if I rig up a system that will <a id="page216"></a>explain its going to sleep, I can’t get it to explain the specificity of the stimulus.”
 
 “It’s highly specific?” questioned Lo-fan, his voice reaching the higher registers.
 
@@ -5858,7 +5858,7 @@ He ripped off the outer sheath of cello-fiber from the envelope and removed the 
 
 “What’s wrong?” asked Lo-fan.
 
-“Those politicians keep bothering me with the most inconsequential things. You’d think there wasn’t another psychologist on Eron. Look! We’ve been expecting the Solarian System to solve the principle of the hyperatomo any century now. They’ve finally done it and an expedition of theirs landed on Alpha Centauri. At once, there’s a politicians’ holiday! We must send an expedition of our own to ask them to join the Federation. And, of course, we must have a psychologist along to ask them in a nice way so as to be sure of getting the right reaction, because, to be sure, <a id="page217" />there isn’t a man in the army that ever gets proper training in psychology.”
+“Those politicians keep bothering me with the most inconsequential things. You’d think there wasn’t another psychologist on Eron. Look! We’ve been expecting the Solarian System to solve the principle of the hyperatomo any century now. They’ve finally done it and an expedition of theirs landed on Alpha Centauri. At once, there’s a politicians’ holiday! We must send an expedition of our own to ask them to join the Federation. And, of course, we must have a psychologist along to ask them in a nice way so as to be sure of getting the right reaction, because, to be sure, <a id="page217"></a>there isn’t a man in the army that ever gets proper training in psychology.”
 
 Lo-fan nodded seriously. “I know, I know. We have the same trouble out our way. They don’t need psychology until they get into trouble and then they come running.”
 
@@ -5896,7 +5896,7 @@ The young scientist reddened with delight to the very top of his hairless dome. 
 
 “You’ll have to learn their language, you know, and administer the stimulus in the Solarian tongue. It’s not always an easy job.”
 
-Haridin shrugged. “I still can’t miss. In a case like this, translation need only be seventy-five percent effective to get ninety-nine and six <a id="page218" />tenths percent of the desired result. That was one of the problems I had to solve on my qualifying exam. So you can’t trip me up that way.”
+Haridin shrugged. “I still can’t miss. In a case like this, translation need only be seventy-five percent effective to get ninety-nine and six <a id="page218"></a>tenths percent of the desired result. That was one of the problems I had to solve on my qualifying exam. So you can’t trip me up that way.”
 
 Porus laughed. “All right, Haridin, I know you can do it. Clean up everything here at the university and sign up for indefinite leave. And if you can, Haridin, write some sort of paper on these Solarians. If it’s any good, you might get senior status on the basis of it.”
 
@@ -5929,7 +5929,7 @@ The image’s eyebrows shot up in mild surprise. “Don’t blame me, Porus. The
 
 Porus jumped as if stung. “I know what you boiled it down to. I just tore up the sheets. You take eighteen independent variables in twenty equations, representing two months of work, and solve them out at the bottom of the last, last page with that gem of oracular wisdom—’a’ equals ‘a.’ All that work—and all I get is an identity.”
 
-<a id="page219" />“It’s still not my fault, Porus. You argued in circles, and in mathematics that means an identity and there’s nothing you can do about it.” His lips twitched in a slow smile. “What are you kicking about, anyway? ‘A’ does equal ‘a,’ doesn’t it?”
+<a id="page219"></a>“It’s still not my fault, Porus. You argued in circles, and in mathematics that means an identity and there’s nothing you can do about it.” His lips twitched in a slow smile. “What are you kicking about, anyway? ‘A’ does equal ‘a,’ doesn’t it?”
 
 “Shut *up!*” The telecaster went dead, and the psychologist closed his lips tightly and boiled inwardly. The light signal above the telecaster flashed to life again.
 
@@ -5965,7 +5965,7 @@ The junior psychologist fired up. “I didn’t muff it. There’s something wro
 
 “Well? And then?”
 
-“I can’t understand the rest, boss. First, there was a neutral reaction and I was a little surprised, and then”—he shuddered in retrospect—”in seven days—only seven days, boss—the entire planet had reversed itself completely. I couldn’t follow their psychology, not by a hundred miles. <a id="page220" />I’ve brought home copies of their newspapers of the time in which they objected to joining with ‘alien monstrosities’ and refused to be ‘ruled by inhumans of worlds parsecs away.’ I ask you, does that make sense?
+“I can’t understand the rest, boss. First, there was a neutral reaction and I was a little surprised, and then”—he shuddered in retrospect—”in seven days—only seven days, boss—the entire planet had reversed itself completely. I couldn’t follow their psychology, not by a hundred miles. <a id="page220"></a>I’ve brought home copies of their newspapers of the time in which they objected to joining with ‘alien monstrosities’ and refused to be ‘ruled by inhumans of worlds parsecs away.’ I ask you, does that make sense?
 
 “And that’s only the beginning. It was light years worse than that. Why, good Galaxy, I went all the way into Type G reactions, trying to figure them out, and couldn’t. In the end, we *had* to leave. We were in actual *physical* danger from those . . . those Earthmen, as they call themselves.”
 
@@ -5998,7 +5998,7 @@ His brusque sentences came to an end and Frian Obel waited for the murmur from t
 
 “And the rest of their science; medicine, chemistry, physics? What of them?”
 
-<a id="page221" />“I’m not the best judge of those. You have the report there of those who know, however, and to the best of my knowledge I confirm them.”
+<a id="page221"></a>“I’m not the best judge of those. You have the report there of those who know, however, and to the best of my knowledge I confirm them.”
 
 “And so these Solarians are true Humanoids?”
 
@@ -6018,7 +6018,7 @@ The drone of the scientist’s voice was buried suddenly in the crash of an iron
 
 A tap on his belt caused him to whirl, eyes staring, fists clenched. For a moment, he looked about vainly. Then, turning his gaze downward, he found himself looking into the enigmatic green eyes of a pygmy of a man, whose piercing stare seemed to drench his anger with ice water.
 
-“I know you, Joselin Arn,” said Tan Porus slowly, picking his words carefully. “You’re a brave man and a good soldier, but you don’t like psychologists, I see. That is wrong of you, for it is on psychology that the political success of the Federation rests. Take it away and our Union crumbles, our great Federation melts away, the Galactic System is shattered.” His voice descended into a soft, liquid croon. “You have sworn an oath to defend the System against all its enemies, Joselin Arn—and you <a id="page222" />yourself have now become its greatest. You strike at its foundations. You dig at its roots. You poison it at its source. You are dishonored. You are disgraced. You are a traitor.”
+“I know you, Joselin Arn,” said Tan Porus slowly, picking his words carefully. “You’re a brave man and a good soldier, but you don’t like psychologists, I see. That is wrong of you, for it is on psychology that the political success of the Federation rests. Take it away and our Union crumbles, our great Federation melts away, the Galactic System is shattered.” His voice descended into a soft, liquid croon. “You have sworn an oath to defend the System against all its enemies, Joselin Arn—and you <a id="page222"></a>yourself have now become its greatest. You strike at its foundations. You dig at its roots. You poison it at its source. You are dishonored. You are disgraced. You are a traitor.”
 
 The Centaurian soldier shook his head helplessly. As Porus spoke, deep and bitter remorse filled him. Recollection of his words of a moment ago lay heavy on his conscience. When the psychologist finished, Arn bent his head and wept. Tears ran down those lined, war-scarred cheeks, to which for forty years now they had been a stranger.
 
@@ -6052,7 +6052,7 @@ Porus frowned, but his voice kept to its even tone. “I do, and the report, if 
 
 The fiery little Rigellian emitted a gurgle of anger. He shook one tiny fist in the direction of the last speaker.
 
-<a id="page223" />“I’ll be more specific, Inar Tubal, you hairy space bug.” Prudence and anger waged a visible battle within him. “There is more to a Humanoid than you think—certainly far more than you mental cripples can understand. Just to show you what you don’t know, you desiccated group of fossils, I’ll undertake to show you a bit of psycho-technology that’ll knock the guts right out of you. Panic, morons, panic! World-wide *panic!*”
+<a id="page223"></a>“I’ll be more specific, Inar Tubal, you hairy space bug.” Prudence and anger waged a visible battle within him. “There is more to a Humanoid than you think—certainly far more than you mental cripples can understand. Just to show you what you don’t know, you desiccated group of fossils, I’ll undertake to show you a bit of psycho-technology that’ll knock the guts right out of you. Panic, morons, panic! World-wide *panic!*”
 
 There was an awful silence. “Did you say world-wide panic?” stuttered Frian Obel, his green skin turning gray. “Panic?”
 
@@ -6075,7 +6075,7 @@ Tan Porus stared thoughtfully out the window. Terrapolis, capital city of Earth,
 
 There was something over that city, invisible and intangible but none the less real. Its presence was only too evident to the small psychologist. The choking cloak of dank fear that spread over the metropolis beneath was one of his own weaving—a horrible cloak of dark uncertainty, that clutched with clammy fingers at the hearts of Mankind and stopped short—just short—of actual panic.
 
-<a id="page224" />The roar of the city had voices in it, and the voices were tiny ones of fear.
+<a id="page224"></a>The roar of the city had voices in it, and the voices were tiny ones of fear.
 
 The Rigellian turned away in disgust. “Hey, Haridin,” he roared.
 
@@ -6109,7 +6109,7 @@ The latter smiled impishly. “Notes satisfactory, gentlemen? Found some fifty o
 
 Hybron Prat of Alpha Cepheus rumpled the gray fuzz he called hair. “I don’t trust the unholy tricks this crazy mathematical notation of yours plays.”
 
-<a id="page225" />The Rigellian emitted a short bark of laughter. “Invent a better, then. So far, it’s done a good job of handling reactions, hasn’t it?”
+<a id="page225"></a>The Rigellian emitted a short bark of laughter. “Invent a better, then. So far, it’s done a good job of handling reactions, hasn’t it?”
 
 There was an unmusical chorus of throat-clearings but no definite answer.
 
@@ -6136,7 +6136,7 @@ But Tan Porus had *his* weak point. His brittle temper lay in splintered shards 
 And with one last parting snarl, he stalked from the room.
 
 .space
-Tan Porus parted the curtains with a sweep of his hand, and the five psychologists facing him averted their eyes. The streets of Earth’s capital were deserted of civilian population. The ordered tramp of the military <a id="page226" />patrolling the highways of the city sounded like a dirge. The wintry sky hung low over a scene of strewn wreckage, scattered bodies—and silence; the silence that follows an orgy of wild destruction.
+Tan Porus parted the curtains with a sweep of his hand, and the five psychologists facing him averted their eyes. The streets of Earth’s capital were deserted of civilian population. The ordered tramp of the military <a id="page226"></a>patrolling the highways of the city sounded like a dirge. The wintry sky hung low over a scene of strewn wreckage, scattered bodies—and silence; the silence that follows an orgy of wild destruction.
 
 “It was touch and go for a few hours there, colleagues.” Porus’ voice was tired. “If it had passed the city limits, we could never have stopped it.”
 
@@ -6168,7 +6168,7 @@ Naru Helvin tore the sheets across with a spasmodic movement. “It’s a lie,�
 
 Tan Porus laughed in a monotone, which is hard to do, but very unpleasant to hear. “You still don’t believe mathematics. That’s in your behavior pattern, of course. All right, let’s see if experts convince you—as they should, unless contact with these off-normal Humanoids has twisted you. Joselin—Joselin Arn—come in here!”
 
-<a id="page227" />The Centaurian commander came in, saluted automatically, and looked expectant.
+<a id="page227"></a>The Centaurian commander came in, saluted automatically, and looked expectant.
 
 “Can one of your ships defeat one of the Sol ships in battle, if necessary?”
 
@@ -6190,7 +6190,7 @@ Joselin Arn gave an explosive little laugh. “*If* we could—which means *if* 
 
 Tan Porus bowed formally. “Thank you, Joselin Arn. That was the result of my mathematical work.”
 
-<a id="page228" />Joselin Arn saluted and left the room.
+<a id="page228"></a>Joselin Arn saluted and left the room.
 
 Turning to the five thoroughly paralyzed scientists, Porus went on: “And I hope these learned gentlemen still react in a vaguely Humanoid way. Are you convinced that it is not up to us to decide to end all intercourse with this race? We may—but they won’t!”
 
@@ -6228,7 +6228,7 @@ Semper Gor laughed suddenly. “Space, time, and little meteors. Of course! The 
 
 “But this so-called trade mission of yours, Porus,” interposed Prat. “How would you get Homo Sol to accept it in the first place?”
 
-Porus cocked his head to one side. “Dear Colleague Prat,” he <a id="page229" />murmured, “do you suppose that I created the passive panic just for the show—or just to gratify five woodenheads? This passive panic paralyzed industry, and the Terrestrial government is faced with revolution—another form of mob action that could use investigation. Offer them Galactic trade and eternal prosperity and do you think they’d jump at it? Has matter mass?”
+Porus cocked his head to one side. “Dear Colleague Prat,” he <a id="page229"></a>murmured, “do you suppose that I created the passive panic just for the show—or just to gratify five woodenheads? This passive panic paralyzed industry, and the Terrestrial government is faced with revolution—another form of mob action that could use investigation. Offer them Galactic trade and eternal prosperity and do you think they’d jump at it? Has matter mass?”
 
 The Rigellian cut short the excited babble that followed with an impatient gesture. “If you’ve nothing more to ask, gentlemen, let’s begin our preparations to leave. Frankly, I’m tired of Earth, and, more than that, I’m blasted anxious to get back to that squid of mine.”
 
@@ -6251,7 +6251,7 @@ Here Porus, with a sudden jerk, freed himself. “Do you suppose for one moment 
 
 part_4
 
-# <a id="page230" />PART IV
+# <a id="page230"></a>PART IV
 
 .h2
 *Far Traveling*
@@ -6290,7 +6290,7 @@ He pursed his lips and let his eyes twinkle. “Oh, a million five hundred thous
 
 I flapped my lips and let my eyes bug. “L-lotta dough. What’re you going to do with it?”
 
-<a id="page231" />“A couple of unholy scientific projects I’ve always dreamed about. I might be able to use you.” He motioned to the cab. “Can we go somewhere and talk?”
+<a id="page231"></a>“A couple of unholy scientific projects I’ve always dreamed about. I might be able to use you.” He motioned to the cab. “Can we go somewhere and talk?”
 
 “I’m on my way to a bar,” I told him as the cab got under way. “Just came in with an accordion.”
 
@@ -6315,7 +6315,7 @@ Alex slid his forefinger along the green marble table top. “I’d need much mo
 
 “No, not interplanetary travel. Not yet. But something along that line. That beam I discovered gave me the reputation of the world’s greatest radar expert. I intend to build the largest installation ever on that mesa—and make a long-distance radar survey.”
 
-This wasn’t the Alexander Parks I’d known. This idea, I decided, showed nothing of what I’d always thought he’d do if he had the money <a id="page232" />to indulge his sardonically soaring mind, his genius for subtlety. “A radar survey?” I asked weakly.
+This wasn’t the Alexander Parks I’d known. This idea, I decided, showed nothing of what I’d always thought he’d do if he had the money <a id="page232"></a>to indulge his sardonically soaring mind, his genius for subtlety. “A radar survey?” I asked weakly.
 
 His little head grew wide with laughter. “A map, my dear Dave—a topographical map of the Moon!”
 
@@ -6340,7 +6340,7 @@ Corliss piped up. “Thought I’d look in on you, boy. We might be able to use 
 
 “Yep.” I was embarrassed. Felt like a neighbor overhearing a newlywed couple’s first quarrel.
 
-“But, Parks,” the executive wailed, “you don’t know what an important <a id="page233" />figure you’ve become. The world wants to know what you’re doing. Radar Corporation of America wants to know what you’re doing.”
+“But, Parks,” the executive wailed, “you don’t know what an important <a id="page233"></a>figure you’ve become. The world wants to know what you’re doing. Radar Corporation of America wants to know what you’re doing.”
 
 Parks chuckled. “Not just yet. Don’t get out of that plane, Corliss, or you’ll get a load of buckshot in the most sensitive part of your upholstery. Remember, I can call you a trespasser.”
 
@@ -6371,7 +6371,7 @@ He shifted on the hard wooden bench and leaned against the metal wall behind him
 
 Stew congealed into an unsavory jelly in my plate. I was interested in spite of myself.
 
-“It wasn’t done,” he continued, “for the same reason we don’t have <a id="page234" />interplanetary travel, suboceanic mining, grafting of complete limbs from corpses on amputation cases. Nobody can see any profit in it, any *immediate*, certain profit. Therefore, the small amount of research that is necessary to close the gap between the knowledge we already have and the knowledge we almost have goes unfinanced.”
+“It wasn’t done,” he continued, “for the same reason we don’t have <a id="page234"></a>interplanetary travel, suboceanic mining, grafting of complete limbs from corpses on amputation cases. Nobody can see any profit in it, any *immediate*, certain profit. Therefore, the small amount of research that is necessary to close the gap between the knowledge we already have and the knowledge we almost have goes unfinanced.”
 
 “But work goes on in those fields,” I pointed out.
 
@@ -6395,7 +6395,7 @@ The point is they weren’t maps. They were pictures—over a thousand aerial ph
 
 “Why the Samuel Aloysius Hill don’t you publish?”
 
-<a id="page235" />“Couldn’t till now.” He seemed to be in the throes of a hard decision. “I had to check something first. And now I’ve got to trust you with my life’s work by asking you to play a particularly dirty trick on yourself. I still can’t afford to explain; my conversation tonight was sort of a song and dance to go with the request. But some day it will all fit.”
+<a id="page235"></a>“Couldn’t till now.” He seemed to be in the throes of a hard decision. “I had to check something first. And now I’ve got to trust you with my life’s work by asking you to play a particularly dirty trick on yourself. I still can’t afford to explain; my conversation tonight was sort of a song and dance to go with the request. But some day it will all fit.”
 
 “Go ahead. I’m a loyal employee; I love the firm.”
 
@@ -6420,7 +6420,7 @@ Newspapers caught my eye when I landed in Seattle. Full front-page spreads of th
 
 “Radar Genius Maps Moon,” they screamed. “Sage of Nevada reveals work of two years. Scientists flock to mesa, claim telescopes now obsolete as checks. Alexander Parks announces he will make mineralogical survey of lunar surface.”
 
-So he had announced it. Good. I spent a portion of my last pay check investigating any new developments in the gentle art of making whiskey. <a id="page236" />The liquor, I found, hadn’t changed; unfortunately, *I* had. Laboring under a diminished capacity, I gamboled from binge to hangover, from bar to hotel room, until I woke up in a hospital surrounded by a straitjacket.
+So he had announced it. Good. I spent a portion of my last pay check investigating any new developments in the gentle art of making whiskey. <a id="page236"></a>The liquor, I found, hadn’t changed; unfortunately, *I* had. Laboring under a diminished capacity, I gamboled from binge to hangover, from bar to hotel room, until I woke up in a hospital surrounded by a straitjacket.
 
 After the doctor had chased the six-headed snakes away, I sat up and chirruped at the nurses. One luscious little redhead took to reading me the newspapers in a pathetic attempt at self-defense. I was getting the news in jerky flashes, what with her dodging around night tables and behind screens, when I heard something that made me reach out and grab the newspaper. The girl, who had been preparing for a last, all-out effort, looked a little dazed.
 
@@ -6444,7 +6444,7 @@ The moment he heard my voice, he dropped the blueprints and grabbed my hand. “
 
 Mr. Hennessey and a stenographer served as witnesses. I started scribbling my name on that contract as soon as I saw the numbers after the dollar sign under “salary.” Bascomb laughed.
 
-“I’ll back our payroll against any in the world. Not that at least fifty other companies don’t do as well. We’ve got the backing of Radioactive <a id="page237" />Metals and the Ginnette Mining Corporation as well as a government subsidy of five million.”
+“I’ll back our payroll against any in the world. Not that at least fifty other companies don’t do as well. We’ve got the backing of Radioactive <a id="page237"></a>Metals and the Ginnette Mining Corporation as well as a government subsidy of five million.”
 
 I wiped some blue-black ink off my fingers. “Since when is the government interested?”
 
@@ -6461,7 +6461,7 @@ He led me into the pilots’ shack where a lecture on astrogation was in progres
 
 Even then, Steve Yancy and his kid brother got knocked off on a simple experimental flight outside Earth’s atmosphere. No fundamental principle overlooked, we were just building carelessly.
 
-When Parks finally dropped in on us on his way from the Leroy Propulsion Project, we seemed to be getting nowhere fast. That was the <a id="page238" />Black April, the month of the GA Fleet. Bascomb had discovered I knew Parks personally and begged me to bring him into the firm. “He’s just hopping about giving advice to anyone who wants it from him. With his reputation, if he ever went to work for one organization he could name his own price. Try to get him to name it for us.”
+When Parks finally dropped in on us on his way from the Leroy Propulsion Project, we seemed to be getting nowhere fast. That was the <a id="page238"></a>Black April, the month of the GA Fleet. Bascomb had discovered I knew Parks personally and begged me to bring him into the firm. “He’s just hopping about giving advice to anyone who wants it from him. With his reputation, if he ever went to work for one organization he could name his own price. Try to get him to name it for us.”
 
 “I’ll try,” I promised.
 
@@ -6482,7 +6482,7 @@ Parks laughed when I gave him Bascomb’s message. He clambered out of the new-s
 
 He was staring at the ground. He nodded slowly, then looked up. There were ridges of anguish on his face. “That was Corliss,” he said in a low, earnest voice. “He became president of General Atomics six months ago. The idea of the Fleet probably seemed like a good publicity trick.”
 
-<a id="page239" />I disagreed with him. “After all,” I pointed out, “the logic was good. Ten ships setting off for the Moon together. When one of them hit a snag, the others could come up and help. In case of an impending blowup, the crews of the threatened ship could be transferred to safety. It was just plain unfortunate that Fouquelles didn’t discover the deep space Jura rays until a week after they left. From now on everything we build will be insulated against the stuff.”
+<a id="page239"></a>I disagreed with him. “After all,” I pointed out, “the logic was good. Ten ships setting off for the Moon together. When one of them hit a snag, the others could come up and help. In case of an impending blowup, the crews of the threatened ship could be transferred to safety. It was just plain unfortunate that Fouquelles didn’t discover the deep space Jura rays until a week after they left. From now on everything we build will be insulated against the stuff.”
 
 “Five hundred men,” Alex brooded. “Five hundred men and women lost without a trace. Nothing in the papers today about a radio signal, about some debris coming down somewhere?”
 
@@ -6503,7 +6503,7 @@ There was no uranium on the Moon. No radium. And there was just enough gold to b
 
 Of course they did find some nice beds of iron ore. And someone discovered rocks beneath the surface from which oxygen and the lighter elements could be extracted with ease, making possible Toehold’s present indigenousness. But no uranium!
 
-I was on Earth when the storm of public opinion broke. Financed and encouraged by hysterical corporations, it broke first around the head of a certain California professor of astronomy and buried him. He, it was, who <a id="page240" />had first announced the presence of radioactive minerals on the Moon as a result of experiments with Parks’ radar. Then it turned on Parks.
+I was on Earth when the storm of public opinion broke. Financed and encouraged by hysterical corporations, it broke first around the head of a certain California professor of astronomy and buried him. He, it was, who <a id="page240"></a>had first announced the presence of radioactive minerals on the Moon as a result of experiments with Parks’ radar. Then it turned on Parks.
 
 Remember the headlines that day? “Parks Admits Fraud” in letters as big as the end of the world. “Alexander Parks, Nevada charlatan, explained to the FBI today how he planted transmitters near pitchblende and gold deposits in Canada, co-ordinating his infernal machine with them to make it appear that the impulses were arriving from a given portion of the Moon. ‘I never allowed anyone to investigate the machine too closely,’ Parks leered, ‘and this, with my international reputation as a radar expert, prevented discovery.’”
 
@@ -6521,7 +6521,7 @@ Alex was sitting at the plain table, his hands clasped easily in front of him. H
 
 “Can he do anything, Alex?” I asked.
 
-He shrugged. The pinhead looked tired. I suspected there had been a lot of this lately. “Not so far as I know. All the development on my lunar radar was out of my own funds. While I gave advice freely to those who wanted it, I never accepted a penny from any corporation or individual. I benefited in no material way from the fraud. My lawyers tell me it may <a id="page241" />be a tight squeeze, but there isn’t anything that can be done in the way of punishment. I’m in the clear. Are . . . are you angry at me?”
+He shrugged. The pinhead looked tired. I suspected there had been a lot of this lately. “Not so far as I know. All the development on my lunar radar was out of my own funds. While I gave advice freely to those who wanted it, I never accepted a penny from any corporation or individual. I benefited in no material way from the fraud. My lawyers tell me it may <a id="page241"></a>be a tight squeeze, but there isn’t anything that can be done in the way of punishment. I’m in the clear. Are . . . are you angry at me?”
 
 “No!” I put my hand on his shoulder. “You’ve made life worth living for hundreds of us. Listen, Alex,” I said softly, “I don’t know what history will say, but there are a lot of sky-jockeys who will never forget you.”
 
@@ -6562,7 +6562,7 @@ The sound of voices calling like lost children on a cold night.
 
 “I don’t know, how can I? Which way is up? I’m falling. Good gosh, I’m falling.”
 
-They fell. They fell as pebbles fall in the long autumns of childhood, silver and thin. They were scattered as jackstones are scattered from a gigantic throw. And now instead of men there were only voices—all kinds <a id="page242" />of voices, disembodied and impassioned, in varying degrees of terror and resignation.
+They fell. They fell as pebbles fall in the long autumns of childhood, silver and thin. They were scattered as jackstones are scattered from a gigantic throw. And now instead of men there were only voices—all kinds <a id="page242"></a>of voices, disembodied and impassioned, in varying degrees of terror and resignation.
 
 “We’re going away from each other.”
 
@@ -6612,7 +6612,7 @@ A pause while they fell separate from one another.
 
 “I don’t want to be here, I want to be somewhere else.”
 
-<a id="page243" />“There’s a chance we’ll be found.”
+<a id="page243"></a>“There’s a chance we’ll be found.”
 
 “I must be, I must be,” said Stimson. “I don’t believe this, I don’t believe any of this is happening.”
 
@@ -6658,7 +6658,7 @@ The captain cut in. “That’s enough of that. We’ve got to figure a way out 
 
 “See here, Applegate!”
 
-“Can it. This is a mutiny of one. I haven’t a dang thing to lose. Your <a id="page244" />ship was a bad ship and you were a bad captain and I hope you roast when you hit the sun.”
+“Can it. This is a mutiny of one. I haven’t a dang thing to lose. Your <a id="page244"></a>ship was a bad ship and you were a bad captain and I hope you roast when you hit the sun.”
 
 “I’m ordering you to stop!”
 
@@ -6684,7 +6684,7 @@ It was so very odd. Space, thousands of miles of space, and these voices vibrati
 
 From this outer edge of his life, looking back, there was only one remorse, and that was only that he wished to go on living. Did all dying people feel this way, as if they had never lived? Does life seem that short, indeed, over and down before you took a breath? Did it seem this abrupt and impossible to everyone, or only to himself, here, now with a few hours left to him for thought and deliberation?
 
-One of the other men was talking. “Well, I had me a good life. I had a <a id="page245" />wife on Mars and one on Venus and one on Earth and one on Jupiter. Each of them had money and they treated me swell. I had a wonderful time. I got drunk and once I gambled away twenty thousand dollars.”
+One of the other men was talking. “Well, I had me a good life. I had a <a id="page245"></a>wife on Mars and one on Venus and one on Earth and one on Jupiter. Each of them had money and they treated me swell. I had a wonderful time. I got drunk and once I gambled away twenty thousand dollars.”
 
 “But you’re here now,” thought Hollis. “I didn’t have any of those things. When I was living I was jealous of you, Lespere, when I had another day ahead of me I envied you your women and your good times. Women frightened me and I went into space, always wanting them, and jealous of you for having them, and money, and as much happiness as you could have in your own wild way. But now, falling here, with everything over, I’m not jealous of you any more, because it’s over for you as it is over for me, and right now it’s like it never was.” Hollis craned his face forward and shouted into the telephone.
 
@@ -6724,7 +6724,7 @@ And he was right. With a feeling of cold water gushing through his head and his 
 
 “Take it easy, Hollis.”
 
-<a id="page246" />It was, of course, ridiculous. Only a minute before he had been giving advice to others, to Stimson, he had felt a braveness which he had thought to be the genuine thing, and now he knew that it had been nothing but shock and the objectivity possible in shock. Now he was trying to pack a lifetime of suppressed emotion into an interval of minutes.
+<a id="page246"></a>It was, of course, ridiculous. Only a minute before he had been giving advice to others, to Stimson, he had felt a braveness which he had thought to be the genuine thing, and now he knew that it had been nothing but shock and the objectivity possible in shock. Now he was trying to pack a lifetime of suppressed emotion into an interval of minutes.
 
 “I know how you feel, Hollis,” said Lespere, now twenty thousand miles away, his voice fading. “I don’t take it personally.”
 
@@ -6750,7 +6750,7 @@ Hollis nodded sleepily, tired of waiting for death.
 
 Hollis felt his heart began to work again. It seemed as if it hadn’t worked for five minutes, but now all of his limbs began to take color and warmth. The shock was over, and the successive shocks of anger and terror and loneliness were passing. He felt like a man emerging from a cold shower in the morning, ready for breakfast and a new day.
 
-<a id="page247" />“Thanks, Applegate.”
+<a id="page247"></a>“Thanks, Applegate.”
 
 “Don’t mention it. Up your nose, you slob.”
 
@@ -6814,7 +6814,7 @@ Hollis looked to see, but saw nothing. There were only the great jewelries of sp
 
 The stars closed in.
 
-<a id="page248" />Now all the voices were fading, each on their own trajectories, some to the sun, others into farthest space. And Hollis himself. He looked down. He, of all the others, was going back to Earth alone.
+<a id="page248"></a>Now all the voices were fading, each on their own trajectories, some to the sun, others into farthest space. And Hollis himself. He looked down. He, of all the others, was going back to Earth alone.
 
 “So long.”
 
@@ -6850,7 +6850,7 @@ The blazing white star fell down the sky of dusk in Illinois.
 
 nothing_happens_on_the_moon
 
-# <a id="page249" />“NOTHING HAPPENS ON THE MOON”
+# <a id="page249"></a>“NOTHING HAPPENS ON THE MOON”
 
 .author
 <span class="smallcaps">Paul Ernst</span>
@@ -6896,7 +6896,7 @@ The burr of power went dead. Hartigan cursed with monotony, and got up.
 
 Clow Hartigan was a big young man with sand-red hair and slightly bitter blue eyes. He was representative of the type Spaceways sent to such isolated emergency landing stations as the Moon.
 
-There were half a dozen such emergency landing domes, visited only by supply ships, exporting nothing, but ready in case some passenger liner was crippled by a meteor or by mechanical trouble. The two worst on the <a id="page250" />Spaceways list were the insulated hell on Mercury, and this great, lonely hangar on the Moon. To them Spaceways sent the pick of their probation executives. Big men. Powerful men. Young men. (Also men who were unlucky enough not to have an old family friend or an uncle on the board of directors who could swing a soft berth for them.) Spaceways did not keep them there long. Men killed themselves, or went mad and began inconsiderately smashing expensive equipment, after too long a dose of such loneliness as that of the Moon.
+There were half a dozen such emergency landing domes, visited only by supply ships, exporting nothing, but ready in case some passenger liner was crippled by a meteor or by mechanical trouble. The two worst on the <a id="page250"></a>Spaceways list were the insulated hell on Mercury, and this great, lonely hangar on the Moon. To them Spaceways sent the pick of their probation executives. Big men. Powerful men. Young men. (Also men who were unlucky enough not to have an old family friend or an uncle on the board of directors who could swing a soft berth for them.) Spaceways did not keep them there long. Men killed themselves, or went mad and began inconsiderately smashing expensive equipment, after too long a dose of such loneliness as that of the Moon.
 
 Hartigan went back to the porthole beside the small air lock. As he went, he talked to himself, as men do when they have been too long away from their own kind.
 
@@ -6920,7 +6920,7 @@ Between the hangar and the cliff was a wide expanse of gray lava ash, a sort of 
 
 He turned to skirt the lava ash, but paused a moment before proceeding.
 
-Behind him loomed the enormous half globe of the hangar, like a <a id="page251" />phophorescent mushroom in the blackness. One section of the half globe was flattened; and here were the gigantic inner and outer portals where a liner’s rocket-propelled life shells could enter the dome. The great doors of this, the main air lock, reared halfway to the top of the hangar, and weighed several hundred tons apiece.
+Behind him loomed the enormous half globe of the hangar, like a <a id="page251"></a>phophorescent mushroom in the blackness. One section of the half globe was flattened; and here were the gigantic inner and outer portals where a liner’s rocket-propelled life shells could enter the dome. The great doors of this, the main air lock, reared halfway to the top of the hangar, and weighed several hundred tons apiece.
 
 Before him was the face of the Moon: sharp angles of rock; jagged, tremendous mountains; sheer, deep craters; all picked out in black and white from the reflected light of Earth.
 
@@ -6950,7 +6950,7 @@ Eyebrows raised whimsically, he played with the idea.
 
 “Jupiter! What an egg it would be! A hundred and twenty pounds if it’s an ounce, and it smacked the Moon like a bullet without even cracking! I wouldn’t want it poached for breakfast.”
 
-The next thing to catch his attention was the projectile’s odd color, <a id="page252" />or, rather, the odd way in which the color seemed to be changing. It had been dull, black-hot, when Hartigan brought it in. It was now a dark green, and was getting lighter swiftly as it cooled!
+The next thing to catch his attention was the projectile’s odd color, <a id="page252"></a>or, rather, the odd way in which the color seemed to be changing. It had been dull, black-hot, when Hartigan brought it in. It was now a dark green, and was getting lighter swiftly as it cooled!
 
 The big clock struck a mellow note. Time for the dome keeper to make his daily inspection of the main doors.
 
@@ -6982,7 +6982,7 @@ Another exclamation burst from his lips as his fingers touched something hard an
 
 “This,” said Hartigan, beginning to sweat a little, “is the craziest thing I ever heard of!”
 
-He picked up one of the two invisible halves and held it close before his eyes. He could not see it at all, though it was solid to the touch. Moreover, <a id="page253" />he seemed able to see through it, for nothing on the other side was blotted out.
+He picked up one of the two invisible halves and held it close before his eyes. He could not see it at all, though it was solid to the touch. Moreover, <a id="page253"></a>he seemed able to see through it, for nothing on the other side was blotted out.
 
 Fear increased within him as his fingers told him that the two halves were empty, hollow. Heavy as the ball had been, it consisted of nothing but a shell about two inches thick. Unless—
 
@@ -7012,7 +7012,7 @@ To make sure, Hartigan got down on hands and knees and searched every inch of a 
 
 Increased perspiration glinted on his forehead. The fear of madness in the lonelier emergency fields was a very real fear. United Spaceways had been petitioned more than once to send two men instead of one to manage each outlying field; but Spaceways was an efficient corporation with no desire to pay two men where one could handle the job.
 
-<a id="page254" />Again Hartigan could hear nothing at all. And in swift though unadmitted fear that perhaps the whole business had transpired only in his own brain, he sought refuge in routine. He returned to his task of testing the big doors, which was important even though dreary in its daily repetition.
+<a id="page254"></a>Again Hartigan could hear nothing at all. And in swift though unadmitted fear that perhaps the whole business had transpired only in his own brain, he sought refuge in routine. He returned to his task of testing the big doors, which was important even though dreary in its daily repetition.
 
 The radio power unit was on, as he had left it. He closed the circuit.
 
@@ -7036,7 +7036,7 @@ He sat down to try to think the thing out.
 
 “But that is impossible.
 
-“No form of life could live through the crash with which that thing struck the Moon, even though the lava ash did cushion the fall to some extent. No form of life could stand the heat of the meteor’s fall and <a id="page255" />impact. No form of life could eat the rocky, metallic shell. It’s utterly impossible!
+“No form of life could live through the crash with which that thing struck the Moon, even though the lava ash did cushion the fall to some extent. No form of life could stand the heat of the meteor’s fall and <a id="page255"></a>impact. No form of life could eat the rocky, metallic shell. It’s utterly impossible!
 
 “Or—*is* it impossible?”
 
@@ -7066,7 +7066,7 @@ He thought of the Forbidden Asteroids. There were over two dozen on the charts o
 
 *“No form of life as we know it!”*
 
-Suppose something savage, huge, invisible, lived on those grim asteroids? Something that developed from egg form? Something that spread its young through the universe by propelling eggs from one celestial body to another? Something that started growth by devouring its own metallic <a id="page256" />shell, and continued it on a mineral instead of vegetable diet? Something that could live in any atmosphere or temperature?
+Suppose something savage, huge, invisible, lived on those grim asteroids? Something that developed from egg form? Something that spread its young through the universe by propelling eggs from one celestial body to another? Something that started growth by devouring its own metallic <a id="page256"></a>shell, and continued it on a mineral instead of vegetable diet? Something that could live in any atmosphere or temperature?
 
 “I *am* going crazy,” Hartigan breathed.
 
@@ -7102,7 +7102,7 @@ The rock fragment moved up and down in mid-space.
 
 A large part of one end suddenly disappeared. A pointed projection from the main mass of rock, it broke off and vanished from sight.
 
-<a id="page257" />Another large chunk followed, breaking off and disappearing as though by magic.
+<a id="page257"></a>Another large chunk followed, breaking off and disappearing as though by magic.
 
 “Jupiter!”
 
@@ -7130,7 +7130,7 @@ He risked slowing his speed by looking back again. A second time he saw a flurry
 
 He raced on and came to the small air-lock door. He flung himself inside. He had hardly got the fastener in its groove when something banged against the outside of the door.
 
-<a id="page258" />The thing pursuing him had hung on the chasm’s edge long enough to let him reach safety, but had not fallen into the black depths as he had hoped it might.
+<a id="page258"></a>The thing pursuing him had hung on the chasm’s edge long enough to let him reach safety, but had not fallen into the black depths as he had hoped it might.
 
 “But that’s all right,” he said, drawing a great sigh of relief as he entered the hangar through the inner door. “I don’t care what it does, now that I’m inside and it’s out.”
 
@@ -7160,7 +7160,7 @@ Hartigan moved back toward the air lock. While he moved, there was silence. The 
 
 The color drained from Hartigan’s face. This changed the entire scheme of things.
 
-It was useless to radio for help now. Long before a destroyer could get here, the savage, insensate monster outside would have opened a rent in <a id="page259" />the wall. That would mean Hartigan’s death from escaping air in the hangar.
+It was useless to radio for help now. Long before a destroyer could get here, the savage, insensate monster outside would have opened a rent in <a id="page259"></a>the wall. That would mean Hartigan’s death from escaping air in the hangar.
 
 Crash!
 
@@ -7196,7 +7196,7 @@ There were ordinary weapons in plenty, in racks along the wall. But none of thes
 
 He got to the great inner doors of the main air lock in his slow march around the hangar. And here he stopped, eyes glowing thoughtfully.
 
-The huge doors had threatened in the early days to be the weak points in the Spaceways hangars. So the designers, like good engineers, had <a id="page260" />made the doors so massive that in the end they were stronger than the walls around them.
+The huge doors had threatened in the early days to be the weak points in the Spaceways hangars. So the designers, like good engineers, had <a id="page260"></a>made the doors so massive that in the end they were stronger than the walls around them.
 
 *Bang!*
 
@@ -7229,7 +7229,7 @@ He ran back down the hangar to the stock room, and got out a drum of spare power
 
 It was with grim solemnity that he made his next move. He had to open the inner doors a few inches to go on with his frail plan of defense. And he had to complete that plan before the thing in the air lock could claw them open still more and charge through. For all their weight the doors rolled in perfect balance; and if the unseen terror could make dents in the solid wall, it certainly was strong enough to move the partly opened doors.
 
-Speed! That was the thing that would make or break him. Speed, and <a id="page261" />hope that the power unit could stand a terrific overload without blowing a tube.
+Speed! That was the thing that would make or break him. Speed, and <a id="page261"></a>hope that the power unit could stand a terrific overload without blowing a tube.
 
 With a hand that inclined to tremble a bit, Hartigan moved the control switch operating the inner doors, and instantly cut the circuit again.
 
@@ -7259,7 +7259,7 @@ He got a glimpse of a massive block of a head, eyeless and featureless, that joi
 
 Just a glimpse, he got, and then the monster began to scream as it had that first day when the door maimed it. Only now it was with a volume that tore at Hartigan’s eardrums till he screamed himself in agony.
 
-As he watched, he saw the huge carcass melt a little, like wax in flame, <a id="page262" />with the power cable also melting slowly and fusing into the cavernous, rocky jaws that had seized it. Then with a rush the whole bulk disintegrated into a heap of loose mineral matter.
+As he watched, he saw the huge carcass melt a little, like wax in flame, <a id="page262"></a>with the power cable also melting slowly and fusing into the cavernous, rocky jaws that had seized it. Then with a rush the whole bulk disintegrated into a heap of loose mineral matter.
 
 Hartigan turned off the power unit and collapsed, with his face in his hands.
 
@@ -7317,7 +7317,7 @@ Hartigan stared, with one eyebrow sardonically raised, at the plump brunette on 
 
 trigger_tide
 
-# <a id="page263" />TRIGGER TIDE
+# <a id="page263"></a>TRIGGER TIDE
 
 .author
 <span class="smallcaps">Wyman Guin</span>
@@ -7344,7 +7344,7 @@ The kind of day it was these tides would come up smoothly and steadily. Through 
 
 I lay perfectly still except for my shallow breathing and waited for the sea.
 
-When the water came over me in a shallow rush I strangled. Quickly, <a id="page264" />I refused to move. The water washed over me again and again softening the clotted mud that had kept me from oozing to death. Finally when the surf receded it was still about me and I had to try moving.
+When the water came over me in a shallow rush I strangled. Quickly, <a id="page264"></a>I refused to move. The water washed over me again and again softening the clotted mud that had kept me from oozing to death. Finally when the surf receded it was still about me and I had to try moving.
 
 I got to my knees and set to work with my right hand to get some vision. With the sea now washing higher about me I finally got the clot from my right eye and achieved a blurred view of daylight.
 
@@ -7358,7 +7358,7 @@ That afternoon I was not unconscious. I slept. It was dark when I awakened. Then
 
 Back at The Central the “white haired boys,” the psychostatisticians, can tell you all about why people get into wars. If they had not been right about every assignment they had plotted for me, I would never have lived to get beat up on this one. Sometimes their anthropoquations give very complex answers. Sometimes, as in the case of these people, the answer is simple. It was so simple in this case that it read like Twentieth Century newspaper propaganda. But lying there looking out into the glorious sky I didn’t believe in wars. There never had been any. There never would be any. Surely they would close The Central and I could stay there forever watching the great moons roll across the galaxy.
 
-I reawakened with a sharpened sense of urgency. I got to my feet. There was *going* to be a war if I didn’t get on with the assignment. The fine part about this job was everyone wanted it “hush.” The ideal performance for a Central Operator is, of course, to hit a planet, get the business over with and get out without anyone ever guessing you were doing anything but buying curios. Generally those you’re up against try to throw you into public light—a bad light. These boys wanted it hush <a id="page265" />much worse than I did. It gave me a certain advantage tactically. I will not say the mess I had got myself into was part of my plan. But they were going to scramble at the sight of their mayhem walking back into the city.
+I reawakened with a sharpened sense of urgency. I got to my feet. There was *going* to be a war if I didn’t get on with the assignment. The fine part about this job was everyone wanted it “hush.” The ideal performance for a Central Operator is, of course, to hit a planet, get the business over with and get out without anyone ever guessing you were doing anything but buying curios. Generally those you’re up against try to throw you into public light—a bad light. These boys wanted it hush <a id="page265"></a>much worse than I did. It gave me a certain advantage tactically. I will not say the mess I had got myself into was part of my plan. But they were going to scramble at the sight of their mayhem walking back into the city.
 
 I had to skirt half the city to reach my contact and a safe place to heal. To make it before morning I had to take advantage of every moment of moonlight.
 
@@ -7383,7 +7383,7 @@ I got the second shock and pulled myself up from the bed. I searched the blurred
 
 I don’t know whether it was just fury and determination to heal fast or whether he was right that there is some mysterious influence on that planet that accelerates healing. It took me only about three weeks to get back to the point where I felt I was in shape to tackle them again. The bones in my arm knitted very well and it was surprising how fast the burns healed.
 
-He knew a lot about that planet, this Operator. He couldn’t stop asking questions about it. What made the vegetation move when a moon <a id="page266" />was up? Why did the animal life, including men, slow its activity at the same time? The only question it seemed he hadn’t asked was why he, an Operator for The Central, had adopted one of the major habits of the planet he had been assigned to. He wouldn’t move while there was a cojunction of moons at zenith. Instead he criticized me for exercising my scarred legs while a moon was up. You’d think it would have reminded him that being inactive at such times was only a planetary habit.
+He knew a lot about that planet, this Operator. He couldn’t stop asking questions about it. What made the vegetation move when a moon <a id="page266"></a>was up? Why did the animal life, including men, slow its activity at the same time? The only question it seemed he hadn’t asked was why he, an Operator for The Central, had adopted one of the major habits of the planet he had been assigned to. He wouldn’t move while there was a cojunction of moons at zenith. Instead he criticized me for exercising my scarred legs while a moon was up. You’d think it would have reminded him that being inactive at such times was only a planetary habit.
 
 It was impossible to question him along a consistent vein. He would start talking about their organization and end wondering about the possible influences on human behavior of subtle rhythms in gravity. He would open a conjecture about the daily habits of their Leader and it would end a theory on the psychology of island cultures. His long expressionless horseface would turn to me and he would conclude with something like, “You know, Herman Melville was right about the sea. It is not a vista but a background. People living on it experience mostly in a foreground.”
 
@@ -7395,7 +7395,7 @@ It happened every day of course. Psychostatistically it was inevitable. A fine O
 
 But I delayed asking him to retell his story. An odd thing happened. It happened just as I was about to ask him to go into town and buy me a set of the local power equipment. We were on our usual morning walk through the fern woods. Naturally he had refused to exercise until the passing of the second orbit moon. That had irritated me. I was on the verge of spitting out that I was wasting time and would be on my way as soon as he could run into town and buy me the local harness.
 
-There in the middle of the path lay my own power equipment—the harness they had stripped off with my clothes down on the tide shelf three weeks before. If they had only left this harness on me, I would have been able to antigrav my way over the fourth sea wall instead of <a id="page267" />frictioning my way up on peeling flesh. I knew the harness and helmet on sight. I picked it up and I was certain. The hair at the back of my neck stirred.
+There in the middle of the path lay my own power equipment—the harness they had stripped off with my clothes down on the tide shelf three weeks before. If they had only left this harness on me, I would have been able to antigrav my way over the fourth sea wall instead of <a id="page267"></a>frictioning my way up on peeling flesh. I knew the harness and helmet on sight. I picked it up and I was certain. The hair at the back of my neck stirred.
 
 I didn’t say anything and he was still enough of an Operator not to ask. We both knew it was no accident.
 
@@ -7421,7 +7421,7 @@ By the galaxy, he took me seriously. He stood there staring out at the fern fore
 
 “These substances convert electrical to mechanical energy and vice versa. You know how the old-fashioned phonograph pickup worked?”
 
-<a id="page268" />I didn’t pay any attention to him.
+<a id="page268"></a>I didn’t pay any attention to him.
 
 “The needle was activated by grooved impressions in a record by previous sounds. In the pickup device this needle pressed against a piezoelectric substance. Its mechanical movement against the crystal set up corresponding electrical discharges from it to the speaker.” I was silent working on the pile. I decided that if he said, “You know” again I would get up and poke him. “You know,” he continued, “every island on this planet is constructed from quartz—a piezoelectric substance.”
 
@@ -7439,7 +7439,7 @@ I couldn’t help grinning. I had been blindly driving ahead because the assignm
 
 “Yes, that’s how it was with us,” he agreed. “Not one of the six of us met any interference until in a period of thirty seconds in various parts of the city two crashed from heights as though the antigravs had suddenly failed, two were blown to bits and one just simply died while walking through the rotunda of the Government Building where he was supposed to create a divergence in ten seconds.
 
-“But why did they spare me? Was it because taking a shower was so innocent? If they could so neatly blow the whole plot wide open just at <a id="page269" />the moment it was climaxing they must have realized my part in it. They must have known I was innocently occupied taking a shower only because it was not my moment to be in action.
+“But why did they spare me? Was it because taking a shower was so innocent? If they could so neatly blow the whole plot wide open just at <a id="page269"></a>the moment it was climaxing they must have realized my part in it. They must have known I was innocently occupied taking a shower only because it was not my moment to be in action.
 
 “Within seventy seconds their Leader would have been dead. Instead five of us were dead. It took me a long time to figure out that that was not due to a lot of concerted planning on their part. They had known it was going to happen at a certain time with no help from them. They knew *when* we were going into action and knew *therefore* that we would fail due to some calculable force. It wasn’t necessary for them to interfere if we didn’t plan to act before a certain time.”
 
@@ -7458,7 +7458,7 @@ The string trio started another number and she walked gracefully out onto the in
 
 I recognized the short scrawny one immediately—the big man when he spoke. “Say, I never thought we’d see you again. Mind if we sit down?” He waited politely.
 
-<a id="page270" />I motioned to the chairs. “Say,” he chuckled, closer to my face, “we sure did a beautiful job on you, didn’t we?”
+<a id="page270"></a>I motioned to the chairs. “Say,” he chuckled, closer to my face, “we sure did a beautiful job on you, didn’t we?”
 
 “Yes,” I agreed, “I owe you both a great deal.”
 
@@ -7502,7 +7502,7 @@ It was getting on to noon and there was a big moon hitting its zenith. Activity 
 
 I looked at the big man and his scrawny companion. There was one good solid reason why they had suddenly showed up and why they were gluing themselves to me. The Leader was up above in his Great Island Hotel penthouse waiting to spend the luncheon with his long lanky beauty.
 
-How long would the siesta last? I wasn’t very far into that thought when <a id="page271" />I came up with a start and my hand stopped in the act of putting down my glass. They both glanced at me.
+How long would the siesta last? I wasn’t very far into that thought when <a id="page271"></a>I came up with a start and my hand stopped in the act of putting down my glass. They both glanced at me.
 
 All five moons were going to be overhead at noon. They would lift the sea onto the fourth tide shelf. That was the biggest tide and it was rare. I calculated the last time it had happened was over a standard month and a half ago. If my sudden guess was right, the healthiest place for a Central Operator at that time would be in the shower.
 
@@ -7536,7 +7536,7 @@ I thought I saw something move at the open window and changed my position in the
 
 One thing they weren’t taking chances with was that I might radio her answer off the planet.
 
-The scrawny devil popped up from where he had been antigraving at the window and the microsplosive he put in her chest made her dead <a id="page272" />throat shriek as the long beautiful legs crumpled to the floor. I blew his head off while her glaring face sank before me. His body spun but antigraved where it was till I got to the window to haul it in.
+The scrawny devil popped up from where he had been antigraving at the window and the microsplosive he put in her chest made her dead <a id="page272"></a>throat shriek as the long beautiful legs crumpled to the floor. I blew his head off while her glaring face sank before me. His body spun but antigraved where it was till I got to the window to haul it in.
 
 From somewhere above the big guy fired at me as I yanked the body in and took the harness. I peeled out of my own power equipment and threw it in a corner and got out of the room. In a washroom down the hall I adjusted the little guy’s harness to fit me. As I stepped out into the hall again there was a shattering explosion from her dressing room. I had got rid of that harness one hundred twenty seconds soon enough.
 
@@ -7558,7 +7558,7 @@ I followed him as fast as I could with the weaker harness I was wearing. I pulle
 
 I believe he was hit but not killed on the way up. He seemed to stagger in his swerving ascent. But immediately their vantage came into view—a balcony surrounding the penthouse. Our fire had driven them back a few feet and he antigraved like a streak up over the edge.
 
-<a id="page273" />There was a blinding flash and I reached the roof garden to find the mob of them dead in the explosion that had disintegrated him. One whole wall of the penthouse had been blown in. I leaped through this wreckage. The big man—the man I owed so much—was getting to his feet. Apparently he and two others with him had been guarding the door beyond. He looked surprised when he saw me. He must have thought till now it had been I who blew up out in the garden.
+<a id="page273"></a>There was a blinding flash and I reached the roof garden to find the mob of them dead in the explosion that had disintegrated him. One whole wall of the penthouse had been blown in. I leaped through this wreckage. The big man—the man I owed so much—was getting to his feet. Apparently he and two others with him had been guarding the door beyond. He looked surprised when he saw me. He must have thought till now it had been I who blew up out in the garden.
 
 I slammed a target-set 0.5 Kg. demolition shell into them. It also blew the door apart. Across the room beyond their surprised Leader was sinking into the antigrav tube. He fired quickly and wildly and I fired a microsplosive from my left hand.
 
@@ -7581,14 +7581,14 @@ plague
 <span class="smallcaps">Murray Leinster</span>
 
 .fl
-<span class="smallcaps">“. . . By the year</span> 2075—Earth Style—it was clear that merely the administration of intersolar and interplanetary affairs would soon absorb the entire attention of the Galactic Commission, so the formation of an administrative service was a necessity. It was not then realized that administrative services in the past had had the good fortune to be tested continually by emergencies and conflicts with other administrative services. (See WARS.) The Galactic Administrative Service had, however, a monopoly in its field, and had necessarily vast authority. Individuals, to whom <a id="page274" />authority *per se* is an ambition crowded into its ranks, fought bitterly among themselves for promotion, and unfortunately ultimately attained high posts. But individuals of this sort are unable to distinguish between authority and intelligence, subservience and subordination, or between protest and rebellion. After a hundred years with no emergencies or conflicts to reveal its faults, the Administrative Service was an ironclad, fossilized bureaucracy in which high place was an end in itself, pomposity a tradition, and red tape the breath of life. Red tape, alone, kept three solar systems from all contact with the rest of humanity for more than thirty years. Certain key documents had been misfiled, and without them no person had authority to give clearance to spaceships for those solar systems. Therefore, no ships could land on any planet of the three suns—not even Space-Navy ships! The accidental discovery of the situation by a member of the Galactic Commission led to the dismissal of the officials responsible, but the Service did not reform itself. The Electron Plague of 2194 (SEE (1) LORÉ. (2) LIFE-FORMS. (3) ENTITIES—*Immaterial*.) which threatened the entire human race came about because of bureaucratic stupidity alone. The Bazin Expedition had cleared from Pharona. After landing on Loré it was discovered that three out of more than six hundred documents then required to be filed by an exploring expedition had been improperly made out. The Expedition was ordered to return to Pharona to remedy its error. Scientists of the expedition, already at work, reported that strange life-forms on Loré made return inadvisable until they had been further studied. The sub-commissioner on Pharona took the protest as a defiance of his authority and ordered a naval spaceship to bring in the expedition under arrest. This was done and within two months more than ten million women, girls, and infants—half the population of Pharona—died of the plague unwillingly brought back by the Bazin Expedition. The scientists of the Expedition were under arrest for defiance of authority, and the plague had every chance of wiping out the entire human race throughout the Galaxy . . .”
+<span class="smallcaps">“. . . By the year</span> 2075—Earth Style—it was clear that merely the administration of intersolar and interplanetary affairs would soon absorb the entire attention of the Galactic Commission, so the formation of an administrative service was a necessity. It was not then realized that administrative services in the past had had the good fortune to be tested continually by emergencies and conflicts with other administrative services. (See WARS.) The Galactic Administrative Service had, however, a monopoly in its field, and had necessarily vast authority. Individuals, to whom <a id="page274"></a>authority *per se* is an ambition crowded into its ranks, fought bitterly among themselves for promotion, and unfortunately ultimately attained high posts. But individuals of this sort are unable to distinguish between authority and intelligence, subservience and subordination, or between protest and rebellion. After a hundred years with no emergencies or conflicts to reveal its faults, the Administrative Service was an ironclad, fossilized bureaucracy in which high place was an end in itself, pomposity a tradition, and red tape the breath of life. Red tape, alone, kept three solar systems from all contact with the rest of humanity for more than thirty years. Certain key documents had been misfiled, and without them no person had authority to give clearance to spaceships for those solar systems. Therefore, no ships could land on any planet of the three suns—not even Space-Navy ships! The accidental discovery of the situation by a member of the Galactic Commission led to the dismissal of the officials responsible, but the Service did not reform itself. The Electron Plague of 2194 (SEE (1) LORÉ. (2) LIFE-FORMS. (3) ENTITIES—*Immaterial*.) which threatened the entire human race came about because of bureaucratic stupidity alone. The Bazin Expedition had cleared from Pharona. After landing on Loré it was discovered that three out of more than six hundred documents then required to be filed by an exploring expedition had been improperly made out. The Expedition was ordered to return to Pharona to remedy its error. Scientists of the expedition, already at work, reported that strange life-forms on Loré made return inadvisable until they had been further studied. The sub-commissioner on Pharona took the protest as a defiance of his authority and ordered a naval spaceship to bring in the expedition under arrest. This was done and within two months more than ten million women, girls, and infants—half the population of Pharona—died of the plague unwillingly brought back by the Bazin Expedition. The scientists of the Expedition were under arrest for defiance of authority, and the plague had every chance of wiping out the entire human race throughout the Galaxy . . .”
 
 (Article, “ADMINISTRATIVE SERVICE, *Reform of*,” in the Condensed Encyclopedia, Vol. 31, Edition of 2207, E.S.)
 
 .space
 Ben Sholto was in the very act of getting up an extraordinary fine fix on a *sethee* bird in its elaborate nuptial dance, when the Reserve bracelet he was wearing nearly tore his arm off. It felt like that, at any rate. The electric shock tensed his muscles, threw the three-dimensional camera into an ungraceful wabble which wrecked the recording, and his sudden and violent movement revealed his presence. The *sethee* bird and her mate vanished with a thin whistling of wings to take up their matrimonial status, most likely, with a lack of ceremony their fellows might deplore.
 
-Ben rubbed his arm vigorously and swore. He hastily dried the skin under the bracelet so that the order to follow would be less painful. It was sharp enough, at that—the series of long and short electric shocks <a id="page275" />which solemnly ordered him to get in touch with Reserve Headquarters for this sector at once.
+Ben rubbed his arm vigorously and swore. He hastily dried the skin under the bracelet so that the order to follow would be less painful. It was sharp enough, at that—the series of long and short electric shocks <a id="page275"></a>which solemnly ordered him to get in touch with Reserve Headquarters for this sector at once.
 
 “What do those brass hats think I’ll do after an active-status warning?” Ben grumbled sourly.
 
@@ -7616,7 +7616,7 @@ The screen lighted. The fat officer scowled.
 
 “Get my orders,” said Ben. “What’s the emergency? Simulated mobilization against mythical enemy force from another galaxy, or what? That’s the standard, I think.”
 
-<a id="page276" />The fat officer said curtly:
+<a id="page276"></a>The fat officer said curtly:
 
 “You Reserve men think you’re smart! There’s been a quarantine declared on Pharona, next System. Somebody’s trying to break it. You’ll be assigned guard duty. Plug in your writer and get written orders.”
 
@@ -7636,7 +7636,7 @@ He settled down in the pilot’s chair and followed the detector-screen line on 
 
 In ten minutes he’d sighted the craft of which his detectors had told him. It drove on for the very minor planet he had just left. He signaled by space-phone, but got no answer. The sharp, authoritative “*Identify yourself immediately*” dot-dash signal is known to all space craft. To fail to answer it is to confess illegality.
 
-Ben pushed the Headquarters’ button again. There was a long delay before the screen lighted. He had time to reverse his acceleration and <a id="page277" />match course with the unresponsive ship, at a distance of no more than ten miles. The fat officer looked annoyed.
+Ben pushed the Headquarters’ button again. There was a long delay before the screen lighted. He had time to reverse his acceleration and <a id="page277"></a>match course with the unresponsive ship, at a distance of no more than ten miles. The fat officer looked annoyed.
 
 “Ben Sholto reporting,” said Ben. “I have located a vessel, on course apparently from Pharona. It refuses to reply to signals.”
 
@@ -7661,7 +7661,7 @@ Ben’s heart leaped crazily and then seemed to cramp itself into knots. Because
 The visiphone screen lighted. And Sally Hale stared at him out of it, pale and hunted to look at. She tried to smile. Then she toppled from view. She had fainted.
 
 .space
-Within this same hour, Galactic time, a sub-commissioner on Thallis II forbade the colonization of the planet’s largest moon by arbitrary edict, which could not be gainsaid. The only reason ever discovered for the order was that the sub-commissioner enjoyed the hunting on that tiny planet, and it would be spoiled if the crowded population on Thallis II were admitted to colonists’ rights. Simultaneously, four spacelines in the <a id="page278" />Denib sector applied for permission to discontinue operations. They asserted, and offered to prove, that the cost of supplying required reports to the Administrative Service had grown to be the greatest single item of their operating costs, and made operation impossible save at a loss. (They were forbidden to discontinue operations.) And on the same Galactic day on Foorph—the solitary planet of Etamin—a crack express-liner from the Algol sector was refused landing and ordered to return to its port of departure. Of the more than eighteen hundred documents covering its voyage and cargo, exactly one lacked a sub-sub-clerk’s indorsement. The Administrative Service was behaving exactly as usual.
+Within this same hour, Galactic time, a sub-commissioner on Thallis II forbade the colonization of the planet’s largest moon by arbitrary edict, which could not be gainsaid. The only reason ever discovered for the order was that the sub-commissioner enjoyed the hunting on that tiny planet, and it would be spoiled if the crowded population on Thallis II were admitted to colonists’ rights. Simultaneously, four spacelines in the <a id="page278"></a>Denib sector applied for permission to discontinue operations. They asserted, and offered to prove, that the cost of supplying required reports to the Administrative Service had grown to be the greatest single item of their operating costs, and made operation impossible save at a loss. (They were forbidden to discontinue operations.) And on the same Galactic day on Foorph—the solitary planet of Etamin—a crack express-liner from the Algol sector was refused landing and ordered to return to its port of departure. Of the more than eighteen hundred documents covering its voyage and cargo, exactly one lacked a sub-sub-clerk’s indorsement. The Administrative Service was behaving exactly as usual.
 
 But Ben Sholto was not behaving as a properly subordinate officer in the Naval Reserve. Half an hour after seeing Sally on the vision-screen, he cut loose the grapples and the tiny air lock hissed shut. The yacht seemed to swerve aside, but it was actually the little sports cruiser which abruptly altered course. Dead ahead, the blue-white sun of this minor solar system burned terribly in emptiness. The long, slim space yacht which had come so far sped on and on. The smaller ship curved away and drove hard to get orbital speed. Ben went to the GC phone. He stabbed at the Headquarters’ button again. The fat officer thrust out an under lip.
 
@@ -7679,7 +7679,7 @@ Ben clicked off the phone. He went back to the single stateroom in his sports cr
 
 “Don’t tell me now if you don’t want to,” said Ben.
 
-“I . . . think I’m all right. I must be!” said Sally. “I was twelve days on the way. If . . . if I’d had the plague I’d have died, wouldn’t I? At least I’d be sick by now! But I’m not. Only . . . I couldn’t sleep much, Ben. I <a id="page279" />was all alone on the yacht, and four days out I heard the alarm g-go out for me, and I’ve been hearing the GC phone organizing a hunt for me—”
+“I . . . think I’m all right. I must be!” said Sally. “I was twelve days on the way. If . . . if I’d had the plague I’d have died, wouldn’t I? At least I’d be sick by now! But I’m not. Only . . . I couldn’t sleep much, Ben. I <a id="page279"></a>was all alone on the yacht, and four days out I heard the alarm g-go out for me, and I’ve been hearing the GC phone organizing a hunt for me—”
 
 “Maybe you’d better eat something, and take a nap,” said Ben. “But how’d you come to pick this place to run to?”
 
@@ -7693,7 +7693,7 @@ Sally flushed a little.
 
 “So you’re officially dead,” said Ben. “All right. Go to sleep. You’re safe. I’ve reported that the yacht didn’t swerve from its course and dived into this sun. It’s actually diving there now. Its not very probable that any spaceship coming out of interstellar space would hit a star by accident. It would take good piloting! But it may be just improbable enough not to seem like a made-up yarn.”
 
-Ben went out of the stateroom and forward to the control cabin. His face was set. In olden days, perhaps, a human being could move about freely. But in these days of the Galactic Commission and the brass hats under it, there was a vast amount of red tape about everything. The brass hats, of course, were the administrative officials under the Commission, and they climbed to authority by seniority and a pious avoidance of anything which could not be justified by written rules. They were a sort of galactic civil service, surrounded by pomp and power. Some of them were decent enough, but a deplorable lot were stuffed shirts and brass hats. Fortunately, they had no control over the surface of planets, but they supervised all traffic in space with a fussy particularity which was <a id="page280" />maddening. Any ship capable of space flight had to be registered and licensed, and all space-flights conducted under checks and double-checks which made spacemen utterly disrespectful.
+Ben went out of the stateroom and forward to the control cabin. His face was set. In olden days, perhaps, a human being could move about freely. But in these days of the Galactic Commission and the brass hats under it, there was a vast amount of red tape about everything. The brass hats, of course, were the administrative officials under the Commission, and they climbed to authority by seniority and a pious avoidance of anything which could not be justified by written rules. They were a sort of galactic civil service, surrounded by pomp and power. Some of them were decent enough, but a deplorable lot were stuffed shirts and brass hats. Fortunately, they had no control over the surface of planets, but they supervised all traffic in space with a fussy particularity which was <a id="page280"></a>maddening. Any ship capable of space flight had to be registered and licensed, and all space-flights conducted under checks and double-checks which made spacemen utterly disrespectful.
 
 “The question,” said Ben wryly in the control room, “appears to be serious. Sally isn’t legally alive. I have, in fact, official orders to kill her. I’m not going to do it. So, just how am I going to manage things?”
 
@@ -7727,7 +7727,7 @@ She reached out and turned off the light switch in the control room. The instrum
 
 Ben’s throat made a queer sound.
 
-“I . . . thought,” gasped Sally pitifully, “that we . . . could be happy <a id="page281" />because . . . no one could ever forbid us to be together if I w-was supposed to be dead. But I didn’t think I was going to die a-after I’d joined you—”
+“I . . . thought,” gasped Sally pitifully, “that we . . . could be happy <a id="page281"></a>because . . . no one could ever forbid us to be together if I w-was supposed to be dead. But I didn’t think I was going to die a-after I’d joined you—”
 
 Ben took her in his arms, helplessly. For an instant she thrust away from him, but then she clung close.
 
@@ -7744,7 +7744,7 @@ Ben Sholto, however, paid no attention. The light was on in the control room aga
 
 Sally sat quietly in her chair, staring at Ben through eyes that were very steady now. He regarded a Geiger counter. It clicked busily. His face went gray.
 
-<a id="page282" />“You’re giving off cosmics,” he said dry-throated. “That’s the sign of the plague. There’s nothing else known that will make the human body give off cosmics.”
+<a id="page282"></a>“You’re giving off cosmics,” he said dry-throated. “That’s the sign of the plague. There’s nothing else known that will make the human body give off cosmics.”
 
 “I’ll be dead in . . . two or three days,” said Sally, unsteadily. “Sometimes women live a week. Sometimes ten days. M-mostly when the plague first starts, and there are a lot of women about. In the cities, at the beginning, the women lived even two weeks. But in small places they die quickly. And I’m the only woman here—”
 
@@ -7768,7 +7768,7 @@ He turned out the lights again. The instrument dials glowed as before. Sally did
 
 “Listen!” said Ben in a strained voice. “You say women with the plague give off cosmics. You’re not giving them off, so you haven’t it. But you did, so you did have it. My pilot’s chair was giving off cosmics. Did it have the plague? Now the gravitometer is giving off cosmics. Has it got the plague?”
 
-Sally drew in her breath quickly. There was silence in the cabin of the little sports cruiser of the void. The only sound anywhere was a tiny humming. That was the converter, turning Ben’s Reserve bracelet and <a id="page283" />the refuse of his last meal into power—efficiency 99.9999 . . . 9 percent—to drive the little craft with an insanely mounting velocity away from its last known position.
+Sally drew in her breath quickly. There was silence in the cabin of the little sports cruiser of the void. The only sound anywhere was a tiny humming. That was the converter, turning Ben’s Reserve bracelet and <a id="page283"></a>the refuse of his last meal into power—efficiency 99.9999 . . . 9 percent—to drive the little craft with an insanely mounting velocity away from its last known position.
 
 The whitish glow reappeared suddenly. It was in the metal rim about the control ceiling light. It vanished, and reappeared on the handle of a metal door. It vanished yet again—
 
@@ -7788,7 +7788,7 @@ He put his hand lightly on her shoulder.
 
 “There’s a meteor-stream,” he said. “What we want is time and peace in which to make our plans. I’ll dive into that stream and match up with it. We’ll be one of several million small objects heading out to aphelion in the track of a comet nobody’s ever seen. With our drive off and a little care, there’s no faintest danger that we’ll ever be picked up. I’ve supplies for a long enough time. We’ll be beyond the outermost planets before we put the drive on again, and then we’ll start for . . . where shall we go, Sally? Sirius? Rigel? I’ve heard there are some new colonies out beyond Rigel where things are rough and tough and the brass hats haven’t yet been able to sit back with their tummies sticking out with dignity to regulate everything to justify their feeling of importance.”
 
-He moved to the pilot’s seat, not bothering to turn on the lights again. He swung the little ship about. The converter was still working on the bracelet he had shoved into the feed. It was crushed and being extruded into the converter-chamber as an infinitesimally fine wire. The efficiency of the converter and the drive was high. In theory, with one hundred percent efficiency, the mass of fuel needed to give a spacecraft a given velocity in empty space is the mass the spaceship will gain because of that velocity. In practice, of course, much more is needed. To attain a speed of a hundred miles a second from rest, in space, the fuel consumption is actually about a milligram of disintegrated matter per ton mass of the ship. In anything like a sports cruiser, the fuel for merely <a id="page284" />interplanetary jaunts is supplied by the carbon remaining after the air-purifier has broken down the carbon dioxide from the breathed air. Ben used his dirty dishes—and the fuel pin periodically overflowed, though he drove the cruiser hard. His bracelet had weighed two ounces. Something like six thousand milligrams. The electrical mechanism of the bracelet was now smashed irreparably, but as waste it would more than accomplish an interplanetary trip if he chose to coast.
+He moved to the pilot’s seat, not bothering to turn on the lights again. He swung the little ship about. The converter was still working on the bracelet he had shoved into the feed. It was crushed and being extruded into the converter-chamber as an infinitesimally fine wire. The efficiency of the converter and the drive was high. In theory, with one hundred percent efficiency, the mass of fuel needed to give a spacecraft a given velocity in empty space is the mass the spaceship will gain because of that velocity. In practice, of course, much more is needed. To attain a speed of a hundred miles a second from rest, in space, the fuel consumption is actually about a milligram of disintegrated matter per ton mass of the ship. In anything like a sports cruiser, the fuel for merely <a id="page284"></a>interplanetary jaunts is supplied by the carbon remaining after the air-purifier has broken down the carbon dioxide from the breathed air. Ben used his dirty dishes—and the fuel pin periodically overflowed, though he drove the cruiser hard. His bracelet had weighed two ounces. Something like six thousand milligrams. The electrical mechanism of the bracelet was now smashed irreparably, but as waste it would more than accomplish an interplanetary trip if he chose to coast.
 
 He was not coasting. The position of the dwarf blue-white star of this solar system, and of its several planets, was accurately before him on the naviboard. There was a transparent map of the meteor-streams, with their inclination to the ecliptic. With such a map and a divider it was simple enough to navigate, especially when you used detector-screens to find out your results. He worked in the half-light of the instrument dials. He punched the computer and set the motor controls.
 
@@ -7802,7 +7802,7 @@ He was thinking unhappily. He felt awkward. Sally could never return to civiliza
 
 He looked. But it was on the arm of his chair. He poked his finger experimentally at it. There was no sensation. He touched it. It vanished. But his hand glowed. Both hands glowed. He gave off a faint, whitish luminosity. Just what Sally had had. But it contracted swiftly. He saw the reflection of his face and head in the glass of a dial. They shone brightly. The rest of him was dark. And he felt vague, formless pluckings at his brain. Something was probing hopefully. It was utterly alien, the Thing that probed for his thoughts. There could be no real contact of minds. He could never communicate with the Thing. But he felt its emotions. It was hopeful, and somehow terribly eager. But there was a dawning of disappointment. Somehow, he knew it was because it could not read his brain. Then he felt the formation of resolve; of a determined, restless patience.
 
-His face ceased to glow. His hand shone brightly. He held it out and looked at it. The glow quivered, as if impatiently. He put his hand down on his navigating instruments. There was the impression of a flash of <a id="page285" />luminosity over all the instruments for the least possible part of a second. Then it was gone.
+His face ceased to glow. His hand shone brightly. He held it out and looked at it. The glow quivered, as if impatiently. He put his hand down on his navigating instruments. There was the impression of a flash of <a id="page285"></a>luminosity over all the instruments for the least possible part of a second. Then it was gone.
 
 And then Sally made a queer sound. He looked at her. He saw her clearly, even though the control cabin of the cruiser was in darkness. Her face and throat and arms glowed whitely. Even through her clothing diffused faint light showed. The Geiger counter clattered—
 
@@ -7819,7 +7819,7 @@ The Universe rolled on. The Galaxy paid no attention. The Administrative Service
 
 A sub-sub-commissioner on Phryne VII married the daughter of a sub-commissioner, and traveled in state on a Rim-class battleship to his new post.
 
-A clerk of the Administrative Service unearthed the fact that the charter of the Allioth Colonization Co-operative lacked two commas and <a id="page286" />a semi-colon, and that seven million people, therefore, lacked legal title to the cities, factories, and installations they had built, and that they could be displaced by anybody who filed a new application for colonists’ rights on the planet. The clerk was regarded as a coming man in the Administrative Service.
+A clerk of the Administrative Service unearthed the fact that the charter of the Allioth Colonization Co-operative lacked two commas and <a id="page286"></a>a semi-colon, and that seven million people, therefore, lacked legal title to the cities, factories, and installations they had built, and that they could be displaced by anybody who filed a new application for colonists’ rights on the planet. The clerk was regarded as a coming man in the Administrative Service.
 
 A fleet captain in the Space-Navy resigned his commission rather than carry out orders commanding him to depopulate the planet Quenn “by any and all practical means,” and was ordered under arrest. The order was carried out by subordinates, who affected to believe that the only practical means was to carry the inhabitants elsewhere. (It was later discovered that a clerical error had sent an order, intended for the Migration-Directive Bureau, to the Space-Navy Bureau. The order was meant to command the repopulation of Quenn by any and all practical means, because it had lost much of its population by emigration. The clerk responsible for the mistake was disciplined, but none of the higher officials who had countersigned it.)
 
@@ -7829,7 +7829,7 @@ The GC phone muttered and muttered, its volume turned down low. The detectors cl
 
 But the two craft actually passed within twenty miles. The passage would have been closer yet but for the flaring of energy into the Navy ship’s meteor-diverters, which flung both Space-Navy cruiser and sports cruiser of the void aside from all danger of a collision. Such incomputable movements could not be anticipated by range finders. The giant projectors flared, and on the vision screen straight ahead they were visibly higher in the spectrum than was normal. The relative velocity of the two ships was an appreciable fraction of the speed of light itself.
 
-Then the little ship was away, and once beyond screen-detection range, Ben began to decelerate at as violent a rate as he had before accelerated. The Navy now had the line of his flight, and it could compute his maximum acceleration. He would be expected to swerve aside, after his escape <a id="page287" />from the hunting ship, in any possible direction. But he would be expected to continue to flee.
+Then the little ship was away, and once beyond screen-detection range, Ben began to decelerate at as violent a rate as he had before accelerated. The Navy now had the line of his flight, and it could compute his maximum acceleration. He would be expected to swerve aside, after his escape <a id="page287"></a>from the hunting ship, in any possible direction. But he would be expected to continue to flee.
 
 A vast dragnet of the fleet would assemble, combing an expanding mushroom of space for the outlaws who carried with them the plague that had killed half of Pharona. The pomposity of a brass hat had caused the plague, but all the power of the Galactic Commission would be used pitilessly to stamp it out. Giant battleships of space would be entering sub-ether tubes for faster-than-light journeying to the scene of emergency. Monstrous motherships carrying destroyers and scouts would be vanishing in curiously wrinkled diminishment at spots parsecs away, and appearing nearby, reeling quaintly, to spout their brood of stingers to hunt for the sports cruiser which contained one sunken-eyed man and a white-faced girl. There were more than half a million men and thousands of spacecraft engaged in the search for Ben and Sally within twenty-four hours after their narrow passing by the Navy ship. And brass hats had a field day, giving pompous, arbitrary orders and requiring acknowledgements in triplicate.
 
@@ -7841,7 +7841,7 @@ But the assumption was that Ben was running away. Actually, he was cutting down 
 
 She was sitting in a chair Ben had insulated from the floor. At regular intervals, Ben took a Geiger counter reading. Always the counter clattered. The metabolism of the Thing involved the production of cosmic rays. Electric metabolism. The Thing was, in fact, an organization of electric charges. Since electric charges are essential to cellular life—such as human life—the Thing was not impossible. Electric charges in association with matter produce Terrestrial life, and the removal of the charges leaves merely dead matter. The first elucidation of ball lightning showed that energy alone can achieve organization and self-determined dimensions. So a creature which was merely an electrical pattern was not incredible.
 
-Therefore the insulated chair. For hours after the first exploratory departure of the Thing from Sally’s body, they had hoped it would repeat its excursion. It had seemed curious about apparatus. Ben insulated the chair and brought out piece after piece of apparatus—everything from his cameras to the hand positron-beam projector which was the only weapon on the ship. He had Sally go near them. He had her touch them. He hoped that curiosity would lure the Thing into a second journey of investigation. But there was no sign. The Geiger counter aimed at Sally’s <a id="page288" />body clattered at the same rate, neither greater nor less. She said, her voice shaking a little, that she felt a sensation within her as of something which was eager, but very patient, and very contented despite its eagerness. Purring.
+Therefore the insulated chair. For hours after the first exploratory departure of the Thing from Sally’s body, they had hoped it would repeat its excursion. It had seemed curious about apparatus. Ben insulated the chair and brought out piece after piece of apparatus—everything from his cameras to the hand positron-beam projector which was the only weapon on the ship. He had Sally go near them. He had her touch them. He hoped that curiosity would lure the Thing into a second journey of investigation. But there was no sign. The Geiger counter aimed at Sally’s <a id="page288"></a>body clattered at the same rate, neither greater nor less. She said, her voice shaking a little, that she felt a sensation within her as of something which was eager, but very patient, and very contented despite its eagerness. Purring.
 
 It was a disappointment. But the problem was not one of orthodox medicine, of ultra-microscopic organisms and the intricate interplay of enzymes, cells, and all the innumerable compounds of the body. This was a problem of a Thing. So Sally sat in an insulated chair. For three days.
 
@@ -7863,7 +7863,7 @@ Ben said fiercely:
 
 He nodded. His jaw set.
 
-“Maybe we’re getting somewhere. It must be a pattern of free electrons, bound into an organization which is alive. It can’t be anything else! But its metabolism involves the production of cosmics rays. Making cosmic rays involves the production of positive charges. Insulated as you are, you’re <a id="page289" />accumulating a positive charge that sooner or later is going to try to bind some of the free but organized electrons this Thing is made of. Maybe it’ll die without knowing what is happening. It acts as a disease to humans. Maybe we’ve concocted a disease or a poison for it.”
+“Maybe we’re getting somewhere. It must be a pattern of free electrons, bound into an organization which is alive. It can’t be anything else! But its metabolism involves the production of cosmics rays. Making cosmic rays involves the production of positive charges. Insulated as you are, you’re <a id="page289"></a>accumulating a positive charge that sooner or later is going to try to bind some of the free but organized electrons this Thing is made of. Maybe it’ll die without knowing what is happening. It acts as a disease to humans. Maybe we’ve concocted a disease or a poison for it.”
 
 Ben could not touch Sally, lest he discharge the positive potential they were building up—or allowing the Thing to build up for its own destruction. They were trying to kill it by the product of its own metabolism; to suffocate it by the positive electricity it created, just as a human being will suffocate in the carbon dioxide he must exhale.
 
@@ -7887,7 +7887,7 @@ Then the bronze doorsill of the control-room door glowed whitely. The Thing, dri
 
 There was a reddish glow from the pistol. No noise. Nothing else. That was all.
 
-But the white luminescence on the doorsill flared unbearably. Ben had an extraordinary sensation, as if he had heard a soundless scream. And the Thing went mad. It was here and there and everywhere. Every particle of bare metal in the control room seemed to flash as the Thing raced with incredible speed in a crazy, frenzied rush over every metallic path it had <a id="page290" />traversed before. It could not be seen as an area of light, but it seemed as if all bare metal in sight emitted a wavy, lunatic glow.
+But the white luminescence on the doorsill flared unbearably. Ben had an extraordinary sensation, as if he had heard a soundless scream. And the Thing went mad. It was here and there and everywhere. Every particle of bare metal in the control room seemed to flash as the Thing raced with incredible speed in a crazy, frenzied rush over every metallic path it had <a id="page290"></a>traversed before. It could not be seen as an area of light, but it seemed as if all bare metal in sight emitted a wavy, lunatic glow.
 
 Ben started suddenly. He raised the pistol. And abruptly there was no glow anywhere. The control room was normal. The dials of the instruments were visible, of course, but Sally could not be seen.
 
@@ -7908,7 +7908,7 @@ He started back into the control room. The glow slid alertly down the metal part
 .space
 A space cruiser resignedly took up post in an orbit about the dark star Lamda Boötes. It would circle that star for six months and be relieved. Forty years before, a sub-commissioner had intended to change cruisers at that place, and commanded that one be here to meet him. He had later changed his plan of travel, but there was no order to withdraw the cruiser posted at the rendezvous. The first cruiser asked for relief after six months of utterly useless waiting. It was relieved by a cruiser under orders to take its place. Seventy-eight cruisers, in turn, had uselessly swung about the dark star for six months each because of an order given forty years before and never rescinded.
 
-Highly unofficial gossip, told behind official palms, informed the sub-commissioner of the Formalhaut sector that the sub-commissioner of the Markhab sector had said he was a fool. The sub-commissioner of the Formalhaut sector, in indignation, ordered that no clearances be issued to <a id="page291" />spaceships to Markhab or from it. All space lanes in that part of the Galaxy passed through the two sectors. In consequence, the economic system by which eight hundred millions of people lived was brought to a standstill.
+Highly unofficial gossip, told behind official palms, informed the sub-commissioner of the Formalhaut sector that the sub-commissioner of the Markhab sector had said he was a fool. The sub-commissioner of the Formalhaut sector, in indignation, ordered that no clearances be issued to <a id="page291"></a>spaceships to Markhab or from it. All space lanes in that part of the Galaxy passed through the two sectors. In consequence, the economic system by which eight hundred millions of people lived was brought to a standstill.
 
 The small sun Mu Aquila showed definite signs of instability—signs which by the McPherson-Adair formula indicated an imminent internal explosion. There was no office of the Administrative Service on any of its planets, which altogether had a bare five million inhabitants. Notification of the impending nova-flare was sent to the nearest sector office, with the usual request for evacuation of all the planets which would be destroyed or made uninhabitable. A clerk, recently transferred to that sector and desirous of distinguishing himself, observed an error in the drafting of the request. He returned it for re-preparation before forwarding it for action. He failed to mark it “Urgent Official,” which meant that it went by ordinary mail and would not reach its destination for two months. Of course, the McPherson-Adair formula indicated that the explosion would take place in six to seven weeks.
 
@@ -7918,7 +7918,7 @@ And Ben Sholto still defied the Space Navy, the Administrative Service, and pres
 
 Great, jagged, rocky fragments floated in space between the stars. In between the greater pieces were innumerable smaller bits. The little spacecraft wallowed in a stream of cosmic flotsam, sharing its motion. The blue-white sun of this solar system was far away, now, and very faint. But even with the naked eye, from a port on the little sports cruiser, one could see half a dozen huge and irregularly-shaped masses within a matter of miles. This was the thickest part of the meteor-stream. This was, perhaps, the remnant of what had been the nucleus of a comet. Some of these great stones were half a mile by three-quarters. One needlelike mass was at least a mile and a half in length, but nowhere more than four hundred yards through.
 
-Ben surveyed his surroundings carefully. A tiny electron telescope amplified even starlight upon cold stone to any desired degree. The GC phone muttered and muttered and muttered. Someone, somewhere, had fired a positron beam. A Space-Navy receiver had picked up the radiation involved—and positron-beam bursts do not occur in nature. Naval craft were concentrating to hunt for the source of the blast. It had been, of course, the shot Ben had fired at the Thing on the doorsill, and the coordinates on it were not as close as they might have been, because nobody had expected a fugitive to be so foolish. Even so, however, the hunt would have been much more deadly if spacemen had been conducting it, instead <a id="page292" />of being completely fettered by pompous orders issued by one brass hat, altered by another, and changed by a third in strict order of seniority.
+Ben surveyed his surroundings carefully. A tiny electron telescope amplified even starlight upon cold stone to any desired degree. The GC phone muttered and muttered and muttered. Someone, somewhere, had fired a positron beam. A Space-Navy receiver had picked up the radiation involved—and positron-beam bursts do not occur in nature. Naval craft were concentrating to hunt for the source of the blast. It had been, of course, the shot Ben had fired at the Thing on the doorsill, and the coordinates on it were not as close as they might have been, because nobody had expected a fugitive to be so foolish. Even so, however, the hunt would have been much more deadly if spacemen had been conducting it, instead <a id="page292"></a>of being completely fettered by pompous orders issued by one brass hat, altered by another, and changed by a third in strict order of seniority.
 
 Ben turned on a low trace of his space drive. Its force could almost have been measured in dynes, rather than in the milpos—millions of foot-pounds—commonly spoken of in engine rooms. The little spaceship swam slowly among the crowded bits of cometary debris. It came to rest close beside the flank of the largest of all the masses of matter in sight. He maneuvered until no more than fifty feet separated the small vessel from the great mass of metal and rock. There would be mutual gravitation between them, of course. They would tend to fall together. But the acceleration of that gravity was so slight that it might take a month or more for the sports cruiser to fall just fifty feet.
 
@@ -7932,7 +7932,7 @@ He made a careful visual examination with the electron telescope, and grinned at
 
 “Picking us out at even a thousand miles would be a miracle,” he told her. “We can go in for conversation and such things until the Navy decides that somebody was mistaken or we are dead. Meanwhile I’m going to see if I can make that Thing a little more uncomfortable still.”
 
-The Thing was in the metal fabric of the ship. It could move anywhere that a conductor existed. But it was not, apparently, possible for it to extract subsistence from metal. It was cannibalistic—life which lived by devouring life. For some reason the life force in a male body—a man’s body—was not suitable for it. It could only derive nourishment from the vital force in the cells of a woman’s tissues. Yet its metabolism continued. It gave off cosmic rays in metal, as in human flesh. It must be that it lost energy while in nonliving matter, and regained energy—fed—in living <a id="page293" />stuff. If it could be kept from any access to Sally for a long enough time, it might starve, simply because it had radiated away in cosmic rays all the energy it possessed.
+The Thing was in the metal fabric of the ship. It could move anywhere that a conductor existed. But it was not, apparently, possible for it to extract subsistence from metal. It was cannibalistic—life which lived by devouring life. For some reason the life force in a male body—a man’s body—was not suitable for it. It could only derive nourishment from the vital force in the cells of a woman’s tissues. Yet its metabolism continued. It gave off cosmic rays in metal, as in human flesh. It must be that it lost energy while in nonliving matter, and regained energy—fed—in living <a id="page293"></a>stuff. If it could be kept from any access to Sally for a long enough time, it might starve, simply because it had radiated away in cosmic rays all the energy it possessed.
 
 Sally smiled at Ben. They were bound to each other not only by feeling, but by the fact that they stood together literally against the universe. All the power of all the nations upon all the planets of all the suns of the Galaxy was opposed to them. They defied the pomposity of the brass hats of the universe simply by remaining alive. All authority demanded their death. Thousands of ships, with their number constantly increasing, and hundreds of thousands of men were devoting their every effort to the discovery of a sixty-foot space cruiser designed for sport, in which Ben Sholto and Sally Hale carried a plague which had wiped out ten million people. And fat men in swivel chairs grew purple with rage as stinging rebukes passed from higher to lower officialdom.
 
@@ -7958,7 +7958,7 @@ Sally babbled. And Ben had worked so swiftly and so concentratedly that he had h
 
 Ben touched her cheek. A spark leaped, and she quivered a little.
 
-<a id="page294" />“W-water, please.” she babbled. “I’d like a drink of water with lots of ice and pink roses in it—”
+<a id="page294"></a>“W-water, please.” she babbled. “I’d like a drink of water with lots of ice and pink roses in it—”
 
 But the Thing should be out, now. Ben turned off the lights to look at her. And she still glowed. The Thing had not come out.
 
@@ -7977,7 +7977,7 @@ But Ben was frantically fighting the intangible Thing which occupied Sally’s b
 
 The GC phone muttered and muttered. Once or twice it spoke loudly and distinctly. Some one of the searching ships was very near. Then there came the blasting tone-signal of a General Order, and Ben automatically touched the volume-control, half-crazed as he was by the urgency of the problem the Thing presented.
 
-He had fired a single positron-blast at the Thing. The radiation from <a id="page295" />that blast had been picked up. The co-ordinates on it were not accurate but now someone used that very inaccuracy in a statistical method of making it impossible for Ben to escape from a closing-in mass of ships. It had to be assumed that Ben would listen in on Navy orders, and he had dodged past one Space-Navy cruiser by passing too close to it, too fast for its ranging devices to operate. This order forestalled any chance of his doing such a thing again. The order commanded every Navy ship within certain fixed classifications—at least two thousand ships in all—to assume the co-ordinates of the positron-beam blast to be no better than approximate, and to use random mathematics to alter them within certain fixed limits. Each ship was then to head for its arbitrarily chosen—but nearby—destination at maximum acceleration.
+He had fired a single positron-blast at the Thing. The radiation from <a id="page295"></a>that blast had been picked up. The co-ordinates on it were not accurate but now someone used that very inaccuracy in a statistical method of making it impossible for Ben to escape from a closing-in mass of ships. It had to be assumed that Ben would listen in on Navy orders, and he had dodged past one Space-Navy cruiser by passing too close to it, too fast for its ranging devices to operate. This order forestalled any chance of his doing such a thing again. The order commanded every Navy ship within certain fixed classifications—at least two thousand ships in all—to assume the co-ordinates of the positron-beam blast to be no better than approximate, and to use random mathematics to alter them within certain fixed limits. Each ship was then to head for its arbitrarily chosen—but nearby—destination at maximum acceleration.
 
 The Space-Navy would close in on the section of space in which Ben’s little ship was, of course. But it would not come in in any pattern. The courses of the ships would be unpredictable. They would come together, but in a manner and at intervals and speeds none could compute. If Ben had been planning flight, he would have recognized its hopelessness. He might have dodged or crashed through any orderly arrangement of englobing ships, but this plan made evasion mathematically impossible. And, moreover, the General Order commanded the moving up of other thousands of ships behind the globe. Ben’s positron-beam blast had been within or near the orbit of a meteor-stream. With all the might of the Galactic Commission behind the search for him, that meteor-stream would be examined. Every stony mass would be inspected. The task, of course, would be quite the most gigantic task ever undertaken even by the Galactic Fleet, but it ended, absolutely, any trace of hope for Ben and Sally.
 
@@ -7987,7 +7987,7 @@ Bitterly, he saw the flaw in the process which had driven the Thing out the firs
 
 “I need,” said Ben desperately, while the Galactic Navy moved to destroy him and Sally babbled in delirium, “to make something that will drag the Thing around! Drag it! Physically! And it isn’t matter! It’s just a pack of negative charges bound together. It’s a bound charge. A bound charge—”
 
-Electrons. A complex of electrons. It was energy on the verge of becoming matter, or matter past the verge of becoming energy. What can <a id="page296" />you do to an electric charge? How can you make it move, save by its own tension? What can you do to a bound charge?
+Electrons. A complex of electrons. It was energy on the verge of becoming matter, or matter past the verge of becoming energy. What can <a id="page296"></a>you do to an electric charge? How can you make it move, save by its own tension? What can you do to a bound charge?
 
 “Bound charge . . . bound charge—” muttered Ben, with sweat beading his forehead. “Sally’s dying, and I’m thinking about bound charges—the stuff kids learn in kindergarten! What’s a bound—Ah-h-h-h-h!”
 
@@ -7997,7 +7997,7 @@ It was just as simple as that.
 
 Ben raged at himself for not having done it earlier. It is taught almost in kindergartens that when one plate of a condenser is charged with positive electricity, and the second plate connected to an insulated body, that free—negative—electrons in the insulated body will be drawn into the condenser. If the condenser is taken away, it will carry those electrons with it. If its capacity and applied voltage are high enough, it will leave no free electrons in the insulated body. And the Thing was a complex of free electrons.
 
-But it had will. It was alive. It had intelligence, and it could hate. And such an entity could resist, could figuratively dig in, could symbolically sink its teeth and claws into the body it inhabited and resist the drawing power of applied voltage, even the maximum that Ben could apply. But one can resist a steady pull where an intermittent one is irresistible. The pulsations of the plate-current, as Ben had now arranged it, caused no steady pull, but instead a series of fierce and wrenching jerks at the resistance of the Thing. The current now shook the Thing. It tore at it like a dog at the throat of a rat. The Thing was brutally torn at, and brutally released, one hundred million times in every second. Nothing, material or immaterial, could withstand such a mauling. The Thing’s grip was broken, its will shattered, its resistance made impossible—perhaps it was rendered unconscious! It flowed into the condenser, and the rectifier <a id="page297" />capsule prevented its return. It was imprisoned in the small device in Ben’s hand—and an unholy triumph filled him.
+But it had will. It was alive. It had intelligence, and it could hate. And such an entity could resist, could figuratively dig in, could symbolically sink its teeth and claws into the body it inhabited and resist the drawing power of applied voltage, even the maximum that Ben could apply. But one can resist a steady pull where an intermittent one is irresistible. The pulsations of the plate-current, as Ben had now arranged it, caused no steady pull, but instead a series of fierce and wrenching jerks at the resistance of the Thing. The current now shook the Thing. It tore at it like a dog at the throat of a rat. The Thing was brutally torn at, and brutally released, one hundred million times in every second. Nothing, material or immaterial, could withstand such a mauling. The Thing’s grip was broken, its will shattered, its resistance made impossible—perhaps it was rendered unconscious! It flowed into the condenser, and the rectifier <a id="page297"></a>capsule prevented its return. It was imprisoned in the small device in Ben’s hand—and an unholy triumph filled him.
 
 He turned on the lights and put the condenser-device very carefully down. He made sure to put it on an insolantite surface—an insulator of practically infinite resistance. He put on insulating boots. He stood before the Geiger counter, and it gave no sign. He picked up Sally and carried her for the second time to the bunk he had insulated from the floor. He laid her there. She still babbled, and her eyes were fever-bright, but the cause of that fever was gone. She would return to normal—but probably terribly weak—within a very little time.
 
@@ -8021,7 +8021,7 @@ Sally’s babbling ceased. She called faintly. Ben went to her, all savagery and
 
 Sally smiled tiredly at him. She was utterly exhausted, and she was very weak indeed.
 
-<a id="page298" />“We’ll have to send word somehow, so they’ll know what to do if the plague ever shows up anywhere else—”
+<a id="page298"></a>“We’ll have to send word somehow, so they’ll know what to do if the plague ever shows up anywhere else—”
 
 Ben remembered. Sally was thinking in terms of hope, but there was no hope. He was killing the Things because they had harmed Sally. But the orders he’d overheard a little while back made anything he could do a mere futility. And worse, the plague had already spread from Pharona. A newscast, hours since—he’d hardly noticed it at the time—reported that a Galactic Commission cruiser had landed on Pharona with dispatches for the local sub-commissioner. He could not be cut off from his regular flow of documents to sign! It observed all sanitary precautions. But it did not think to prevent any possibility of bound electric charges entering its metal fabric. So when it went on to Galata it carried the plague, and women were now dying by thousands, and other women by more thousands glowed faintly with cosmic rays coming from their bodies.
 
@@ -8039,7 +8039,7 @@ Ben told her, his face savagely stern.
 
 He bent down. He kissed her. And then they clung, suddenly. The little sports cruiser had reeled. Something had hold of it. With a tractor-beam. Ben fought against a savage acceleration, applied from without, and then there was a violent impact. They had been drawn violently against the hull of a much larger vessel. Tools worked instantly on the air lock, and before Ben could do more than reach the door of the stateroom with his positron-pistol in his hand, he found himself looking into the muzzles of other positron-guns. Navy men faced him.
 
-<a id="page299" />“You’re under arrest, Sholto,” said a voice crisply. “We were ordered to burn you down on sight, but since the plague’s hit Galata, we’ve got instructions to do it before a visiphone screen as a warning to anybody else who has the idea of breaking a planetary quarantine. Come along!”
+<a id="page299"></a>“You’re under arrest, Sholto,” said a voice crisply. “We were ordered to burn you down on sight, but since the plague’s hit Galata, we’ve got instructions to do it before a visiphone screen as a warning to anybody else who has the idea of breaking a planetary quarantine. Come along!”
 
 .space.thin
 *Brass hat:* an idiom accepted as Auxiliary Basic since Circa 2126 Earth Style. It originally referred to the headgear used to distinguish “staff officers” in an army (See ARMY) who gave orders without responsibility for their result, and which they were required to justify only by precedent, “political necessity” or “strategic reasons,”—terms which have no discoverable exact meaning. Costly blunders by officers of the mental pattern AF-IQ-R.37 and its derivatives—(to whom the career of a “staff officer” was irresistibly attractive in time of war)—led to the use of the term “brass hat” to indicate persons of those now-recognized mental patterns. It is an interesting case of instinctive popular recognition of mental patterning before personality analysis emerged from charlatanry.
@@ -8060,7 +8060,7 @@ The boarding officer said uncertainly:
 
 He shook with fury. Because it seemed that every hope was gone, not only of his own life and Sally’s, but of being able to get past the wall of pompous stupidity brass-hattism had erected. The Space-Navy and all interstellar traffic suffered intolerably from a policy which assumed that infinite wisdom lay in any person with authority to issue an order, and that only blind obedience should be practiced by inferiors.
 
-He raged at himself, too. It was his use of the positron pistol to kill <a id="page300" />the Things which had led this Navy cruiser directly to him. Pulling out the GC phone to get its condenser had left him unaware of demands for surrender. His screens had been off. And now he would be killed, and the plague would go all through the galaxy. Because, of course, brass hats would refuse to believe anything they did not already know, and they would solemnly remove themselves from infected planets—with all sanitary precautions, of course—to exercise their authority elsewhere, and they would spread the plague themselves.
+He raged at himself, too. It was his use of the positron pistol to kill <a id="page300"></a>the Things which had led this Navy cruiser directly to him. Pulling out the GC phone to get its condenser had left him unaware of demands for surrender. His screens had been off. And now he would be killed, and the plague would go all through the galaxy. Because, of course, brass hats would refuse to believe anything they did not already know, and they would solemnly remove themselves from infected planets—with all sanitary precautions, of course—to exercise their authority elsewhere, and they would spread the plague themselves.
 
 The boarding-officer’s helmet phone hummed. His uncertainty vanished.
 
@@ -8090,7 +8090,7 @@ The boarding-officer’s jaw dropped.
 
 Ben released the last Thing into the fabric of the ship.
 
-“But the plague isn’t finished,” he said, his eyes burning. “I inform you—and all my words are recorded—that if you land on any planet <a id="page301" />without my having cleaned your ship of the plague, you will start the plague again wherever you land.”
+“But the plague isn’t finished,” he said, his eyes burning. “I inform you—and all my words are recorded—that if you land on any planet <a id="page301"></a>without my having cleaned your ship of the plague, you will start the plague again wherever you land.”
 
 “But—that’s blackmail!” cried the brass hat.
 
@@ -8122,7 +8122,7 @@ The white-haired woman said meditatively:
 
 “To be sure. Formalities must be observed. So I formally annul his sentence. And, by the way, I order you under arrest for courtmartial. The charge will be stupidity, incompetence, and arrogance. I have to make a charge,” she added mildly, “so we can have a psychometrist make a complete chart of your personality. Really, we must make regulations to keep your sort from having authority, hereafter. You do too much damage.” She turned again to Ben. “Now, what will you need?”
 
-“Five minutes with your technical officer,” said Ben briefly. “Then he <a id="page302" />can do anything I could. But ma’am, I have a girl on board. She’s been officially reported dead, and sentenced to death afterward. I would like—”
+“Five minutes with your technical officer,” said Ben briefly. “Then he <a id="page302"></a>can do anything I could. But ma’am, I have a girl on board. She’s been officially reported dead, and sentenced to death afterward. I would like—”
 
 “A pardon? Of course!”
 
@@ -8151,7 +8151,7 @@ winner_lose_all
 
 Avery was thin, hawk-nosed. His complexion was sallow leather color, his hair lank and sparse. He had black eyes between narrow lids and the angle at which they crossed his cheeks gave his face a look of clownish melancholy. Dart was stocky, stub-featured. His hair was Airedale-red; he was abrupt and positive in his movements. Stretching with a quick wide sweep of short arms, he joined Avery by the forward cupola.
 
-Avery leaned forward, looked up, down, right, left, tracing the veins <a id="page303" />of rose and electric blue across the black of macroid space. He said over his shoulder, “She’s dim. Turn her up. Can’t see twenty feet at this level.”
+Avery leaned forward, looked up, down, right, left, tracing the veins <a id="page303"></a>of rose and electric blue across the black of macroid space. He said over his shoulder, “She’s dim. Turn her up. Can’t see twenty feet at this level.”
 
 Dart, blinking, half-asleep, adjusted a rheostat, increasing the flood of polarized light from the bow projectors, and the gristle-like lines of force out in macroid space shone with greater brilliance and detail.
 
@@ -8188,7 +8188,7 @@ Avery had been searching the cupola for further kinks. “Figure what out?”
 Avery took one more look at the kink. “Call the captain, ring general quarters. We’re going into normal space.”
 
 .space
-The unigen was an intelligent organism, though its characteristics included neither form nor structure. Its components were mobile nodes of a luminous substance which was neither matter nor yet energy. There were <a id="page304" />millions of nodes and each was connected with every other node by tendrils similar to the lines of force in macroid space.
+The unigen was an intelligent organism, though its characteristics included neither form nor structure. Its components were mobile nodes of a luminous substance which was neither matter nor yet energy. There were <a id="page304"></a>millions of nodes and each was connected with every other node by tendrils similar to the lines of force in macroid space.
 
 The unigen might be compared to a great brain, the nodes corresponding to the gray cells, the lines of force to the nerve tissue. It might appear as a bright sphere, or it might disperse its nodes at light speed to all corners of the universe.
 
@@ -8213,7 +8213,7 @@ Dart sighed, shook his round red head. “There never yet was a world so tough t
 
 “I was born on a planet a hell of a lot worse than this,” said Avery shortly.
 
-Dart was silent a moment; then, with the air of a man who refuses to admit discouragement, went on. “Well, it’s livable. Breathable atmosphere, <a id="page305" />temperature and gravity inside the critical area, and—so far—no signs of life.” He went to the cupola, which now overlooked the world below. “At home the ocean’s blue. It’s yellow on Alexander, red on Coralasan. Here it’s green. Grass by-Jesus green.”
+Dart was silent a moment; then, with the air of a man who refuses to admit discouragement, went on. “Well, it’s livable. Breathable atmosphere, <a id="page305"></a>temperature and gravity inside the critical area, and—so far—no signs of life.” He went to the cupola, which now overlooked the world below. “At home the ocean’s blue. It’s yellow on Alexander, red on Coralasan. Here it’s green. Grass by-Jesus green.”
 
 “Different proposition altogether,” said Avery. “The red and yellow come from plankton. This green is algae or moss or seaweed. No telling how thick it is. Might be a man could walk out on it and pasture his cows.”
 
@@ -8249,7 +8249,7 @@ It was Jason again. “I’ve located an extensive outcrop of radioactive ore, p
 
 “Thank you.” To Avery. “We’ll set down there.”
 
-The reconnaissance party, consisting of Avery and Jason, walked along the black gravel pebbles of the shore. To their left, the ocean spread out <a id="page306" />to the horizon, a green velvety flat like a tremendous billiard table. To the right, black-shadowed gulleys led back into the mountains—crag-crested barrens of rock. The sun was smaller and yellower than Sol; the light was wan, like Earth sunlight through a pall of smoke. Although the air had been certified breathable, the men wore head-domes, precautions against possibly dangerous bacteria or spores.
+The reconnaissance party, consisting of Avery and Jason, walked along the black gravel pebbles of the shore. To their left, the ocean spread out <a id="page306"></a>to the horizon, a green velvety flat like a tremendous billiard table. To the right, black-shadowed gulleys led back into the mountains—crag-crested barrens of rock. The sun was smaller and yellower than Sol; the light was wan, like Earth sunlight through a pall of smoke. Although the air had been certified breathable, the men wore head-domes, precautions against possibly dangerous bacteria or spores.
 
 Through a pick-up TV eye mounted above Avery’s dome, Captain Badt watched from the ship. “Any insects, animal life of any sort?” he asked.
 
@@ -8284,7 +8284,7 @@ Captain Badt said, “Peculiar how they’re concentrated along that ledge. As i
 “I’ll send Bascomb out,” said Captain Badt. “He can investigate more closely.”
 
 .space
-The node which originally discovered the planet settled on an outcrop of the uranium oxide and was presently joined by other nodes, fleeting in from less rewarding areas. The absorption of energy began; pressing against the massive blue-black rock, a node would generate sufficient heat to vaporize a quantity of the ore. Enveloping the gas, the <a id="page307" />node worked a complicated alchemy which released the latent energy. The node absorbed this energy, compacting and augmenting its structure, kinking its whorls of force into harder knots. At the same time it discharged a flood of energy into the lines to the rest of the unigen, and everywhere in the universe nodes shone with a new golden-green luster.
+The node which originally discovered the planet settled on an outcrop of the uranium oxide and was presently joined by other nodes, fleeting in from less rewarding areas. The absorption of energy began; pressing against the massive blue-black rock, a node would generate sufficient heat to vaporize a quantity of the ore. Enveloping the gas, the <a id="page307"></a>node worked a complicated alchemy which released the latent energy. The node absorbed this energy, compacting and augmenting its structure, kinking its whorls of force into harder knots. At the same time it discharged a flood of energy into the lines to the rest of the unigen, and everywhere in the universe nodes shone with a new golden-green luster.
 
 Insofar as surprise may be equated to witnessing events which have previously been dismissed as improbable, the unigen felt surprise when it sensed the approach of two creatures along the shore.
 
@@ -8314,7 +8314,7 @@ A brittle shell of another carbon compound was cupped over the node and an enclo
 
 Was this perhaps the land-worm’s organ of digestion? There appeared to be no digestive juice, no grinding or crushing action.
 
-<a id="page308" />The land-worm moved slightly away from the ledge and performed a series of mysterious gyrations. The unigen was puzzled.
+<a id="page308"></a>The land-worm moved slightly away from the ledge and performed a series of mysterious gyrations. The unigen was puzzled.
 
 Two metal needles entered the brittle cage. In sudden consternation the unigen sought to snap the node free.
 
@@ -8349,7 +8349,7 @@ Bascomb said, “I’ve brought along a net and specimen bottle. I planned to ca
 
 “I suppose you know what you’re doing,” said Captain Badt in a tired voice.
 
-<a id="page309" />“I’ve devoted my life to the study of extraterrestrial life,” replied Bascomb stiffly. “I rather imagine that these motes are analogous to the sparkleticks of Procyon B. . . . Now, if I just adjust my net. There! I’ve got one. Into the specimen jar. My, how it shines! Can you see it, Captain?”
+<a id="page309"></a>“I’ve devoted my life to the study of extraterrestrial life,” replied Bascomb stiffly. “I rather imagine that these motes are analogous to the sparkleticks of Procyon B. . . . Now, if I just adjust my net. There! I’ve got one. Into the specimen jar. My, how it shines! Can you see it, Captain?”
 
 “Yes, I can see it. What’s it like under the microscope?”
 
@@ -8383,7 +8383,7 @@ Captain Badt interrupted. “Don’t do anything. Don’t touch anything. This i
 
 “What did he do?”
 
-<a id="page310" />“He apparently ran an electric current through one of those bright spots of light, and it went off in his face.”
+<a id="page310"></a>“He apparently ran an electric current through one of those bright spots of light, and it went off in his face.”
 
 Avery stopped short, looked warily up the shore. “We went past pretty closely and they didn’t bother us. It must be the electricity.”
 
@@ -8418,7 +8418,7 @@ It dispatched two nodes toward the land-worms. They seemed to sense danger and b
 
 The unigen brought the nodes back to the uranium bank. Now to a more serious matter; the vegetation which was choking off the face of the uranium with its collars and roots.
 
-<a id="page311" />The unigen concentrated the heat of twenty nodes on one of the spikes. A hole appeared, weakening the entire shoot. It sagged and shriveled, collapsed.
+<a id="page311"></a>The unigen concentrated the heat of twenty nodes on one of the spikes. A hole appeared, weakening the entire shoot. It sagged and shriveled, collapsed.
 
 Pleasure was a quality which the structure of the unigen was incapable of expressing, the nearest approach being a calm coasting sense, an awareness of control and mastery of movement. In this state the unigen began a systematic attack on the spikes.
 
@@ -8447,7 +8447,7 @@ With the help of Henry, the ship’s electrician, Dart built the frame, strung i
 
 He arranged the drag, snapped the switch on the battery. “She’s ready to go.”
 
-<a id="page312" />A mile above, Dart moved across the sky toward the ledge of pitch-blende.
+<a id="page312"></a>A mile above, Dart moved across the sky toward the ledge of pitch-blende.
 
 Captain Badt maintained an iron grip on the hand rail in the bridge, watching Dart’s progress on the magni-screen.
 
@@ -8479,7 +8479,7 @@ He stood silent a moment, limp and dejected.
 
 The cadet wandered into the bridge, stared wide-eyed. Life-long habit reasserted itself. Captain Badt filled out, became erect, rigid. His tunic and trousers hung crisp, his eyes once more shone with authority.
 
-<a id="page313" />“Ensign, you will act as chief officer until further notice. We’re leaving the planet, returning to Earth. Please attend to all exterior ports.”
+<a id="page313"></a>“Ensign, you will act as chief officer until further notice. We’re leaving the planet, returning to Earth. Please attend to all exterior ports.”
 
 “Yes, sir,” said the new Chief Mate.
 
@@ -8517,7 +8517,7 @@ test_piece
 <span class="smallcaps">Eric Frank Russell</span>
 
 .fl
-<span class="smallcaps">A shining blue-green</span> globe, approximately Earth-size, Earth-mass, the new planet was exactly as described in the report. It lay fourth from a type <a id="page314" />G7 sun and unmistakably was the one they were seeking. The unknown and long-dead scout who had first found it certainly had picked a sphere that looked like home.
+<span class="smallcaps">A shining blue-green</span> globe, approximately Earth-size, Earth-mass, the new planet was exactly as described in the report. It lay fourth from a type <a id="page314"></a>G7 sun and unmistakably was the one they were seeking. The unknown and long-dead scout who had first found it certainly had picked a sphere that looked like home.
 
 Pilot Harry Benton swung his superfast navy cruiser into a wide orbit while his two companions gave their destination a pre-landing survey. They found the largest city in the northern hemisphere, some seven degrees above the equatorial line and near to the shores of a great lake. Obviously it had not moved, or been replaced in greatness by some other city, as might well have happened in the three hundred years since the report was written. Time brings many wide and sometimes unexpected changes.
 
@@ -8537,7 +8537,7 @@ Benton chipped in with, “Hold tight. We’re going down.” He wrestled his co
 
 Hibbert joined him, gazed through the armorglass. “How nice to be cheered in by friendly humanoids. It’s a welcome change from what we seem to meet almost everywhere else: suspicious or hostile things resembling figments of the mind after a ten-course Venusian supper.”
 
-“They’re right outside now,” continued Randle. He counted. “Twenty <a id="page315" />of them.” His hand went out as he switched the automatic lock. “We’ll let them in.”
+“They’re right outside now,” continued Randle. He counted. “Twenty <a id="page315"></a>of them.” His hand went out as he switched the automatic lock. “We’ll let them in.”
 
 He had no hesitation about doing that despite rough and tough experiences on many other worlds. After centuries of exploration this was only the third humanoid-inhabited planet to be discovered, and when one has had more than one’s fill of life-forms surpassing anything conceived in dreams there is something heartening about a familiar human shape and form. It gives confidence. Any bunch of humanoids in the outlandish cosmos was like a colony of nationals established in foreign parts.
 
@@ -8557,7 +8557,7 @@ The other received this assurance with uncertainty and a touch of embarrassment.
 
 “Of course.”
 
-“H’m! I guess his report got buried in bureaucratic files where a lot of other valuable reports may still be resting. Those oldtime daredevil space-snoopers like Frazer ran far beyond the official limits of their day, risking their necks and hides until they had a casualty list five yards long. An aged and bespectacled bureaucrat was about the only form of life that <a id="page316" />could frustrate them. That’s the way to take the zip out of anyone troubled with excess of enthusiasm: file his report and forget it.”
+“H’m! I guess his report got buried in bureaucratic files where a lot of other valuable reports may still be resting. Those oldtime daredevil space-snoopers like Frazer ran far beyond the official limits of their day, risking their necks and hides until they had a casualty list five yards long. An aged and bespectacled bureaucrat was about the only form of life that <a id="page316"></a>could frustrate them. That’s the way to take the zip out of anyone troubled with excess of enthusiasm: file his report and forget it.”
 
 “Perhaps it is just as well,” ventured Dorka, his peculiar air of uncertainty growing stronger. He glanced at the wall-stud but refrained from asking its purpose. “Fraser told us that the longer the time the better the hopes.”
 
@@ -8577,7 +8577,7 @@ It was evident to all three that Dorka could not care less. He was preoccupied w
 
 So obvious was their common attitude, and so contrary to expectations, that Benton could not help but try mentally to find a reason for it. His mind moiled and toiled until it became suddenly struck with the notion that possibly Fraser—their only Terrestrial contact to date—had fallen foul of his hosts sometime after transmitting his report. Perhaps there had been differences, words, threats and eventually a clash between these copper-skins and the tough Earthling. Perhaps Fraser had tried to fight his way out, impressing them for three hundred years with the efficiency of Terrestrial weapons and their tremendous power to kill.
 
-The same or a similar process of reasoning must have operated within <a id="page317" />Steve Randle’s mind, because before Benton could speak again he shot a fast and pointed question at Dorka.
+The same or a similar process of reasoning must have operated within <a id="page317"></a>Steve Randle’s mind, because before Benton could speak again he shot a fast and pointed question at Dorka.
 
 “How did Fraser die?”
 
@@ -8603,7 +8603,7 @@ Dorka became hurriedly apologetic. “I am so sorry. We should have known better
 
 A little relieved, but still obviously bothered over what he chose to view as his own lack of consideration, Dorka backed out through the lock, taking his companions with him.
 
-“We will leave you alone to your rest and sleep and I will see to it that you are not bothered by others. In the morning we will call again and <a id="page318" />show you around our city.” Once more his gaze went penetratingly over all three. *“And we will show you Fraser’s shrine.”*
+“We will leave you alone to your rest and sleep and I will see to it that you are not bothered by others. In the morning we will call again and <a id="page318"></a>show you around our city.” Once more his gaze went penetratingly over all three. *“And we will show you Fraser’s shrine.”*
 
 He departed. The lock closed. The mental alarm-bells were still ringing.
 
@@ -8634,7 +8634,7 @@ Ignoring him, Benton continued. “What all his thoughts boil down to is that th
 
 “Telling them to skin us alive first chance they get?” inquired Hibbert.
 
-“No, definitely not. He warned them that Earth-psychology—as he knew it—would operate gravely to their disadvantage, even to their pain <a id="page319" />and sorrow, so that they might everlastingly regret the contact unless they had the wit and strength to break it by force.”
+“No, definitely not. He warned them that Earth-psychology—as he knew it—would operate gravely to their disadvantage, even to their pain <a id="page319"></a>and sorrow, so that they might everlastingly regret the contact unless they had the wit and strength to break it by force.”
 
 “Growing old and on his last venture and ready to take root,” remarked Randle. “I know the type. Doddering around, armed to the gums, thinking they’re hot even while they’re getting cold. He was too long in the void and went queer with it. Ten to one he’d been space-happy for years.”
 
@@ -8662,7 +8662,7 @@ Hibbert laughed with relief. “Ships weren’t fitted with thought-recorders in
 
 “And the two words?”
 
-<a id="page320" />“Were not recorded.”
+<a id="page320"></a>“Were not recorded.”
 
 Paling a little, Hibbert said, “Why not? Doesn’t he know them?”
 
@@ -8693,7 +8693,7 @@ Entering the ship, he said with restrained cordiality, “I trust you are rested
 
 “That is good. I am happy for you.” Dorka’s dark gaze found their belts. “Weapons?” He blinked but did not change expression. “Surely those are not thought necessary here? Did not your Fraser live with us in peace? Besides, as you can see, we are unarmed. There is not so much as a fishing-stick between us.”
 
-“No mistrust is implied,” Benton declared. “In the space-navy we are the poor slaves of multitudinous regulations. One such ruling orders that weapons will be worn during all first official contacts. Therefore we wear them.” He put on a disarming smile. “If an order required us to wear grass <a id="page321" />skirts, high hats and false noses, you would now be confronted by such a spectacle.”
+“No mistrust is implied,” Benton declared. “In the space-navy we are the poor slaves of multitudinous regulations. One such ruling orders that weapons will be worn during all first official contacts. Therefore we wear them.” He put on a disarming smile. “If an order required us to wear grass <a id="page321"></a>skirts, high hats and false noses, you would now be confronted by such a spectacle.”
 
 If Dorka disbelieved this preposterous tale of slavery at such a distance from base, he did not show it. He accepted the fact that the Earthlings were armed and intended to stay that way no matter whether the impression created thereby was good or bad.
 
@@ -8721,7 +8721,7 @@ The same fate for the crew of the next vessel, and the next, and the next—unti
 
 “Well, what do you wish?” persisted Dorka, eyeing him curiously.
 
-Benton emerged from his mental ramblings with a start, conscious that all the others were looking at him. Hibbert and Randle were anxious. <a id="page322" />Dorka’s face showed only polite concern, in no way bloodthirsty or aggressive. That, of course, meant nothing. The Chinese of a thousand years ago could operate the communal strangling-post with total lack of visible emotion.
+Benton emerged from his mental ramblings with a start, conscious that all the others were looking at him. Hibbert and Randle were anxious. <a id="page322"></a>Dorka’s face showed only polite concern, in no way bloodthirsty or aggressive. That, of course, meant nothing. The Chinese of a thousand years ago could operate the communal strangling-post with total lack of visible emotion.
 
 A voice which he recognized as his own came whispering out of nowhere, “Since when did the navy fail to see it through?”
 
@@ -8750,7 +8750,7 @@ The thing was an old, battered and well-used pipe, its bowl burned partway down 
 
 To their relief, Leman put the pipe away, asked no prying questions about it. His next exhibit was the dead scout’s beam-transmitter, its outer casing polished with loving care, its insides corroded beyond repair. It was this piece of antiquated apparatus which had boosted Fraser’s report to the nearest inhabited sector whence planet after planet had relayed it back to Earthbase.
 
-<a id="page323" />Next came a jack-knife, a rhodium-plated chronometer, wallet, automatic lighter, a whole host of old and petty things. Fourteen times Benton went cold as he was forced to answer questions or respond to remarks. Fourteen times the general strain—real or imagined—appeared to shoot up to peak then gradually relax.
+<a id="page323"></a>Next came a jack-knife, a rhodium-plated chronometer, wallet, automatic lighter, a whole host of old and petty things. Fourteen times Benton went cold as he was forced to answer questions or respond to remarks. Fourteen times the general strain—real or imagined—appeared to shoot up to peak then gradually relax.
 
 “What is this?” inquired Leman, handing over a folded document.
 
@@ -8770,7 +8770,7 @@ A tremendous sigh came from this crowd as the aged Leman pulled aside high drape
 
 Silence for a long time. Everyone seemed to be waiting for some remark from the Earthlings. There was a deep, expectant hush like that in court when the foreman of the jury is about to pronounce the verdict. But here, in this crazily contrived and menacing situation, the defendants were saddled with the onus of mouthing their own verdict upon themselves. It was for those secretly on trial to pronounce themselves guilty or not guilty of an unknown crime committed in an unknown way.
 
-The three had no illusions; they knew that this was indeed the crisis. They could sense it intuitively, could read it in surrounding coppery features. Benton posed grave-faced with firmly closed lips. Randle was fidgety, like one unable to decide which way to jump when the time came. <a id="page324" />Belligerently fatalistic, Hibbert stood with legs braced wide apart, hands poised in readiness above his belt, in the manner of a man determined not to go down without exacting payment for it.
+The three had no illusions; they knew that this was indeed the crisis. They could sense it intuitively, could read it in surrounding coppery features. Benton posed grave-faced with firmly closed lips. Randle was fidgety, like one unable to decide which way to jump when the time came. <a id="page324"></a>Belligerently fatalistic, Hibbert stood with legs braced wide apart, hands poised in readiness above his belt, in the manner of a man determined not to go down without exacting payment for it.
 
 “Well,” invited Leman, his voice suddenly hard, “what do you think of him?”
 
@@ -8796,7 +8796,7 @@ Hibbert ended, a little bemused because all his spouting had produced no adverse
 
 Benton offered amiably, “I guess not, except that it’s nice to have seen what Fraser looked like. Pity he’s not still alive. He would have been happy to find Earth at last responding to his call.”
 
-A slow smile came into Leman’s dark features. He made a swift, <a id="page325" />peculiar gesture to his audience, pulled the drapes together and hid the picture.
+A slow smile came into Leman’s dark features. He made a swift, <a id="page325"></a>peculiar gesture to his audience, pulled the drapes together and hid the picture.
 
 “Now that you have finished here, Dorka will conduct you to the city center. Persons high in our government are anxious to talk with you. Let me say how glad I am to have met you. I hope it will not be long before more of your people—”
 
@@ -8828,7 +8828,7 @@ At last Benton inquired, “What language is that?”
 
 “What do those two words mean?”
 
-“That, I cannot tell you,” said Leman, becoming equally puzzled. “I have not the remotest notion of their significance. Fraser never told their meaning and none asked him for an explanation. We have memorized and <a id="page326" />practiced the sound of them, as the words of warning which he gave us, and that is all.”
+“That, I cannot tell you,” said Leman, becoming equally puzzled. “I have not the remotest notion of their significance. Fraser never told their meaning and none asked him for an explanation. We have memorized and <a id="page326"></a>practiced the sound of them, as the words of warning which he gave us, and that is all.”
 
 “It beats me,” confessed Benton, scratching his head. “In all my sinful life I’ve never heard them.”
 
@@ -8863,7 +8863,7 @@ As they went out, the three men looked up at the drapes that covered the life-si
 
 environment
 
-# <a id="page327" />ENVIRONMENT
+# <a id="page327"></a>ENVIRONMENT
 
 .author
 <span class="smallcaps">Chaster S. Geier</span>
@@ -8889,7 +8889,7 @@ Jon Gaynor shook his brown head slowly. He was a tall, lean figure in a tight-fi
 
 Gaynor shook his head again. “Granted there could exist another system of seven planets, with the second habitable. But it’s too much to suppose that the description of that second planet, as well as the description of its sun, would exactly fit the expedition report. And the report mentioned a deserted city. We’re standing in the middle of it now. The only thing that doesn’t check is that it’s still deserted.”
 
-<a id="page328" />Harlan gave a slight shrug. “That may not mean anything, Jon. How can you be certain that Mark Gaynor and the Purists came back here at all? The only clue you have is that old Bureau of Expeditions report, describing this city and planet, which you found among the personal effects Mark Gaynor left behind. It may not have meant anything.”
+<a id="page328"></a>Harlan gave a slight shrug. “That may not mean anything, Jon. How can you be certain that Mark Gaynor and the Purists came back here at all? The only clue you have is that old Bureau of Expeditions report, describing this city and planet, which you found among the personal effects Mark Gaynor left behind. It may not have meant anything.”
 
 “Perhaps—But I’m pretty sure it did. You see, old Mark and the Purists wanted to live far from all others, somewhere where there would be none to laugh at them for their faith in the ancient religious beliefs. The only habitable planets which answered their purposes were a tremendously remote few. Of them all, this was the only one possessing a city—and a deserted city at that.”
 
@@ -8903,7 +8903,7 @@ Harlan smiled in a friendly derision. “Add that to a misplaced hero-worship fo
 
 Harlan was sober. “Maybe we’ll never learn what happened to them, Jon. The city is deserted. Either the Purists came here and left—or they never came here at all.”
 
-Gaynor straightened with purpose. “We’ll learn which is the answer. I’m not leaving until we do. We’ll—” Gaynor broke off, his eyes jerking toward the sky. High up and far away in the blue, something moved, a vast swarm of objects too tiny for identification. They soared and circled, dipped and swooped like birds. And as the two men from another planet watched, sounds drifted down to them—sweet, crystalline tinklings and <a id="page329" />chimings, so infinitely faint that they seemed to be sensed rather than heard.
+Gaynor straightened with purpose. “We’ll learn which is the answer. I’m not leaving until we do. We’ll—” Gaynor broke off, his eyes jerking toward the sky. High up and far away in the blue, something moved, a vast swarm of objects too tiny for identification. They soared and circled, dipped and swooped like birds. And as the two men from another planet watched, sounds drifted down to them—sweet, crystalline tinklings and <a id="page329"></a>chimings, so infinitely faint that they seemed to be sensed rather than heard.
 
 “Life—” Harlan murmured. “There’s life here of sorts, Jon.”
 
@@ -8925,7 +8925,7 @@ Gaynor dipped down, landed gently beside the fountain. He bent, peering, then ge
 
 “Wade—there’s a bas-relief around this thing! Figures—”
 
-Harlan touched ground, joined Gaynor in a tense scrutiny of the design. A procession of strange, lithe beings was pictured in bas-relief around the curving base of the fountain. Their forms were essentially humanoid, possessed of two arms, two legs, and large, well-formed head. Except for an exotic, fawnlike quality about the graceful, parading figures, <a id="page330" />Gaynor and Harlan might have been gazing at a depiction of garlanded, Terrestrial youths and maidens.
+Harlan touched ground, joined Gaynor in a tense scrutiny of the design. A procession of strange, lithe beings was pictured in bas-relief around the curving base of the fountain. Their forms were essentially humanoid, possessed of two arms, two legs, and large, well-formed head. Except for an exotic, fawnlike quality about the graceful, parading figures, <a id="page330"></a>Gaynor and Harlan might have been gazing at a depiction of garlanded, Terrestrial youths and maidens.
 
 “The builders of the city,” Gaynor said softly. “They looked a lot like us. Parallel evolution, maybe. This planet and sun are almost twins of ours. Wade—I wonder what happened to them?”
 
@@ -8943,7 +8943,7 @@ And then Gaynor quieted. His eyes were bright with a realization. “An elevator
 
 They ceased struggling and were borne gently up and up. They passed through an opening in the ceiling of the foyer, found themselves within a circular shaft, the top of which was lost in the dimness above. Vertical handrails lined the shaft. It was only after passing two floors that they divined the purpose of these. Then, reaching the third floor, each gripped a handrail, and they stepped from the force.
 
-They found themselves within a vast, well-lighted apartment. The source of illumination was not apparent, seeming to emanate from the very walls. Room opened after spacious room—and each was as utterly barren of furnishings as the last. Barren, that is, except for two things. The first was that the walls were covered with murals or paintings—lifesized, rich with glowing color, and almost photographic in detail. The second was that one wall of each room contained a tiny niche. Gaynor <a id="page331" />and Harlan investigated a niche in one room they entered. Within it was a solitary object—a large jewel, or at least what seemed to be a jewel.
+They found themselves within a vast, well-lighted apartment. The source of illumination was not apparent, seeming to emanate from the very walls. Room opened after spacious room—and each was as utterly barren of furnishings as the last. Barren, that is, except for two things. The first was that the walls were covered with murals or paintings—lifesized, rich with glowing color, and almost photographic in detail. The second was that one wall of each room contained a tiny niche. Gaynor <a id="page331"></a>and Harlan investigated a niche in one room they entered. Within it was a solitary object—a large jewel, or at least what seemed to be a jewel.
 
 “This is screwy,” Harlan muttered. “It doesn’t make sense. How could anyone have lived in a place like this?”
 
@@ -8977,7 +8977,7 @@ Gaynor relinquished the jewel. Holding it in his palm, Harlan gathered his thoug
 
 Abruptly, the outlines faded and were gone. The tinkling of the jewel thinned and died.
 
-<a id="page332" />Harlan drew a shuddering breath. “Jon—you saw them?”
+<a id="page332"></a>Harlan drew a shuddering breath. “Jon—you saw them?”
 
 “Yes. Dimly.”
 
@@ -9007,7 +9007,7 @@ Harlan nodded gravely. “Of course,” he said. “That’s the answer. I shoul
 
 They descended. Outside, the sun was bright and warm. Under its light the city dreamed on.
 
-<a id="page333" />Gaynor and Harlan soared through the warmth. The city was very bright and still. Far away and high in the blue, glittering swarms of the crystal creatures darted. Their tinkling and chiming drifted down to the two men.
+<a id="page333"></a>Gaynor and Harlan soared through the warmth. The city was very bright and still. Far away and high in the blue, glittering swarms of the crystal creatures darted. Their tinkling and chiming drifted down to the two men.
 
 Gaynor and Harlan descended several times to investigate tower buildings, but these were very much like the first they had visited. The spacious apartments seemed to echo in their strange emptiness, each one seemingly louder than the last. Twice they took turns, attempted to materialize the unguessable furnishings of the rooms. Each time they failed. And afterward they did not disturb the jewels in their niches. They merely gazed at the flaming wall paintings, and came away.
 
@@ -9039,7 +9039,7 @@ Harlan stiffened as he saw it. The ship was a tiny thing, almost lost amid the g
 
 The ship was very big, like no ship they had ever seen before. It was a thing of harsh angles, built of some strange red metal or alloy that gleamed in the sunlight with the hue of blood. A square opening gaped in its side. Slowly, Gaynor and Harlan entered it.
 
-It was as though they entered the gloom of another world. Little of what they saw was familiar to them, and they had to guess the purpose of the rest. There were passageways and corridors, and rooms opened <a id="page334" />from these. A few they were able to identify, but the rest, filled with queer, angular furniture and sprawling machines, escaped classification. They left the ship—and the sunlight felt good.
+It was as though they entered the gloom of another world. Little of what they saw was familiar to them, and they had to guess the purpose of the rest. There were passageways and corridors, and rooms opened <a id="page334"></a>from these. A few they were able to identify, but the rest, filled with queer, angular furniture and sprawling machines, escaped classification. They left the ship—and the sunlight felt good.
 
 Gaynor’s voice rustled dryly. “They were humanoid, Wade, the people who built that ship. If nothing else made sense, the things we saw showed that. But the people who made that ship were not of the city. They were spawned on some planet circling another sun.”
 
@@ -9065,7 +9065,7 @@ Harlan met Gaynor’s determined gaze, and then he looked away. He moistened his
 
 “Then we’ve got to start at the beginning, Jon. Those pictures—”
 
-“Yes, Wade, the pictures. I’m sure they hold the answer to the whole <a id="page335" />thing. We’ve got to find that beginning. You’ve noticed how the city is strung out. At one end is the beginning, at the other—”
+“Yes, Wade, the pictures. I’m sure they hold the answer to the whole <a id="page335"></a>thing. We’ve got to find that beginning. You’ve noticed how the city is strung out. At one end is the beginning, at the other—”
 
 “The end!” Harlan said abruptly.
 
@@ -9093,7 +9093,7 @@ Gaynor and Harlan were up with the dawn. Eagerness to be back at their investiga
 
 As they flew, Gaynor and Harlan had to remind themselves that this was the second day of their visit and not the first, so closely did the new day resemble the one preceding. Nothing had changed. The city beneath them still dreamed on. And far away and high in the blue, glittering clouds of the crystal creatures darted and danced, their chimings and tinklings sounding like echoes of melody from an elfin world.
 
-The sun was bright and warm when Gaynor and Harlan reached the end of the city opposite the one which they had investigated the day before. Here they found no slender tower. There was nothing to show that this part of the city was in any way different from the rest. The <a id="page336" />general plan of tower-encircled courts was the same as everywhere else. The city merely terminated—or looking at it the other way, merely began.
+The sun was bright and warm when Gaynor and Harlan reached the end of the city opposite the one which they had investigated the day before. Here they found no slender tower. There was nothing to show that this part of the city was in any way different from the rest. The <a id="page336"></a>general plan of tower-encircled courts was the same as everywhere else. The city merely terminated—or looking at it the other way, merely began.
 
 Gaynor and Harlan glided down into one of the very first of the tower-encircled courts. They touched ground, switched off their flight units, stood gazing slowly about them.
 
@@ -9122,7 +9122,7 @@ Gaynor looked at the cabinet again—and now a slow murmur of melody arose withi
 *Back, dear, to you—*
 
 .space
-<a id="page337" />“The Star Trails Home to You,” Gaynor whispered. Sudden nostalgia washed over him in a wave. Home. The Earth—His eyes lifted to the walls, and he was comforted.
+<a id="page337"></a>“The Star Trails Home to You,” Gaynor whispered. Sudden nostalgia washed over him in a wave. Home. The Earth—His eyes lifted to the walls, and he was comforted.
 
 Gaynor looked around for Harlan. He found the other standing before a second cabinet across the room. Gaynor approached him, noting as he did so that Harlan stood strangely rigid and still. In alarm, Gaynor ran the remaining distance. Harlan did not seem to notice. His face was rapt, trance-like.
 
@@ -9148,7 +9148,7 @@ Here was the same plan of tower-encircled court, but the cabinets and machines h
 
 Instruction followed application, and in a very few days again, Gaynor and Harlan moved on. Thus they went, from unit to unit, and always the wall paintings pointed out the way.
 
-<a id="page338" />The sun rose and the sun set, and the city dreamed on. And always, high in the sky, the crystal creatures circled and soared, tinkling and chiming. The days passed gently, mere wraiths of sunlight.
+<a id="page338"></a>The sun rose and the sun set, and the city dreamed on. And always, high in the sky, the crystal creatures circled and soared, tinkling and chiming. The days passed gently, mere wraiths of sunlight.
 
 The machines grew larger, more intricate, ever more difficult of solution. Each was a new test upon the growing knowledge of Gaynor and Harlan. And each test was harder than the last, for the wall paintings no longer pointed out the way, but merely hinted now.
 
@@ -9170,7 +9170,7 @@ Harlan nodded gravely, and his blue eyes, deep with an ocean of new knowledge, l
 
 “I guessed that. But there must be some way to minimize the garreling effect, if it should occur.”
 
-<a id="page339" />“A field of interwoven argroni of the eighth order should prevent it from becoming overpowering.”
+<a id="page339"></a>“A field of interwoven argroni of the eighth order should prevent it from becoming overpowering.”
 
 “We can try it. You’re working on the woratis patterns?”
 
@@ -9188,7 +9188,7 @@ After a time, Gaynor and Harlan moved on to the next unit. Then the next—and t
 
 The Third Stage had changed them greatly, though they were not aware of it. They would not have been concerned even if they had. They no longer used their natural vocal apparatus, now, for they had come to think in terms which simply could not have been put into words. They had become telepathic, conversing in pure ideas of the highest order. And they no longer materialized their food from the atoms of the air. A simple rearrangement of their body cells—simple, when understood as they understood it—now enabled them to feed directly upon certain nourishing extradimensional subatomic energies. And the antigravity flight units, which they had reduced to the size of peas for convenience, were now discarded entirely. They had learned to fly without the aid of any device.
 
-The Fourth Stage changed them still further. They created now—the word does not quite describe their activities—without the aid of the taadron, for they had learned to ennathen, which was as great an advancement over cholthening as telepathy is over speech. Thus it came about <a id="page340" />that Gaynor and Harlan—or the beings who once had been Gaynor and Harlan—found their bodies an annoying encumbrance. For arms and legs, heart and lungs, and the senses and nerves which use of these required, had become quite unnecessary to them. They had outgrown these impedimenta of their childhood.
+The Fourth Stage changed them still further. They created now—the word does not quite describe their activities—without the aid of the taadron, for they had learned to ennathen, which was as great an advancement over cholthening as telepathy is over speech. Thus it came about <a id="page340"></a>that Gaynor and Harlan—or the beings who once had been Gaynor and Harlan—found their bodies an annoying encumbrance. For arms and legs, heart and lungs, and the senses and nerves which use of these required, had become quite unnecessary to them. They had outgrown these impedimenta of their childhood.
 
 They spoke of this now by a telepathic means that was not quite telepathy, and they wondered what to do. For though they had mastered well the wall paintings which were their college textbooks, there was no clear answer. Their discussion of the problem could not have been made understandable, however roughly it might have been put, but suffice it to say that at last they reached a decision.
 
@@ -9217,7 +9217,7 @@ A perfect environment, the city. Ideal for the inquisitive humanoid.
 
 part_5
 
-# <a id="page341" />PART V
+# <a id="page341"></a>PART V
 
 .h2
 *Adventures in Dimension*
@@ -9248,7 +9248,7 @@ The small sharp-faced man across the room puffed his pipe absently and tossed th
 
 “I know we can’t”—McEvoy ran a hand through his sandy hair—“but we’ve got to go on somehow. We can’t let this thing slide by—it’s right in front of us. Right at our fingertips. And we can’t touch it! Can’t even get near it, it seems. We *can’t* quit now, Fritz, just because—”
 
-“Just because everybody dies?” Fritzer’s blue eyes flashed sharply at McEvoy. There was something ruthless in the man’s tireless drive, he thought, something almost inhuman. “You’re the one that talked ’em into <a id="page342" />it, McEvoy. ‘Nothing to worry about, lad, it’s all fixed this time,’ you said. Good old Mac, always the persuader. So now he’s dead. How would you like to go in there next time, Mac?”
+“Just because everybody dies?” Fritzer’s blue eyes flashed sharply at McEvoy. There was something ruthless in the man’s tireless drive, he thought, something almost inhuman. “You’re the one that talked ’em into <a id="page342"></a>it, McEvoy. ‘Nothing to worry about, lad, it’s all fixed this time,’ you said. Good old Mac, always the persuader. So now he’s dead. How would you like to go in there next time, Mac?”
 
 “Not I,” said McEvoy, glancing quickly away from the body on the floor. “Not after that, not I.”
 
@@ -9262,7 +9262,7 @@ McEvoy squirmed in his chair. “You’re right—we’ve lost five men, and I f
 
 Dr. Marks shuffled his feet and cleared his throat. An odd sort of person for a psycho-physician, this little, pink, balding man, but a top man in his field—a broad field, and an exacting one, in such a place as the Institute. “I think I may have a solution at least to the investigation problem,” he said. “We’ve been able to trace a definite pattern in this thing, and it makes sense. In each case a man has gone into the vault after the cube had materialized. In each case he was alone, and was instructed as well as possible in the technique of observation. Since we are not sure with just what we are dealing, we can’t instruct any man, exactly, regarding what to look for—he’s just told to investigate in any way possible the effect we have at hand. And in each of the five cases he’s come out staring mad, and died within hours. I guess Thompson was even sedated quickly enough to last until he got home, but as soon as the sedation wore off he went like the others. Every one of them died of the same thing. There were no external marks, and no indication of injury. Ultimately, each of them died of shock. Or fear. Or both.”
 
-The doctor cleared his throat. “I believe we’re dealing solely with a matter of adjustment. Apparently these men have been faced with something that they’ve never met before. Something completely foreign to their experience, and something with which their nervous systems cannot cope. They’ve run into something so startling, or frightening, or <a id="page343" />stupendous, that their minds saw no escape but total and immediate breakdown. It was adjust or collapse, and being unable to adjust, they collapsed, and the shock was too much for their systems. So they died. Of fear, if you will—there’s nothing else to blame.”
+The doctor cleared his throat. “I believe we’re dealing solely with a matter of adjustment. Apparently these men have been faced with something that they’ve never met before. Something completely foreign to their experience, and something with which their nervous systems cannot cope. They’ve run into something so startling, or frightening, or <a id="page343"></a>stupendous, that their minds saw no escape but total and immediate breakdown. It was adjust or collapse, and being unable to adjust, they collapsed, and the shock was too much for their systems. So they died. Of fear, if you will—there’s nothing else to blame.”
 
 The director toyed with his pipe. “And your recommendations, Dr. Marks? Shall we just keep feeding good men to this thing?”
 
@@ -9291,7 +9291,7 @@ Dr. Bamford’s eyebrows went up. “Adjustment?” he ventured.
 
 “We think so. About six months ago we ran into a peculiar snag in the work I was supervising. The Institute of Physics has been concerned for several years with problems involving extremely low temperatures—nearly absolute zero temperatures. The work we originally planned called theoretically for an approach within six decimals of complete cessation of molecular motion. That involves a temperature of one millionth of one degree Kelvin. And we reached it.”
 
-McEvoy fingered his collar nervously, and shifted his weight in the chair. “Matter of fact, we did even better. Our pumps began acting up as we approached a thousandth of a degree. What happened, we think, was a reversal of the Franklinson effect in the extremes of high temperature, where the temperature nearly doubles quite suddenly with a <a id="page344" />tremendous molecular expansion. Our temperature took a sudden startling drop.”
+McEvoy fingered his collar nervously, and shifted his weight in the chair. “Matter of fact, we did even better. Our pumps began acting up as we approached a thousandth of a degree. What happened, we think, was a reversal of the Franklinson effect in the extremes of high temperature, where the temperature nearly doubles quite suddenly with a <a id="page344"></a>tremendous molecular expansion. Our temperature took a sudden startling drop.”
 
 “I’m not quite sure I follow you,” said Dr. Bamford. “From one degree Kelvin, just where does the temperature drop?”
 
@@ -9313,7 +9313,7 @@ The doctor walked over to a filing cabinet in the corner. “Do you know what we
 
 “Vaguely.”
 
-<a id="page345" />“Patterns of adjustment. Given a new or altered environment, one man can adjust and survive while another breaks down and withdraws to avoid facing the new circumstances. Why? More important, just what is the mechanism of adjustment? How does an individual manage to change his thinking to cope with a new environmental situation? And why can one mind work the change when another can’t? That’s what we’ve been working on.”
+<a id="page345"></a>“Patterns of adjustment. Given a new or altered environment, one man can adjust and survive while another breaks down and withdraws to avoid facing the new circumstances. Why? More important, just what is the mechanism of adjustment? How does an individual manage to change his thinking to cope with a new environmental situation? And why can one mind work the change when another can’t? That’s what we’ve been working on.”
 
 McElvoy touched a lighter to his cigarette. “And your results?”
 
@@ -9325,7 +9325,7 @@ The doctor shrugged his shoulders. “We have answers to the questions, all righ
 
 “What you mention,” said McEvoy, “is an environment only partly changed. What would happen if such a high-threshold person were suddenly faced with a completely foreign and totally incomprehensible environment? No relation of any sort to anything in his previous environment. No place to stand. What would he do then?”
 
-Dr. Bamford took the tennis ball from the desk and examined it for <a id="page346" />several moments before answering. Then he looked up sharply at McEvoy and said, “I wouldn’t care to be responsible, myself.”
+Dr. Bamford took the tennis ball from the desk and examined it for <a id="page346"></a>several moments before answering. Then he looked up sharply at McEvoy and said, “I wouldn’t care to be responsible, myself.”
 
 McEvoy’s face fell. “No chance of success?”
 
@@ -9356,7 +9356,7 @@ McEvoy looked annoyed. “Why, whatever you think it’s worth, of course—”
 
 “Oh, I wouldn’t have any idea,” the girl interrupted innocently, her eyes wide.
 
-<a id="page347" />McEvoy smiled. “How would ten thousand dollars suit you?”
+<a id="page347"></a>McEvoy smiled. “How would ten thousand dollars suit you?”
 
 Gail looked carefully at her red fingernails, and her indifferent eyes became suddenly shrewd. “For getting my mind jogged all over the place? No soap, mister. A hundred thousand might sound more like it.”
 
@@ -9398,7 +9398,7 @@ There was a forty-second silence. “How’re you coming?” asked McEvoy.
 
 “This is very odd . . . it’s . . . I can’t describe it. But I think . . . wait a minute—”
 
-<a id="page348" />Long silence.
+<a id="page348"></a>Long silence.
 
 “Gail!”
 
@@ -9422,7 +9422,7 @@ It couldn’t be!
 
 “Why not? It is. I’m here. It’s here. *Adjust to it*!”
 
-The data, the new data, cleared in her mind. This would make no sense to anyone when she went back. Her own practiced mind was reeling to maintain control; she knew that no one else could adjust to this. McEvoy? She laughed to herself. No wonder his workers went mad. She would remember, she could report, but her report would make no sense to McEvoy or anyone else. She alone could investigate, but even she would never be able to correlate the universe outside that little glowing cube, <a id="page349" />where McEvoy was, and the one—inside, where she was. They had the minds, the analytical power, but the data in their minds could never be attenuated as she had attenuated hers, and even she couldn’t do anything with what she observed. The only human mind that could actually investigate this place and correlate it with the universe outside would have to be a perfect analytical mind *without any data!*
+The data, the new data, cleared in her mind. This would make no sense to anyone when she went back. Her own practiced mind was reeling to maintain control; she knew that no one else could adjust to this. McEvoy? She laughed to herself. No wonder his workers went mad. She would remember, she could report, but her report would make no sense to McEvoy or anyone else. She alone could investigate, but even she would never be able to correlate the universe outside that little glowing cube, <a id="page349"></a>where McEvoy was, and the one—inside, where she was. They had the minds, the analytical power, but the data in their minds could never be attenuated as she had attenuated hers, and even she couldn’t do anything with what she observed. The only human mind that could actually investigate this place and correlate it with the universe outside would have to be a perfect analytical mind *without any data!*
 
 Where in the universe could she find a human being with a perfect analytical mind, sharp, unhindered, high in computational potential, with absolutely no conscious data contained in it? The answer came to her with blinding clarity, and she knew the answer to the investigation problem. And the solution to the threshold.
 
@@ -9448,7 +9448,7 @@ They carried her into the control room, and finally bent her legs to sit her on 
 
 He lifted her arm and released it; it remained suspended in midair as she gazed expressionlessly ahead. “Cataleptic trance. Call it what you will. She’s out.”
 
-<a id="page350" />“You mean she’ll go like the rest?”
+<a id="page350"></a>“You mean she’ll go like the rest?”
 
 “Oh, no. She won’t die. She’ll just be like this for weeks, maybe months, maybe until she dies. She’s just withdrawn from our world entirely.”
 
@@ -9491,7 +9491,7 @@ But when the tenth man he tried to stop on the street brushed by him with a mutt
 
 He said, “You will listen to me, sir! I am the first man to travel into the future and I will not stand—”
 
-<a id="page351" />The man pushed him away, turned around and said, “You got this dust on my suit. Now brush it off.”
+<a id="page351"></a>The man pushed him away, turned around and said, “You got this dust on my suit. Now brush it off.”
 
 Rufus Maddon brushed mechanically. He said, with a faint uncontrollable tremble in his voice, “But nobody seems to care.”
 
@@ -9524,7 +9524,7 @@ Dr. Rufus Maddon was not generally considered to be a man subject to fits of rag
 He limped out of the park, muttering, wondering why the park wasn’t used, why everyone seemed to be in a hurry.
 
 .space
-It appeared that in four hundred years nothing at all had been <a id="page352" />accomplished. Many familiar buildings had collapsed. Others still stood. He looked in vain for a newspaper or a magazine.
+It appeared that in four hundred years nothing at all had been <a id="page352"></a>accomplished. Many familiar buildings had collapsed. Others still stood. He looked in vain for a newspaper or a magazine.
 
 One new element of this world of the future bothered him considerably. That was the number of low-slung white-panel delivery trucks. They seemed to be in better condition than the other vehicles. Each bore in fairly large gilt letters the legend <span class="smallcaps">World Senseways</span>. But he noticed that the smaller print underneath the large inscription varied. Some read, *Feeder Division*—others, *Hookup Division*.
 
@@ -9550,7 +9550,7 @@ As Cramer and the girl waited, Roger Handriss read the letter through twice. He 
 
 Miss Hart hastened out of the office.
 
-<a id="page353" />As they waited, Handriss motioned to a chair. Cramer sat down. Handriss said, “Imagine what it must have been like in those days, Al. They had the secrets but they didn’t begin to use them until—let me see—four years later. Aldous Huxley had already given them their clue with his literary invention of the Feelies. But they ignored them.
+<a id="page353"></a>As they waited, Handriss motioned to a chair. Cramer sat down. Handriss said, “Imagine what it must have been like in those days, Al. They had the secrets but they didn’t begin to use them until—let me see—four years later. Aldous Huxley had already given them their clue with his literary invention of the Feelies. But they ignored them.
 
 “All their energies went into wars and rumors of wars and random scientific advancement and sociological disruptions. Of course, with Video on the march at that time, they were beginning to get a little preview. Millions of people were beginning to sit in front of the Video screens, content even with that crude excuse for entertainment.”
 
@@ -9581,7 +9581,7 @@ Handriss smiled shrewdly. “And if they knew, what would stop them from floodin
 .space
 The subterranean corridor had once been used for underground trains. But with the reduction in population it had ceased to pay its way and had been taken over by World Senseways to house the sixty-five thousand Perms.
 
-<a id="page354" />Dr. Rufus Maddon was taken, in his new shambling walk, to the shining cubicle. His name and the date of installation were written on a card and inserted in the door slot. Handriss stood enviously aside and watched the process.
+<a id="page354"></a>Dr. Rufus Maddon was taken, in his new shambling walk, to the shining cubicle. His name and the date of installation were written on a card and inserted in the door slot. Handriss stood enviously aside and watched the process.
 
 The bored technicians worked rapidly. They stripped the unprotesting Rufus Maddon, took him inside his cubicle, forced him down onto the foam couch. They rolled him over onto his side, made the usual incision at the back of his neck, carefully slit the main motor nerves, leaving the senses, the heart and lungs intact. They checked the air conditioning and plugged him into the feeding schedule for that bank of Perms.
 
@@ -9605,7 +9605,7 @@ They left, closed the metal door, locked it.
 
 Inside the cubicle, Dr. Rufus Maddon was riding slowly down the steep trail from the mesa to the cattle town on the plains. He was trail-weary and sun-blackened. There was an old score to settle. Feeney was about to foreclose on Mary Ann’s spread and Buck Hoskie, Mary Ann’s crooked foreman, had threatened to shoot on sight.
 
-<a id="page355" />Rufus Maddon wiped the sweat from his forehead on the back of a lean hard brown hero’s hand.
+<a id="page355"></a>Rufus Maddon wiped the sweat from his forehead on the back of a lean hard brown hero’s hand.
 
 .space.center
 ![horizontal divider](divider.jpg)
@@ -9644,7 +9644,7 @@ Abruptly, it penetrated that the man had called her by name. She looked up sharp
 
 “I mean that a young scientist named Garson arrived in the city tonight to deliver a series of lectures. Ten years ago, when you and he graduated from the same university, he asked you to marry him, but it was a career you wanted—and now you’ve been terrified that, in your extremity, you would go to him for assistance and—”
 
-<a id="page356" />“Stop!”
+<a id="page356"></a>“Stop!”
 
 The man seemed to watch her as she sat there breathing heavily. He said at last, quietly:
 
@@ -9680,7 +9680,7 @@ Norma nodded. She did see, and, suddenly, she didn’t trust herself to speak; h
 
 “Warning?”
 
-“Yes. The work we are doing is illegal. Actually, only the American government can enlist American citizens and operate recruiting stations. <a id="page357" />We exist on sufferance and sympathy, but at any time someone may lay a charge; and the police will have to act.”
+“Yes. The work we are doing is illegal. Actually, only the American government can enlist American citizens and operate recruiting stations. <a id="page357"></a>We exist on sufferance and sympathy, but at any time someone may lay a charge; and the police will have to act.”
 
 Norma nodded rapidly. “That’s no risk,” she said. “No judge would ever—”
 
@@ -9711,7 +9711,7 @@ There were two doorways, one on either side of the window. The one to the right 
 
 The stairs were dimly lighted, and the apartment at the top was quite empty of human beings. The door had a bolt; she clicked it home, and then, wearily, headed for the bedroom.
 
-And it was as she lay in the bed that she grew aware again of the incredibly faint whirring of a machine. The shadow of a shadow sound; and, queerly, it seemed to reach into her brain: the very last second before <a id="page358" />she drifted into sleep, the pulse of the vibration, remote as the park bench, was a steady beat inside her.
+And it was as she lay in the bed that she grew aware again of the incredibly faint whirring of a machine. The shadow of a shadow sound; and, queerly, it seemed to reach into her brain: the very last second before <a id="page358"></a>she drifted into sleep, the pulse of the vibration, remote as the park bench, was a steady beat inside her.
 
 All through the night that indescribably faint whirring was there. Only occasionally did it seem to be in her head; she was aware of turning, twisting, curling, straightening and, in the fractional awakedness that accompanied each move, the tiniest vibrational tremors would sweep down along her nerves like infinitesimal currents of energy.
 
@@ -9741,7 +9741,7 @@ It was not fear; it couldn’t be fear because all she had to do was run a few y
 
 That first impression was so sharp, so immensely surprising that the fast-following second impression seemed like a trick of her eyes. For the man wasn’t actually a Negro; he was—
 
-<a id="page359" />She shook her head, trying to shake that trickiness out of her vision. But the picture wouldn’t change. He wasn’t a Negro, he wasn’t white, he wasn’t—anything!
+<a id="page359"></a>She shook her head, trying to shake that trickiness out of her vision. But the picture wouldn’t change. He wasn’t a Negro, he wasn’t white, he wasn’t—anything!
 
 Slowly her brain adjusted itself to his alienness. She saw that he had slant eyes like a Chinaman, his skin, though dark in texture, was dry with a white man’s dryness. The nose was sheer chiseled beauty, the most handsome, most normal part of his face; his mouth was thin-lipped, commanding; his chin bold and giving strength and power to the insolence of his steel-gray eyes. His sneer deepened as her eyes grew wider and wider.
 
@@ -9765,7 +9765,7 @@ Her fingers shook as she wrote down the man’s answers to the dozen questions. 
 
 “You can see,” she heard herself mumbling, “that these questions are only a matter of identification. Now, if you’ll go into that back room—”
 
-The sentence shattered into silence. She’d said it! The uncertainty in her mind, the unwillingness to take a definite stand until she had thought <a id="page360" />of some way out, had made her say the very thing she had intended to avoid saying. The man said:
+The sentence shattered into silence. She’d said it! The uncertainty in her mind, the unwillingness to take a definite stand until she had thought <a id="page360"></a>of some way out, had made her say the very thing she had intended to avoid saying. The man said:
 
 “What do I go in there for?”
 
@@ -9791,7 +9791,7 @@ And then—just like that—the flame faded. Briefly, grimly stubborn in its fig
 
 It was gone. The machine lay there, a dull, gleaming mass of metallic deadness, inert, motionless. The doctor appeared in the doorway.
 
-“Sound chap!” he said, satisfaction in his tone. “Heart requires a bit of glandular adjustment to eradicate the effects of bad diet. Lungs will react <a id="page361" />swiftly to gas-immunization injections, and our surgeons should be able to patch that body up from almost anything except an atomic storm.”
+“Sound chap!” he said, satisfaction in his tone. “Heart requires a bit of glandular adjustment to eradicate the effects of bad diet. Lungs will react <a id="page361"></a>swiftly to gas-immunization injections, and our surgeons should be able to patch that body up from almost anything except an atomic storm.”
 
 Norma licked dry lips. “What are you talking about?” she asked wildly. “W-what happened to that man?”
 
@@ -9821,7 +9821,7 @@ Quite calmly, Norma walked across the room. She opened the door, and then, start
 
 The picture that remained in her mind as she climbed aboard the bus was of him standing there, tall and casual and terrible in his contemptuous derision. The chill of that memory slowly mutilated the steady tenor of her forced calm.
 
-The sense of nightmare vanished as she climbed off the streetcar in front of the imposing police building. Sunshine splashed vigorously on the <a id="page362" />pavement, cars honked; the life of the city swirled lustily around her, and brought wave on wave of returning confidence.
+The sense of nightmare vanished as she climbed off the streetcar in front of the imposing police building. Sunshine splashed vigorously on the <a id="page362"></a>pavement, cars honked; the life of the city swirled lustily around her, and brought wave on wave of returning confidence.
 
 The answer, now that she thought of it, was simplicity itself. Hypnotism! That was what had made her see a great, black, unused engine burst into mysterious flames.
 
@@ -9851,7 +9851,7 @@ She stood there on the hard floor, and felt her whole body shaking from the enor
 
 “Anything I can do, mother?” he asked heartily.
 
-<a id="page363" />“Mother!” she echoed mentally with a queer sense of insanity. Her mind skittered off after the word. Did he really say that, or had she dreamed it? Why, she wasn’t a mother. She wasn’t even married. She—
+<a id="page363"></a>“Mother!” she echoed mentally with a queer sense of insanity. Her mind skittered off after the word. Did he really say that, or had she dreamed it? Why, she wasn’t a mother. She wasn’t even married. She—
 
 She fought the thought off. She’d have to pull herself together, or there was madness here. No chance now of getting to an inspector or an officer. This big constable must be her confidant, her hope to defeat the mighty power that was striking at her across miles of city, an incredibly evil, terrible power whose ultimate purpose she could not begin to imagine. She—
 
@@ -9875,7 +9875,7 @@ The pain faded; the blackness turned gray, then white. She was conscious of a ca
 
 “Don’t be afraid!” said Dr. Lell, and his voice was as soothing and gentle as it had been hard and satirical at the recruiting station. “You are again yourself; in fact, approximately ten years younger.”
 
-He removed one hand from the steering wheel and flashed a mirror before her eyes. The brief glimpse she had of her image made her grab <a id="page364" />at the silvered glass as if it were the most precious thing in all the world.
+He removed one hand from the steering wheel and flashed a mirror before her eyes. The brief glimpse she had of her image made her grab <a id="page364"></a>at the silvered glass as if it were the most precious thing in all the world.
 
 One long, hungry look she took; and then her arm, holding the mirror, collapsed from sheer, stupendous relief. She lay back against the cushions, tears sticky on her cheeks, weak and sick from dreadful reaction. At last she said steadily:
 
@@ -9897,7 +9897,7 @@ He was silent; the car twisted in and out of the clamorous traffic; and she watc
 
 “We are masters of time. We live at the farthest frontier of time itself, and all the ages belong to us. No words could begin to describe the vastness of our empire or the futility of opposing us. We—”
 
-He stopped. Some of the fire faded from his dark eyes. His brows knit, <a id="page365" />his chin dropped, his lips clamped into a thin line, then parted as he snapped:
+He stopped. Some of the fire faded from his dark eyes. His brows knit, <a id="page365"></a>his chin dropped, his lips clamped into a thin line, then parted as he snapped:
 
 “I hope that any vague ideas you have had for further opposition will yield to the logic of events and of fact. Now you know why we hire women who have no friends.”
 
@@ -9928,7 +9928,7 @@ I see that you have lost none of your powers of expression in various mediums. Y
 If it is a true resemblance, then I agree that he is definitely not—shall I say—Western. His eyes are distinctly slanting, Chinese-style. His skin you say is, and shown as, dark in texture, indicating a faint Negro strain. His nose is very fine and sensitive, strong in character.
 
 .thin
-This effect is incremented by his firm mouth, though those thin lips are much too arrogant—the whole effect is of an extraordinarily <a id="page366" />intelligent-looking man, a super-mongrel in appearance. Such bodies could very easily be produced in the far-Eastern provinces of Asia.
+This effect is incremented by his firm mouth, though those thin lips are much too arrogant—the whole effect is of an extraordinarily <a id="page366"></a>intelligent-looking man, a super-mongrel in appearance. Such bodies could very easily be produced in the far-Eastern provinces of Asia.
 
 .thin
 I pass without comment over your description of the machine which swallows up the unsuspecting recruits. The superman has apparently not objected to answering your questions since the police station episode; and so we have a new theory of time and space:
@@ -9959,7 +9959,7 @@ I am puzzled by the detailed information you are seeking—you make it almost re
 2. It seems plausible that they would be able to investigate your future actions.
 3. Dr. Lell used phrases such as “atomic storm” and “gas immunization injections.” The implication is that they are recruiting for an unimaginably great war.
 4. I cannot see how the machine could act on you over a distance—unless there was some sort of radio-controlled intermediate. In your position, I would ask myself one question: Was there anything, any metal, *anything*, upon my person that might have been placed there by the enemy?
-5. <a id="page367" />Some thoughts are so dimly held that they could not possibly be transmitted. Presumably, sharp, clear thoughts might be receivable. If you could keep your mind calm, as you say you did while deciding to write the letter—the letter itself is proof that you succeeded.
+5. <a id="page367"></a>Some thoughts are so dimly held that they could not possibly be transmitted. Presumably, sharp, clear thoughts might be receivable. If you could keep your mind calm, as you say you did while deciding to write the letter—the letter itself is proof that you succeeded.
 6. It is unwise to assume that here is greater basic intelligence, but rather greater development of the potential forces of the mind. If men ever learn to read minds, it will be because they train their innate capacity for mind reading; they will be cleverer only when new knowledge adds new techniques of training.
 
 .thin
@@ -9982,7 +9982,7 @@ It was as simple as that. There he stood, not much older-looking after ten years
 
 “I had to come, of course. You were the first emotional tie I had, and also the last; when I wrote the letter, I didn’t realize how strong that emotion still was. What’s all this about?”
 
-She thought with a flaming intensity: Often, in the past, Dr. Lell had <a id="page368" />vanished for brief periods during the day hours; once she had seen him disappear into the flamboyant embrace of the light shed by the machine. Twice, she had opened the door to speak to him, and found him gone!
+She thought with a flaming intensity: Often, in the past, Dr. Lell had <a id="page368"></a>vanished for brief periods during the day hours; once she had seen him disappear into the flamboyant embrace of the light shed by the machine. Twice, she had opened the door to speak to him, and found him gone!
 
 All accidental observations! It meant he had stepped scores of times into his own world when she hadn’t seen him and—
 
@@ -10010,7 +10010,7 @@ His right hand came from behind his back, where he had been half hiding it. A ga
 
 The thing burned there in his palm, crude and terrible in the illusion of incredible, destroying incandescence. The mockery in Dr. Lell’s voice was utterly convincing, as he said in measured tones at her:
 
-“My dear Miss Matheson, I think you will agree that you will not <a id="page369" />offer further obstacles to our purpose, now that we have enlisted this valuable young man into the invincible armies of the Glorious—and, as for you, Garson, I suggest you drop that gun before it burns off your hand. It—”
+“My dear Miss Matheson, I think you will agree that you will not <a id="page369"></a>offer further obstacles to our purpose, now that we have enlisted this valuable young man into the invincible armies of the Glorious—and, as for you, Garson, I suggest you drop that gun before it burns off your hand. It—”
 
 His words were lost in the faint cry that came from Jack Garson. Amazed, Norma saw the gun fall to the floor, and lie there, burning with a white-hot, an abnormal violence.
 
@@ -10039,7 +10039,7 @@ The disaster was complete. Cold, stiff, tearless, she waited for the police.
 .space
 For Garson, the world of the future began as a long, dim corridor that kept blurring before his unsteady vision. Heavy hands held him erect as he walked and—a wave of blur blotted the uncertain picture—
 
-When he could see again, the pressure of unpleasant hands was gone <a id="page370" />from him, and he was in a small room, sitting down. His first dim impression was that he was alone, yet when he shook himself, and his vision cleared, he saw the desk; and behind the desk, a man.
+When he could see again, the pressure of unpleasant hands was gone <a id="page370"></a>from him, and he was in a small room, sitting down. His first dim impression was that he was alone, yet when he shook himself, and his vision cleared, he saw the desk; and behind the desk, a man.
 
 The sight of that lean, dark, saturnine figure shocked electrically along his nerves, instantly galvanized a measure of strength back into his body. He leaned forward, his attention gathered on the man; and that was like a signal. Dr. Lell said derisively:
 
@@ -10063,7 +10063,7 @@ That was real; every word like a penetrating edged thing. Actually, in spite of 
 
 Garson jumped; his brain staggered, literally; and there was a terrible moment of unbalance. The dim, dismayed thought came that, in spite of determination, he had been caught off guard; and there was the still vaguer thought that, without his being aware of it, he had actually been in a state of dangerous tension.
 
-With a terrific effort he caught himself. He saw that Dr. Lell was smiling again, and that helped! Trembling, he leaned back in his chair; and, after a moment, he was sufficiently recovered to feel a surge of anger <a id="page371" />at the way the chill clung to his body, and at the tiny quaver in his voice, as he began to answer:
+With a terrific effort he caught himself. He saw that Dr. Lell was smiling again, and that helped! Trembling, he leaned back in his chair; and, after a moment, he was sufficiently recovered to feel a surge of anger <a id="page371"></a>at the way the chill clung to his body, and at the tiny quaver in his voice, as he began to answer:
 
 “My name is John Bellmore Garson—age thirty-three—professor of physics at the University of—research scientist—blood type number—”
 
@@ -10097,7 +10097,7 @@ For a paralyzed moment, he stared down where the floor had been.
 
 It wasn’t there!
 
-<a id="page372" />With a gasp, Garson grabbed at the opaque wall; and then, as a low laugh from the doctor, and the continued hardness beneath his feet, told the extent of the illusion, he controlled himself—and stared in utter fascination.
+<a id="page372"></a>With a gasp, Garson grabbed at the opaque wall; and then, as a low laugh from the doctor, and the continued hardness beneath his feet, told the extent of the illusion, he controlled himself—and stared in utter fascination.
 
 Below him was a section of a room, whose limits he could not see because the opaque walls barred his vision on either side. A milling pack of men filled every available foot of space that he could see. Men, oh—The ironic voice of Dr. Lell pierced his stunned senses, echoing his thoughts with brittle words:
 
@@ -10117,7 +10117,7 @@ What was the purpose of this—preliminary? Were they showing him horror, then w
 
 “And here,” Dr. Lell said, and his voice was as calm as the placid waters of a pond, “we have one of several hundred smaller rooms that make a great circle around the primary time machine. You can see the confusion has diminished.”
 
-<a id="page373" />Truth, Garson thought, had never suffered greater understatement than those words. There was absolute absence of confusion. Men sat on chesterfields. Some were looking at books; others chatted like people in a silent movie; their lips moved, but no sound penetrated the illusive transparency of the floor.
+<a id="page373"></a>Truth, Garson thought, had never suffered greater understatement than those words. There was absolute absence of confusion. Men sat on chesterfields. Some were looking at books; others chatted like people in a silent movie; their lips moved, but no sound penetrated the illusive transparency of the floor.
 
 “I didn’t,” came that calm, smooth, confident voice, “show you the intermediate stage that leads up to this clublike atmosphere. A thousand frightened men confronted with danger could make trouble. But we winnow them down psychologically and physically till we have one man going through that door at the end of the room—ah, there’s one going now. Let us by all means follow him. You see, at this point we dispense with coddling and bring forth the naked reality.”
 
@@ -10145,7 +10145,7 @@ A street of the city of the future!
 
 Garson stiffened. His brain soared beyond contemplation of his own danger in a burning anticipation; and then, almost instantly, began to sag.
 
-Puzzled, he stared at a scene that was utterly different from his <a id="page374" />expectations. In a vague way, mindful of the effects of war, he had pictured devastated magnificence. Instead—
+Puzzled, he stared at a scene that was utterly different from his <a id="page374"></a>expectations. In a vague way, mindful of the effects of war, he had pictured devastated magnificence. Instead—
 
 Before his gaze stretched a depressingly narrow, unsightly street. Dark, unwashed buildings towered up to hide the sun. A trickle of the squat, semihuman men and women, beastlike creatures, moved stolidly along narrow areas of pavement marked off by black lines, that constituted the only method of distinguishing the road from the sidewalk.
 
@@ -10165,7 +10165,7 @@ Not for a second had Garson considered his statement dangerous. The effect of hi
 
 “Do not dare to compare your Naziism or Communism to—us! We are the rulers of all future time, and who in the past could ever stand against us if we chose to dominate? We shall win this war, in spite of being on the verge of defeat, for we are building the greatest time-energy barrier that has ever existed. With it, we shall destroy—or no one will win! We’ll teach those moralistic scum of the planets to prate about man’s rights and the freedom of the spirit. Blast them all!”
 
-<a id="page375" />It was stunning. There was a passion of pride here, a violence of emotion altogether outside any possible anticipation. And yet—the fact remained that his own opinions were what they were, and he could not actually hope to conceal them from either Dr. Lell or the Observer; so—
+<a id="page375"></a>It was stunning. There was a passion of pride here, a violence of emotion altogether outside any possible anticipation. And yet—the fact remained that his own opinions were what they were, and he could not actually hope to conceal them from either Dr. Lell or the Observer; so—
 
 He said: “I see an aristocratic hierarchy and a swarm of beast-men slaves. How do *they* fit into the picture, anyway? What about the resources they require? There certainly seem to be hundreds of thousands in this city alone.”
 
@@ -10183,7 +10183,7 @@ With an effort, Garson pulled himself out of his private world. He was being led
 
 “I don’t get it,” he said. “What you’re doing cannot be bringing forth any new facts. I’m the product of my environment. You know what that environment is, and what type of normal human being it must inevitably produce. As I’ve said, my whole case rests on co-oper—”
 
-It was the difference in the texture of the sky at the remote end of that street that snatched his attention. A faint, unnormal, scarlet tinge it was, <a id="page376" />like a mist, an unnatural, unearthly sunset, only it was hours yet before the sun would set.
+It was the difference in the texture of the sky at the remote end of that street that snatched his attention. A faint, unnormal, scarlet tinge it was, <a id="page376"></a>like a mist, an unnatural, unearthly sunset, only it was hours yet before the sun would set.
 
 Astoundingly, he felt himself taut, growing tauter. He said in a tense voice:
 
@@ -10213,7 +10213,7 @@ At first sight, the Observer Machine was a solid bank of flickering lights that 
 
 He found himself analyzing the lack: It was too big and too stationary. If it had been small and possessed of shape, however ugly, and *movement*, there might have been a suggestion of abnormal personality.
 
-But here was nothing, but a myriad of lights. As he watched, the lights <a id="page377" />began to wink again. Abruptly, they blinked out, all except a little colored design of them at the bottom right-hand corner.
+But here was nothing, but a myriad of lights. As he watched, the lights <a id="page377"></a>began to wink again. Abruptly, they blinked out, all except a little colored design of them at the bottom right-hand corner.
 
 Behind him, the door opened, and Dr. Lell came into the silent room. “I’m glad,” he said quietly, “that the result was what it was. We are desperately in need of good assistants.
 
@@ -10236,7 +10236,7 @@ He stepped through the open doorway toward the gray-blue, plainly visible stairw
 Amazingly, the staircase was gone. Where it had been was a large boilerlike case with a furnace-shaped door. Half a dozen beast men came forward—a moment later, they were shoving him toward that black hole of a door—
 
 .space
-The second day Norma took the risk. The windows of the recruiting station still showed the same blank interior; walls stripped by the police of Calonian slogans, and signs and newspaper clippings trampled all over <a id="page378" />the floor. The door to the back room was half closed—too dark to see the interior.
+The second day Norma took the risk. The windows of the recruiting station still showed the same blank interior; walls stripped by the police of Calonian slogans, and signs and newspaper clippings trampled all over <a id="page378"></a>the floor. The door to the back room was half closed—too dark to see the interior.
 
 It was noon. With drummed-up courage, Norma walked swiftly to the front entrance. The lock clicked open smoothly, and she was inside—pushing at that back door.
 
@@ -10267,7 +10267,7 @@ Quite dumbly, she watched as Dr. Lell came out of the back room. He walked towar
 
 “I see you’ve been admiring our new set-up!”
 
-<a id="page379" />His voice was matter-of-fact, completely lacking in menace. She made no reply; he seemed to expect none, for he said almost immediately, in that same conversational tone:
+<a id="page379"></a>His voice was matter-of-fact, completely lacking in menace. She made no reply; he seemed to expect none, for he said almost immediately, in that same conversational tone:
 
 “It’s just as well that it all happened as it did. Nothing I ever told you has been disproved. I said that investigation had shown the machine to be here several years hence. Naturally, we could not examine every day or week of that time. This little episode accordingly escaped our notice, but did not change the situation.
 
@@ -10292,7 +10292,7 @@ She had a purpose. At first it was a tiny mindgrowth that she wouldn’t admit i
 
 It began with the developing realization that resistance was useless. Not that she believed in the rightness of the cause of Dr. Lell and of this race that called itself the Glorious, although his story of Earth against the planets had put the first doubt into her brain. As—she knew—he had intended it should.
 
-<a id="page380" />The whole affair was simpler than that. One woman had set herself against the men of the future—what a silly thing for one woman to do!
+<a id="page380"></a>The whole affair was simpler than that. One woman had set herself against the men of the future—what a silly thing for one woman to do!
 
 There remained Jack Garson!
 
@@ -10330,7 +10330,7 @@ good pay!
 .space
 No emotion came to the realization that here was another trap for men. In her brain, she had space only for impression.
 
-The impression was of a large square room, with a dozen men in it. <a id="page381" />Only three of the men were recruits; of the other nine, one was an American soldier dressed in the uniform of World War I. He sat at a desk pounding a typewriter. Over him leaned a Roman legionnaire of the time of Julius Cæsar, complete with toga and short sword. Beside the door, holding back the pressing throng of men, were two Greek soldiers of the time of Pericles.
+The impression was of a large square room, with a dozen men in it. <a id="page381"></a>Only three of the men were recruits; of the other nine, one was an American soldier dressed in the uniform of World War I. He sat at a desk pounding a typewriter. Over him leaned a Roman legionnaire of the time of Julius Cæsar, complete with toga and short sword. Beside the door, holding back the pressing throng of men, were two Greek soldiers of the time of Pericles.
 
 The men and the times they represented were unmistakable to her, who had taken four years of university Latin and Greek, and acted in plays of both periods in the original languages.
 
@@ -10352,7 +10352,7 @@ It was the rhythm of the words, and the colloquial gusto with which they were sp
 
 “Fight For Calonia”—an appeal to idealism! “Men wanted”—the most basic of all appeals, work for food, happiness, security. And now, the appeal variation was for returned soldiers—adventure—with pay!
 
-Diabolical! And yet so effective that they could even use men who had <a id="page382" />formerly been caught on the same brand of fly paper as recruiting officers—These men must be of the recalcitrant type, who fitted themselves willingly into the war machine of the Glorious One.
+Diabolical! And yet so effective that they could even use men who had <a id="page382"></a>formerly been caught on the same brand of fly paper as recruiting officers—These men must be of the recalcitrant type, who fitted themselves willingly into the war machine of the Glorious One.
 
 Traitors!
 
@@ -10380,7 +10380,7 @@ Impossible to return till she had calmed the burning, raging chaos that was in h
 
 After half an hour, the first flash of coherence came. In a drugstore, she bought a night bag and a few fill-ins to give it weight. A pair of small pliers, a pair of tweezers—in case the pliers were too large—and a small screwdriver completed her equipment. Then she went to a hotel.
 
-The pliers and the tweezers were all she needed. The little bulbous cap of the skeleton-type key yielded to the first hard pressure. Her trembling fingers completed the unscrewing—and she found herself staring at a <a id="page383" />tiny, glowing point, like a red-hot needle protruding from the very center of the tube that was the inside of the key.
+The pliers and the tweezers were all she needed. The little bulbous cap of the skeleton-type key yielded to the first hard pressure. Her trembling fingers completed the unscrewing—and she found herself staring at a <a id="page383"></a>tiny, glowing point, like a red-hot needle protruding from the very center of the tube that was the inside of the key.
 
 The needle vanished into an intricate design of spiderlike wires, all visible in the glow that shed from them—
 
@@ -10410,7 +10410,7 @@ Startled, she sat up. Did they count, perhaps, on their victims believing themse
 
 Her fingers shook as she picked up the dully gleaming key with its glowing, intricate interior. Incredible that they could have allowed so precious an instrument to pass so easily into the hands of an alien, when they must have known that the probability of discovery was not—improbable!
 
-An idea came; and, with it, abrupt calm. With suddenly steady fingers, she picked up the tweezers, caught the protruding glow point of the key <a id="page384" />between the metal jaws, and, making no attempt to pull or push, twisted screw-wise.
+An idea came; and, with it, abrupt calm. With suddenly steady fingers, she picked up the tweezers, caught the protruding glow point of the key <a id="page384"></a>between the metal jaws, and, making no attempt to pull or push, twisted screw-wise.
 
 There was a tiny, almost inaudible click. Her body twanged like a taut violin string, and she was falling—falling into dark, immeasurable distance.
 
@@ -10435,7 +10435,7 @@ The thing was fantastic. This whole damned business was a nightmare, and in a mi
 
 At first the sound was less than a whisper, a stealthy noise out of remoteness, that prodded with an odd insistence at Garson’s hearing. It quivered toward him in the blackness, edging out of inaudibility, a rasping presence that grew louder, louder—voices!
 
-<a id="page385" />It exploded into a monstrous existence, a billion voices clamoring at his brain, a massive blare that pressed at him, *pressed him!*
+<a id="page385"></a>It exploded into a monstrous existence, a billion voices clamoring at his brain, a massive blare that pressed at him, *pressed him!*
 
 Abruptly, the ferocity of the voices dimmed. They faded into distance, still insistent, somehow reluctant to leave, as if there was something still left unsaid.
 
@@ -10469,7 +10469,7 @@ He stood up slowly, wondering how an automaton, a depersonalized human being, sh
 
 Satisfaction came into the voice: “Well, you’re the last for me today. I’ll get you fellows to the front, and then—”
 
-“This way” led to a dispirited-looking group of men, about a hundred of them, who stood in two rows alongside a great, gloomy, dirty building. <a id="page386" />He walked stolidly to the end of the rear line, and for the first time realized how surprisingly straight the formation of men were holding their lines, in spite of their dulled appearance.
+“This way” led to a dispirited-looking group of men, about a hundred of them, who stood in two rows alongside a great, gloomy, dirty building. <a id="page386"></a>He walked stolidly to the end of the rear line, and for the first time realized how surprisingly straight the formation of men were holding their lines, in spite of their dulled appearance.
 
 “All right, all right,” bellowed the square-jawed young man. “Let’s get going. You’ve got some hard fighting ahead of you before this day and night are over—”
 
@@ -10493,7 +10493,7 @@ And the sooner he got out of the place, and delivered to the Planetarians the qu
 
 With a half shudder, with deliberate abruptness, he cut the thought. Damn it, he’d have to be careful. If one of the Glorious should happen to be around, and accidentally catch the free thought of what was supposed to be an automaton—next time there’d be no mistake.
 
-Tramp, tramp, tramp! The pavement echoed with the strange lifeless hollowness of a ghost city; and the tremendous thought came that he was here centuries, perhaps millenniums, into the future. What an awful <a id="page387" />realization to think that Norma, poor, persecuted, enslaved Norma, whose despairing face he had seen little more than an hour ago, was actually dead and buried in the dim ages of the long ago.
+Tramp, tramp, tramp! The pavement echoed with the strange lifeless hollowness of a ghost city; and the tremendous thought came that he was here centuries, perhaps millenniums, into the future. What an awful <a id="page387"></a>realization to think that Norma, poor, persecuted, enslaved Norma, whose despairing face he had seen little more than an hour ago, was actually dead and buried in the dim ages of the long ago.
 
 And yet she was alive. Those six hundred billion bodies per minute of hers were somewhere in space and time, alive because the great time energy followed its casual, cosmic course of endless repetition, because life was but an accident as purposeless as the immeasurable energy that plunged grandly on into the unknown night that must be—somewhere!
 
@@ -10513,7 +10513,7 @@ Against them, the Glorious had only destroyers, a host of darting, shining, torp
 
 Maneuver against maneuver! An intricate chess game—it was a game, an incredibly involved game whose purpose and method seemed to quiver just beyond the reach of his reason.
 
-Everything revolved around the battleships. In some way they must be protected from energy guns, because no attempt was made to use anything like that. Somehow, too, cannon must be useless against them. There was none in sight, no attempt to hurtle great gobs of metal either at the machines or—by the Planetarians at the more than a hundred troops like his <a id="page388" />own, who stood at stiff attention so close to the front, so bunched that a few superexplosive shells of the future would have smashed them all.
+Everything revolved around the battleships. In some way they must be protected from energy guns, because no attempt was made to use anything like that. Somehow, too, cannon must be useless against them. There was none in sight, no attempt to hurtle great gobs of metal either at the machines or—by the Planetarians at the more than a hundred troops like his <a id="page388"></a>own, who stood at stiff attention so close to the front, so bunched that a few superexplosive shells of the future would have smashed them all.
 
 Nothing but the battleships and the destroyers!
 
@@ -10531,7 +10531,7 @@ Sometimes the end came swiftly, sometimes it was delayed, but sooner or later th
 
 There were variations. Machines clashed with the enemy and died with their drivers; or darted with frantic aimlessness, out of control. Always, swift, metallic scavengers raced from both sides to capture the prize; and sometimes the Planetarians succeeded, sometimes the Glorious.
 
-<a id="page389" />Garson counted: one, two, three—less than four hundred men ahead of him—and the realization of how close his turn was brought the perspiration coldly to his face. Minutes! Damn it, *damn it,* he had to solve the rules of this battle, or go in there, without plan, without hope.
+<a id="page389"></a>Garson counted: one, two, three—less than four hundred men ahead of him—and the realization of how close his turn was brought the perspiration coldly to his face. Minutes! Damn it, *damn it,* he had to solve the rules of this battle, or go in there, without plan, without hope.
 
 Seven battleships, scores of destroyers to each battleship and all acting as one unit in one involved maneuver and—
 
@@ -10560,7 +10560,7 @@ The answer came instantly, coldly:
 
 “An intruder—on top of the primary time machine. Warning from, and to, Dr. Lell’s section. Tentacle 2731, go at once—destroy intruder. Action!”
 
-There were stunning immensities in those hard wisps of message and answering message, that echoed back along the dim corridors of her mind. The stupefying fact that she had effortlessly intercepted thought waves momentarily blotted out the immediacy of the greater fact that every chilling word of that death threat was meant for her. But then—
+There were stunning immensities in those hard wisps of message and answering message, that echoed back along the dim corridors of her mind. <a id="page390"></a>The stupefying fact that she had effortlessly intercepted thought waves momentarily blotted out the immediacy of the greater fact that every chilling word of that death threat was meant for her. But then—
 
 Before that colossal menace, even the knowledge of where she was came with a quiet unobtrusiveness, like a minor harmony in a clash of major discord. Her present location was only too obvious. Twisting the key the way she had, had sent her hurtling through time to the age of the Glorious, to the primary-time machine, where fantastic things called tentacles and observers guarded—
 
@@ -10588,7 +10588,7 @@ With a jar that shocked her brain, the thought disintegrated. She stared in blan
 
 “No!” It was her own desperate negation, product of pure devastating panic, product of newness, of a hideous, alien threat that wrecked on the instant all the bravery that had made her experiment with the key in the first place.
 
-Her mind spun like a dizzily spinning wheel, her body shrank from <a id="page391" />the sudden, abnormal fear that this—metal—would spray her with some incredible flame weapon before she could think, before she could turn or run, or even move!
+Her mind spun like a dizzily spinning wheel, her body shrank from <a id="page391"></a>the sudden, abnormal fear that this—metal—would spray her with some incredible flame weapon before she could think, before she could turn or run, or even move!
 
 Of all her pride and accumulated courage, there remained only enough to bring a spasm of shame at the words that burst senselessly from her lips:
 
@@ -10614,7 +10614,7 @@ The leaping thought sagged. One of a series of doors in the wall facing her open
 
 A minute passed; and that seemed an immense time. So much that the swift form of her thought had time to change, to harden. Fear faded like a dream; and then came returning awareness of that curious, wonderful sense of power.
 
-She stood up, and the way her legs trembled with the effort brought the <a id="page392" />automatic memory of the way she had regained her vision. She thought tensely, consciously:
+She stood up, and the way her legs trembled with the effort brought the <a id="page392"></a>automatic memory of the way she had regained her vision. She thought tensely, consciously:
 
 “No more physical weakness. Every muscle, every nerve, every organ of my body must function perfectly from now on and—”
 
@@ -10642,7 +10642,7 @@ The flame missed her right hand by inches, and soared on up to the ceiling; and 
 
 “As for the key”—there was laughter in the words—“you seem to have forgotten it is geared to the time machine. The Observer’s first act was to switch it back to 1944. Accordingly, I can promise you death—”
 
-<a id="page393" />Her brain remained calm; her body steady, unaffected. No blood surged to her head; there was the barest quickening of her heartbeat; her hands clenched with the tense knowledge that she must act faster, think faster—
+<a id="page393"></a>Her brain remained calm; her body steady, unaffected. No blood surged to her head; there was the barest quickening of her heartbeat; her hands clenched with the tense knowledge that she must act faster, think faster—
 
 If only Jack Garson were here, with his science, his swift, logical brain—
 
@@ -10669,7 +10669,7 @@ It wasn’t death that came then, but a blow so hard that she was sobbing bitter
 Blackness came—
 
 .space
-There was a memory in Garson of the night, and of the rushing machine that had carried him, the wonderful little metal thing that darted <a id="page394" />and twisted far to the left, as close to the red haze of the time-energy barrier as he dared to go—and not a machine had followed him. In seconds he was through the blazing gap, out of Delpa, safe from Dr. Lell—only something had struck at him then, a crushing blow—
+There was a memory in Garson of the night, and of the rushing machine that had carried him, the wonderful little metal thing that darted <a id="page394"></a>and twisted far to the left, as close to the red haze of the time-energy barrier as he dared to go—and not a machine had followed him. In seconds he was through the blazing gap, out of Delpa, safe from Dr. Lell—only something had struck at him then, a crushing blow—
 
 He came out of sleep without pain, and with no sense of urgency. Drowsily, he lay, parading before his mind the things that had happened; and the comfortable realization came that he must be safe or he wouldn’t be—like this!
 
@@ -10695,7 +10695,7 @@ The odd, mirthless smile of the other made Garson frown. His voice was almost sh
 
 “What’s the matter?”
 
-The stranger shook his head half pityingly: “I’ve been twenty-seven days in this stage, and I’ve never seen a Planetarian. As for telling anyone on the Planetarian side anything, I’ve already told you to expect bad news. I know you have a message to deliver. I even know from Dra Derrel what it is, but don’t ask me how he found out. All I can say is, you’ll have <a id="page395" />to forget about delivering any message to anyone. Incidentally, my name is Mairphy—Edard Mairphy.”
+The stranger shook his head half pityingly: “I’ve been twenty-seven days in this stage, and I’ve never seen a Planetarian. As for telling anyone on the Planetarian side anything, I’ve already told you to expect bad news. I know you have a message to deliver. I even know from Dra Derrel what it is, but don’t ask me how he found out. All I can say is, you’ll have <a id="page395"></a>to forget about delivering any message to anyone. Incidentally, my name is Mairphy—Edard Mairphy.”
 
 Garson lay quite still. For the moment he wasn’t interested in names or the mystery of how they knew his message. There was a vague thrill of worry in the back of his mind. Every word this gentle-faced, gentle-voiced young man had spoken was packed with dark, tremendous implications.
 
@@ -10729,7 +10729,7 @@ At first, the very idea was incredibly shocking. Pain pulsed in his temples from
 
 “How long will it take to get to Venus?”
 
-<a id="page396" />“Ten days, I believe!”
+<a id="page396"></a>“Ten days, I believe!”
 
 Very cautiously, Garson allowed the figures to penetrate. Hope surged through him. It wasn’t so bad as his first despairing thought had pictured it. Ten days to get there, ten days to persuade someone to let a Planetarian have a glimpse of his mind, ten days to get back to Earth.
 
@@ -10751,7 +10751,7 @@ Venus! He let the word roll around in his mind, and it was like rich, intellectu
 
 Venus—For ages the dreams of men had reached longingly into the skies, immeasurably fascinated by the mind-staggering fact of other worlds as vast as their own; continents, seas, rivers, treasure beyond estimate.
 
-And now for him there was to be glittering reality. Before that fact, other urgencies faded. Norma must be rescued, of course; the strange message delivered; but if it was to be his destiny to remain in this world till the end of war, then he could ask nothing more of those years than this <a id="page397" />glowing sense of adventure, this shining opportunity to learn and see and know in a scientist’s heaven.
+And now for him there was to be glittering reality. Before that fact, other urgencies faded. Norma must be rescued, of course; the strange message delivered; but if it was to be his destiny to remain in this world till the end of war, then he could ask nothing more of those years than this <a id="page397"></a>glowing sense of adventure, this shining opportunity to learn and see and know in a scientist’s heaven.
 
 He grew aware that Mairphy was speaking: “You know”—the young man’s voice was thoughtful—“it’s just possible that it might be a good idea if you did try to see the captain. I’ll have to speak to Derrel before any further action is taken and—”
 
@@ -10779,7 +10779,7 @@ Mairphy finished with a bleak smile: “That includes you and every person in th
 
 His mind felt a swollen, painful thing with the questions that quivered there: skeptics—tentacles—mutiny—Good heavens!
 
-<a id="page398" />It was not until after Mairphy’s power-driven wheel chair had vanished through the door that had swallowed the men that he realized how weary he was. He lay down on the bed, and there didn’t seem to be a drop of emotion in him. He was thinking, a slow, flat, gray thought, of the part of the message that had come to him in the depersonalizing machine, the solemn admonishment: “—Take no unnecessary risks—*stay alive!*”
+<a id="page398"></a>It was not until after Mairphy’s power-driven wheel chair had vanished through the door that had swallowed the men that he realized how weary he was. He lay down on the bed, and there didn’t seem to be a drop of emotion in him. He was thinking, a slow, flat, gray thought, of the part of the message that had come to him in the depersonalizing machine, the solemn admonishment: “—Take no unnecessary risks—*stay alive!*”
 
 What a chance!
 
@@ -10812,7 +10812,7 @@ The explanation, of course, was that an intelligence and ability as great as the
 
 Derrel!
 
-<a id="page399" />The whole thing was strangely, breathlessly exciting, a glittering facet of the full, violent aliveness of the life that had raged over the Earth through the ages; here were men come full grown out of their own times, loving life, yet by their casual, desperate attempt at mutiny proving that they were not remotely afraid of death.
+<a id="page399"></a>The whole thing was strangely, breathlessly exciting, a glittering facet of the full, violent aliveness of the life that had raged over the Earth through the ages; here were men come full grown out of their own times, loving life, yet by their casual, desperate attempt at mutiny proving that they were not remotely afraid of death.
 
 One man was the responsible, the activating force and—
 
@@ -10838,7 +10838,7 @@ Their eyes met, his own hard with thought, Derrel’s at first expressionless, t
 
 Garson was startled to hear himself say: “Why, yes, what is it you wish?”
 
-The answer was cool and tremendous: “You have received a warning message, but you need look no further for its source. I am Dra Derrel of the Wizard race of Lin. My people are fighting under great difficulties <a id="page400" />to save a universe threatened by a war whose weapons are based on the time energy itself.”
+The answer was cool and tremendous: “You have received a warning message, but you need look no further for its source. I am Dra Derrel of the Wizard race of Lin. My people are fighting under great difficulties <a id="page400"></a>to save a universe threatened by a war whose weapons are based on the time energy itself.”
 
 “Just a minute!” Garson’s voice was harsh in his own ears. “Are you trying to tell me you . . . your people sent that message?”
 
@@ -10866,7 +10866,7 @@ He stopped because the long-faced man was smiling in twisted fashion. “And now
 
 Derrel took up the words steadily: “In its place is a man who failed to take over a spaceship, and now faces a sordid death himself.”
 
-Garson parted his lips to speak, then closed them again, puzzled. There <a id="page401" />was nothing so far but honesty almost excessive. Still—confession was far from being satisfactory explanation.
+Garson parted his lips to speak, then closed them again, puzzled. There <a id="page401"></a>was nothing so far but honesty almost excessive. Still—confession was far from being satisfactory explanation.
 
 Derrel’s voice, rich with the first hint of passion the man had shown, beat at him: “Are you sure it was such a great failure? One man manipulating strangers who had no reason to fight—many of them invalids—and winning a partial success against the highly trained crew of a completely mechanized space cruiser, a crew supported by no less than four tentacles of the omniscient Observer.”
 
@@ -10884,7 +10884,7 @@ It was his turn to fall silent. With startled gaze, he watched the tall, gawky f
 
 As Garson came up, the wall slid free; and Derrel, half lowered, half dropped it to the floor. In the hollow space revealed, wires gleamed; and a silver, shining glow point showed. Unhesitatingly, Derrel grasped at the white-hot-looking thing, and jerked. There was a faint flash of fire; and when his hand came away the glow was gone.
 
-Derrel stared at Garson grimly: “Those seeming wires are not wires at all, but a pure energy web, an electron mold that, over a period of about an hour, can mold a weapon where nothing existed before. Tentacles <a id="page402" />can focus that type of mold anywhere; and the mold itself is indestructible, but up to a certain stage the molded thing can be destroyed.”
+Derrel stared at Garson grimly: “Those seeming wires are not wires at all, but a pure energy web, an electron mold that, over a period of about an hour, can mold a weapon where nothing existed before. Tentacles <a id="page402"></a>can focus that type of mold anywhere; and the mold itself is indestructible, but up to a certain stage the molded thing can be destroyed.”
 
 Garson braced himself instinctively, as the other faced him squarely. Derrel said:
 
@@ -10906,7 +10906,7 @@ Doubt! His brain was a dark opaque mass flecked with the moving lights of though
 
 With so much at stake, he must find out more about the so-called Wizard of Lin. It would be utterly ridiculous to make some move against the Planetarians, the hope of this war, on the glib say-so of—anyone! But what to do? Where to find out?
 
-The urgent minutes fled. There was the black, incredible vista of space—but no answers offered there. There was lying in bed and staring at the gray ceiling; that was worse. Finally, there was the discovery of the library in a room adjoining the long dormitory; and that held such an <a id="page403" />immense promise that, for a brief hour, even the sense of urgency faded out of him.
+The urgent minutes fled. There was the black, incredible vista of space—but no answers offered there. There was lying in bed and staring at the gray ceiling; that was worse. Finally, there was the discovery of the library in a room adjoining the long dormitory; and that held such an <a id="page403"></a>immense promise that, for a brief hour, even the sense of urgency faded out of him.
 
 Only gradually did awareness come that the books were a carefully selected collection. At any other time, every word of every page would have held him in thrall, but not now. For a while, with grim good humor, he examined volume after volume to verify his discovery. At last, weary with frustration, he returned to his bed—and saw that Mairphy was awake.
 
@@ -10930,7 +10930,7 @@ Mairphy laughed mirthlessly: “We’re the skeptics who, in a general way, know
 
 Garson couldn’t help it. The shock was physical rather than mental. He hadn’t, somehow, thought of it when Derrel talked of the Wizards of Lin, but now—His nerves shivered from that casual, stunning array of words. He said finally, shakily:
 
-<a id="page404" />“Don’t mind me. It’s those damned dates you’ve been handing out. I suppose it’s really silly to think of time as being a past and a future. It’s all there, spread out, six hundred billion earths and universes created every minute.”
+<a id="page404"></a>“Don’t mind me. It’s those damned dates you’ve been handing out. I suppose it’s really silly to think of time as being a past and a future. It’s all there, spread out, six hundred billion earths and universes created every minute.”
 
 He drew a deep breath. Damn it, he’d stalled long enough. Any minute, Derrel would be coming back and—
 
@@ -10956,7 +10956,7 @@ He felt the weight of other gazes on him, as he shrugged and said:
 
 “All this offers little hope for me. History records that we won this ship. But I have still to confront the captain; and history is silent as to whether I lived or died—Frankly, I consider the message that I received in the Glorious depersonalizing machine more important than ever, and accordingly my life is of more importance than that of anyone else on this ship.
 
-<a id="page405" />“I repeat, our only certainty is that Derrel escaped with the spaceship. Who else lived, we don’t know. Derrel—”
+<a id="page405"></a>“I repeat, our only certainty is that Derrel escaped with the spaceship. Who else lived, we don’t know. Derrel—”
 
 “Yes!” said the calm voice of Derrel behind him. “Yes, Professor Garson.”
 
@@ -10982,7 +10982,7 @@ Garson smiled grimly. The little speech Derrel had just given to the men was a s
 
 He saw that Derrel was staring at him, and he said:
 
-“You know what’s in my mind. Perhaps you can give me some of that <a id="page406" />easy encouragement you dispense. But, remember, it’s got to be based on logic. That includes convincing me that, if I go to the captain, it is to your self-interest to set me down near a Planetarian stronghold, and that furthermore—”
+“You know what’s in my mind. Perhaps you can give me some of that <a id="page406"></a>easy encouragement you dispense. But, remember, it’s got to be based on logic. That includes convincing me that, if I go to the captain, it is to your self-interest to set me down near a Planetarian stronghold, and that furthermore—”
 
 The words, all the air in his lungs, hissed out of his body. There was a hideous sense of pressure. He was jerked off his feet; and he had the flashing, incomprehending vision of two beds passing by beneath him. Then he was falling.
 
@@ -11008,7 +11008,7 @@ He said: “Give me five minutes to think it over. You believe, I can see, that 
 
 Derrel nodded: “Both your conscious and subconscious minds are beginning to accept the idea.”
 
-<a id="page407" />There was utterly no premonition in him of the fantastic thing that was going to happen. He thought, a gray, cold thought:
+<a id="page407"></a>There was utterly no premonition in him of the fantastic thing that was going to happen. He thought, a gray, cold thought:
 
 So he was going! In five minutes.
 
@@ -11036,7 +11036,7 @@ The Wizard man’s eyes were closed, his body rigid. He said, half to Garson, ha
 
 There was a tense silence; then a steel-hard voice literally spat into the room: “Yes!”
 
-<a id="page408" />Derrel said: “We have an important communication to make. Professor Garson, one of the men who was unconscious when—”
+<a id="page408"></a>Derrel said: “We have an important communication to make. Professor Garson, one of the men who was unconscious when—”
 
 “I know whom you mean!” interrupted that curt voice. “For God’s sake, get on with your communication!”
 
@@ -11066,7 +11066,7 @@ Derrel, steely-eyed and cold-voiced, said to Garson: “I want to point out one 
 
 To Garson, to whom logic was the great prime mover, that thought had already come. Besides, his mind had been made up for five minutes.
 
-The second corridor was empty, too; and that strained his tightening <a id="page409" />nerves to the breaking point. Garson paused stiffly, and wiped the thin line of perspiration from his brow.
+The second corridor was empty, too; and that strained his tightening <a id="page409"></a>nerves to the breaking point. Garson paused stiffly, and wiped the thin line of perspiration from his brow.
 
 And still there was no premonition in him of the incredible ending that was coming—for him; nothing but the deadly actuality of his penetration into the depths of a ship that seemed of endless length, and grew vaster with each step that he took.
 
@@ -11094,7 +11094,7 @@ His fury faded into vast surprise, as he stared at the captain. His first impres
 
 When he had finished, the commander turned has hard face to the tentacle: “Well?” he said.
 
-The tentacle’s voice came instantly, coldly: “The Observer recalls to your memory its earlier analysis of this entire situation: The destruction of Tentacles 1601, 2 and 3 and the neutralization of electron molds <a id="page410" />could only have been accomplished with the assistance of a mind reader. Accordingly, unknown to us, a mind reader was aboard.
+The tentacle’s voice came instantly, coldly: “The Observer recalls to your memory its earlier analysis of this entire situation: The destruction of Tentacles 1601, 2 and 3 and the neutralization of electron molds <a id="page410"></a>could only have been accomplished with the assistance of a mind reader. Accordingly, unknown to us, a mind reader was aboard.
 
 “Four races in history solved the secret of the training essential to mental telepathy. Of these, only the Wizards of Lin possessed surpassing mechanical ability—”
 
@@ -11118,7 +11118,7 @@ Strangely, there was a moment of silence.
 
 “Furthermore, even if it was true, the message you received was stupid, because no known power or military knowledge could force the surrender of Delpa one minute sooner. It is impossible to neutralize a time-energy barrier at more than one point at one time without destroying the neutralizing machine. Consequently, the attack can only be made at one point; the military maneuver being used is the ultimate development of dimensional warfare in a given area of space. And so—”
 
-The words scarcely penetrated, though all the sense strained through, <a id="page411" />somehow. His mind was like an enormous weight, dragging at one thought, one hope. He said, fighting for calmness now:
+The words scarcely penetrated, though all the sense strained through, <a id="page411"></a>somehow. His mind was like an enormous weight, dragging at one thought, one hope. He said, fighting for calmness now:
 
 “Commander, by your manner to this tentacle and its master, I can see that you have long ago ceased to follow its conclusions literally. Why: because it’s inhuman; the Observer is a great reservoir of facts that can be co-ordinated on any subject, *but it is limited by the facts it knows.* It’s a machine, and, while it may be logical to destroy me before you leave the ship, you know and I know that it is neither necessary nor just, and what is overwhelmingly more important, it can do no harm to hold me prisoner, and make arrangements for a Planetarian to examine the origin of the message that came to me.”
 
@@ -11144,7 +11144,7 @@ Time must have passed; for slow thought was in him; and the night remained.
 
 No, not night. He could realize that now, for there was time to realize. It was not night; it was—emptiness. Nothingness!
 
-Briefly, the scientist part of his brain grasped at the idea; the possibility of exploring, of examining this nonspace. But there was nothing to <a id="page412" />examine, nothing in him to examine *with*, no senses that could record or comprehend—nothingness!
+Briefly, the scientist part of his brain grasped at the idea; the possibility of exploring, of examining this nonspace. But there was nothing to <a id="page412"></a>examine, nothing in him to examine *with*, no senses that could record or comprehend—nothingness!
 
 Dismay came, a black tidal wave that surged in wild confusion through his being; his brain shrank from the sheer, terrible strain of impression. But, somehow, time passed; the flood of despair streamed out of him. There remained *nothingness!*
 
@@ -11172,7 +11172,7 @@ With a start, he realized that the Observer’s voice had been speaking for some
 
 He waited, for there was nothing to think about—at least not at first. Memory came finally that the spaceship had been pulled a million miles a second by the mysterious seventeenth manipulation of time and space; only Derrel had distinctly described it as a repercussion from several years in the future. Now, the Observer talked as if it had happened four weeks ago. Funny!
 
-<a id="page413" />“Nothing funny about it!” said a fourth voice, a voice so finely pitched, so directed into the stream of his thought that he wondered briefly, blankly, whether he had thought the words, or spoken them himself; then:
+<a id="page413"></a>“Nothing funny about it!” said a fourth voice, a voice so finely pitched, so directed into the stream of his thought that he wondered briefly, blankly, whether he had thought the words, or spoken them himself; then:
 
 “Professor Garson, you are identified. The voice you are hearing is that of a Planetarian who can read your mind.”
 
@@ -11190,7 +11190,7 @@ He waited, for there was nothing to think about—at least not at first. Memory 
 
 “Wait!” Garson thought urgently. “The great time-energy barrier! It should be completed about now!”
 
-“In two weeks at most,” came the cool reply. “We received your story, all right, and transmitted the startling extent of the danger to the Glorious. In their pride and awful determination, they see it merely as a threat to <a id="page414" />make us surrender—or else! To us, however, the rigidly controlled world they envision means another form of death—a worse form. No blackmail will make us yield, and we have the knowledge that people of the future sent the warning. Therefore—we won!”
+“In two weeks at most,” came the cool reply. “We received your story, all right, and transmitted the startling extent of the danger to the Glorious. In their pride and awful determination, they see it merely as a threat to <a id="page414"></a>make us surrender—or else! To us, however, the rigidly controlled world they envision means another form of death—a worse form. No blackmail will make us yield, and we have the knowledge that people of the future sent the warning. Therefore—we won!”
 
 There was no time to think that over carefully. Garson projected his next question hurriedly: “Suppose they’re not of the future, not of this seventeenth, or is it eighteenth, solar system? What will happen to me if this solar system explodes out of existence?”
 
@@ -11217,7 +11217,7 @@ She thought drearily: If only she had gone to a window instead of projecting her
 
 She must get to the breakfast-nook window that overlooked the roof.
 
-<a id="page415" />She stood at the window, weary with pain, vaguely startled by the swift reaction to her thought. Hope came violently, and the thought that she had been briefly crushed by the hard reality of the wall revived—“Pain—No pain can touch me—”
+<a id="page415"></a>She stood at the window, weary with pain, vaguely startled by the swift reaction to her thought. Hope came violently, and the thought that she had been briefly crushed by the hard reality of the wall revived—“Pain—No pain can touch me—”
 
 Behind her, footsteps and other—stranger—sounds crashed on the stairway; behind her, the outer door blinked into ravenous flame; ahead—was the dark, lonely night.
 
@@ -11243,7 +11243,7 @@ In the taxi, her mind reverted briefly in astounded thought: That mouse of a man
 
 Will! She must use her will. No tentacle can come within—within—She’d have to be practical. How far had they retreated from her power—half a mile? No tentacle can come within half a mile of this car—
 
-Eagerly, she stared out of the rear window, and her eyes widened as she saw they were a hundred yards away and coming closer. *What was wrong?* In brief, shrinking expectation she waited for the devastating fire <a id="page416" />of third-order energies; and when it did not come, she thought: This car, it must be made to go faster!
+Eagerly, she stared out of the rear window, and her eyes widened as she saw they were a hundred yards away and coming closer. *What was wrong?* In brief, shrinking expectation she waited for the devastating fire <a id="page416"></a>of third-order energies; and when it did not come, she thought: This car, it must be made to go faster!
 
 There were other cars ahead, and some passing, but altogether not many. There was room for terrible speeds if she had courage, didn’t lose control and if the power would work.
 
@@ -11267,7 +11267,7 @@ She watched the tentacles floating toward her through the trees, catching little
 
 Was this real? Was it possible that these living, miasmaticlike emanations from the most dreadful nightmare conceivable were actually surrounding her, and that in all this great world of 1944 there was no one, no weapon, no combination of air, land and sea forces, nothing that could offer her even a husk of protection?
 
-In a sudden, wild exasperation, she thrust her power at the nearest glint—and laughed a curt, futile laugh when the thing did not even quiver. So far as the tentacles were concerned, her power had been <a id="page417" />nullified. The implications were ultimate: when Dr. Lell arrived, he would bring swift death with him, unless—
+In a sudden, wild exasperation, she thrust her power at the nearest glint—and laughed a curt, futile laugh when the thing did not even quiver. So far as the tentacles were concerned, her power had been <a id="page417"></a>nullified. The implications were ultimate: when Dr. Lell arrived, he would bring swift death with him, unless—
 
 She scrambled down the steep bank to the dark edge of the sullen river; and the intellectual mood that had brought her here to this park where once she had wanted death filled her being. She stood taut, striving for a return of the emotion, for the thought of it was not enough.
 
@@ -11293,7 +11293,7 @@ The thing stirred and became a man. Garson said in a voice that sounded hesitant
 
 “You and I are being used by the mysterious universe manipulators because, according to their history, we *were* used. They would not have allowed us to get into such desperate straits if they could come to us physically, and yet it is obvious that everything will fail for them, for us, unless they can make some direct physical contact and show us how to use the vast power you have been endowed with.
 
-“They must be able to come only through some outside force; and only yours exists in our lives. Therefore, call them, call them in any <a id="page418" />words, for they must need only the slightest assistance. Call them, and afterward we can talk and plan and hope.”
+“They must be able to come only through some outside force; and only yours exists in our lives. Therefore, call them, call them in any <a id="page418"></a>words, for they must need only the slightest assistance. Call them, and afterward we can talk and plan and hope.”
 
 Thought began to come to her, and questions, all the questions that had ever puzzled her: Why had Dr. Lell kept repeating that she had made no trouble, according to the Glorious historical record of her, when trouble was all she had ever given? Why had she been able to defeat the first tentacle, and yet now her power that had called *the* man from some remote time was futile against them? And where was Dr. Lell?
 
@@ -11309,7 +11309,7 @@ It was Jack Garson’s fingers, strong and unflinching, grasping her, and his ha
 
 “Your analysis was right, Professor Garson, as far as it went. The reason we cannot use so much as a single time machine from our age is that our whole period will be in a state of abnormal unbalance for hundreds of thousands of years; even the tiniest misuse of energy could cause unforeseeable changes in the fabric of time energy, which is so utterly indifferent to the fate of men. Our method could only be the indirect and partially successful one of isolating the explosion on one of eighteen solar systems, and drawing all the others together to withstand the shock. This was not so difficult as it sounds, for time yields easily to simple pressures.
 
-“Miss Matheson, the reason the tentacles could trail you is that you were being subjected to psychological terrors. The tentacles that have been following you through the night were not real but third-order light projections of tentacles, designed to keep you occupied till Dr. Lell could bring his destroyer machines to bear. Actually, you have escaped all their designs. How? I have said time yields easily to proper pressures. Such a pressure existed as you stood by the river’s edge trying to recall the black mood of suicide. It was easier for you who have power to slip through <a id="page419" />time to that period nearly four years ago than for you to recapture an unwanted lust for self-inflicted death.”
+“Miss Matheson, the reason the tentacles could trail you is that you were being subjected to psychological terrors. The tentacles that have been following you through the night were not real but third-order light projections of tentacles, designed to keep you occupied till Dr. Lell could bring his destroyer machines to bear. Actually, you have escaped all their designs. How? I have said time yields easily to proper pressures. Such a pressure existed as you stood by the river’s edge trying to recall the black mood of suicide. It was easier for you who have power to slip through <a id="page419"></a>time to that period nearly four years ago than for you to recapture an unwanted lust for self-inflicted death.”
 
 “Good heavens!” Garson gasped. “Are you trying to tell us that this is the night of 1941, and that a few minutes from now Dr. Lell will come along and hire a desperate girl sitting on a park bench to be a front for a fake Calonian recruiting station?”
 
@@ -11342,7 +11342,7 @@ The odd part of it was that, in spite of all the words that had been spoken, the
 
 a_stone_and_a_spear
 
-# <a id="page420" />A STONE AND A SPEAR
+# <a id="page420"></a>A STONE AND A SPEAR
 
 .author
 <span class="smallcaps">Raymond F. Jones</span>
@@ -11376,7 +11376,7 @@ Louise’s smile grew tight and thin. “Don’t any of you ever think of anythi
 
 “It still seems strange that he abandoned his whole career. The world’s foremost biochemist giving up the laboratory for a *truck farm!*” Louise glanced down at the lunch basket between them. In it were tomatoes that Dr. Hamon Dell had sent along with his invitation to visit him.
 
-For nearly a year Dr. Dell had been sending packages of choice fruit <a id="page421" />and vegetables to his former colleagues, not only at the biological warfare center at Camp Detrick but at the universities and other research centers throughout the country.
+For nearly a year Dr. Dell had been sending packages of choice fruit <a id="page421"></a>and vegetables to his former colleagues, not only at the biological warfare center at Camp Detrick but at the universities and other research centers throughout the country.
 
 “I wish we knew exactly why he asked us to come out,” said Louise.
 
@@ -11416,7 +11416,7 @@ Louise stepped out when the tires ceased crunching on the gravel lane. She scann
 
 Curt followed. The song of birds, which had been so noticeable before, seemed strangely muted. The land itself was an alien, faintly greenish hue, a color repulsive to more than just the eyes.
 
-“It must be something in this particular soil,” said Curt, “something that <a id="page422" />gives it that color and produces such wonderful crops. I’ll have to remember to ask Dell about it.”
+“It must be something in this particular soil,” said Curt, “something that <a id="page422"></a>gives it that color and produces such wonderful crops. I’ll have to remember to ask Dell about it.”
 
 “You want Dr. Dell?”
 
@@ -11452,7 +11452,7 @@ A heavy step sounded abruptly and Dell’s shaggy head appeared from around the 
 
 “Curt, my boy! And Louise! I thought you weren’t going to show up at all.”
 
-<a id="page423" />Curt’s hand was almost lost in Dell’s enormous grip, but it wasn’t because of that that his grip was passive. It was his shocked reaction to Dell’s haggard appearance. The fierce eyes looked merely old and tired now. The ageless, leathery hide of Dell’s face seemed to have collapsed before some overpowering decay, its bronze smoothness shattered by deep lines that were like tool marks of pain.
+<a id="page423"></a>Curt’s hand was almost lost in Dell’s enormous grip, but it wasn’t because of that that his grip was passive. It was his shocked reaction to Dell’s haggard appearance. The fierce eyes looked merely old and tired now. The ageless, leathery hide of Dell’s face seemed to have collapsed before some overpowering decay, its bronze smoothness shattered by deep lines that were like tool marks of pain.
 
 Curt spoke in a subdued voice. “It’s hard to get away from Detrick. Always one more experiment to try—”
 
@@ -11486,7 +11486,7 @@ When she was gone, there was a moment’s silence. The logs crackled with shocki
 
 “They want me to produce even deadlier toxins than those I gave them,” Dell said viciously. “They want some that can kill ten million people in four minutes instead of only one million—”
 
-<a id="page424" />“Any man would go insane if he looked at it that way. It would be the same as gun-makers being tormented by the vision of torn men destroyed by their bullets, the sorrowing families—”
+<a id="page424"></a>“Any man would go insane if he looked at it that way. It would be the same as gun-makers being tormented by the vision of torn men destroyed by their bullets, the sorrowing families—”
 
 “And why shouldn’t the gunmakers be tormented?” Dell’s voice was low with controlled hate. “They are men like you and me who give the war-makers new tools for their trade.”
 
@@ -11510,7 +11510,7 @@ Dell shook his head. “That’s a blind hope. The action of D. triconus is like
 
 For an instant it seemed to Curt that a flicker of humor touched the corners of Dell’s mouth. Then the lines tightened down again.
 
-“Exactly,” he said. “You reach for a rock and beat his brains in. You <a id="page425" />don’t wipe human life off the face of the Earth in order to reach that enemy. I asked you to come down here to help me break this circle of which I spoke. There has to be someone here—after I’m gone—”
+“Exactly,” he said. “You reach for a rock and beat his brains in. You <a id="page425"></a>don’t wipe human life off the face of the Earth in order to reach that enemy. I asked you to come down here to help me break this circle of which I spoke. There has to be someone here—after I’m gone—”
 
 Dell’s eyes shifted to the depths of shadows beyond the firelight and remained fixed on unseen images.
 
@@ -11534,7 +11534,7 @@ Dell’s eyes shifted to the depths of shadows beyond the firelight and remained
 
 “Nothing—nothing, my boy. Some minor trouble I’ve had lately. It will pass in a moment.”
 
-With effort, he went on. “I wanted to say that already you have come to think of science being divided into armored camps by the artificial boundaries of the politicians. Has it been so long ago that it was not even <a id="page426" />in your lifetime, when scientists regarded themselves as one international brotherhood?”
+With effort, he went on. “I wanted to say that already you have come to think of science being divided into armored camps by the artificial boundaries of the politicians. Has it been so long ago that it was not even <a id="page426"></a>in your lifetime, when scientists regarded themselves as one international brotherhood?”
 
 “I can’t quarrel with your ideals,” said Curt softly. “But national boundary lines do, actually, divide the scientists of the world into armed camps.”
 
@@ -11570,7 +11570,7 @@ It seemed to Curt that he had slept only minutes before he was roused by sounds 
 
 “I thought I heard something. There it is again!”
 
-<a id="page427" />“It sounds like someone in pain. It must be Dell!”
+<a id="page427"></a>“It sounds like someone in pain. It must be Dell!”
 
 Curt leaped from the bed and wrestled into his bathrobe. As he hurried toward Dell’s room, there was another deep groan that ended in a shuddering sob of unbearable agony.
 
@@ -11604,7 +11604,7 @@ The wheels spun gravel as he started the car and whipped it out of the driveway.
 
 No traffic flowed past him in either direction. There were no buildings showing lights. Overwhelming desolation seemed to possess the countryside and seep into his soul. It seemed impossible that this lay close to the other highway with which he was familiar.
 
-He strained his eyes into the darkness for signs of an all-night gas station or store from which he could phone. Finally, he resigned himself <a id="page428" />to going all the way to Towson. At that moment he glimpsed a spark of light far ahead.
+He strained his eyes into the darkness for signs of an all-night gas station or store from which he could phone. Finally, he resigned himself <a id="page428"></a>to going all the way to Towson. At that moment he glimpsed a spark of light far ahead.
 
 Encouraged, Curt stepped on the gas. In less than ten minutes he was at the spot. He braked the car to a stop, and surveyed the building as he got out. It seemed more like a power substation than anything else. But there should be a telephone, at least.
 
@@ -11640,7 +11640,7 @@ The entire montage of skull faces turned upon Curt. He heard a sharp collective 
 
 “This is Curtis Johnson,” said Brown. “He got lost looking for a doctor for Dell.”
 
-A mummylike figure rose from a seat before the instrument. “Your <a id="page429" />coming is tremendously unfortunate, but for the moment we can do nothing about it. Sit here beside me. My name is Tarron Sark.”
+A mummylike figure rose from a seat before the instrument. “Your <a id="page429"></a>coming is tremendously unfortunate, but for the moment we can do nothing about it. Sit here beside me. My name is Tarron Sark.”
 
 The man indicated a chair.
 
@@ -11680,7 +11680,7 @@ One said, “Well, that’s the end of Dell. We’ll soon know now if we’re on
 
 “What will we do with him?” Brown asked abruptly.
 
-<a id="page430" />“If Dell is dead, you murdered him!” Curt shouted.
+<a id="page430"></a>“If Dell is dead, you murdered him!” Curt shouted.
 
 A rising personal fear grew within him. They could not release him now, even though his story would make no sense to anybody. But they had somehow killed Dell, or thought they had, and they wouldn’t hesitate to kill Curt. He thought of Louise in the great house with the corpse of Haman Dell—if, of course, he was actually dead. But that was nonsense.
 
@@ -11714,7 +11714,7 @@ Curt recoiled at the sudden venom in Sark’s voice. “The *future?*” That wa
 
 Curt’s throat was dry with panic. Irrelevantly, he recalled the pain-fired eyes of Dell and the dying scientist’s words: “The responsibility for the coming destruction of civilization lies at the doors of the scientist mercenaries—”
 
-“Some of us *did* manage to survive,” said Sark, glaring at the scene of gaunt rubble. Curt could see the veins pounding beneath the thin flesh <a id="page431" />of his forehead. “We lived for twenty years with the dream of rebuilding a world, the same dream that has followed all wars. But at last we knew that the dream was truly vain this time. We survivors lived in hermetically sealed caverns, trying to exist and recover our lost science and technology.
+“Some of us *did* manage to survive,” said Sark, glaring at the scene of gaunt rubble. Curt could see the veins pounding beneath the thin flesh <a id="page431"></a>of his forehead. “We lived for twenty years with the dream of rebuilding a world, the same dream that has followed all wars. But at last we knew that the dream was truly vain this time. We survivors lived in hermetically sealed caverns, trying to exist and recover our lost science and technology.
 
 “We could not emerge into the Earth’s atmosphere. Its pollution with virulent aerosols would persist for another hundred years. We could not bear a new race out of these famished and rickety bodies of ours. Unless Man was to vanish completely from the face of the Earth, we had only a single hope. That hope was to prevent the destruction from ever occurring!”
 
@@ -11734,7 +11734,7 @@ It was an ungraspable answer, but it had to be argued against because of its con
 
 “Talk sense!” Curt said angrily.
 
-“A politician, as we have come to define him, is simply one willing to sacrifice the common good for his own ends. It is a highly infectious disease in a day when altruism is taken for cowardice or mere stupidity. No, we have not mistaken our goal, Dr. Johnson. We cannot hasten the <a id="page432" />maturity of the race. We can only hope to take the matches away so the children cannot burn the house down. Whatever you doubt, do not doubt that we are from the future or that we caused Dell’s death. He is only one of many.”
+“A politician, as we have come to define him, is simply one willing to sacrifice the common good for his own ends. It is a highly infectious disease in a day when altruism is taken for cowardice or mere stupidity. No, we have not mistaken our goal, Dr. Johnson. We cannot hasten the <a id="page432"></a>maturity of the race. We can only hope to take the matches away so the children cannot burn the house down. Whatever you doubt, do not doubt that we are from the future or that we caused Dell’s death. He is only one of many.”
 
 Curt slumped. “I did doubt it. I still do, yet not with conviction. Why?”
 
@@ -11764,7 +11764,7 @@ Curt slumped. “I did doubt it. I still do, yet not with conviction. Why?”
 
 “Look at this and see if you still think so.” Sark led the way to a small instrument and pointed to the eyepiece of it. “Look in there.”
 
-<a id="page433" />Curt bent over. Light sprang up at Sark’s touch of a switch. Then a scene began to move before Curt’s eyes.
+<a id="page433"></a>Curt bent over. Light sprang up at Sark’s touch of a switch. Then a scene began to move before Curt’s eyes.
 
 “Dell!” he exclaimed.
 
@@ -11798,7 +11798,7 @@ Sark shrugged. “There are drugs that do wonderful and terrible things to men�
 
 Curt’s horror turned to stubborn disbelief. “America wouldn’t use such methods,” he said flatly.
 
-<a id="page434" />“Today? No,” agreed Sark. “But when a country is committed to inhuman warfare—even though the goal may be honorable—where is the line to stop at? Each brutality prepares the way for the next. Even concentration camps and extermination centers become logical necessities. You have heard your opponents say that the end justifies the means. You have seen for yourself—the means become the end.”
+<a id="page434"></a>“Today? No,” agreed Sark. “But when a country is committed to inhuman warfare—even though the goal may be honorable—where is the line to stop at? Each brutality prepares the way for the next. Even concentration camps and extermination centers become logical necessities. You have heard your opponents say that the end justifies the means. You have seen for yourself—the means become the end.”
 
 “But Dell could have escaped,” Curt protested. “You could have helped him to your own time or another. He was still valuable. He needn’t have died!”
 
@@ -11822,7 +11822,7 @@ The vengeance in Sark’s voice was almost tangible. Involuntarily Curt retreate
 
 Sark’s face grew hard and bitter in the half light of the room.
 
-<a id="page435" />“Was,” he corrected. “Or might have been. There are no nationalities where there are no nations, no political parties where there are only hunger and death. The crime of the future is not any person’s or country’s. It is the whole of humanity’s.”
+<a id="page435"></a>“Was,” he corrected. “Or might have been. There are no nationalities where there are no nations, no political parties where there are only hunger and death. The crime of the future is not any person’s or country’s. It is the whole of humanity’s.”
 
 An alarm sounded abruptly.
 
@@ -11858,7 +11858,7 @@ Sark put a paper into his hands. “Here is a list of new names. You will find D
 
 “Your only contact from now on will be through Brown, who will bring the tank truck once a year. You know what to do. You are on your own.”
 
-It was like a surrealist painting as he left. The moon had risen, and in <a id="page436" />all the barrenness there was nothing but the gray cement cube of the building. The light spilling through the open doorway touched the half dozen gaunt men who had followed him out to the car. Ahead was the narrow band of roadway leading through some infinite nothingness that would end in Dell’s truck farm.
+It was like a surrealist painting as he left. The moon had risen, and in <a id="page436"></a>all the barrenness there was nothing but the gray cement cube of the building. The light spilling through the open doorway touched the half dozen gaunt men who had followed him out to the car. Ahead was the narrow band of roadway leading through some infinite nothingness that would end in Dell’s truck farm.
 
 He started off. When he looked back a moment later, the building was no longer there.
 
@@ -11902,7 +11902,7 @@ what_you_need
 ᗡƎƎИ UOY TAHW ƎVAH ƎW
 
 .fl
-<span class="smallcaps">That’s what the</span> sign said. Tim Carmichael, who worked for a trade paper that specialized in economics, and eked out a meager salary by <a id="page437" />selling sensational and untrue articles to the tabloids, failed to sense a story in the reversed sign. He thought it was a cheap publicity gag, something one seldom encounters on Park Avenue, where the shop fronts are noted for their classic dignity. And he was irritated.
+<span class="smallcaps">That’s what the</span> sign said. Tim Carmichael, who worked for a trade paper that specialized in economics, and eked out a meager salary by <a id="page437"></a>selling sensational and untrue articles to the tabloids, failed to sense a story in the reversed sign. He thought it was a cheap publicity gag, something one seldom encounters on Park Avenue, where the shop fronts are noted for their classic dignity. And he was irritated.
 
 He growled silently, walked on, then suddenly turned and came back. He wasn’t quite strong enough to resist the temptation to unscramble the sentence, though his annoyance grew. He stood before the window, staring up, and said to himself, “We Have What You Need. Yeah?”
 
@@ -11934,7 +11934,7 @@ Through a curtain at the back came a very tall man with carefully-combed white h
 
 “This is an art gallery?”
 
-<a id="page438" />“Well—no.”
+<a id="page438"></a>“Well—no.”
 
 The door opened. A florid man came in and greeted Talley cordially. Carmichael, recognizing the client, felt his opinion of the shop swing rapidly upward. The florid man was a Name—a big one.
 
@@ -11976,7 +11976,7 @@ Talley said, “My clientele is so small I must charge high fees. You . . . ah .
 
 “I think you do. I was in the advertising game for a while. Spelling your sign backwards is an obvious baited hook.”
 
-“Then you’re no psychologist,” Talley said. “It’s just that I can afford to indulge my whims. For five years I looked at that window every day and read the sign backward—from inside my shop. It annoyed me. You <a id="page439" />know how a word will begin to look funny if you keep staring on it? Any word. It turns into something in no human tongue. Well, I discovered I was getting a neurosis about that sign. It makes no sense backwards, but I kept finding myself trying to read sense into it. When I started to say ‘Deen uoy tahw evah ew’ to myself and looking for philological derivations, I called in a sign painter. People who are interested enough still drop in.”
+“Then you’re no psychologist,” Talley said. “It’s just that I can afford to indulge my whims. For five years I looked at that window every day and read the sign backward—from inside my shop. It annoyed me. You <a id="page439"></a>know how a word will begin to look funny if you keep staring on it? Any word. It turns into something in no human tongue. Well, I discovered I was getting a neurosis about that sign. It makes no sense backwards, but I kept finding myself trying to read sense into it. When I started to say ‘Deen uoy tahw evah ew’ to myself and looking for philological derivations, I called in a sign painter. People who are interested enough still drop in.”
 
 “Not many,” Carmichael said shrewdly. “This is Park Avenue. And you’ve got the place fixed up too expensively. Nobody in the low-income brackets—or the middle brackets—would come in here. So you run an upper-bracket business.”
 
@@ -12010,7 +12010,7 @@ Talley’s face changed. “Indeed?”
 
 “M-mm,” Mr. Talley said.
 
-“I’m no smart apple, but I can smell a screwy set-up. Most of your <a id="page440" />clients are big shots, in one way or another. And why didn’t any of ’em pay you, like the first man—the guy who came in when I was here this morning.”
+“I’m no smart apple, but I can smell a screwy set-up. Most of your <a id="page440"></a>clients are big shots, in one way or another. And why didn’t any of ’em pay you, like the first man—the guy who came in when I was here this morning.”
 
 “It’s chiefly a credit business,” Talley said. “I’ve my ethics. I have to—for my own conscience. It’s responsibility. You see, I sell . . . my goods . . . with a guarantee. Payment is made only if the product proves satisfactory.”
 
@@ -12042,7 +12042,7 @@ Carmichael smiled crookedly. “I often wonder what the vintners buy one half so
 
 “You’re an inquisitive man, Mr. Carmichael,” Talley murmured. “Has it ever occurred to you that this is none of your business?”
 
-<a id="page441" />“I may be a customer,” Carmichael repeated. “How about that?”
+<a id="page441"></a>“I may be a customer,” Carmichael repeated. “How about that?”
 
 Talley’s cold blue eyes were intent. A new light dawned in them; Talley pursed his lips and scowled. “I hadn’t thought of that,” he admitted. “You might be. Under the circumstances. Will you excuse me for a moment?”
 
@@ -12078,7 +12078,7 @@ He opened an oblong cardboard box. Within, nesting upon tissue paper, was a pair
 
 Carmichael said something softly. He drank his highball and ordered another, but left it untasted. Glancing at his wrist watch, he decided that the Park Avenue shop would be closed by now and Mr. Peter Talley gone.
 
-“‘One half so precious as the stuff they sell,’” Carmichael said. “Maybe it’s the scissors of Atropos. Blah.” He unsheathed the blades and snipped experimentally at the air. Nothing happened. Slightly crimson around the <a id="page442" />cheekbones, Carmichael reholstered the shears and dropped them into the side pocket of his topcoat. Quite a gag!
+“‘One half so precious as the stuff they sell,’” Carmichael said. “Maybe it’s the scissors of Atropos. Blah.” He unsheathed the blades and snipped experimentally at the air. Nothing happened. Slightly crimson around the <a id="page442"></a>cheekbones, Carmichael reholstered the shears and dropped them into the side pocket of his topcoat. Quite a gag!
 
 He decided to call on Peter Talley tomorrow.
 
@@ -12120,7 +12120,7 @@ Worth blinked. “I was trying to help.”
 
 “I dunno. Maybe not. Croft was still checking the copy—”
 
-“O.K.!” Carmichael said. “Next time—” He jerked at his scarf, jumped <a id="page443" />off the stool, and headed for the door, trailed by the protesting Worth. Ten minutes later he was at the office, listening to Croft’s bland explanation that the copy had already been dispatched to the printer.
+“O.K.!” Carmichael said. “Next time—” He jerked at his scarf, jumped <a id="page443"></a>off the stool, and headed for the door, trailed by the protesting Worth. Ten minutes later he was at the office, listening to Croft’s bland explanation that the copy had already been dispatched to the printer.
 
 “Does it matter? Was there . . . incidentally, where were you today?”
 
@@ -12153,7 +12153,7 @@ Carmichael walked into the shop the next morning and held out a five-dollar bill
 
 “No,” Talley said, and sighed. “You’ve decided, haven’t you?”
 
-<a id="page444" />“Do you blame me?” Carmichael asked. “Last night—do you know what happened?”
+<a id="page444"></a>“Do you blame me?” Carmichael asked. “Last night—do you know what happened?”
 
 “Yes.”
 
@@ -12189,7 +12189,7 @@ Talley said, “Mr. . . . uh . . . Smith is one of my regular clients. Whenever 
 
 “I see. So it isn’t always saving a man’s life.”
 
-“Of course not,” Talley said. “Life isn’t the only vital factor. An apparently minor crisis may lead to—well, a divorce, a neurosis, a wrong <a id="page445" />decision, and the loss of hundreds of lives indirectly. I insure life, health, and happiness.”
+“Of course not,” Talley said. “Life isn’t the only vital factor. An apparently minor crisis may lead to—well, a divorce, a neurosis, a wrong <a id="page445"></a>decision, and the loss of hundreds of lives indirectly. I insure life, health, and happiness.”
 
 “You’re an altruist. Only why doesn’t the world storm your doors? Why limit your trade to a few?”
 
@@ -12235,7 +12235,7 @@ Talley said, “It was too late the moment you entered this shop today.”
 
 Carmichael looked up. “Why?” he asked sharply.
 
-A buzzer rang in the back. Talley went through the curtains and came <a id="page446" />back almost immediately with a wrapped parcel. He gave it to Carmichael.
+A buzzer rang in the back. Talley went through the curtains and came <a id="page446"></a>back almost immediately with a wrapped parcel. He gave it to Carmichael.
 
 Carmichael smiled. “Thanks,” he said. “Thanks a lot. Do you have any idea when my next crisis will come?”
 
@@ -12278,7 +12278,7 @@ When the door had closed behind him, Talley turned to the back of his shop and w
 
 *Talley sat in the inner room, his back to the door. He was slumped low in an ancient rocker, facing the machine. It had changed little in the space of a decade. It still covered most of two walls, and the eyepiece of its scanner glittered under amber fluorescents.*
 
-<a id="page447" />*Carmichael looked covetously at the eyepiece. It was window and doorway to a power beyond any man’s dreams. Wealth beyond imagining lay just within that tiny opening. The rights over the life and death of every man alive. And nothing between that fabulous future and himself except the man who sat looking at the machine.*
+<a id="page447"></a>*Carmichael looked covetously at the eyepiece. It was window and doorway to a power beyond any man’s dreams. Wealth beyond imagining lay just within that tiny opening. The rights over the life and death of every man alive. And nothing between that fabulous future and himself except the man who sat looking at the machine.*
 
 *Talley did not seem to hear the careful footsteps or the creak of the door behind him. He did not stir as Carmichael lifted the gun slowly. One might think that he never guessed what was coming, or why, or from whom, as Carmichael shot him through the head.*
 
@@ -12297,7 +12297,7 @@ Now he sighed and bent to the scanner again, twisting the dial to bring into vie
 .space
 “Good-by, Mr. Carmichael,” Talley murmured. It was the farewell he had not spoken when Carmichael left the shop. He spoke it regretfully, and the regret was for the Carmichael of today, who did not yet deserve that end. He was not now a melodramatic villain whose death one could watch unmoved. But the Tim Carmichael of today had atonement to make for the Carmichael of ten years ahead, and the payment must be exacted.
 
-It is not a good thing to have the power of life and death over one’s fellow humans. Peter Talley knew it was not a good thing—but the power had been put into his hands. He had not sought it. It seemed to him that <a id="page448" />the machine had grown almost by accident to its tremendous completion under his trained fingers and trained mind.
+It is not a good thing to have the power of life and death over one’s fellow humans. Peter Talley knew it was not a good thing—but the power had been put into his hands. He had not sought it. It seemed to him that <a id="page448"></a>the machine had grown almost by accident to its tremendous completion under his trained fingers and trained mind.
 
 At first it had puzzled him. How ought such a device to be used? What dangers, what terrible potentialities, lay in that Eye that could see through the veil of tomorrow? His was the responsibility, and it had weighed heavily upon him until the answer came. And after he knew the answer—well, the weight was heavier still. For Talley was a mild man.
 
@@ -12326,7 +12326,7 @@ Remembering that, he leaned back in his chair and reached for an old and well-wo
 
 the_choice
 
-# <a id="page449" />THE CHOICE
+# <a id="page449"></a>THE CHOICE
 
 .author
 <span class="smallcaps">W. Hilton-Young</span>
@@ -12378,7 +12378,7 @@ The notebook was empty, the indicator of the camera rested at “1” where we h
 
 part_6
 
-# <a id="page450" />PART VI
+# <a id="page450"></a>PART VI
 
 .h2
 *Worlds of Tomorrow*
@@ -12408,7 +12408,7 @@ CHAPTER CXVII
 *The Dictators of Public Opinion*
 
 .space
-It must in fairness be admitted that this rapid recovery, this exceedingly prompt healing of the moral and material wounds of the War, was in large measure the handiwork of the five men to whom the world at that time gave the title, ‘Dictators of Public Opinion.’ After 1930, political theorists had begun to realize that every democracy—being a government of public opinion—is largely in the hands of those who make public opinion—that is to say, the newspaper-owners. In every country the big business men, the great financiers, were being compelled to purchase influential newspapers and had little by little succeeded in doing so. They had been very clever in respecting the external forms of democracy. The people continued to elect their deputies, who continued to go through the forms of choosing ministers and presidents; but the ministers, <a id="page451" />presidents, and deputies could hold on to their positions only so long as they did what the Masters of Public Opinion told them to do, and they were duly submissive.
+It must in fairness be admitted that this rapid recovery, this exceedingly prompt healing of the moral and material wounds of the War, was in large measure the handiwork of the five men to whom the world at that time gave the title, ‘Dictators of Public Opinion.’ After 1930, political theorists had begun to realize that every democracy—being a government of public opinion—is largely in the hands of those who make public opinion—that is to say, the newspaper-owners. In every country the big business men, the great financiers, were being compelled to purchase influential newspapers and had little by little succeeded in doing so. They had been very clever in respecting the external forms of democracy. The people continued to elect their deputies, who continued to go through the forms of choosing ministers and presidents; but the ministers, <a id="page451"></a>presidents, and deputies could hold on to their positions only so long as they did what the Masters of Public Opinion told them to do, and they were duly submissive.
 
 This tyranny in disguise might well have become dangerous if the new Masters of the World had been unscrupulous, but, as events turned out, the world was actually fortunate. In 1940 the last independent French newspaper was purchased by Count Alain de Rouvray, who thus completed his chain of papers, ‘Les Journaux Français Réunis.’ The Rouvray family were steel men from Lorraine, bred in the austere tradition of the province. Alain de Rouvray was regarded as a tremendous worker and a kind of saint: in the Louvre you can see his portrait, painted when he was twenty, by Jacques-Emile Blanche. The thin face is that of an impassioned ascetic, and more than one feature recalls Maurice Barrès. In England, British Newspapers Ltd. had since 1942 belonged to Lord Frank Douglas, a young man who beneath a casual air concealed an abundance of good sense and a truly Etonian respectability. His tousled blonde hair and clear eyes gave Lord Frank the appearance of a poet rather than a man of action. The master of the American press was the aged Joseph C. Smack, an extraordinary individual, almost blind, who lived far out in the country surrounded by an army of readers and stenographers. Smack was celebrated for the blunt brutality of his radiograms, but commanded respect throughout the world. The owner of the German newspaper, Dr. Macht, and the Japanese proprietor, Baron Tokungawa, were the distinguished figures who completed the universal directorate.
 
@@ -12420,7 +12420,7 @@ Nobody knows who first used the title ‘Dictator of Public Opinion.’ The bril
 *The War of 1947 and the Dictators of Public Opinion*
 
 .space
-Every source recently published and in particular the *Journals* of Rouvray and Lord Frank Douglas show that in 1947 all five of the Dictators had striven earnestly to head off the War. Rouvray wrote in his *Journal* under the date June 20, 1947: ‘Infuriating to think that in spite of our <a id="page452" />apparent strength we are powerless against the self-conceit of the nations.’ In Douglas’s *Journal:* ‘A World-War for Albania! The whole thing is too stupid for words. . . . The crowd is stupid even though the individual be divine.’
+Every source recently published and in particular the *Journals* of Rouvray and Lord Frank Douglas show that in 1947 all five of the Dictators had striven earnestly to head off the War. Rouvray wrote in his *Journal* under the date June 20, 1947: ‘Infuriating to think that in spite of our <a id="page452"></a>apparent strength we are powerless against the self-conceit of the nations.’ In Douglas’s *Journal:* ‘A World-War for Albania! The whole thing is too stupid for words. . . . The crowd is stupid even though the individual be divine.’
 
 On the eve of the declaration of war, all the newspapers in the world had published an appeal to common sense drawn up by Smack; but public opinion, rebelling against its masters for once, expressed itself in spite of the Press and in defiance of it. In several cities the newspaper offices were ransacked. The pro-War sheets which suddenly began to issue from secret printing-shops watched their circulation go up like wild fire; and, once war was declared, of course everything had to be sacrificed to national safety.
 
@@ -12430,7 +12430,7 @@ After the treaty of peace had been signed at Peking in 1951, the Directorate was
 *The Wind Crisis, May 1962*
 
 .space
-One month after the Tokyo-Oxford match, which had attracted such a fine representation of the entire world, Professor Ben Tabrit, of the University of Marrakech, invented the wind-accumulator, an apparatus which has since become so familiar throughout the world that there is no need to describe it. The principle is simple enough: by means of an accumulator, which is at once thoroughly practical and very cheap and which is based on the decomposition of water and the use of liquid hydrogen, it became possible to store up the force of the winds, thus obtaining a form of energy infinitely less expensive than that secured from gasoline or coal. Several months passed before business-men grasped the far-reaching results of this discovery. It was clear enough, however, that industries concentrated in mining districts or near the water-power sites would move to countries where the winds were strong and steady; and that certain districts hitherto uninhabited had suddenly attained an incredible value. It was not long before the International Stock Exchange at Bagdad was <a id="page453" />listing the stocks of the Gobi Desert and Wind Concern, the British Windmill Company, and the Société Française des Vents Alizés; and in December 1962 the struggle for sites suitable for accumulating plants burst out on land and sea.
+One month after the Tokyo-Oxford match, which had attracted such a fine representation of the entire world, Professor Ben Tabrit, of the University of Marrakech, invented the wind-accumulator, an apparatus which has since become so familiar throughout the world that there is no need to describe it. The principle is simple enough: by means of an accumulator, which is at once thoroughly practical and very cheap and which is based on the decomposition of water and the use of liquid hydrogen, it became possible to store up the force of the winds, thus obtaining a form of energy infinitely less expensive than that secured from gasoline or coal. Several months passed before business-men grasped the far-reaching results of this discovery. It was clear enough, however, that industries concentrated in mining districts or near the water-power sites would move to countries where the winds were strong and steady; and that certain districts hitherto uninhabited had suddenly attained an incredible value. It was not long before the International Stock Exchange at Bagdad was <a id="page453"></a>listing the stocks of the Gobi Desert and Wind Concern, the British Windmill Company, and the Société Française des Vents Alizés; and in December 1962 the struggle for sites suitable for accumulating plants burst out on land and sea.
 
 .space.center
 *Incidents of 1963*
@@ -12447,7 +12447,7 @@ russo-chinese empire rejects franco-german offer
 *Intervention of Lord Frank Douglas*
 
 .space
-On his return from Geneva, Lord Frank Douglas landed in Paris for a talk with Rouvray. We do not know the exact terms of this conversation, <a id="page454" />which was destined to have so far-reaching an influence upon the history not merely of the World but of the entire Solar System. The substance of what they said has been preserved by Brun (*Mémoires de Brun*, III, 159), but his text is not regarded as a word-for-word transcript. The author himself admits that he reconstructed it from memory several hours after the conversation. To catch its tone, one must read through the transcript—obviously honest, but rather dull—which was made by a young secretary, and also the *Journal* of Lord Frank, which is remarkable for the sturdy and paradoxical, yet cynical, spirit of the author.
+On his return from Geneva, Lord Frank Douglas landed in Paris for a talk with Rouvray. We do not know the exact terms of this conversation, <a id="page454"></a>which was destined to have so far-reaching an influence upon the history not merely of the World but of the entire Solar System. The substance of what they said has been preserved by Brun (*Mémoires de Brun*, III, 159), but his text is not regarded as a word-for-word transcript. The author himself admits that he reconstructed it from memory several hours after the conversation. To catch its tone, one must read through the transcript—obviously honest, but rather dull—which was made by a young secretary, and also the *Journal* of Lord Frank, which is remarkable for the sturdy and paradoxical, yet cynical, spirit of the author.
 
 The two men first exchanged opinions on the ground situation. They were agreed in believing that it was extremely serious. Rouvray was discouraged. Before the war of 1947 he had possessed an extraordinary confidence in the instrument he had himself created; but, after he had seen that catastrophe come without being able to avert it, he had become sad and sceptical. We may quote from Brun’s text:
 
@@ -12457,7 +12457,7 @@ The two men first exchanged opinions on the ground situation. They were agreed i
 
 ‘There is no answer,’ said M. de Rouvray. ‘Against whom can we unite?’
 
-<a id="page455" />‘Well, why not against the Moon?’ asked the Englishman, quietly.
+<a id="page455"></a>‘Well, why not against the Moon?’ asked the Englishman, quietly.
 
 M. de Rouvray shrugged his shoulders. ‘You are a witty man, but I have no time for joking. In a few weeks, perhaps in a few days, a fleet of giant aeroplanes directed by a pitiless general staff in Bagdad or Canton will no doubt be at work above this city which to-day is so calm. These beautiful houses will be crashing down in a frightful mixture of concrete and human flesh. . . . And 1947 will begin again.’
 
@@ -12473,7 +12473,7 @@ M. de Rouvray shrugged his shoulders. ‘You are a witty man, but I have no time
 
 ‘No doubt,’ said the other newspaper-owner, somewhat irritated, ‘but again I ask, “Against whom?”’
 
-‘I don’t see any difficulty in your question. It doesn’t in the least matter against whom we unite, because the chief characteristic of this enemy is precisely the fact that he does not exist at all. Against the inhabitants of the Moon—or Mars—or Venus—it is all the same to me. Look here, Rouvray! suppose tomorrow morning we should tell our readers <a id="page456" />throughout the entire word that some village had been mysteriously destroyed by powerful rays from any one of the three. Would they believe it?
+‘I don’t see any difficulty in your question. It doesn’t in the least matter against whom we unite, because the chief characteristic of this enemy is precisely the fact that he does not exist at all. Against the inhabitants of the Moon—or Mars—or Venus—it is all the same to me. Look here, Rouvray! suppose tomorrow morning we should tell our readers <a id="page456"></a>throughout the entire word that some village had been mysteriously destroyed by powerful rays from any one of the three. Would they believe it?
 
 ‘They would believe it all right, but if they were to make an investigation—’
 
@@ -12499,7 +12499,7 @@ I had been observing [writes Brun] the Chief’s face during this conversation. 
 
 ‘I am with you. It is crazy, but it is probably our only chance to prevent war.’
 
-<a id="page457" />He gave me orders to arrange a telephotophone conference of the Council of Five and to warn the Hertzian Police. (Brun, III, 160, 164: *The Campaign against the Moon*.) Even today, in spite of the progress that has been made in applied psychology, it is hard to reread accounts of the W. N. A.’s 1963 press-campaign against the Moon without admiring their certainty of method and richness of invention. The campaign followed roughly the course mapped out by Douglas and Rouvray in the conversation we have described. It included three main steps:
+<a id="page457"></a>He gave me orders to arrange a telephotophone conference of the Council of Five and to warn the Hertzian Police. (Brun, III, 160, 164: *The Campaign against the Moon*.) Even today, in spite of the progress that has been made in applied psychology, it is hard to reread accounts of the W. N. A.’s 1963 press-campaign against the Moon without admiring their certainty of method and richness of invention. The campaign followed roughly the course mapped out by Douglas and Rouvray in the conversation we have described. It included three main steps:
 
 (*a*) The creation by fear of the belief in the mysterious and harmful phenomena.
 
@@ -12518,7 +12518,7 @@ the world first!
 The squabble over windy territories had been adjusted as if by magic, the whole agitation having been the work of jealous financiers who had tried to drag their countries in the wake of their own interests. Terrified by the movement of world-wide patriotism which transformed their struggles into a crime, they suddenly discovered that nothing was simpler than to establish a World-Wide Wind Company, which would absorb the Windmill Company and the United Mountain-Top Concern and would guarantee the administration of Mont-Ventoux by an international commission. The general staffs—which in July were still busy getting ready their war plans against one another—no longer thought of anything except collaboration and were busy with war plans for common defence. A Chinese military commission had been cheered in Berlin and escorted down Unter den Linden by a group singing the new *Hymn of Hate Against the Moon*. In Japan a number of people had committed *hara-kiri* to avenge the insult upon the honour of the world. In London the war-madness took a curious form. In the music-halls, in the streets, and in their houses, men, women, and children were singing the same refrain: *Oh, stop tickling me, Man in the Moon; stop tickling, stop, ah! stop!* In the United States the sum of $100,000,000, was voted by Congress—in spite of the opposition of two pro-Moon Senators—for any scientist who could find a way of getting a message through to the surface of the Moon, or, if not a message, any missile which would be effective for reprisal.
 
 .space.center
-<a id="page458" />*Ben Tabrit’s Attitude*
+<a id="page458"></a>*Ben Tabrit’s Attitude*
 
 .space
 Among the articles published at the beginning of this campaign by the W. N. A., one of the most remarkable was that of Ben Tabrit, Dean of the Faculty of Science of Marrakech University and inventor of the wind-accumulator. Most of the scientists who had collaborated in the campaign were among the personal friends of one or another of the five directors, and, realizing the desperate position of the planet, had consented—although with regret—to make themselves accomplices in this well-intended deception. But such was not the case with Ben Tabrit, a gloomy man living a retired life and seldom emerging from his laboratory, who nevertheless created a sensation by the vigour and originality of his ideas when he at length took a hand in the debate.
@@ -12528,7 +12528,7 @@ In this particular case he had written an article in reply to a pamphlet by Prof
 ‘Now, it would have been comparatively more easy to create a language common to mankind and the tiger than to build up a common philosophy for mankind and the Moon-men. A tiger was at least a mammal. Many of his physical functions resembled our own. We could understand a large part of his physiological reactions. But of the Moon-men we understand nothing at all. To attempt to explain them or to explain ourselves to them is to undertake to solve an equation consisting only of unknown quantities. The attempt to combat them has one meaning only—that is, to attempt to transmit to the surface of the Moon rays of such power that no combination can, in their presence, continue to exist.’
 
 .space.center
-<a id="page459" />*Conflict of Rouvray and Douglas*
+<a id="page459"></a>*Conflict of Rouvray and Douglas*
 
 Lord Frank Douglas had read Ben Tabrit’s article with amusement. He was delighted to see an idea which he had once thought so absurd stirring up the best brains on the planet. Rouvray, on the other hand, had for some time seemed curiously uneasy. More than once he had telephotophoned to Douglas and Smack asking if it wouldn’t be better to give up the campaign. (*Journal de Brun*, III, 210.) The desired effect had been produced. The World-Wide Wind Company had been established. Why keep it up?
 
@@ -12546,7 +12546,7 @@ In the apparatus you could see Lord Frank’s face dissolve into a hearty, boyis
 
 ‘Who knows about that? You have read Ben Tabrit’s article. There is no being there of the kind that we have hitherto understood by the phrase “living being,” but may there not be, as he supposes, certain conglomerations of energy which are individuals in their own way and which may react, reason, or fight?’ (Brun, 212, 213.)
 
-About this date, according to Deline’s *Life of Smack* (Leipzig, 1975), there was an exchange of radiograms between Rouvray and Smack. The latter’s reply proves that Rouvray’s arguments had not impressed him in the least. We give the exact wording, which is very characteristic: ‘Must <a id="page460" />go ahead and let B. T. go to the devil. Hope you are well and happy. Ditto Madame Smack.’
+About this date, according to Deline’s *Life of Smack* (Leipzig, 1975), there was an exchange of radiograms between Rouvray and Smack. The latter’s reply proves that Rouvray’s arguments had not impressed him in the least. We give the exact wording, which is very characteristic: ‘Must <a id="page460"></a>go ahead and let B. T. go to the devil. Hope you are well and happy. Ditto Madame Smack.’
 
 At the next meeting of the Council of Five, Rouvray again advanced the same ideas, and was assailed by Douglas who easily got the upper hand. It was the general opinion that the passions they had aroused would be directed against some earthly object, if the hatred against the Moon-men was suddenly abated.
 
@@ -12564,7 +12564,7 @@ In November, 1963, Ben Tabrit, who had been silently at work in his laboratory f
 
 When this letter was communicated to the Council, Rouvray, in terror, proposed having Ben Tabrit come to Paris and there telling him the true situation. Douglas and Dr. Kraft were vigorously opposed. ‘We all know Ben Tabrit. He is a scientific fanatic. If we tell him that some of his colleagues have consented, even for the benefit of Humanity, to publish inexact observations, he is quite capable of stirring up a public scandal. If he does that, all the authority of the W. N. A. will vanish in a couple of minutes—and our authority is all that stands between peace and a general massacre. What danger is there in letting Ben Tabrit go ahead with his investigations? Let him shoot his rays at the insensible matter in the Moon if he wants to! He will have to persuade the governments to put at his disposal the necessary funds for constructing his apparatus, and that will be a new and excellent food for public curiosity.’
 
-All Rouvray could get was a decision that in the papers of the W. N. A. the outrages of the Moon-men should happen a little further apart. It was decided provisionally to have them about a month- apart—at irregular intervals, of course, for probability’s sake—and after several trials of Ben Tabrit’s process, the press campaign was to come to a definite halt. It would then be possible to explain that the Moon-men—terrified, no doubt, by the Moroccan scientist’s ray—had given up their crimes. The people of the world would have the joy of triumph, and it would probably be <a id="page461" />possible, thanks to this wave of feeling, to prolong World Unity for a certain period.
+All Rouvray could get was a decision that in the papers of the W. N. A. the outrages of the Moon-men should happen a little further apart. It was decided provisionally to have them about a month- apart—at irregular intervals, of course, for probability’s sake—and after several trials of Ben Tabrit’s process, the press campaign was to come to a definite halt. It would then be possible to explain that the Moon-men—terrified, no doubt, by the Moroccan scientist’s ray—had given up their crimes. The people of the world would have the joy of triumph, and it would probably be <a id="page461"></a>possible, thanks to this wave of feeling, to prolong World Unity for a certain period.
 
 Next day Smack’s newspapers announced in screaming headlines:
 
@@ -12597,7 +12597,7 @@ The third and the fourth and the fifth days of February passed in the greatest c
 *The Council of War on February 6*
 
 .space
-When the Council met, Dr. Kraft told his colleagues his story of the catastrophe. The village had been completely destroyed in the centre; in the suburbs a certain number of houses had been reduced to ashes. Others seemed to have escaped. There was no way of knowing whether the ruins sheltered any survivors, but it was scarcely to be hoped. The heat, which prevented aeroplanes from landing, must have finished off the injured. From villages outside of Darmstadt it was possible to learn a little. The Moon-men’s attack must have been delivered a little after midnight. The sudden heat had awakened a good many people near the zone attacked. None of them had seen any light. The Moon-men were evidently using a dark ray. All day long the place where the city had been, when observed from the sky, looked like craters of an immense volcano.
+When the Council met, Dr. Kraft told his colleagues his story of the catastrophe. The village had been completely destroyed in the centre; in <a id="page462"></a>the suburbs a certain number of houses had been reduced to ashes. Others seemed to have escaped. There was no way of knowing whether the ruins sheltered any survivors, but it was scarcely to be hoped. The heat, which prevented aeroplanes from landing, must have finished off the injured. From villages outside of Darmstadt it was possible to learn a little. The Moon-men’s attack must have been delivered a little after midnight. The sudden heat had awakened a good many people near the zone attacked. None of them had seen any light. The Moon-men were evidently using a dark ray. All day long the place where the city had been, when observed from the sky, looked like craters of an immense volcano.
 
 Douglas opened the conference with a speech disclaiming responsibility for the catastrophe. All he had ever thought of was starting a harmless and even amusing delusion. The event showed that the idea of a planetary war could not be employed without danger to the world’s domestic affairs. Rouvray, who seemed rather distracted, replied that they all shared the responsibility, that the whole Directorate had joined in this dangerous game with the best intentions, and that the question now was not to fix responsibility but to find remedies.
 
@@ -12607,7 +12607,7 @@ Smack, who spoke next, said that all the evening editions were discussing war-cr
 
 ‘May I be permitted to offer an opinion exactly opposed to Mr. Smack’s?’ asked Rouvray. ‘It is extremely disagreeable to me to come here to triumph over the realization of a prophecy which I hardly believed when I made it. Nevertheless, it seems to me the unfortunate result of our efforts ought to be a warning to us. It seems clear enough to me that the more means we place at Ben Tabrit’s disposal, the more we shall increase the force of the attacks and the vigorous reprisals that will result from them. Why not let the Moon-men alone? They never bothered us until we imprudently annoyed them. Isn’t there reason for supposing that if we go ahead as we used to, paying no attention to them, they on their side will be glad enough of renewed quiet and escape from danger? It is impossible they should feel any lively hatred of us. Why, they hardly know us!’
 
-‘That, my dear Rouvray, is not clear reasoning,’ said Douglas. ‘One doesn’t really hate anyone unless one has very little acquaintance with him. On the other hand, does the word “hatred” have any meaning on the Moon?
+‘That, my dear Rouvray, is not clear reasoning,’ said Douglas. ‘One doesn’t really hate anyone unless one has very little acquaintance with <a id="page463"></a>him. On the other hand, does the word “hatred” have any meaning on the Moon?
 
 ‘Well,’ went on Rouvray, ‘if we wish to give the most complete satisfaction that we can to public opinion and employ our credits in interplanetary undertakings, why not use these credits to get into communication with these beings? After all, in this undertaking our good faith would be complete. We thought we were striking a world in which there was no life. Is it possible to make the Moon-men understand that?’
 
@@ -12623,7 +12623,7 @@ The events of the next two days are not very well known. The phonophotographic r
 
 On the evening of the 6th it was learned that M. de Rouvray’s aeroplane had not reached Marrakech. At 5 o’clock, the Central News-council of the W. N. A. was advised that the floating fragments of the plane had been discovered near the Balearic Islands. Rouvray was drowned. Many historians assert that the old Frenchman had committed suicide (see especially Jean Prevost’s *Life of Rouvray*, Paris, 1970). It is obviously hard to prove the falsity of this theory. Rouvray always travelled alone, in a little monoplane which he drove himself. It is certain that since morning he had shown signs of unusual agitation, and then, too, the hypothesis of an accident is scarcely probable; for the aeroplane was of the general gyroscopic model, invented in 1962, and its stability was proof against any error of manipulation.
 
-The suicide-theory was not accepted by Brun or Douglas, both of whom had had conversations with Rouvray before he left. He seemed so <a id="page464" />impressed with the importance of his mission, had expressed so much hope of saving the world by immediate stopping of the attacks, that it is difficult to believe that he would have killed himself while he was engaged in what he believed to be his duty.
+The suicide-theory was not accepted by Brun or Douglas, both of whom had had conversations with Rouvray before he left. He seemed so <a id="page464"></a>impressed with the importance of his mission, had expressed so much hope of saving the world by immediate stopping of the attacks, that it is difficult to believe that he would have killed himself while he was engaged in what he believed to be his duty.
 
 Brun (IV, 210-50) sets forth at length his own hypothesis, which is that Rouvray was assassinated by anti-Moon fanatics. It is certain that from 1964 onwards, the destruction of aeroplane-controls from a distance was very easy, but it must be admitted that in Rouvray’s case there is no proof of any such crime. It is certain that anti-Moon fanaticism had attained tremendous violence in many minds; and it is impossible not to be impressed by the hatred with which a certain number of writers attacked Rouvray’s memory with the epithet ‘pro-moon.’ On the other hand, however, his attitude at the Council on February 6 was unknown to the public at the time of his death. The meeting had been secret, and there is no way of determining who had decided on the crime, organized, and executed it. Suicide, accident, or assassination, Rouvray’s death was a disaster for the planet.
 
@@ -12652,7 +12652,7 @@ They walked into Gniss’s most private office, and soft lights came on. The vis
 
 “I see you are looking for the desk or table. Men of my rank don’t use any,” Gniss said.
 
-<a id="page465" />There were not even chairs, only the couches affected in late years by fashionable people. Gniss dropped onto one, grunting, and waved the visitor to another.
+<a id="page465"></a>There were not even chairs, only the couches affected in late years by fashionable people. Gniss dropped onto one, grunting, and waved the visitor to another.
 
 “Do you know what this divan I’m lying on is covered with?” Gniss did not wait for an answer. “Cloth made from the cocoons of moth larvae by an incredibly ancient and expensive method.”
 
@@ -12694,7 +12694,7 @@ The visitor’s eyes were wide. *Only* a double spy!
 
 “But I thought—”
 
-“That we couldn’t catch up with him? That’s what we let out for the <a id="page466" />public, and, naturally, for him. But we ran him down, and now we are watching him in a hundred different ways. If we arrested him, he would undoubtedly kill himself. That’s something that even my watchers can’t stop a determined man from doing. But before he dies, we want to find out who the traitor was that kept him informed of the government’s plans during the critical time last year.”
+“That we couldn’t catch up with him? That’s what we let out for the <a id="page466"></a>public, and, naturally, for him. But we ran him down, and now we are watching him in a hundred different ways. If we arrested him, he would undoubtedly kill himself. That’s something that even my watchers can’t stop a determined man from doing. But before he dies, we want to find out who the traitor was that kept him informed of the government’s plans during the critical time last year.”
 
 The visitor hadn’t known, of course, that Stak had made use of an agent in official circles, but he was discreet enough to say nothing. It frightened him a little to hear such portentous matters, yet it flattered him, too, that his old school friend would be so open with him.
 
@@ -12724,7 +12724,7 @@ The visitor was startled. It was the first sound from the dream projection.
 
 “I should say! Tell me, how is it all done?”
 
-“Well, we were working along at a telepathic instrument, which isn’t quite perfected yet. Thoughts, you know, are produced by electrical impulses in the brain and these induce weak electromagnetic fields. Our theory was to build up the patterns of visual and auditory thoughts from <a id="page467" />the electromagnetic fields. For some reason the instrument hasn’t worked right as a general device, but we found out by accident that it worked perfectly for dreams. Dreams are a form of thought, but there is a subtle difference in the fields.”
+“Well, we were working along at a telepathic instrument, which isn’t quite perfected yet. Thoughts, you know, are produced by electrical impulses in the brain and these induce weak electromagnetic fields. Our theory was to build up the patterns of visual and auditory thoughts from <a id="page467"></a>the electromagnetic fields. For some reason the instrument hasn’t worked right as a general device, but we found out by accident that it worked perfectly for dreams. Dreams are a form of thought, but there is a subtle difference in the fields.”
 
 “Marvelous!” exclaimed the visitor. He had not noticed the metamorphosis of the technical people into “we.”
 
@@ -12748,7 +12748,7 @@ The nightmare dissolved into confused patterns; the terrified voice dropped to a
 
 The visitor found himself saying, “But dreams are all pretty much mixed up. Isn’t it possible he might put a chance acquaintance at one of those dream meetings? Or someone he saw on the street? Couldn’t it happen to anybody?”
 
-“We try to be as fair as we can. But you know the old saying: ‘It is far <a id="page468" />better that ten innocent men be punished than that one guilty man go free.”
+“We try to be as fair as we can. But you know the old saying: ‘It is far <a id="page468"></a>better that ten innocent men be punished than that one guilty man go free.”
 
 “That’s very true,” the visitor said earnestly, “and everyone must be assumed to be guilty until he can prove his innocence.”
 
@@ -12780,7 +12780,7 @@ Gniss raised himself and leaned on his elbow. “We know that Stak hasn’t had 
 
 The visitor was shocked, but he tried to keep from showing it. “Be as good as the nakeds I used to go to when I was a young fellow,” he said bravely.
 
-As a matter of fact, he had always gone only to the half-nakeds and had taken his wife Naid, both before they were married and afterwards. <a id="page469" />People had laughed at their being together so much, but they had had a fine life together. Then Naid had died while the children were still small. He wondered whether he ever dreamed of Naid. He never could remember his own dreams, probably because he generally jumped out of bed so quickly and went about the day’s business.
+As a matter of fact, he had always gone only to the half-nakeds and had taken his wife Naid, both before they were married and afterwards. <a id="page469"></a>People had laughed at their being together so much, but they had had a fine life together. Then Naid had died while the children were still small. He wondered whether he ever dreamed of Naid. He never could remember his own dreams, probably because he generally jumped out of bed so quickly and went about the day’s business.
 
 On the dream stage, the image of a man was standing beside the girl. The man was young and was wearing the kind of clothes that students wore, and he was holding the girl’s hand.
 
@@ -12808,7 +12808,7 @@ On the stage, the dark dream woman moved closer to Stak. “I love you too, Stak
 
 Stak said, “To love me is to die. Even to know me is to die.”
 
-“What difference does that make? We are all going to die some day. <a id="page470" />Why not die to bring a time when others can be free? Happy and free—unhappy and free—*free!*”
+“What difference does that make? We are all going to die some day. <a id="page470"></a>Why not die to bring a time when others can be free? Happy and free—unhappy and free—*free!*”
 
 “My wife,” Gniss said, in a terrible voice. “My wife Orv.”
 
@@ -12838,7 +12838,7 @@ He rose from the couch and, speaking slowly and steadily, said to the Chief Watc
 
 Gniss reacted in an astonishing way. He let loose his bellowing laugh.
 
-<a id="page471" />“You have led too obscure a life,” he said, choking. “You could have made a career for yourself here. You have just achieved something that calls for unusual talent—you’ve won a point simply by stating the obvious truth. I was only fooling myself, I see now. As you say, I am destroyed. I’ll kill myself, of course.”
+<a id="page471"></a>“You have led too obscure a life,” he said, choking. “You could have made a career for yourself here. You have just achieved something that calls for unusual talent—you’ve won a point simply by stating the obvious truth. I was only fooling myself, I see now. As you say, I am destroyed. I’ll kill myself, of course.”
 
 Gniss put his hand to the jeweled wheel. The red and blue and green gems twinkled between his fat fingers.
 
@@ -12882,7 +12882,7 @@ Jenj began to cry.
 
 “You’re not a woman,” Jenj said, still crying. “After all, a woman can’t simulate for so long without developing some emotional attachment, even for a monster like that.”
 
-<a id="page472" />But she made an effort to be stern.
+<a id="page472"></a>But she made an effort to be stern.
 
 “Who is going to take Stak’s place?” she asked, as if nothing now remained to be said about Gniss.
 
@@ -12919,7 +12919,7 @@ He stripped off his damp clothing and dropped it on the “beach” of white san
 
 *Maybe they did,* he thought. *I could send a robot over to the old city library for information. Still, actually doing anything would probably take the resources of a good many persons—and it isn’t so easy to find people now that Earth is practically deserted.*
 
-He rolled sideward for a breath and began to swim slowly for the opposite side of the pool, reflecting upon the curious culture of the planet. <a id="page473" />Although he had accepted this all his life, it really was remarkable how the original home of the human race had been forsaken for fresher worlds among the stars. Or was it more remarkable that a few individuals had asserted their independence by remaining?
+He rolled sideward for a breath and began to swim slowly for the opposite side of the pool, reflecting upon the curious culture of the planet. <a id="page473"></a>Although he had accepted this all his life, it really was remarkable how the original home of the human race had been forsaken for fresher worlds among the stars. Or was it more remarkable that a few individuals had asserted their independence by remaining?
 
 Robert was aware that the decision involved few difficulties, considering the wealth of robots and other automatic machines. He regretted knowing so few humans, though they were really not necessary. If not for his hobby of televising, he would probably not know any at all.
 
@@ -12949,7 +12949,7 @@ After a short nap and dinner, he took the elevator to his three-story tower and 
 
 “Jack here,” said a quiet voice that Robert had long suspected of being disguised by a filter microphone.
 
-<a id="page474" />“I haven’t heard you for some weeks,” he remarked, eying the swirling colors on the screen.
+<a id="page474"></a>“I haven’t heard you for some weeks,” he remarked, eying the swirling colors on the screen.
 
 He disliked Jack for never showing his face, but curiosity as to what lay behind the mechanical image projected by the other’s transmitter preserved the acquaintance.
 
@@ -12977,7 +12977,7 @@ Robert listened impatiently.
 
 Robert fidgeted while Henry described watching his father build a spare television set as a hobby, with only a minimum of robot help. He pounced upon the first pause.
 
-<a id="page475" />“A new station!” he repeated. “Came in very well, too. I can’t imagine why I never picked it up before.”
+<a id="page475"></a>“A new station!” he repeated. “Came in very well, too. I can’t imagine why I never picked it up before.”
 
 “Distant, perhaps?” asked Henry resignedly.
 
@@ -13019,7 +13019,7 @@ The spy-eyes retired after a few minutes. Robert’s vehicle, at his voiced orde
 
 He stood in the doorway of a small cottage of pale blue trimmed with yellow, watching his robots unload baggage. They were supervised by Blue Two, the spare for Blue One.
 
-<a id="page476" />Also watching, as silently as Robert, was a pink-and-blue striped robot which had guided the caravan from the entrance gate to the cottage. After one confused protest in a curiously high voice, it had not spoken.
+<a id="page476"></a>Also watching, as silently as Robert, was a pink-and-blue striped robot which had guided the caravan from the entrance gate to the cottage. After one confused protest in a curiously high voice, it had not spoken.
 
 *Maybe we shouldn’t have driven through that flower bed,* thought Robert. *Still, the thing ought to be versatile enough to say so. I wouldn’t have such a gimcrack contraption!*
 
@@ -13061,7 +13061,7 @@ Robert felt his face flushing with rage.
 
 *So she won’t tell me!* he thought. *All right, I’ll find it myself. Everybody has a pool. And if she comes in, I’ll hold her head under for a while!*
 
-<a id="page477" />Sneering, he turned toward the nearest exit from the house. The gaily striped robot hastened after him.
+<a id="page477"></a>Sneering, he turned toward the nearest exit from the house. The gaily striped robot hastened after him.
 
 The door failed to swing back as it should have at Robert’s approach. Impatiently, he seized the ornamental handle. He felt his shoulder grasped by a metal hand.
 
@@ -13099,7 +13099,7 @@ He glanced at the sunset, which was already fading.
 
 “Well, I don’t.”
 
-Robert leaned back to examine her expression more carefully. He felt very much the way he had the day the water-supply robot for his pool had broken down and, despite Robert’s bellowed orders, had flooded a good part of the lawn before Blue One had disconnected it. Some instinct <a id="page478" />warned him, moreover, that bellowing now would be as useless as it had been then.
+Robert leaned back to examine her expression more carefully. He felt very much the way he had the day the water-supply robot for his pool had broken down and, despite Robert’s bellowed orders, had flooded a good part of the lawn before Blue One had disconnected it. Some instinct <a id="page478"></a>warned him, moreover, that bellowing now would be as useless as it had been then.
 
 “What *do* you do now?” he asked.
 
@@ -13145,7 +13145,7 @@ Marcia-Joan walked slowly around the table, staring at the empty dishes.
 
 “And I especially ordered two portions—”
 
-<a id="page479" />“Two?” Robert repeated in astonishment. “You must visit me sometime. I’ll show you—”
+<a id="page479"></a>“Two?” Robert repeated in astonishment. “You must visit me sometime. I’ll show you—”
 
 “What’s the matter with my food?” interrupted the girl. “I follow the best diet advice my robots could find in the city library.”
 
@@ -13201,7 +13201,7 @@ Robert growled, but walked down the hall to the back door. As this swung open to
 
 A moment later, lights concealed among the trees glowed into life. Robert walked outside and turned toward the cottage.
 
-<a id="page480" />*I should have asked her what the colors of my robots had to do with it,* he thought, and turned back to re-enter.
+<a id="page480"></a>*I should have asked her what the colors of my robots had to do with it,* he thought, and turned back to re-enter.
 
 He walked right into the closed door, which failed to open before him, though it had operated smoothly a moment ago.
 
@@ -13245,7 +13245,7 @@ There was a frenzy of thrashing and splashing in the dimly lighted water at his 
 
 Robert reached down with one hand, caught his hostess by the wrist, and heaved her up to solid ground.
 
-“My robots are digging you a little swimming hole,” he told her. “They <a id="page481" />brought the water from the brook by a trench. You can finish it with concrete or plastics later; it’s only fifteen by thirty feet.”
+“My robots are digging you a little swimming hole,” he told her. “They <a id="page481"></a>brought the water from the brook by a trench. You can finish it with concrete or plastics later; it’s only fifteen by thirty feet.”
 
 He expected some sort of acknowledgement of his efforts, and peered at her through the gloom when none was forthcoming. He thus caught a glimpse of the full-swinging slap aimed at his face. He tried to duck.
 
@@ -13283,7 +13283,7 @@ The major-domo hesitated. After a moment, it strode off around the corner of the
 
 He held the door open while he waited. There was an answer from the shrubbery. Presently, his own supervisor hurried up.
 
-<a id="page482" />“Fetch the emergency toolbox!” Robert ordered. “And bring a couple of others with you.”
+<a id="page482"></a>“Fetch the emergency toolbox!” Robert ordered. “And bring a couple of others with you.”
 
 “Naturally, Robert. I would not carry it myself.”
 
@@ -13333,7 +13333,7 @@ The heavy toolbox in the grip of Blue Two descended with a thud. The pink-and-bl
 
 “Never mind, that’s good enough,” said Robert as Blue Two stepped forward. “One of the others can drag it off to the repair shop. Have the toolbox brought with us.”
 
-<a id="page483" />“What does Robert wish now?” inquired Blue Two, trailing the man toward the stairway.
+<a id="page483"></a>“What does Robert wish now?” inquired Blue Two, trailing the man toward the stairway.
 
 “I’m going upstairs,” said Robert. “And I intend to be prepared if any more doors are closed against me!”
 
@@ -13377,7 +13377,7 @@ Somewhere in the back of Robert’s mind lurked a feeling that Henry sounded sli
 
 “Of course it was! What did you mean by that tone?”
 
-“Nothing . . .” Henry seemed lost in thought. “I was just wondering how many ‘right’ views are left on this planet. There must be quite a few, all different, even if we have picked up only a few by television. An <a id="page484" />interesting facet of our peculiar culture—every individual omnipotent and omniscient, *within his own sphere.*”
+“Nothing . . .” Henry seemed lost in thought. “I was just wondering how many ‘right’ views are left on this planet. There must be quite a few, all different, even if we have picked up only a few by television. An <a id="page484"></a>interesting facet of our peculiar culture—every individual omnipotent and omniscient, *within his own sphere.*”
 
 Robert regarded him with indignant incredulity.
 
@@ -13414,7 +13414,7 @@ But it didn’t matter what he was. Graham found himself saying, “Of course. C
 
 “Sit down,” he said, in the living room. “Care for a drink?”
 
-<a id="page485" />Niemand said, “No, thank you.” He sat in the chair; Graham sat on the sofa.
+<a id="page485"></a>Niemand said, “No, thank you.” He sat in the chair; Graham sat on the sofa.
 
 The small man interlocked his fingers; he leaned forward. He said, “Dr. Graham, you are the man whose scientific work is more likely than that of any other man to end the human race’s chance for survival.”
 
@@ -13444,7 +13444,7 @@ Niemand’s eyes met Graham’s and he said, “I like him,” with obvious sinc
 
 Graham didn’t understand. Niemand said, “‘Chicken Little,’ I mean. It’s a fine story—but may ‘Chicken Little’ always be wrong about the sky falling down.”
 
-Graham suddenly had liked Niemand when Niemand had shown a liking for the boy. Now he remembered that he must close the interview quickly. He rose, in dismissal. He said, “I fear you’re wasting your time and mine, Mr. Niemand. I know all the arguments, everything you can say I’ve heard a thousand times. Possibly there is truth in what you believe, but it does not concern me. I’m a scientist, and only a scientist. Yes, it is public knowledge that I am working on a weapon, a rather ultimate one. But, for me personally, that is only a by-product of the fact that I am <a id="page486" />advancing science. I have thought it through, and I have found that that is my only concern.”
+Graham suddenly had liked Niemand when Niemand had shown a liking for the boy. Now he remembered that he must close the interview quickly. He rose, in dismissal. He said, “I fear you’re wasting your time and mine, Mr. Niemand. I know all the arguments, everything you can say I’ve heard a thousand times. Possibly there is truth in what you believe, but it does not concern me. I’m a scientist, and only a scientist. Yes, it is public knowledge that I am working on a weapon, a rather ultimate one. But, for me personally, that is only a by-product of the fact that I am <a id="page486"></a>advancing science. I have thought it through, and I have found that that is my only concern.”
 
 “But. Dr. Graham, is humanity *ready* for an ultimate weapon?”
 
@@ -13485,7 +13485,7 @@ the_scarlet_plague
 <span class="smallcaps">Jack London</span>
 
 .fl
-<span class="smallcaps">The way led</span> along upon what had once been the embankment of a railroad. But no train had run upon it for many years. The forest on either side swelled up the slopes of the embankment and crested across it in a green wave of trees and bushes. The trail was as narrow as a man’s body, and was no more than a wild-animal runway. Occasionally, a piece of rusty iron, showing through the forest-mould, advertised that the rail and the ties still remained. In one place, a ten-inch tree, bursting through <a id="page487" />at a connection, had lifted the end of a rail clearly into view. The tie had evidently followed the rail, held to it by the spike long enough for its bed to be filled with gravel and rotten leaves, so that now the crumbling, rotten timber thrust itself up at a curious slant. Old as the road was, it was manifest that it had been the mono-rail type.
+<span class="smallcaps">The way led</span> along upon what had once been the embankment of a railroad. But no train had run upon it for many years. The forest on either side swelled up the slopes of the embankment and crested across it in a green wave of trees and bushes. The trail was as narrow as a man’s body, and was no more than a wild-animal runway. Occasionally, a piece of rusty iron, showing through the forest-mould, advertised that the rail and the ties still remained. In one place, a ten-inch tree, bursting through <a id="page487"></a>at a connection, had lifted the end of a rail clearly into view. The tie had evidently followed the rail, held to it by the spike long enough for its bed to be filled with gravel and rotten leaves, so that now the crumbling, rotten timber thrust itself up at a curious slant. Old as the road was, it was manifest that it had been the mono-rail type.
 
 An old man and a boy travelled along this runway. They moved slowly, for the old man was very old, a touch of palsy made his movements tremulous, and he leaned heavily upon his staff. A rude skull-cap of goat-skin protected his head from the sun. From beneath this fell a scant fringe of stained and dirty-white hair. A visor, ingeniously made from a large leaf, shielded his eyes, and from under this he peered at the way of his feet on the trail.
 
@@ -13499,7 +13499,7 @@ As he went along he smelled things, as well, his distended, quivering nostrils c
 
 Suddenly he became alertly tense. Sound, sight, and odor had given him a simultaneous warning. His hand went back to the old man, touching him, and the pair stood still. Ahead, at one side of the top of the embankment, arose a crackling sound, and the boy’s gaze was fixed on the tops of the agitated bushes.
 
-Then a large bear, a grizzly, crashed into view, and likewise stopped <a id="page488" />abruptly, at sight of the humans. He did not like them, and growled querulously. Slowly the boy fitted the arrow to the bow, and slowly he pulled the bowstring taut. But he never removed his eyes from the bear. The old man peered from under his green leaf at the danger, and stood as quietly as the boy.
+Then a large bear, a grizzly, crashed into view, and likewise stopped <a id="page488"></a>abruptly, at sight of the humans. He did not like them, and growled querulously. Slowly the boy fitted the arrow to the bow, and slowly he pulled the bowstring taut. But he never removed his eyes from the bear. The old man peered from under his green leaf at the danger, and stood as quietly as the boy.
 
 For a few seconds this mutual scrutinizing went on; then, the bear betraying a growing irritability, the boy, with a movement of his head, indicated that the old man must step aside from the trail and go down the embankment. The boy followed, going backward, still holding the bow taut and ready. They waited till a crashing among the bushes from the opposite side of the embankment told them the bear had gone. The boy grinned as he led back to the trail.
 
@@ -13527,7 +13527,7 @@ The boy, who had been regarding him with the tolerant curiousness one accords to
 
 “I got it off of Hoo-Hoo. He found it when we was herdin’ goats down near San José last spring. Hoo-Hoo said it was *money*. Ain’t you hungry, Granser?”
 
-<a id="page489" />The ancient caught his staff in a tighter grip and urged along the trail, his old eyes shining greedily.
+<a id="page489"></a>The ancient caught his staff in a tighter grip and urged along the trail, his old eyes shining greedily.
 
 “I hope Hare-Lip’s found a crab . . . or two,” he mumbled. “They’re good eating, crabs, mighty good eating when you’ve no more teeth and you’ve got grandsons that love their old grandsire and make a point of catching crabs for him. When I was a boy—”
 
@@ -13547,7 +13547,7 @@ The boy did not exactly utter these words, but something that remotely resembled
 
 The old man sighed but did not answer, and they moved on in silence. The surf grew suddenly louder, as they emerged from the forest upon a stretch of sand dunes bordering the sea. A few goats were browsing among the sandy hillocks, and a skin-clad boy, aided by a wolfish-looking dog that was only faintly reminiscent of a collie, was watching them. Mingled with the roar of the surf was a continuous, deep-throated barking or bellowing, which came from a cluster of jagged rocks a hundred yards out from shore. Here huge sea-lions hauled themselves up to lie in the sun or battle with one another. In the immediate foreground arose the smoke of a fire, tended by a third savage-looking boy. Crouched near him were several wolfish dogs similar to the one that guarded the goats.
 
-<a id="page490" />The old man accelerated his pace, sniffing eagerly as he neared the fire.
+<a id="page490"></a>The old man accelerated his pace, sniffing eagerly as he neared the fire.
 
 “Mussels!” he muttered ecstatically. “Mussels! And ain’t that a crab, Hoo-Hoo? Ain’t that a crab? My, my, you boys are good to your old grandsire.”
 
@@ -13569,7 +13569,7 @@ The boys took no notice, and Granser continued to babble an incoherent flow of c
 
 “Where’s them crabs, Hoo-Hoo?” Edwin demanded. “Granser’s set upon having a snack.”
 
-Again Granser’s eyes burned with greediness as a large crab was handed to him. It was a shell with legs and all complete, but the meat had long <a id="page491" />since departed. With shaky fingers and babblings of anticipation, the old man broke off a leg and found it filled with emptiness.
+Again Granser’s eyes burned with greediness as a large crab was handed to him. It was a shell with legs and all complete, but the meat had long <a id="page491"></a>since departed. With shaky fingers and babblings of anticipation, the old man broke off a leg and found it filled with emptiness.
 
 “The crabs, Hoo-Hoo?” he wailed. “The crabs?”
 
@@ -13587,7 +13587,7 @@ When he could eat no more, the old man sighed, wiped his hands on his naked legs
 
 The old man babbled on, unheeded by the boys, who were long accustomed to his garrulousness, and whose vocabularies, besides, lacked the greater portion of the words he used. It was noticeable that in these rambling soliloquies his English seemed to recrudesce into better construction and phraseology. But when he talked directly with the boys it lapsed, largely into their own uncouth and simpler forms.
 
-“But there weren’t many crabs in those days,” the old man wandered on. <a id="page492" />“They were fished out, and they were great delicacies. The open season was only a month long, too. And now crabs are accessible the whole year around. Think of it—catching all the crabs you want, any time you want, in the surf of the Cliff House beach!”
+“But there weren’t many crabs in those days,” the old man wandered on. <a id="page492"></a>“They were fished out, and they were great delicacies. The open season was only a month long, too. And now crabs are accessible the whole year around. Think of it—catching all the crabs you want, any time you want, in the surf of the Cliff House beach!”
 
 A sudden commotion among the goats brought the boys to their feet. The dogs about the fire rushed to join their snarling fellow who guarded the goats, while the goats themselves stampeded in the direction of their human protectors. A half dozen forms, lean and gray, glided about on the sand hillocks or faced the bristling dogs. Edwin arched an arrow that fell short. But Hare-Lip, with a sling such as David carried into battle against Goliath, hurled a stone through the air that whistled from the speed of its flight. It fell squarely among the wolves and caused them to slink away toward the dark depths of the eucalyptus forest.
 
@@ -13609,7 +13609,7 @@ The adjective had caught Hare-Lip’s ear.
 
 “Red is not the right word,” was the reply. “The plague was scarlet. The whole face and body turned scarlet in an hour’s time. Don’t I know? Didn’t I see enough of it? And I am telling you it was scarlet because—well, because it *was* scarlet. There is no other word for it.”
 
-“Red is good enough for me,” Hare-Lip muttered obstinately. “My dad <a id="page493" />calls red red, and he ought to know. He says everything died of the Red Death.”
+“Red is good enough for me,” Hare-Lip muttered obstinately. “My dad <a id="page493"></a>calls red red, and he ought to know. He says everything died of the Red Death.”
 
 “Your dad is a common fellow, descended from a common fellow,” Granser retorted heatedly. “Don’t I know the beginnings of the Chauffeurs? Your grandsire was a chauffeur, a servant, and without education. He worked for other persons. But your grandmother was of good stock, only the children did not take after her. Don’t I remember when I first met them, catching fish at Lake Temescal?”
 
@@ -13637,7 +13637,7 @@ This question was asked in sudden dismay, as Edwin, using the back of his huntin
 
 “Going to string ’em,” was the response.
 
-<a id="page494" />The three boys were now hard at it; and quite a knocking and hammering arose, in which Granser babbled on unnoticed.
+<a id="page494"></a>The three boys were now hard at it; and quite a knocking and hammering arose, in which Granser babbled on unnoticed.
 
 “You are true savages. Already has begun the custom of wearing human teeth. In another generation you will be perforating your noses and ears and wearing ornaments of bone and shell. I know. The human race is doomed to sink back farther and farther into the primitive night ere again it begins its bloody climb upward to civilization. When we increase and feel the lack of room, we will proceed to kill one another. And then I suppose you will wear human scalp-locks at your waist, as well—as you, Edwin, who are the gentlest of my grandsons, have already begun with that vile pigtail. Throw it away, Edwin, boy; throw it away.”
 
@@ -13667,7 +13667,7 @@ The tale began.
 
 “What is millions?” Edwin interrupted.
 
-<a id="page495" />Granser looked at him kindly.
+<a id="page495"></a>Granser looked at him kindly.
 
 “I know you cannot count beyond ten, so I will tell you. Hold up your two hands. On both of them you have altogether ten fingers and thumbs. Very well. I now take this grain of sand—you hold it, Hoo-Hoo.” He dropped the grain of sand into the lad’s palm and went on. “Now that grain of sand stands for the ten fingers of Edwin. I add another grain. That’s ten more fingers. And I add another, and another, and another, until I have added as many grains as Edwin has fingers and thumbs. That makes what I call one hundred.
 
@@ -13685,7 +13685,7 @@ The boys’ eyes ranged along from the teeth and from hand to hand, down through
 
 Again the boys’ eyes ranged up and down from Edwin’s fingers to the teeth on the log.
 
-“The world was full of people. The census of 2010 gave eight billions for the whole world—eight crab-shells, yes, eight billions. It was not like to-day. Mankind knew a great deal more about getting food. And the more food there was, the more people there were. In the year 1800, there were one hundred and seventy millions in Europe alone. One hundred years later—a grain of sand, Hoo-Hoo—one hundred years later, at 1900, <a id="page496" />there were five hundred millions in Europe—five grains of sand, Hoo-Hoo, and this one tooth.
+“The world was full of people. The census of 2010 gave eight billions for the whole world—eight crab-shells, yes, eight billions. It was not like to-day. Mankind knew a great deal more about getting food. And the more food there was, the more people there were. In the year 1800, there were one hundred and seventy millions in Europe alone. One hundred years later—a grain of sand, Hoo-Hoo—one hundred years later, at 1900, <a id="page496"></a>there were five hundred millions in Europe—five grains of sand, Hoo-Hoo, and this one tooth.
 
 “This shows how easy was the getting of food, and how men increased. And in the year 2000, there were fifteen hundred millions in Europe. And it was the same all over the rest of the world. Eight crabshells there, yes, eight billion people were alive on the earth when the Scarlet Death began.
 
@@ -13709,7 +13709,7 @@ This was beyond the boys, and they let it slip by, words and thoughts, as a mere
 
 The old man laughed.
 
-“Did I not tell you that we of the ruling class owned all the land, all <a id="page497" />the forest, everything? Any food-getter who would not get food for us, him we punished or compelled to starve to death. And very few did that. They preferred to get food for us, and make clothes for us, and prepare and administer to us a thousand—a mussel-shell, Hoo-Hoo—a thousand satisfactions and delights. And I was Professor Smith in those days—Professor James Howard Smith. And my lecture courses were very popular—that is, very many of the young men and women liked to hear me talk about the books other men had written.
+“Did I not tell you that we of the ruling class owned all the land, all <a id="page497"></a>the forest, everything? Any food-getter who would not get food for us, him we punished or compelled to starve to death. And very few did that. They preferred to get food for us, and make clothes for us, and prepare and administer to us a thousand—a mussel-shell, Hoo-Hoo—a thousand satisfactions and delights. And I was Professor Smith in those days—Professor James Howard Smith. And my lecture courses were very popular—that is, very many of the young men and women liked to hear me talk about the books other men had written.
 
 “And I was very happy, and I had beautiful things to eat. And my hands were soft, because I did not work with them, and my body was clean all over and dressed in the softest garments—” He surveyed his mangy goat-skin with disgust. “We did not wear such things in those days. Even the slaves had better garments. And we were most clean. We washed our faces and hands often every day. You boys never wash unless you fall into the water or go in swimming.”
 
@@ -13723,7 +13723,7 @@ Hoo-Hoo began to laugh.
 
 “A good question, a very good question, Hoo-Hoo. But we did see—some of them. We had what we called microscopes and ultramicroscopes, and we put them to our eyes and looked through them, so that we saw things larger than they really were, and many things we could not see without the microscopes at all. Our best ultramicroscopes could make a germ look forty thousand times larger. A mussel-shell is a thousand fingers like Edwin’s. Take forty mussel-shells, and by as many times larger was the germ when we looked at it through a microscope. And after that, we had other ways, by using what we called moving pictures, of making the forty-thousand-times germ many, many thousand times larger still.
 
-“And thus we saw these things which our eyes of themselves could not see. Take a grain of sand. Break it into ten pieces. Take one piece and break it into ten. Break one of those pieces into ten, and one of those into ten, and one of those into ten, and one of those into ten, and <a id="page498" />do it all day, and maybe, by sunset, you will have a piece as small as one of the germs.”
+“And thus we saw these things which our eyes of themselves could not see. Take a grain of sand. Break it into ten pieces. Take one piece and break it into ten. Break one of those pieces into ten, and one of those into ten, and one of those into ten, and one of those into ten, and <a id="page498"></a>do it all day, and maybe, by sunset, you will have a piece as small as one of the germs.”
 
 The boys were openly incredulous. Hare-Lip sniffed and sneered and Hoo-Hoo snickered, until Edwin nudged them to be silent.
 
@@ -13741,7 +13741,7 @@ Granser recollected himself, and with a start tore himself away from the rostrum
 
 “You was telling about germs, the things you can’t see but which make men sick,” Edwin prompted.
 
-“Yes, that’s where I was. A man did not notice at first when only a few of these germs got into his body. But each germ broke in half and became two germs, and they kept doing this very rapidly so that in a short time <a id="page499" />there were many millions of them in the body. Then the man was sick. He had a disease, and the disease was named after the kind of a germ that was in him. It might be measles, it might be influenza, it might be yellow fever; it might be any of thousands of kinds of diseases.
+“Yes, that’s where I was. A man did not notice at first when only a few of these germs got into his body. But each germ broke in half and became two germs, and they kept doing this very rapidly so that in a short time <a id="page499"></a>there were many millions of them in the body. Then the man was sick. He had a disease, and the disease was named after the kind of a germ that was in him. It might be measles, it might be influenza, it might be yellow fever; it might be any of thousands of kinds of diseases.
 
 “Now this is the strange thing about these germs. There were always new ones coming to live in men’s bodies. Long and long and long ago, when there were only a few men in the world, there were few diseases. But as men increased and lived closely together in great cities and civilizations, new diseases arose, new kinds of germs entered their bodies.
 
@@ -13753,7 +13753,7 @@ Granser recollected himself, and with a start tore himself away from the rostrum
 
 “But in 1984, there was the Pantoblast Plague, a disease that broke out in a country called Brazil and that killed millions of people. But the bacteriologists found it out, and found the way to kill it, so that the Pantoblast Plague went no farther. They made what they called a serum, which they put into a man’s body and which killed the Pantoblast germs without killing the man. And in 1910, there was Pellagra, and also the hook worm. These were easily killed by the bacteriologists. But in 1947 there arose a new disease that had never been seen before. It got into the bodies of babies of only ten months old or less, and it made them unable to move their hands and feet, or to eat, or anything; and the bacteriologists were eleven years in discovering how to kill that particular germ and save the babies.
 
-“In spite of all these diseases, and of all the new ones that continued to arise, there were more and more men in the world. This was because it was easy to get food. The easier it was to get food, the more men there were, the more thickly were they packed together on the earth; and the more thickly they were packed, the more new kinds of germs became <a id="page500" />diseases. There were warnings. Soldervetzsky, as early as 1929, told the bacteriologists that they had no guaranty against some new disease, a thousand times more deadly than any they knew, arising and killing by the hundreds of millions and even by the billions.
+“In spite of all these diseases, and of all the new ones that continued to arise, there were more and more men in the world. This was because it was easy to get food. The easier it was to get food, the more men there were, the more thickly were they packed together on the earth; and the more thickly they were packed, the more new kinds of germs became <a id="page500"></a>diseases. There were warnings. Soldervetzsky, as early as 1929, told the bacteriologists that they had no guaranty against some new disease, a thousand times more deadly than any they knew, arising and killing by the hundreds of millions and even by the billions.
 
 “You see, the micro-organic world remained a mystery to the end. They knew there was such a world, and that from time to time armies of new germs emerged from it to kill men. And that was all they knew about it. For all they knew, in that invisible micro-organic world there might be as many different kinds of germs as there are grains of sand on this beach. And also, in that same invisible world it might well be that new kinds of germs came to be. It might be there that life originated—the ‘abysmal fecundity,’ Soldervetzsky called it, applying the words of other men who had written before him. . . .”
 
@@ -13773,7 +13773,7 @@ Hare-Lip spat loudly his disgust, and Granser hastened to make amends.
 
 “We talked through the air in those days, thousands and thousands of miles. And the word came of a strange disease that had broken out in New York. There were seventeen millions of people living then in that noblest city of America. Nobody thought anything about the news. It was only a small thing. There had been only a few deaths. It seemed, though, that they had died very quickly, and that one of the first signs of the disease was the turning red of the face and all the body. Within twenty-four hours came the report of the first case in Chicago. And on the same day, it was made public that London, the greatest city in the world, next to Chicago, had been secretly fighting the plague for two weeks and censoring the news despatches—that is, not permitting the word to go forth to the rest of the world that London had the plague.
 
-“It looked serious, but we in California, like everywhere else, were not alarmed. We were sure that the bacteriologists would find a way to <a id="page501" />overcome this new germ, just as they had overcome other germs in the past. But the trouble was the astonishing quickness with which this germ destroyed human beings, and the fact that it inevitably killed any human body it entered. No one ever recovered.
+“It looked serious, but we in California, like everywhere else, were not alarmed. We were sure that the bacteriologists would find a way to <a id="page501"></a>overcome this new germ, just as they had overcome other germs in the past. But the trouble was the astonishing quickness with which this germ destroyed human beings, and the fact that it inevitably killed any human body it entered. No one ever recovered.
 
 “There was the old Asiatic cholera, when you might eat dinner with a well man in the evening, and the next morning, if you got up early enough, you would see him being hauled by your window in the death-cart. But this new plague was quicker than that—much quicker. From the moment of the first signs of it, a man would be dead in an hour. Some lasted for several hours. Many died within ten or fifteen minutes of the appearance of the first signs.
 
@@ -13785,7 +13785,7 @@ Hare-Lip spat loudly his disgust, and Granser hastened to make amends.
 
 “And you can’t see these germ-things, Granser,” Hare-Lip objected, “and here you gabble, gabble, gabble about them as if they was anything, when they’re nothing at all. Anything you can’t see, ain’t, that’s what. Fighting things that ain’t with things that ain’t! They must have been all fools in them days. That’s why they croaked. I ain’t goin’ to believe in such rot, I tell you that.”
 
-<a id="page502" />Granser promptly began to weep, while Edwin hotly took up his defense.
+<a id="page502"></a>Granser promptly began to weep, while Edwin hotly took up his defense.
 
 “Look here, Hare-Lip, you believe in lots of things you can’t see.”
 
@@ -13813,7 +13813,7 @@ Hare-Lip, crushed by this metaphysical defeat, remained silent, and the old man 
 
 “She lay on the floor, a bundle of notebooks under her head. And we could do nothing. The coldness and the numbness crept up past her hips to her heart, and when it reached her heart she was dead. In fifteen minutes, by the clock—I timed it—she was dead, there, in my own classroom, dead. And she was a very beautiful, strong, healthy young woman. And from the first sign of the plague to her death only fifteen minutes elapsed. That will show you how swift was the Scarlet Death.
 
-“Yet in those few minutes I remained with the dying woman in my classroom, the alarm had spread over the university; and the students by thousands, all of them, had deserted the lecture-room and laboratories. <a id="page503" />When I emerged, on my way to make report to the President of the Faculty, I found the university deserted. Across the campus were several stragglers hurrying for their homes. Two of them were running.
+“Yet in those few minutes I remained with the dying woman in my classroom, the alarm had spread over the university; and the students by thousands, all of them, had deserted the lecture-room and laboratories. <a id="page503"></a>When I emerged, on my way to make report to the President of the Faculty, I found the university deserted. Across the campus were several stragglers hurrying for their homes. Two of them were running.
 
 “President Hoag, I found in his office, all alone, looking very old and very gray, with a multitude of wrinkles in his face that I had never seen before. At sight of me, he pulled himself to his feet and tottered away to the inner office, banging the door after him and locking it. You see, he knew I had been exposed, and he was afraid. He shouted to me through the door to go away. I shall never forget my feelings as I walked down the silent corridors and out across that deserted campus. I was not afraid. I had been exposed and I looked upon myself as already dead. It was not that, but a feeling of awful depression that impressed me. Everything had stopped.
 
@@ -13827,7 +13827,7 @@ Hare-Lip, crushed by this metaphysical defeat, remained silent, and the old man 
 
 “To all of this I agreed, staying in my house and for the first time in my life attempting to cook. And the plague did not come out on me. By means of the telephone I could talk with whomsoever I pleased and get the news. Also, there were the newspapers, and I ordered all of them to be thrown up to my door so that I could know what was happening with the rest of the world.
 
-<a id="page504" />“New York City and Chicago were in chaos. And what happened with them was happening in all the large cities. A third of the New York police were dead. Their chief was also dead, likewise the mayor. All law and order had ceased. The bodies were lying in the streets unburied. All railroads and vessels carrying food and such things into the great city had ceased running, and mobs of the hungry poor were pillaging the stores and warehouses. Murder and robbery and drunkenness were everywhere.
+<a id="page504"></a>“New York City and Chicago were in chaos. And what happened with them was happening in all the large cities. A third of the New York police were dead. Their chief was also dead, likewise the mayor. All law and order had ceased. The bodies were lying in the streets unburied. All railroads and vessels carrying food and such things into the great city had ceased running, and mobs of the hungry poor were pillaging the stores and warehouses. Murder and robbery and drunkenness were everywhere.
 
 “Already the people had fled from the city by millions—at first the rich, in their private motor-cars and dirigibles, and then the great mass of the population, on foot, carrying the plague with them, themselves starving and pillaging the farmers and all the towns and villages on the way.
 
@@ -13839,7 +13839,7 @@ Hare-Lip, crushed by this metaphysical defeat, remained silent, and the old man 
 
 “For one day longer the dispatches continued to come from New York. Then they, too, ceased. The man who had sent them, perched in his lofty building, had either died of the plague or been consumed in the great conflagrations he had described as raging around him. And what had occurred in New York had been duplicated in all the other cities. It was the same in San Francisco, and Oakland, and Berkeley. By Thursday the people were dying so rapidly that their corpses could not be handled, and dead bodies lay everywhere. Thursday night the panic outrush for the country began. Imagine, my grandsons, people, thicker than the salmon-run you have seen on the Sacramento River, pouring out of the cities by millions, madly over the country, in vain attempt to escape the ubiquitous death. You see, they carried the germs with them. Even the airships of the rich, fleeing for mountain and desert fastness, carried the germs.
 
-“Hundreds of these airships escaped to Hawaii, and not only did they bring the plague with them, but they found the plague already there before them. This we learned, by the despatches, until all order in San <a id="page505" />Francisco vanished, and there were no operators left at their posts to receive or send. It was amazing, astounding, this loss of communication with the world. It was exactly as if the world had ceased, been blotted out.
+“Hundreds of these airships escaped to Hawaii, and not only did they bring the plague with them, but they found the plague already there before them. This we learned, by the despatches, until all order in San <a id="page505"></a>Francisco vanished, and there were no operators left at their posts to receive or send. It was amazing, astounding, this loss of communication with the world. It was exactly as if the world had ceased, been blotted out.
 
 “For sixty years that world has no longer existed for me. I know there must be such places as New York, Europe, Asia, and Africa; but not one word has been heard of them—not in sixty years. With the coming of the Scarlet Death the world fell apart, absolutely, irretrievably. Ten thousand years of culture and civilization passed in the twinkling of an eye, ‘lapsed like foam.’
 
@@ -13849,7 +13849,7 @@ Hare-Lip, crushed by this metaphysical defeat, remained silent, and the old man 
 
 “But I am ahead of my story. When the great exodus from the cities around San Francisco Bay began, and while the telephones were still working, I talked with my brother. I told him this flight from the cities was insanity, that there were no symptoms of the plague in me, and that the thing for us to do was to isolate ourselves and our relatives in some safe place. We decided on the Chemistry Building, at the university, and we planned to lay in a supply of provisions, and by force of arms to prevent any other persons from forcing their presence upon us after we had retired to our refuge.
 
-“All this being arranged, my brother begged me to stay in my own house for at least twenty-four hours more, on the chance of the plague developing in me. To this I agreed, and he promised to come for me next day. We talked on over the details of the provisioning and the defending of the Chemistry Building until the telephone died. It died in the midst <a id="page506" />of our conversation. That evening there were no electric lights, and I was alone in my house in the darkness.
+“All this being arranged, my brother begged me to stay in my own house for at least twenty-four hours more, on the chance of the plague developing in me. To this I agreed, and he promised to come for me next day. We talked on over the details of the provisioning and the defending of the Chemistry Building until the telephone died. It died in the midst <a id="page506"></a>of our conversation. That evening there were no electric lights, and I was alone in my house in the darkness.
 
 “No more newspapers were being printed, so I had no knowledge of what was taking place outside. I heard sounds of rioting and of pistol shots, and from my windows I could see the glare of the sky of some conflagration in the direction of Oakland. It was a night of terror. I did not sleep a wink. A man—why and how I do not know—was killed on the sidewalk in front of the house. I heard the rapid reports of an automatic pistol, and a few minutes later the wounded wretch crawled up to my door, moaning and crying out for help.
 
@@ -13869,7 +13869,7 @@ Hare-Lip, crushed by this metaphysical defeat, remained silent, and the old man 
 
 “There were numerous stalled motor cars, showing that the gasoline and the engine supplies of the garage had given out.
 
-“I remember one such car. A man and a woman lay back dead in the seats, and on the pavement near it were two more women and a child. Strange and terrible sights there were on every hand. People slipped by silently, furtively, like ghosts—white-faced women carrying infants in their arms, fathers leading children by the hand; singly, and in couples, and in families—all fleeing out of the city of death. Some carried supplies <a id="page507" />of food, others blankets and valuables, and there were many who carried nothing.
+“I remember one such car. A man and a woman lay back dead in the seats, and on the pavement near it were two more women and a child. Strange and terrible sights there were on every hand. People slipped by silently, furtively, like ghosts—white-faced women carrying infants in their arms, fathers leading children by the hand; singly, and in couples, and in families—all fleeing out of the city of death. Some carried supplies <a id="page507"></a>of food, others blankets and valuables, and there were many who carried nothing.
 
 “There was a grocery store—a place where food was sold. The man to whom it belonged—I knew him well—a quiet, sober, but stupid and obstinate fellow, was defending it. The windows and doors had been broken in, but he, inside, hiding behind a counter, was discharging his pistol at a number of men on the sidewalk who were breaking in. In the entrance were several bodies—of men, I decided, whom he had killed earlier in the day.
 
@@ -13885,7 +13885,7 @@ Hare-Lip, crushed by this metaphysical defeat, remained silent, and the old man 
 
 “One group of workingmen I saw, of the better sort, who had banded together, and, with their women and children in their midst, the sick and aged in litters and being carried, and with a number of horses pulling a truck-load of provisions, they were fighting their way out of the city.
 
-“They made a fine spectacle as they came down the street through the drifting smoke, though they nearly shot me when I first appeared in their <a id="page508" />path. As they went by, one of their leaders shouted out to me in apologetic explanation. He said they were killing the robbers and looters on sight, and that they had thus banded together as the only means by which to escape the prowlers.
+“They made a fine spectacle as they came down the street through the drifting smoke, though they nearly shot me when I first appeared in their <a id="page508"></a>path. As they went by, one of their leaders shouted out to me in apologetic explanation. He said they were killing the robbers and looters on sight, and that they had thus banded together as the only means by which to escape the prowlers.
 
 “It was here that I saw for the first time what I was soon to see so often. One of the marching men had suddenly shown the unmistakable mark of the plague. Immediately those about him drew away, and he, without a remonstrance, stepped out of his place to let them pass on. A woman, most probably his wife, attempted to follow him. She was leading a little boy by the hand. But the husband commanded her sternly to go on, while others laid hands on her and restrained her from following him. This I saw, and I saw the man also, with his scarlet blaze of face, step into a doorway on the opposite side of the street. I heard the report of his pistol, and saw him sink lifeless to the ground.
 
@@ -13897,7 +13897,7 @@ Hare-Lip, crushed by this metaphysical defeat, remained silent, and the old man 
 
 “I left him bending over his wife and soothing her last moments, while I ran to overtake the party. We were the last to be admitted to the Chemistry Building. After that, with our automatic rifles we maintained our isolation. By our plans, we had arranged for a company of sixty to be in this refuge. Instead, every one of the number originally planned had added relatives and friends and whole families until there were over four hundred souls. But the Chemistry Building was large, and, standing by itself, was in no danger of being burned by the great fires that raged everywhere in the city.
 
-“A large quantity of provisions had been gathered, and a food committee took charge of it, issuing rations daily to the various families and groups that arranged themselves into messes. A number of committees were <a id="page509" />appointed, and we developed a very efficient organization. I was on the committee of defence, though for the first day no prowlers came near. We could see them in the distance, however, and by the smoke of their fires knew that several camps of them were occupying the far edge of the campus.
+“A large quantity of provisions had been gathered, and a food committee took charge of it, issuing rations daily to the various families and groups that arranged themselves into messes. A number of committees were <a id="page509"></a>appointed, and we developed a very efficient organization. I was on the committee of defence, though for the first day no prowlers came near. We could see them in the distance, however, and by the smoke of their fires knew that several camps of them were occupying the far edge of the campus.
 
 “Drunkenness was rife, and often we heard them singing ribald songs or insanely shouting. While the world crashed to ruin about them and all the air was filled with the smoke of its burning, these low creatures gave rein to their bestiality and fought and drank and died. And after all, what did it matter? Everybody died anyway, the good and the bad, the efficient and the weaklings, those that loved to live and those that scorned to live. They passed. Everything passed.
 
@@ -13909,7 +13909,7 @@ Hare-Lip, crushed by this metaphysical defeat, remained silent, and the old man 
 
 “It was an awe-inspiring spectacle, civilization was passing in a sheet of flame and a breath of death. At ten o’clock that night, the great powder magazines at Point Pinole exploded in rapid succession. So terrific were the concussions that the strong building rocked as in an earthquake, while every pane of glass was broken. It was then that I left the roof and went down the long corridors, from room to room, quieting the alarmed women and telling them what had happened.
 
-<a id="page510" />“An hour later, at a window on the ground floor, I heard pandemonium break out in the camps of the prowlers. There were cries and screams, and shots from many pistols. As we afterward conjectured, this fight had been precipitated by an attempt on the part of those that were well to drive out those that were sick. At any rate, a number of the plague-stricken prowlers escaped across the campus and drifted against our doors. We warned them back, but they cursed us and discharged a fusillade from their pistols.
+<a id="page510"></a>“An hour later, at a window on the ground floor, I heard pandemonium break out in the camps of the prowlers. There were cries and screams, and shots from many pistols. As we afterward conjectured, this fight had been precipitated by an attempt on the part of those that were well to drive out those that were sick. At any rate, a number of the plague-stricken prowlers escaped across the campus and drifted against our doors. We warned them back, but they cursed us and discharged a fusillade from their pistols.
 
 “Professor Merryweather, at one of the windows, was instantly killed, the bullet striking him squarely between the eyes. We opened fire in turn, and all the prowlers fled with the exception of three. One was a woman. The plague was on them and they were reckless. Like foul fiends, there in the red glare from the skies, with faces blazing, they continued to curse us and fire at us. One of the men I shot with my own hand. After that the other man and the woman, still cursing us, lay down under our windows where we were compelled to watch them die of the plague.
 
@@ -13921,7 +13921,7 @@ Hare-Lip, crushed by this metaphysical defeat, remained silent, and the old man 
 
 “In one of the laboratories three families had domiciled themselves, and that afternoon we found among them no less than four corpses and seven cases of the plague in all its different stages.
 
-“Then it was that the horror began. Leaving the dead lie, we forced the living ones to segregate themselves in another room. The plague began to break out among the rest of us, and as fast as the symptoms appeared, we sent the stricken ones to these segregated rooms. We compelled them to walk there by themselves, so as to avoid laying hands on them. It was heartrending. But still the plague raged among us, and room after room <a id="page511" />was filled with the dead and dying. And so we who were yet clean retreated to the next floor and to the next, before this sea of the dead, that, room by room and floor by floor, inundated the building.
+“Then it was that the horror began. Leaving the dead lie, we forced the living ones to segregate themselves in another room. The plague began to break out among the rest of us, and as fast as the symptoms appeared, we sent the stricken ones to these segregated rooms. We compelled them to walk there by themselves, so as to avoid laying hands on them. It was heartrending. But still the plague raged among us, and room after room <a id="page511"></a>was filled with the dead and dying. And so we who were yet clean retreated to the next floor and to the next, before this sea of the dead, that, room by room and floor by floor, inundated the building.
 
 “The place became a charnel house, and in the middle of the night the survivors fled forth, taking nothing with them except arms and ammunition and a heavy store of tinned foods. We camped on the opposite side of the campus from the prowlers, and, while some stood guard, others of us volunteered to scout into the city in quest of horses, motor cars, carts, and wagons, or anything that would carry our provisions and enable us to emulate the banded workingmen I had seen fighting their way out to open country.
 
@@ -13933,7 +13933,7 @@ Hare-Lip, crushed by this metaphysical defeat, remained silent, and the old man 
 
 “Leaving the two corpses, I hurried on past the burning house to the garage, and there found Doctor Hoyle’s motor car. The tanks were filled with gasoline, and it was ready for use. And it was in this car that I threaded the streets of the ruined city and came back to the survivors on the campus. The other scouts returned, but none had been so fortunate. Professor Fairmead had found a Shetland pony, but the poor creature, tied in a stable and abandoned for days, was so weak from want of food and water that it could carry no burden at all. Some of the men were for turning it loose, but I insisted that we should lead it along with us, so that, if we got out of food, we would have it to eat.
 
-<a id="page512" />“There were forty-seven of us when we started, many being women and children. The President of the Faculty, an old man to begin with, and now hopelessly broken by the awful happenings of the past week, rode in the motor car with several young children and the aged mother of Professor Fairmead. Wathope, a young professor of English, who had a grievous bullet-wound in his leg, drove the car. The rest of us walked, Professor Fairmead leading the pony.
+<a id="page512"></a>“There were forty-seven of us when we started, many being women and children. The President of the Faculty, an old man to begin with, and now hopelessly broken by the awful happenings of the past week, rode in the motor car with several young children and the aged mother of Professor Fairmead. Wathope, a young professor of English, who had a grievous bullet-wound in his leg, drove the car. The rest of us walked, Professor Fairmead leading the pony.
 
 “It was what should have been a bright summer day, but the smoke from the burning world filled the sky, through which the sun shone murkily, a dull and lifeless orb, blood-red and ominous. But we had grown accustomed to that blood-red sun. With the smoke it was different. It bit into our nostrils and eyes, and there was no one of us whose eyes were not bloodshot. We directed our course to the southeast through the endless miles of suburban residences, travelling along where the first swells of low hills rose from the flat of the central city. It was by this way, only, that we could expect to gain the country.
 
@@ -13943,7 +13943,7 @@ Hare-Lip, crushed by this metaphysical defeat, remained silent, and the old man 
 
 “At Fruitvale, still in the heart of the magnificent resident section of the city, the plague again smote us. Professor Fairmead was the victim. Making signs to us that his mother was not to know, he turned aside into the grounds of a beautiful mansion. He sat down forlornly on the steps of the front veranda, and I, having lingered, waved him a last farewell.
 
-“That night, several miles beyond Fruitvale and still in the city, we made camp. And that night we shifted camp twice to get away from our dead. In the morning there were thirty of us. I shall never forget the President of the Faculty. During the morning’s march his wife, who was walking, betrayed the fatal symptoms, and when she drew aside to let us go on, he insisted on leaving the motor car and remaining with her. There <a id="page513" />was quite a discussion about this, but in the end we gave in. It was just as well, for we knew not which ones of us, if any, might ultimately escape.
+“That night, several miles beyond Fruitvale and still in the city, we made camp. And that night we shifted camp twice to get away from our dead. In the morning there were thirty of us. I shall never forget the President of the Faculty. During the morning’s march his wife, who was walking, betrayed the fatal symptoms, and when she drew aside to let us go on, he insisted on leaving the motor car and remaining with her. There <a id="page513"></a>was quite a discussion about this, but in the end we gave in. It was just as well, for we knew not which ones of us, if any, might ultimately escape.
 
 “That night, the second of our march, we camped beyond Haywards in the first stretches of country. And in the morning there were eleven of us that lived. Also, during the night, Wathope, the professor with the wounded leg, deserted us in the motor car. He took with him his sister and his mother and most of our tinned provisions. It was that day, in the afternoon, while resting by the wayside, that I saw the last airship I shall ever see. The smoke was much thinner here in the country, and I first sighted the ship drifting and veering helplessly at an elevation of two thousand feet.
 
@@ -13955,7 +13955,7 @@ Hare-Lip, crushed by this metaphysical defeat, remained silent, and the old man 
 
 “For two days I sheltered in a pleasant grove where there had been no deaths. In those days, while badly depressed and believing that my turn would come at any moment, nevertheless I rested and recuperated. So did the pony. And on the third day, putting what small store of tinned provisions I possessed on the pony’s back, I started on across a very lonely land. Not a live man, woman, or child, did I encounter, though the dead were everywhere. Food, however, was abundant. The land then was not as it is now. It was all cleared of trees and brush, and it was cultivated. The food for millions of mouths was growing, ripening, and going to waste. From the fields and orchards I gathered vegetables, fruits, and berries. Around the deserted farmhouses I got eggs and caught chickens. And frequently I found supplies of tinned provisions in the store-rooms.
 
-“A strange thing was what was taking place with all the domestic <a id="page514" />animals. Everywhere they were going wild and preying on one another. The chickens and ducks were the first to be destroyed, while the pigs were the first to go wild, followed by the cats. Nor were the dogs long in adapting themselves to the changed conditions. There was a veritable plague of dogs. They devoured the corpses, barked and howled during the nights, and in the daytime slunk about in the distance. As the time went by, I noticed a change in their behavior. At first they were apart from one another, very suspicious and very prone to fight. But after a not very long while they began to come together and run in packs.
+“A strange thing was what was taking place with all the domestic <a id="page514"></a>animals. Everywhere they were going wild and preying on one another. The chickens and ducks were the first to be destroyed, while the pigs were the first to go wild, followed by the cats. Nor were the dogs long in adapting themselves to the changed conditions. There was a veritable plague of dogs. They devoured the corpses, barked and howled during the nights, and in the daytime slunk about in the distance. As the time went by, I noticed a change in their behavior. At first they were apart from one another, very suspicious and very prone to fight. But after a not very long while they began to come together and run in packs.
 
 “The dog, you see, always was a social animal, and this was true before ever he came to be domesticated by man. In the last days of the world before the plague, there were many many very different kinds of dogs—dogs without hair and dogs with warm fur, dogs so small that they would make scarcely a mouthful for other dogs that were as large as mountain lions. Well, all the small dogs, and weak types, were killed by their fellows. Also, the very large ones were not adapted for the wild life and bred out. As a result, the many different kinds of dogs disappeared, and there remained, running in packs, the medium-sized wolfish dogs that you know to-day.”
 
@@ -13969,7 +13969,7 @@ Hare-Lip, crushed by this metaphysical defeat, remained silent, and the old man 
 
 “I crossed Livermore Valley and the mountains between it and the great valley of the San Joaquin. You have never seen that valley, but it is very large and it is the home of the wild horse. There are great droves there, thousands and tens of thousands. I revisited it thirty years after, so I know. You think there are lots of wild horses down here in the coast valleys, but they are as nothing compared with those of the San Joaquin. Strange to say, the cows, when they went wild, went back into the lower mountains. Evidently they were better able to protect themselves there.
 
-“In the country districts the ghouls and prowlers had been less in evidence, for I found many villages and towns untouched by fire. But they were filled by the pestilential dead, and I passed by without exploring them. It was near Lathrop that, out of my loneliness, I picked up a pair of collie dogs that were so newly free that they were urgently willing to <a id="page515" />return to their allegiance to man. These collies accompanied me for many years, and the strains of them are in those very dogs there that you boys have today. But in sixty years the collie strain has worked out. These brutes are more like domesticated wolves than anything else.”
+“In the country districts the ghouls and prowlers had been less in evidence, for I found many villages and towns untouched by fire. But they were filled by the pestilential dead, and I passed by without exploring them. It was near Lathrop that, out of my loneliness, I picked up a pair of collie dogs that were so newly free that they were urgently willing to <a id="page515"></a>return to their allegiance to man. These collies accompanied me for many years, and the strains of them are in those very dogs there that you boys have today. But in sixty years the collie strain has worked out. These brutes are more like domesticated wolves than anything else.”
 
 Hare-Lip arose to his feet, glanced to see that the goats were safe, and looked at the sun’s position, in the afternoon sky, advertising impatience at the prolixity of the old man’s tale. Urged to hurry by Edwin, Granser went on.
 
@@ -13983,7 +13983,7 @@ Hare-Lip arose to his feet, glanced to see that the goats were safe, and looked 
 
 “It was at Lake Temescal, not far from the one-time city of Oakland, that I came upon the first live human beings. Oh, my grandsons, how can I describe to you my emotion, when, astride my horse and dropping down the hillside to the lake, I saw the smoke of a campfire rising through the trees? Almost did my heart stop beating. I felt that I was going crazy. Then I heard the cry of a babe—a human babe. And dogs barked, and my dogs answered. I did not know but what I was the one human alive in the whole world. It could not be true that here were others—smoke, and the cry of a babe.
 
-“Emerging on the lake, there, before my eyes, not a hundred yards away, I saw a man, a large man. He was standing on an outjutting rock <a id="page516" />and fishing. I was overcome. I stopped my horse. I tried to call out but could not. I waved my hand. It seemed to me that the man looked at me, but he did not appear to wave. I was afraid to look again, for I knew it was an hallucination, and I knew that if I looked the man would be gone. And so precious was the hallucination, that I wanted it to persist yet a little while. I knew, too, that as long as I did not look it would persist.
+“Emerging on the lake, there, before my eyes, not a hundred yards away, I saw a man, a large man. He was standing on an outjutting rock <a id="page516"></a>and fishing. I was overcome. I stopped my horse. I tried to call out but could not. I waved my hand. It seemed to me that the man looked at me, but he did not appear to wave. I was afraid to look again, for I knew it was an hallucination, and I knew that if I looked the man would be gone. And so precious was the hallucination, that I wanted it to persist yet a little while. I knew, too, that as long as I did not look it would persist.
 
 “Thus I remained, until I heard my dogs snarling, and a man’s voice. What do you think the voice said? I will tell you. It said: *Where in hell did you come from*?”
 
@@ -13995,7 +13995,7 @@ Granser’s voice faltered and broke at the recollection, and the weak tears str
 
 “He was a violent, unjust man. Why the plague germs spared him I can never understand. It would seem, in spite of our old metaphysical notions about absolute justice, that there is no justice in the universe. Why did he live?—an iniquitous, moral monster, a blot on the face of nature, a cruel, relentless, bestial cheat as well. All he could talk about was motor cars, machinery, gasoline, and garages—and especially, and with huge delight, of his mean pilferings and sordid swindlings of the persons who had employed him in the days before the coming of the plague. And yet he was spared, while hundreds of millions, yea, billions, of better men were destroyed.
 
-“I went on with him to his camp, and there I saw her, Vesta, the one woman. It was glorious, and . . . pitiful. There she was, Vesta Van Warden, clad in rags, with marred and scarred and toil-calloused hands, bending over the campfire and doing scullion work—she, Vesta, who had been born to the purple of the greatest baronage of wealth the world has ever known. John Van Warden, her husband, worth one billion, eight hundred millions and President of the Board of Industrial Magnates, had been the ruler of America. Also, sitting on the International Board of Control, he <a id="page517" />had been one of the seven men who ruled the world. And she herself had come of equally noble stock.
+“I went on with him to his camp, and there I saw her, Vesta, the one woman. It was glorious, and . . . pitiful. There she was, Vesta Van Warden, clad in rags, with marred and scarred and toil-calloused hands, bending over the campfire and doing scullion work—she, Vesta, who had been born to the purple of the greatest baronage of wealth the world has ever known. John Van Warden, her husband, worth one billion, eight hundred millions and President of the Board of Industrial Magnates, had been the ruler of America. Also, sitting on the International Board of Control, he <a id="page517"></a>had been one of the seven men who ruled the world. And she herself had come of equally noble stock.
 
 “Her father, Philip Saxon, had been President of the Board of Industrial Magnates up to the time of his death. This office was in process of becoming hereditary, and had Philip Saxon had a son that son would have succeeded him. But his only child was Vesta, the perfect flower of generations of the highest culture this planet has ever produced.
 
@@ -14007,7 +14007,7 @@ Granser’s voice faltered and broke at the recollection, and the weak tears str
 
 “He followed, and that night he caught her. He struck her. Do you understand? He beat her with those terrible fists of his and made her his slave. It was she who had to gather the firewood, build the fires, cook, and do all the degrading camp-labor—she, who had never performed a menial act in her life. These things he compelled her to do, while he, a proper savage, elected to lie around camp and look on. He did nothing, absolutely nothing, except on occasion to hunt meat or catch fish.”
 
-“Good for Chauffeur,” Hare-Lip commented in an undertone to the other boys. “I remember him before he died. He was a corker. But he did things, and he made things go. You know, Dad married his daughter, and you ought to see the way he knocked the spots outa Dad. The Chauffeur was a son-of-a-gun. He made us kids stand around. Even when he was <a id="page518" />croakin’, he reached out for me, once, an’ laid my head open with that long stick he kept always beside him.”
+“Good for Chauffeur,” Hare-Lip commented in an undertone to the other boys. “I remember him before he died. He was a corker. But he did things, and he made things go. You know, Dad married his daughter, and you ought to see the way he knocked the spots outa Dad. The Chauffeur was a son-of-a-gun. He made us kids stand around. Even when he was <a id="page518"></a>croakin’, he reached out for me, once, an’ laid my head open with that long stick he kept always beside him.”
 
 Hare-Lip rubbed his bullet head reminiscently, and the boys returned to the old man, who was maundering ecstatically about Vesta, the squaw of the founder of the Chauffeur Tribe.
 
@@ -14019,7 +14019,7 @@ Hare-Lip rubbed his bullet head reminiscently, and the boys returned to the old 
 
 “Once, when the Chauffeur was away fishing, she begged me to kill him. With tears in her eyes she begged me to kill him. But he was a strong and violent man, and I was afraid. Afterwards, I talked with him. I offered him my horse, my pony, my dogs, all that I possessed, if he would give Vesta to me. And he grinned in my face and shook his head. He was very insulting.
 
-“He said that in the old days he had been a servant, had been dirt <a id="page519" />under the feet of men like me and of women like Vesta, and that now he had the greatest lady in the land to be servant to him and cook his food and nurse his brats. ‘You had your day before the plague,’ he said, ‘but this is my day, and a damned good day it is. I wouldn’t trade back to the old times for anything.’ Such words he spoke, but they are not his words. He was a vulgar, low-minded man, and vile oaths fell continually from his lips.
+“He said that in the old days he had been a servant, had been dirt <a id="page519"></a>under the feet of men like me and of women like Vesta, and that now he had the greatest lady in the land to be servant to him and cook his food and nurse his brats. ‘You had your day before the plague,’ he said, ‘but this is my day, and a damned good day it is. I wouldn’t trade back to the old times for anything.’ Such words he spoke, but they are not his words. He was a vulgar, low-minded man, and vile oaths fell continually from his lips.
 
 “Also, he told me that if he caught me making eyes at his wife, he’d wring my neck and give her a beating as well. What was I to do? I was afraid. He was a brute. That first night, when I discovered the camp, Vesta and I had a great talk about the things of our vanished world. We talked of art, and books, and poetry; and the Chauffeur listened and grinned and sneered. He was bored and angered by our way of speech which he did not comprehend, and finally he spoke up and said: ‘And this is Vesta Van Warden, one time wife of Van Warden the Magnate—a high and stuck-up beauty, who is now my squaw. Eh, Professor Smith, times is changed. Here, you, woman, take off my moccasins, and lively about it. I want Professor Smith to see how well I have you trained.’
 
@@ -14031,7 +14031,7 @@ Hare-Lip rubbed his bullet head reminiscently, and the boys returned to the old 
 
 “And another time he said: ‘We’ve got to start all over again and replenish the earth and multiply. You’re handicapped, Professor. You ain’t got no wife, and we’re up against a regular Garden-of-Eden proposition. But I ain’t proud. I’ll tell you what, Professor.’ He pointed at their little infant, barely a year old. ‘There’s your wife, though you’ll have to wait till she grows up. It’s rich, ain’t it? We’re all equals here, and I’m the biggest toad in the splash. But I ain’t stuck up—not I. I do you the honor, Professor Smith, the very great honor of betrothing to you my and Vesta Van Warden’s daughter. Ain’t it cussed bad that Van Warden ain’t here to see?’
 
-“I lived three weeks of infinite torment there in the Chauffeur’s camp. And then, one day, tiring of me, or of what to him was my bad effect on Vesta, he told me that the year before, wandering through the Contra <a id="page520" />Costa Hills to the Straits of Carquinez, across the Straits he had seen smoke. This meant that there were still other human beings, and that for three weeks he had kept this inestimably precious information from me. I departed at once, with my dogs and horses, and journeyed across the Contra Hills to the Straits. I saw no smoke on the other side, but at Port Costa discovered a small steel barge on which I was able to embark my animals.
+“I lived three weeks of infinite torment there in the Chauffeur’s camp. And then, one day, tiring of me, or of what to him was my bad effect on Vesta, he told me that the year before, wandering through the Contra <a id="page520"></a>Costa Hills to the Straits of Carquinez, across the Straits he had seen smoke. This meant that there were still other human beings, and that for three weeks he had kept this inestimably precious information from me. I departed at once, with my dogs and horses, and journeyed across the Contra Hills to the Straits. I saw no smoke on the other side, but at Port Costa discovered a small steel barge on which I was able to embark my animals.
 
 “Old canvas which I found served me for a sail, and a southerly breeze fanned me across the Straits and up to the ruins of Vallejo. Here, on the outskirts of the city, I found evidences of a recently occupied camp. Many clamshells showed me why these humans had come to the shores of the Bay. This was the Santa Rosa Tribe, and I followed its track along the old railroad right of way across the salt marshes to Sonoma Valley. Here, at the old brickyard at Glen Ellen, I came upon the camp. There were eighteen souls all told. Two were old men, one of whom was Jones, a banker. The other was Harrison, a retired pawnbroker, who had taken for wife the matron of the State Hospital for the Insane at Napa. Of all the persons of the city of Napa, and of all the other towns and villages in that rich and populous valley, she had been the only survivor. Next there were the three young men—Cardiff and Hale, who had been farmers, and Wainwright, a common day-laborer.
 
@@ -14041,7 +14041,7 @@ Hare-Lip rubbed his bullet head reminiscently, and the boys returned to the old 
 
 “She was a good woman, Hare-Lip, in spite of the sneers of your father. Her I took for wife. She was the mother of your father, Edwin, and of yours, Hoo-Hoo. And it was our daughter, Vera, who married your father, Hare-Lip—your father, Sandow, who was the oldest son of Vesta Van Warden and the Chauffeur.
 
-“And so it was that I became the nineteenth member of the Santa Rosa Tribe. There were only two outsiders added after me. One was Mungerson, descended from the Magnates, who wandered alone in the wilds of Northern California for eight years before he came south and joined us. <a id="page521" />He it was who waited twelve years more before he married my daughter, Mary. The other was Johnson, the man who founded the Utah Tribe. That was where he came from, Utah, a country that lies very far away from here, across the great deserts, to the east.
+“And so it was that I became the nineteenth member of the Santa Rosa Tribe. There were only two outsiders added after me. One was Mungerson, descended from the Magnates, who wandered alone in the wilds of Northern California for eight years before he came south and joined us. <a id="page521"></a>He it was who waited twelve years more before he married my daughter, Mary. The other was Johnson, the man who founded the Utah Tribe. That was where he came from, Utah, a country that lies very far away from here, across the great deserts, to the east.
 
 “It was not until twenty-seven years after the plague that Johnson reached California. In all that Utah region he reported but three survivors, himself one, and all men. For many years these three men lived and hunted together, until, at last, desperate, fearing that with them the human race would perish utterly from the planet, they headed westward on the possibility of finding women survivors in California.
 
@@ -14055,7 +14055,7 @@ Hare-Lip rubbed his bullet head reminiscently, and the boys returned to the old 
 
 “But we are increasing rapidly—your sister, Hare-Lip, already has four children. We are increasing rapidly and making ready for a new climb toward civilization. In time, pressure of population will compel us to spread out, and a hundred generations from now we may expect our descendants to start across the Sierras, oozing slowly along, generation by generation, over the great continent to the colonization of the East—a new Aryan drift around the world.
 
-<a id="page522" />“But it will be slow, very slow; we have so far to climb. We fell so hopelessly far. If only one physicist or one chemist had survived! But it was not to be, and we have forgotten everything. The Chauffeur started working in iron. He made the forge which we use to this day. But he was a lazy man, and when he died he took with him all that he knew of metals and machinery.
+<a id="page522"></a>“But it will be slow, very slow; we have so far to climb. We fell so hopelessly far. If only one physicist or one chemist had survived! But it was not to be, and we have forgotten everything. The Chauffeur started working in iron. He made the forge which we use to this day. But he was a lazy man, and when he died he took with him all that he knew of metals and machinery.
 
 “What was I to know of such things? I was a classical scholar, not a chemist. The other men who survived were not educated. Only two things did the Chauffeur accomplish—the brewing of strong drink and the growing of tobacco. It was while he was drunk, once, that he killed Vesta. I firmly believe that he killed Vesta in a fit of drunken cruelty though he always maintained that she fell into the lake and was drowned.
 
@@ -14065,7 +14065,7 @@ Hare-Lip rubbed his bullet head reminiscently, and the boys returned to the old 
 
 “The doctors must be destroyed, and all that was lost must be discovered over again. Wherefore, earnestly, I repeat unto you certain things which you must remember and tell to your children after you. You must tell them that when water is made hot by fire, there resides in it a wonderful thing called steam, which is stronger than ten thousand men and which can do all man’s work for him. There are other very useful things. In the lightning flash resides a similarly strong servant of man, which was of old his slave and which some day will be his slave again.
 
-“Quite a different thing is the alphabet. It is what enables me to know the meaning of fine markings, whereas you boys know only rude picture-writing. In that dry cave on Telegraph Hill, where you see me often go when the tribe is down by the sea, I have stored many books. In them is great wisdom. Also, with them, I have placed a key to the alphabet, so that one who knows picture-writing may also know print. Some day men will read again; and then, if no accident has befallen my cave they will know <a id="page523" />that Professor James Howard Smith once lived and saved for them the knowledge of the ancients.
+“Quite a different thing is the alphabet. It is what enables me to know the meaning of fine markings, whereas you boys know only rude picture-writing. In that dry cave on Telegraph Hill, where you see me often go when the tribe is down by the sea, I have stored many books. In them is great wisdom. Also, with them, I have placed a key to the alphabet, so that one who knows picture-writing may also know print. Some day men will read again; and then, if no accident has befallen my cave they will know <a id="page523"></a>that Professor James Howard Smith once lived and saved for them the knowledge of the ancients.
 
 “There is another little device that men inevitably will rediscover. It is called gunpowder. It was what enabled us to kill surely and at long distances. Certain things which are found in the ground, when combined in the right proportions, will make this gunpowder. What these things are, I have forgotten, or else I never knew. But I wish I did know. Then would I make powder and then would I certainly kill Cross-Eyes and rid the land of superstition—”
 
@@ -14087,7 +14087,7 @@ The old man shook his head sadly, and said:
 
 “It were just as well that I destroyed those cave-stored books—whether they remain or perish, all their old truths will be discovered, their old lies lived and handed down. What is the profit—”
 
-<a id="page524" />Hare-Lip leaped to his feet, giving a quick glance at the pasturing goats and the afternoon sun.
+<a id="page524"></a>Hare-Lip leaped to his feet, giving a quick glance at the pasturing goats and the afternoon sun.
 
 “Gee!” he muttered to Edwin. “The old geezer gets more long-winded every day. Let’s pull for camp.”
 
@@ -14120,7 +14120,7 @@ heritage
 .fl
 <span class="smallcaps">If everyone will</span> please keep his seat and refrain from mobbing the platform, I will make a very confidential admission. I am closely acquainted with the great time traveler, Nicholas Doody.
 
-Now, I am not trying to add to the multitudes of pseudo-Doodyesque anecdotes which are perpetually being decanted into unoffending ears in Pullmans, clubs, cafés, and private drawing rooms, and which have undoubtedly driven countless persons into mental declines and padded cells. Neither am I endeavoring to verify either of the two prevailing opinions respecting the inventor of the time machine—one, that he is a half-cracked young genius whose invention’s usefulness is rendered null and void by the immutable laws of time; the other, that he is an insanely <a id="page525" />selfish, misanthropic, antisocial wretch who is deliberately withholding from the human race a gift of incalculable value.
+Now, I am not trying to add to the multitudes of pseudo-Doodyesque anecdotes which are perpetually being decanted into unoffending ears in Pullmans, clubs, cafés, and private drawing rooms, and which have undoubtedly driven countless persons into mental declines and padded cells. Neither am I endeavoring to verify either of the two prevailing opinions respecting the inventor of the time machine—one, that he is a half-cracked young genius whose invention’s usefulness is rendered null and void by the immutable laws of time; the other, that he is an insanely <a id="page525"></a>selfish, misanthropic, antisocial wretch who is deliberately withholding from the human race a gift of incalculable value.
 
 In sober reality, Nick Doody is a tall, dark-skinned, dark-haired young man of twenty-seven, who looks like a cross between a tennis champion and a naval officer. He is likable, friendly, and not at all standoffish, even regarding his remarkable invention—which he freely admits to be the result of sheer accident rather than of calculated research on his part. Almost anyone in twentieth-century America, he says, might have done it in the same way; the materials are within the grasp of practically everyone. The machine itself has all the simplicity of the first crude beginning of any new science; its very lack of complexity is what makes it such an enigma to your average Einsteinian physicist. But if it were taken apart or put together before you, your wife, or the man across the street, you would wonder why you didn’t think of it yourselves.
 
@@ -14134,7 +14134,7 @@ It is possible that by making public the substance of a conversation which I had
 
 “Not even when I went into the army,” said I, leaning my elbows on the tablecloth and wondering at him frankly. “Why?”
 
-Doody grinned, flashing two thirds of a perfect set of even white teeth. “I did, Johnny; once upon a time that hasn’t happened yet. I stood trial on the question of whether I was or was not human, with my life as <a id="page526" />well as my reputation dangling in the balance. I conducted my own defense, such as it was—and I lost my case.”
+Doody grinned, flashing two thirds of a perfect set of even white teeth. “I did, Johnny; once upon a time that hasn’t happened yet. I stood trial on the question of whether I was or was not human, with my life as <a id="page526"></a>well as my reputation dangling in the balance. I conducted my own defense, such as it was—and I lost my case.”
 
 “Well!” I exclaimed, hoisting an eyebrow. “What did they prove you were—a throwback to the chimp?”
 
@@ -14148,7 +14148,7 @@ It seems that Doody, on his last safari into the dark hinterlands of the unexplo
 
 In Rudnuu’s day, eleven thousand years from our own, the civilization of the machine had advanced so far on Earth that there was no longer need for men to labor, with muscle or with mind. Briefly, the worldwide society of abundance had come at last into being; and, as the result of every culture which eliminates natural selection by permitting the survival of all, humanity was swiftly going to pot.
 
-Of course, that was nothing new; it has never been new. It is the old, <a id="page527" />old cycle of man—hardship, ingenuity, civilization, ease, degeneracy, hardship again.
+Of course, that was nothing new; it has never been new. It is the old, <a id="page527"></a>old cycle of man—hardship, ingenuity, civilization, ease, degeneracy, hardship again.
 
 But in the fourteenth millennium the mechanical refinement of life had risen to such a high that the unescapable collapse must be more than catastrophic. The scientist-leader believed that it would be final; that mankind would follow many another dominant breed into the long oblivion of extinction. Unchecked, morbid mutation, without selection, was precipitating the race into a bottomless slough of physical and mental decay.
 
@@ -14162,7 +14162,7 @@ The upshot of the scientist’s aeration of his views was that Nick Doody, in a 
 
 Though one is unconscious of the flight through time, the sensation, as the synthetic extension through the fourth dimension collapses once more into normal space, is one of inexpressible relief. Doody, gasping and dizzy, sank down upon a heavy carpet of moss and rested for a time, his breathing becoming more even and his eyes refocusing on this unknown future world.
 
-What had been a blurred gold-and-green haze before then became the sunlit summer verdure of a great forest, a forest that was the work of ages. <a id="page528" />Giant trees, with spreading limbs and twisted roots that clutched the earth protectively, rose on all sides to support the green, leafy ceiling overhead, shutting out vision; the hard, solid surface which supported his back, but which now was becoming painful to his spine and shoulder blades, was the rough bark of a massive trunk with the gnarled branches of an aged oak.
+What had been a blurred gold-and-green haze before then became the sunlit summer verdure of a great forest, a forest that was the work of ages. <a id="page528"></a>Giant trees, with spreading limbs and twisted roots that clutched the earth protectively, rose on all sides to support the green, leafy ceiling overhead, shutting out vision; the hard, solid surface which supported his back, but which now was becoming painful to his spine and shoulder blades, was the rough bark of a massive trunk with the gnarled branches of an aged oak.
 
 Somewhat giddily, Doody scrambled to his feet once more and stared around him. In all directions nothing was apparent but the primeval forest, hardly an insect song stirring the still, sultry air of the midsummer noonday. It had been autumn when he closed the switch; but that signified nothing. Nevertheless—unless the world lines had become unthinkably tangled—he should still be on Long Island. But if this was Long Island, real-estate values had evidently suffered a sharp decline since the late twentieth century—to say nothing of Rudnuu’s nearer day, when from the Catskills to the Susquehanna had stretched the great world city.
 
@@ -14172,7 +14172,7 @@ Quickly and efficiently, he made certain that the equipment he always carried on
 
 On consideration, he unfastened the little, sharp-edged ax, for use in blazing a trail as he explored these woods farther. If he could not find his initial location again for the return to his own time, he might find himself in any one of a number of awkward spots—under the wheels of a motor car, or in someone’s boudoir.
 
-Doody strolled away down the gentle, tree-covered slope, with the vague idea of eventually reaching the ocean shore which could not be far away. Dead leaves crackled, shockingly loud, beneath his feet at intervals, and birds twittered in fright and fluttered confusedly away from the branches where they had been drowsing in the shady heat; yet as he proceeded, perhaps because he himself was the child of a highly advanced civilization, he could not shake off the illusion that this whole pleasant woodland was merely an extensive municipal park, nor could he suppress a guilty feeling whenever he knocked a gleaming chip or two out of a tree trunk as he passed by. Objectively, he noted that the forest was entirely devoid of such common but galling annoyances as tangled and unlovely undergrowth, poison oak and ivy, and thorny trees and bushes; tall, graceful ferns and leafy shrubbery gave it an almost cared-for appearance. Of course, the whole Earth had been purified of such useless and troublesome flora many thousands of years ago, the planet <a id="page529" />turned by science into an Eden for the pleasure of a declining, luxurious race that—apparently—was gone.
+Doody strolled away down the gentle, tree-covered slope, with the vague idea of eventually reaching the ocean shore which could not be far away. Dead leaves crackled, shockingly loud, beneath his feet at intervals, and birds twittered in fright and fluttered confusedly away from the branches where they had been drowsing in the shady heat; yet as he proceeded, perhaps because he himself was the child of a highly advanced civilization, he could not shake off the illusion that this whole pleasant woodland was merely an extensive municipal park, nor could he suppress a guilty feeling whenever he knocked a gleaming chip or two out of a tree trunk as he passed by. Objectively, he noted that the forest was entirely devoid of such common but galling annoyances as tangled and unlovely undergrowth, poison oak and ivy, and thorny trees and bushes; tall, graceful ferns and leafy shrubbery gave it an almost cared-for appearance. Of course, the whole Earth had been purified of such useless and troublesome flora many thousands of years ago, the planet <a id="page529"></a>turned by science into an Eden for the pleasure of a declining, luxurious race that—apparently—was gone.
 
 Still, Doody glanced up hastily when, just as he was about to gash the straight, round trunk of a particularly fine Norway spruce, he heard a twig snap in the nearer bushes. His subconscious still half expected to behold a wrathful park policeman and be summarily pinched for trespassing, wanton vandalism, and wholesale destruction of public property; but the half a dozen warlike, seminaked figures advancing toward him at a swift trot looked like no policemen Doody had ever been arrested by.
 
@@ -14186,7 +14186,7 @@ The barbaric leader paused before the tall stranger, half crouching as he stared
 
 His next move startled even Doody, who had had previous experience in godhead far back in the icy Pleistocene. Carefully the kneeling savage laid his long-shafted spear crosswise on the earth before the unmoving Doody, and beside it his broad-bladed dagger of hammered bronze.
 
-Evidently these people took their gods seriously; sullen yet awed, the <a id="page530" />six remaining hunters advanced one by one, similarly to do reverence and unburden themselves of their weapons. Some of them bore a quite inclusive equipment for war or the chase; when the impromptu disarmament program was finished, a sprawling heap of spears, daggers, and short, leaf-bladed bronze swords, as well as a couple of heavy stone-headed axes, lay on the ground at Doody’s feet. He was uncertain of his part in this little ritual; if they expected him to carry all those away, he was afraid he wasn’t equal to the job.
+Evidently these people took their gods seriously; sullen yet awed, the <a id="page530"></a>six remaining hunters advanced one by one, similarly to do reverence and unburden themselves of their weapons. Some of them bore a quite inclusive equipment for war or the chase; when the impromptu disarmament program was finished, a sprawling heap of spears, daggers, and short, leaf-bladed bronze swords, as well as a couple of heavy stone-headed axes, lay on the ground at Doody’s feet. He was uncertain of his part in this little ritual; if they expected him to carry all those away, he was afraid he wasn’t equal to the job.
 
 The leader arose, spread both calloused hands above his head, palms outward—the old, old gesture of peace—and spoke, in a voice which was gruffly tremulous, a gutturally monosyllabic tongue.
 
@@ -14198,7 +14198,7 @@ At the moment he wished ardently for an all-purpose telepathor, which would enab
 
 “*Ah-poonay*—rise,” so commanded Doody in a deeply impressive voice. The rapport linking of his mind with the linguistic centers of his listeners’ brains brought the alien words easily to his lips. “I will not harm any of you.”
 
-Tremblingly, abashedly, the seven kneeling warriors clambered to their feet and stood facing Doody in obvious unquiet—half a dozen fierce, mighty hunters of the woods, any one of whom, given a hold, could <a id="page531" />practically have torn the man of the twentieth century apart. Yet their glances were sidelong, and they fidgeted before him like small boys caught throwing spitballs in school. Doody was surprised, although gratified. Most primitive races have at least a modicum of healthy doubt respecting their gods—enough to make them somewhat wary of accepting too readily anyone representing himself as such.
+Tremblingly, abashedly, the seven kneeling warriors clambered to their feet and stood facing Doody in obvious unquiet—half a dozen fierce, mighty hunters of the woods, any one of whom, given a hold, could <a id="page531"></a>practically have torn the man of the twentieth century apart. Yet their glances were sidelong, and they fidgeted before him like small boys caught throwing spitballs in school. Doody was surprised, although gratified. Most primitive races have at least a modicum of healthy doubt respecting their gods—enough to make them somewhat wary of accepting too readily anyone representing himself as such.
 
 “Take your weapons without fear,” he said reassuringly; then added, as an inspired afterthought, “I do not need them; I have means of slaying my enemies far more potent.”
 
@@ -14218,7 +14218,7 @@ The eyes of the barbarian opened wide in obvious surprise, which he with equal o
 
 This was a shock, because it sounded very much like competition. But Kuvurna could be dealt with when the question of Kuvurna came up. “Lead on!” said Doody.
 
-As he trudged northward through the parklike woods in the midst of his barbarically armed escort, which moved in a subdued, respectful silence, Doody found time to notice the curious uniformity displayed by these people. They were of even stature, about five feet six or seven; their hair and eyes were always reddish-brown; different, he thought, from any hair or eyes that he had ever seen before, yet somehow vaguely familiar. Their skin was quite white, though browned by the sun to which it was largely exposed. They were strangely different, less noisy and garrulous <a id="page532" />than any savages whom Doody had ever met before, utterly unlike the hairy Paleolithic brutes who had wanted to make living sacrifice to him forty thousand years before—yet for some odd reason he could not rid himself of the nagging conviction that somewhere he had seen these people before.
+As he trudged northward through the parklike woods in the midst of his barbarically armed escort, which moved in a subdued, respectful silence, Doody found time to notice the curious uniformity displayed by these people. They were of even stature, about five feet six or seven; their hair and eyes were always reddish-brown; different, he thought, from any hair or eyes that he had ever seen before, yet somehow vaguely familiar. Their skin was quite white, though browned by the sun to which it was largely exposed. They were strangely different, less noisy and garrulous <a id="page532"></a>than any savages whom Doody had ever met before, utterly unlike the hairy Paleolithic brutes who had wanted to make living sacrifice to him forty thousand years before—yet for some odd reason he could not rid himself of the nagging conviction that somewhere he had seen these people before.
 
 “Time traveling gets a man mixed up like the dickens,” he growled to himself in English, passing a hand through his own curly black hair.
 
@@ -14230,7 +14230,7 @@ Another feature which Doody noted with mild surprise was the total absence of th
 
 The hamlet was laid out according to no humanly understandable plan; in fact, it had apparently never been laid out at all, having merely grown Topsy fashion. The little party consisting of Doody and his guard of honor stumbled through the tortuous lanes that twisted erratically among the hovels, and at last debouched unexpectedly, at least so far as the visitor was concerned, into a wide, grassless clearing in the midst of the village. This, though far from tetragonal, evidently passed for a town square.
 
-Doody, who had until now remained wholly unimpressed by the sights of the village, drew in his breath in sharp surprise when he saw what occupied the middle of this naked, dusty space. He had been totally unprepared <a id="page533" />for a ten-foot stockade of sharpened stakes, sunk deep into the earth, which was heaped breastwork fashion around their bases; a hundred by fifty feet, it might be, laid out in a great rectangle. It looked like a palisaded fort, formidable to the primitive tribesmen; or perhaps—Doody’s quick mind leaped over the possibilities—it was a barrier to prevent mere mortals from trespassing on sacred ground.
+Doody, who had until now remained wholly unimpressed by the sights of the village, drew in his breath in sharp surprise when he saw what occupied the middle of this naked, dusty space. He had been totally unprepared <a id="page533"></a>for a ten-foot stockade of sharpened stakes, sunk deep into the earth, which was heaped breastwork fashion around their bases; a hundred by fifty feet, it might be, laid out in a great rectangle. It looked like a palisaded fort, formidable to the primitive tribesmen; or perhaps—Doody’s quick mind leaped over the possibilities—it was a barrier to prevent mere mortals from trespassing on sacred ground.
 
 He did not need to inquire. “This, O Man of the forest, is the dwelling of Kuvurna, in which he remains always, hearing our every prayer, granting such as are right, refusing such as are evil. Kuvurna knows all, sees all, hears all, smells all.”
 
@@ -14246,7 +14246,7 @@ Doody, still puzzled, turned on one of the savage warriors at his elbow. The fel
 
 Again Doody felt the overpowering sensation of having seen these people—those curious, worshipful eyes, in particular—somewhere, sometime, long ago. He put the ridiculous feeling from him and inquired brusquely:
 
-<a id="page534" />“This Kuvurna of yours, friend. What is he like—what does he look like?”
+<a id="page534"></a>“This Kuvurna of yours, friend. What is he like—what does he look like?”
 
 The hunter’s gaze was startled. “He is like you. He is like me,” he illustrated correlatively. “He is a Man, and you are a Man; but I am not a Man. Because he is a Man we serve him, all of us, and give to him our best fruits and game, and make for him the drink of Men which is not permitted to us.”
 
@@ -14262,7 +14262,7 @@ Doody realized that his silence was growing awkward. He made himself speak again
 
 “Er—what does Kuvurna want of me?”
 
-<a id="page535" />The warrior’s gaze was that of a puzzled dog. “Does not a Man wish to speak to a Man? It is not for us to know what they will say.” He paused, then added eagerly, “Perhaps now we will have two Men to rule over our village.”
+<a id="page535"></a>The warrior’s gaze was that of a puzzled dog. “Does not a Man wish to speak to a Man? It is not for us to know what they will say.” He paused, then added eagerly, “Perhaps now we will have two Men to rule over our village.”
 
 “If you think that, my boy,” commented Doody in the private recesses of his own mind, “you don’t know your men.” He was framing a reply suitable for the other’s ears, when its necessity was obviated by the return of the messenger who had vanished into Kuvurna’s stronghold.
 
@@ -14280,7 +14280,7 @@ Before the gate he stopped and bent quickly to lift the long-handled stone hamme
 
 After a scandalized pause the barrier wobbled slowly out of his way, and Doody, head up, marched in.
 
-Inside, he halted for a moment only to orient himself, and to be impressed, after a fashion, under his assumed hauteur, by the fortress temple of the dogmen’s god. In the shadows of the high palisade squatted a long, low building of hewn stone, built like an arsenal or fort, with the grim, high, narrow window slits of a medieval jail. The door was set far back behind a shadowed archway, from which the interior gloom seemed to <a id="page536" />spill almost into the sunlight outdoors, down the massive stone steps that ascended to the portrait.
+Inside, he halted for a moment only to orient himself, and to be impressed, after a fashion, under his assumed hauteur, by the fortress temple of the dogmen’s god. In the shadows of the high palisade squatted a long, low building of hewn stone, built like an arsenal or fort, with the grim, high, narrow window slits of a medieval jail. The door was set far back behind a shadowed archway, from which the interior gloom seemed to <a id="page536"></a>spill almost into the sunlight outdoors, down the massive stone steps that ascended to the portrait.
 
 For the dog folk, with primitive tools and muscular power alone, the structure must represent long, back-breaking labor, which likewise must be employed in maintaining the garden which filled the inner court; in contrast to the dusty square outside, ivy clambered over the rough walls of the temple, roses tumbled about the stone stairway, and verdant, resilient grass underfoot defied the blazing power of the summer sun whose hot rays slanted over the jagged palisade. The water which brought forth all this greenery from the stubborn soil must be carried little by little, day after day, by the sweating slaves of the ruler.
 
@@ -14294,7 +14294,7 @@ Then a voice came out of the shadows, a thick, greasy voice. “Make a light, Sh
 
 A small flame flared suddenly in the darkness, illuminated dimly the interior of the temple—a flame of burning tinder, apparently, in the hand of a black figure which applied it quickly to a teakettle-shaped oil lamp, like those used by the ancient Greeks. The lamp blazed up with a smoky light, and the shadowy forms resolved themselves.
 
-Doody first saw the aged, shriveled little dogman, clad in a single dirty garment that left his skinny figure almost naked, who crouched beside the pedestal of the lamp. Then his eyes flicked rapidly about the interior of the temple, taking in the barbaric luxury displayed in all its furnishings. <a id="page537" />Great ornamental urns stood about the drapery-hung walls, and it was one of these which Doody had overturned in the dark; even now the light struggled feebly against the deep shades of the folded draperies. The chamber was like a somber courtroom of the Inquisition, or like some dim-lit crypt out of the tales of Poe—the product of a morbidly dismal imagination, utterly at variance with the healthy, outdoor cheerfulness of the dog-men.
+Doody first saw the aged, shriveled little dogman, clad in a single dirty garment that left his skinny figure almost naked, who crouched beside the pedestal of the lamp. Then his eyes flicked rapidly about the interior of the temple, taking in the barbaric luxury displayed in all its furnishings. <a id="page537"></a>Great ornamental urns stood about the drapery-hung walls, and it was one of these which Doody had overturned in the dark; even now the light struggled feebly against the deep shades of the folded draperies. The chamber was like a somber courtroom of the Inquisition, or like some dim-lit crypt out of the tales of Poe—the product of a morbidly dismal imagination, utterly at variance with the healthy, outdoor cheerfulness of the dog-men.
 
 At the other end of the long room the little wizened priest passed with noiseless tread from right to left to light another lamp. The illumination in the funereal chamber brightened, and for the first time Doody saw the fat man who lay in gross ease upon a draped and cushioned couch against the farther wall.
 
@@ -14316,7 +14316,7 @@ No doubt the priesthood controlled the alcohol supply and consequently Kuvurna. 
 
 The deity winked stupidly; his blubbery face registered no expression. He heaved in vague displeasure at his visitor’s frankness, though he was apparently incapable of rising. Doody felt a wave of revulsion in which he despised himself for being a man. If this was what civilization had done for the human race, thank God for barbarism, for blackest savagery!
 
-<a id="page538" />The little priest was answering for his lord. “That is sacrilege, blasphemy,” he spat in a voice like the snarl of an angry hound. “You are no Man or you would not speak thus of another Man.”
+<a id="page538"></a>The little priest was answering for his lord. “That is sacrilege, blasphemy,” he spat in a voice like the snarl of an angry hound. “You are no Man or you would not speak thus of another Man.”
 
 Kuvurna reared angrily, like a great, unwieldy sea lion, among his gloomy cushions. His skin, under the flickering yellow light, was an unhealthy, pasty white which had seen too little of the sun; his eyes were muddy and befuddledly vicious.
 
@@ -14332,7 +14332,7 @@ It sounded somewhat fishy to Doody; but Kuvurna seemed to find the solution gorg
 
 “Do you hear, O dog who calls himself a Man? You are to be tried by the council and your abominable lie made plain. Tremble, then, and howl supplication to the spirits of your ancestors, for pardon that you ever denied them!” His tone was ferocious, a canine snarl. Doody found time to wonder what the fellow’s background was; he had seen dogs before who had been kicked into viciousness.
 
-Abruptly, no doubt at some prearranged signal, from behind the dark hangings which masked the stone walls emerged a dozen of the dogmen, spears thrusting menacingly as they surrounded Doody. The latter made no resistance, save to shake himself once as horny hands grasped insistently <a id="page539" />at his arms; his life seemed safe enough for the nonce. He went with them quietly, out through the creaking temple door and through the arch into suddenly blinding sunlight.
+Abruptly, no doubt at some prearranged signal, from behind the dark hangings which masked the stone walls emerged a dozen of the dogmen, spears thrusting menacingly as they surrounded Doody. The latter made no resistance, save to shake himself once as horny hands grasped insistently <a id="page539"></a>at his arms; his life seemed safe enough for the nonce. He went with them quietly, out through the creaking temple door and through the arch into suddenly blinding sunlight.
 
 The high priest followed to stand at the summit of the stair and glare down at Doody and his guard—so different, this, from the innocently adoring escort of hunters who had led him out of the forest—with baleful eyes; the eyes of any priest who beholds a rival to the god that is his very bread and butter.
 
@@ -14346,7 +14346,7 @@ The sun beat down uncomfortably, and Doody was sweating stickily under his cloth
 
 Dispassionately, Doody considered the dog people once more from his vantage point—this time for what they were, rather than as human beings. They were not an unhandsome breed, and were certainly well-made physically; and there was about them a gentleness, a humility, that the human animal lacks. Man had done a better job of domesticating them than he had ever succeeded in doing on himself.
 
-There was a curious, wistful appeal in the great eyes of some of the young—well, female dogs. Doody broke off on that line of thought. Considering, he did not imagine that there had been any interbreeding. In the perfect uniformity of the dogmen there was no trace of the corruption <a id="page540" />which, even in Rudnuu’s day, had been engulfing all humanity, and which seemed to have reached its nauseous fruition in the unwhisperable Kuvurna.
+There was a curious, wistful appeal in the great eyes of some of the young—well, female dogs. Doody broke off on that line of thought. Considering, he did not imagine that there had been any interbreeding. In the perfect uniformity of the dogmen there was no trace of the corruption <a id="page540"></a>which, even in Rudnuu’s day, had been engulfing all humanity, and which seemed to have reached its nauseous fruition in the unwhisperable Kuvurna.
 
 A stir went over the multitude, like the sigh of a single voice. Doody wheeled to stare over the heads of his guards, saw that the lattice gate had swung inward and that the canine high priest was issuing forth, strutting ceremonially and surrounded by his subordinates or accomplices in the priestly racket, as Doody mentally labeled them. The shriveled little dogman advanced to a point where he could command the attention of the whole great crescent of villagers ranged about the southern border of the square; then, flinging his two skinny arms on high, he cried in a loud and penetrating voice:
 
@@ -14364,7 +14364,7 @@ The six priests eased the litter carefully to the bare, dusty ground, its barbar
 
 “But first I will remind the Council and the Pack that a Man, it is plain, should know a Man and welcome him as a brother; whereas from this who calls himself a Man our lord Kuvurna has turned away his face.”
 
-The fact that at that precise moment Kuvurna was gazing point-blank at Doody with a fixed and foolish grin, the while he blew small bubbles <a id="page541" />between his teeth, did not seem to disturb the speaker or his wide-eyed and attentive listeners. For some reason, Doody was reminded of the fact that most primitive idols wear bay windows and vacuous smirks.
+The fact that at that precise moment Kuvurna was gazing point-blank at Doody with a fixed and foolish grin, the while he blew small bubbles <a id="page541"></a>between his teeth, did not seem to disturb the speaker or his wide-eyed and attentive listeners. For some reason, Doody was reminded of the fact that most primitive idols wear bay windows and vacuous smirks.
 
 From among the assembled dogmen, a round dozen individuals were wriggling and pushing their respective ways forward, and were beginning to form in a close huddle before Kuvurna’s royal palanquin. This brow-beaten-looking handful must be the council—the rude beginning of a representative form of government, whose scanty influence was vastly overbalanced by that of the priests with their backing of divine omnipotence. They stood, shuffling their feet uneasily and eying Doody with some hostility—the high priest’s statement of Kuvurna’s position on the subject evidently carried much weight with them.
 
@@ -14382,7 +14382,7 @@ Doody did not hear the priest’s voice grind on with the rasping indictment. He
 
 His quick mind fitted the jigsaw together, constructed a picture of what had happened thousands of years in the past, when the dogmen had first come into being. Somewhere in the slough of rotting earthman civilization, a fine mind or minds had been born—rising, perhaps for the space of one lifetime only—above the sluggish apathy of degeneration, able to foresee but not to check the oncoming doom.
 
-Perhaps they had been of the scientist rulers of that latter-day state, with its unlimited technical resources at their disposal. But more probably they had been rebels, daring, audacious. They had seen the extinction of humanity approaching; and for man they had made the last great gesture, the passing of the torch—the bestowal of man’s erect form, his wonderful <a id="page542" />hands, and his immense stored knowledge upon a younger, stronger race.
+Perhaps they had been of the scientist rulers of that latter-day state, with its unlimited technical resources at their disposal. But more probably they had been rebels, daring, audacious. They had seen the extinction of humanity approaching; and for man they had made the last great gesture, the passing of the torch—the bestowal of man’s erect form, his wonderful <a id="page542"></a>hands, and his immense stored knowledge upon a younger, stronger race.
 
 What choice more logical for man’s successor than that of man’s age-old, trustworthy companion, the companion who had never forsaken him throughout a long, confused history of fifty thousand years? It had been no magic for the mighty science of that sunset age—to set the dog upon two feet, to alter body and brain to give him speech, to make him—by planned mutations, fine juggling of germ cells—outwardly a human creature. “That in all the Earth may the aspect of My face be known”—when man himself is dead and vanished from the universe.
 
@@ -14402,7 +14402,7 @@ Humanity, being of sound mind and clear judgment—if only for a briefly lucid f
 
 The council had gone into a deliberate huddle. Kuvurna drowsed in stupid torpor, lulled to a mindless serenity by the rhythm of the wide-headed fans with which his attendants kept the air above him moving. A gurgling snore bubbled in him. The rest of the assemblage sweltered uncomplainingly beneath the sinking but still blistering sun.
 
-The high priest squatted like a deformed spider beside the litter of his man god, scrawling aimlessly in the dust and muttering to himself, but keeping an unwinking, murderous gaze on Doody. The latter scowled back, then affected a carefree, rakish grin, white teeth flashing in his dark face. It must have nettled the old hellhound considerably, for he bounded suddenly to his feet and whipped around to face the jury in high <a id="page543" />impatience.
+The high priest squatted like a deformed spider beside the litter of his man god, scrawling aimlessly in the dust and muttering to himself, but keeping an unwinking, murderous gaze on Doody. The latter scowled back, then affected a carefree, rakish grin, white teeth flashing in his dark face. It must have nettled the old hellhound considerably, for he bounded suddenly to his feet and whipped around to face the jury in high <a id="page543"></a>impatience.
 
 “You have debated long enough, O Council of the Pack!” he snapped. “Let us hear your judgment upon the impostor!”
 
@@ -14422,7 +14422,7 @@ A murmur swept over the crowd and was followed by a rising babble of confusion t
 
 Doody watched, smiling still faintly—triumphantly. He wondered if the world had not lost an excellent firebrand political speaker when he had taken up time exploring. Even now shrill cries were raveling out from the tangle of chaotic hubbub; spears were lifted threateningly above the mob. Even Kuvurna had roused enough to blink incuriously and purse his lips as if in mild disapproval of such behavior.
 
-But the man god’s high priest was like one possessed as he saw his world rocking and crumbling around him, tottering on the verge of the <a id="page544" />final clash into oblivion. His face, as he fought his way toward Doody through the surging rabble, was terrible, unhuman. His eyes glared madly, his lips were drawn far back in a frightful snarl to display his long canine teeth. Over the surf roar of the crowd rose his piercing scream:
+But the man god’s high priest was like one possessed as he saw his world rocking and crumbling around him, tottering on the verge of the <a id="page544"></a>final clash into oblivion. His face, as he fought his way toward Doody through the surging rabble, was terrible, unhuman. His eyes glared madly, his lips were drawn far back in a frightful snarl to display his long canine teeth. Over the surf roar of the crowd rose his piercing scream:
 
 “Seize him! Seize the impostor! He is nothing but a dog—a dog who is not faithful! Kill him—*eeeyaaaah!*”
 
@@ -14449,7 +14449,7 @@ Through the milling mob, armed priests were thrusting toward the blasphemer of t
 
 history_lesson
 
-# <a id="page545" />HISTORY LESSON
+# <a id="page545"></a>HISTORY LESSON
 
 .author
 <span class="smallcaps">Arthur C. Clarke</span>
@@ -14474,7 +14474,7 @@ Then Shann lifted his eyes to the south, and saw the doom of all his hopes. For 
 There was no way forward. Through all the years of flight, the glaciers from the south had been advancing to meet them. Soon they would be crushed beneath the moving walls of ice. . . .
 
 .space
-Southern glaciers did not reach the mountains until a generation later. <a id="page546" />In that last summer the sons of Shann carried the sacred treasures of the tribe to the lonely cairn overlooking the plain. The ice that had once gleamed below the horizon was now almost at their feet. By spring it would be splintering against the mountain walls.
+Southern glaciers did not reach the mountains until a generation later. <a id="page546"></a>In that last summer the sons of Shann carried the sacred treasures of the tribe to the lonely cairn overlooking the plain. The ice that had once gleamed below the horizon was now almost at their feet. By spring it would be splintering against the mountain walls.
 
 No one understood the treasures now. They were from a past too distant for the understanding of any man alive. Their origins were lost in the mists that surrounded the Golden Age, and how they had come at last into the possession of this wandering tribe was a story that now would never be told. For it was the story of a civilization that had passed beyond recall.
 
@@ -14494,7 +14494,7 @@ Earth-Moon, A.D. 1985
 .space
 Next followed another miracle of the ancient science—a sphere of transparent plastic with strangely shaped pieces of metal embedded in it. At its centre was a tiny capsule of synthetic radio-element, surrounded by the converting screens that shifted its radiation far down the spectrum. As long as the material remained active, the sphere would be a tiny radio transmitter, broadcasting power in all directions. Only a few of these spheres had ever been made. They had been designed as perpetual beacons to mark the orbits of the asteroids. But man had never reached the asteroids and the beacons had never been used.
 
-Last of all was a flat, circular tin, wide in comparison with its depth. It <a id="page547" />was heavily sealed, and rattled when shaken. The tribal lore predicted that disaster would follow if it were ever opened, and no one knew that it held one of the great works of art of nearly a thousand years before.
+Last of all was a flat, circular tin, wide in comparison with its depth. It <a id="page547"></a>was heavily sealed, and rattled when shaken. The tribal lore predicted that disaster would follow if it were ever opened, and no one knew that it held one of the great works of art of nearly a thousand years before.
 
 The work was finished. The two men rolled the stones back into place and slowly began to descend the mountainside. Even to the last, man had given some thought to the future and had tried to preserve something for posterity.
 
@@ -14517,7 +14517,7 @@ An actual landing was not intended. There seemed little purpose in it. But on th
 
 The monitor locked on the beacon frequency. In the control room, a bell clamored for attention. A little later, the Venusian ship broke free from its orbit and slanted down toward Earth, toward a range of mountains that still towered proudly above the ice, and to a cairn of gray stones that the years had scarcely touched. . . .
 
-<a id="page548" />The great disc of the sun blazed fiercely in a sky no longer veiled with mist, for the clouds that had once hidden Venus had now completely gone. Whatever force had caused the change in the sun’s radiation had doomed one civilization, but had given birth to another. Less than five thousand years before, the half-savage people of Venus had seen Sun and stars for the first time. Just as the science of Earth had begun with astronomy, so had that of Venus, and on the warm, rich world that man had never seen progress had been incredibly rapid.
+<a id="page548"></a>The great disc of the sun blazed fiercely in a sky no longer veiled with mist, for the clouds that had once hidden Venus had now completely gone. Whatever force had caused the change in the sun’s radiation had doomed one civilization, but had given birth to another. Less than five thousand years before, the half-savage people of Venus had seen Sun and stars for the first time. Just as the science of Earth had begun with astronomy, so had that of Venus, and on the warm, rich world that man had never seen progress had been incredibly rapid.
 
 Perhaps the Venusians had been lucky. They never knew the Dark Age that held Man enchained for a thousand years. They missed the long detour into chemistry and mechanics but came at once to the more fundamental laws of radiation physics. In the time that man had taken to progress from the Pyramids to the rocket-propelled spaceship, the Venusians had passed from the discovery of agriculture to anti-gravity itself—the ultimate secret that Man had never learned.
 
@@ -14533,7 +14533,7 @@ He mentioned the centuries of fruitless research that had failed to interpret a 
 
 “We do not know why so advanced a civilization came to an end,” he observed. “Almost certainly, it had sufficient knowledge to survive an Ice Age. There must have been some factor of which we know nothing. Possibly disease or racial degeneration may have been responsible. It has even been suggested that the tribal conflicts endemic to our own species in prehistoric times may have continued on the third planet after the coming of technology.
 
-“Some philosophers maintain that knowledge of machinery does not necessarily imply a high degree of civilization, and it is theoretically possible to have wars in a society possessing mechanical power, flight, and even radio. Such a conception is alien to our thoughts, but we must admit <a id="page549" />its possibility. It would certainly account for the downfall of the lost race.
+“Some philosophers maintain that knowledge of machinery does not necessarily imply a high degree of civilization, and it is theoretically possible to have wars in a society possessing mechanical power, flight, and even radio. Such a conception is alien to our thoughts, but we must admit <a id="page549"></a>its possibility. It would certainly account for the downfall of the lost race.
 
 “It has always been assumed that we should never know anything of the physical form of the creatures who lived on Planet Three. For centuries our artists have been depicting scenes from the history of the dead world, peopling it with all manner of fantastic beings. Most of these creations have resembled us more or less closely, though it has often been pointed out that because *we* are reptiles it does not follow that all intelligent life must necessarily be reptilian.
 
@@ -14549,7 +14549,7 @@ The excitement slowly subsided and the lecturer continued:
 
 “The scenes you are now going to witness take us back many thousands of years, to the great days of our sister planet. They show a complex civilization, many of whose activities we can only dimly understand. Life seems to have been very violent and energetic, and much that you will see is quite baffling.
 
-“It is clear that the Third Planet was inhabited by a number of different species, none of them reptilian. That is a blow to our pride, but the conclusion is inescapable. The dominant type of life appears to have been a two-armed biped. It walked upright and covered its body with some flexible material, possibly for protection against the cold, since even before the Ice Age the planet was at a much lower temperature than our own world. <a id="page550" />But I will not try your patience any further. You will now see the record of which I have been speaking.”
+“It is clear that the Third Planet was inhabited by a number of different species, none of them reptilian. That is a blow to our pride, but the conclusion is inescapable. The dominant type of life appears to have been a two-armed biped. It walked upright and covered its body with some flexible material, possibly for protection against the cold, since even before the Ice Age the planet was at a much lower temperature than our own world. <a id="page550"></a>But I will not try your patience any further. You will now see the record of which I have been speaking.”
 
 A brilliant light flashed from the projector. There was a gentle whirring, and on the screen appeared hundreds of strange beings moving rather jerkily to and fro. The picture expanded to embrace one of the creatures, and the scientists could see that the Historian’s description had been correct.
 
@@ -14567,7 +14567,7 @@ The last scene of all was an expanded view of its face, obviously expressing som
 
 For several minutes there was complete silence, save the lapping of the waves upon the sand. The scientists were too stunned to speak. The fleeting glimpse of Earth’s civilization had had a shattering effect on their minds. Then little groups began to start talking together, first in whispers and then more and more loudly as the implications of what they had seen became clearer. Presently the Historian called for attention and addressed the meeting again.
 
-“We are now planning,” he said, “a vast program of research to extract all available knowledge from this record. Thousands of copies are being made for distribution to all workers. You will appreciate the problems <a id="page551" />involved. The psychologists in particular have an immense task confronting them.
+“We are now planning,” he said, “a vast program of research to extract all available knowledge from this record. Thousands of copies are being made for distribution to all workers. You will appreciate the problems <a id="page551"></a>involved. The psychologists in particular have an immense task confronting them.
 
 “But I do not doubt that we shall succeed. In another generation, who can say what we may not have learned of this wonderful race? Before we leave, let us look again at our remote cousins, whose wisdom may have surpassed our own but of whom so little has survived.”
 
@@ -14601,7 +14601,7 @@ It was good to have a new body again. He hadn’t appreciated what life was like
 
 It was worth every stinking minute he’d spent on Venus. At times like this, one could realize how good it was to be alive and to be a robot.
 
-Then he sobered as he came to the old biolabs. Once there had been plans for a fine new building instead of the old factory in which he had <a id="page552" />started it all four hundred years ago. But somehow, there’d never been time for that. It had taken almost a century before they could master the technique of building up genes and chromosomes into the zygote of a simple fish that would breed with the natural ones. Another century had gone by before they produced Oscar, the first artificially made pig. And there they seemed to have stuck. Sometimes it seemed to Senthree that they were no nearer recreating Man than they had been when they started.
+Then he sobered as he came to the old biolabs. Once there had been plans for a fine new building instead of the old factory in which he had <a id="page552"></a>started it all four hundred years ago. But somehow, there’d never been time for that. It had taken almost a century before they could master the technique of building up genes and chromosomes into the zygote of a simple fish that would breed with the natural ones. Another century had gone by before they produced Oscar, the first artificially made pig. And there they seemed to have stuck. Sometimes it seemed to Senthree that they were no nearer recreating Man than they had been when they started.
 
 He pushed the door open and went down the long hall, studying his reflection in the polished walls absently. It was a good body. The black enamel was perfect and every joint of the metal case spelled new techniques and luxurious fittings. But the old worries were beginning to settle. He grunted at Oscar LXXII, the lab mascot, and received an answering grunt. The pig came over to root at his feet, but he had no time for that. He turned into the main lab room, already taking on the worries of his job.
 
@@ -14621,7 +14621,7 @@ Senthree followed them back to another room and looked through the window. He lo
 
 “What luck on Venus?” one of them asked, as they began the job of carefully dissecting the body of the female failure to look for the reason behind the lack of success.
 
-<a id="page553" />“None. Just another rumor. I don’t think Man ever established self-sufficient colonies. If he did, they didn’t survive. But I found something else—something the museum would give a fortune for. Did my stuff arrive?”
+<a id="page553"></a>“None. Just another rumor. I don’t think Man ever established self-sufficient colonies. If he did, they didn’t survive. But I found something else—something the museum would give a fortune for. Did my stuff arrive?”
 
 “You mean that box of tar? Sure, it’s over there in the corner.”
 
@@ -14643,7 +14643,7 @@ Then the radio in his head buzzed its warning and he let it cut in, straightenin
 
 “The director is in your office. Will you report at once?”
 
-<a id="page554" />“Damn!” The word had no meaning, but it was strangely satisfying at times. What did old Emptinine want . . . or wait again, there’d been a selection while he was on Venus investigating the rumors of Man. Some young administrator—Arpeten—had the job now.
+<a id="page554"></a>“Damn!” The word had no meaning, but it was strangely satisfying at times. What did old Emptinine want . . . or wait again, there’d been a selection while he was on Venus investigating the rumors of Man. Some young administrator—Arpeten—had the job now.
 
 Ceofor looked up guiltily, obviously having tuned in. “I should have warned you. We got word three days ago he was coming, but forgot it in reviving the couple. Trouble?”
 
@@ -14665,7 +14665,7 @@ Senthree grinned, in spite of himself. “Nobody knows. Men apparently kept a lo
 
 He probably knew some of it, Senthree thought. They all got part of it as legends. He leaned back in his seat now, though, as the biochemist began the old tale of the beginning as they knew it. They knew that there had been Man a million years before them. And somebody—Asimov or Asenion, the record wasn’t quite clear—had apparently created the first robot. They had improved it up to about the present level. Then there had been some kind of a contest in which violent forces had ruined the factories, most of the robots, and nearly all of the Men. It was believed from the fragmentary records that a biological weapon had killed the rest of Man, leaving only the robots.
 
-<a id="page555" />Those first robots, as they were now known, had had to start on a ruined world from scratch—a world where mines were exhausted, and factories were gone. They’d learned to get metals from the seas, and had spent years and centuries slowly rebuilding the machines to build new robots. There had been only two of them when the task was finished, and they had barely time enough to run one new robot off and educate him sketchily. Then they had discharged finally, and he had taken up rebuilding the race. It was almost like beginning with no history and no science. Twenty millennia had passed before they began to rebuild a civilization of their own.
+<a id="page555"></a>Those first robots, as they were now known, had had to start on a ruined world from scratch—a world where mines were exhausted, and factories were gone. They’d learned to get metals from the seas, and had spent years and centuries slowly rebuilding the machines to build new robots. There had been only two of them when the task was finished, and they had barely time enough to run one new robot off and educate him sketchily. Then they had discharged finally, and he had taken up rebuilding the race. It was almost like beginning with no history and no science. Twenty millennia had passed before they began to rebuild a civilization of their own.
 
 “But why did Man die?” Senthree asked. “That’s part of the question. And are we going to do the same? We know we are similar to Man. Did he change himself in some way that ruined him? Can we change ourselves safely? You know that there are a thousand ways we could improve ourselves. We could add antigravity, and get rid of our cumbersome vehicles. We could add more arms. We could eliminate our useless mouths and talk by radio. We could add new circuits to our brains. But we don’t dare. One school says that nobody can build a better race than itself, so Man must have been better than we are—and if he made us this way, there was a reason. Even if the psychologists can’t understand some of the circuits in our brains, they don’t dare touch them.
 
@@ -14675,7 +14675,7 @@ Arpeten shook his head doubtfully. “I suppose you think you know why he died!�
 
 “I think so, yes. Instinct! That’s a built-in reaction, an unlearned thought. Man had it. If a man heard a rattlesnake, he left the place in a hurry, even though he’d never heard it before. Response to that sound was built into him. No tape impressed it, and no experience was needed. We know the instincts of some of the animals, too—and one of them is to struggle and kill—like the ants who kill each other off. I think Man did just that. He couldn’t get rid of his instincts when they were no longer needed, and they killed him. He *should* have changed—and we can change. But I can’t tell that from animals. I need intelligent life, to see whether instinct or intelligence will dominate. And robots don’t have instincts—I’ve looked for even one sign of something not learned individually, and can’t find it. It’s the one basic difference between us. Don’t you see, Man is the whole key to our problem of whether we can change or not without risking extermination?”
 
-<a id="page556" />“Um-m-m.” The director sounded noncommittal. “Interesting theory. But how are you going to know you have Man?”
+<a id="page556"></a>“Um-m-m.” The director sounded noncommittal. “Interesting theory. But how are you going to know you have Man?”
 
 Senthree stared at the robot with more respect. He tried to explain, but he had never been as sure of that himself as he might. Theoretically, they had bones and bits of preserved tissue. They had examined the gene pattern of these, having learned that the cells of the individual contain the same pattern as that of the zygote. And they had other guides—man’s achievements, bits of his literature. From these, some working theories could be made. But he couldn’t be quite sure—they’d never really known whether man’s pigment was dark brown, pinkish orange, white, or what; the records they had seemed to disagree on this.
 
@@ -14693,7 +14693,7 @@ Senthree turned back, his new body no longer moving easily. It could already fee
 
 Four hundred years—and a ship to Arcturus had ended it in three months. Instinct, he thought again—given life with intelligence and instinct together for one year, and he could settle half the problems of his race, perhaps. But robots could not have instincts. Fifty years of study had proven that.
 
-Beswun threw up a hand in greeting as he returned, and he saw that the dissection was nearly complete, while the antique robot was activated. <a id="page557" />A hinge on its ludicrous jaw was moving, and rough, grating words were coming out. Senthree turned to the dissecting bench, and then swung back as he heard them.
+Beswun threw up a hand in greeting as he returned, and he saw that the dissection was nearly complete, while the antique robot was activated. <a id="page557"></a>A hinge on its ludicrous jaw was moving, and rough, grating words were coming out. Senthree turned to the dissecting bench, and then swung back as he heard them.
 
 “Wrong . . . wrong,” it was muttering. “Can not live. Is not good brain. No pineal. Medulla good, but not good cerebrum. Fissures wrong. Maybe pituitary disfunction? No. How can be?” It probed doubtfully and set the brain aside. “Mutation maybe. Very bad. Need Milliken mike. See nucleus of cells. Maybe just freak, maybe new disease.”
 
@@ -14711,7 +14711,7 @@ Ceofor dashed for their chromosome blanks and began lettering in the complex sym
 
 “Only a few genes different in three chromosomes. We *were* close. But . . . um-m-m, that’s ridiculous. Look at all the brain tissue he’d have—and a lot of it unconnected. And here—that would put an extra piece on where big and little intestines join—a perfect focal point for infection. It isn’t efficient biological engineering. And yet most animals do have just that kind of engineering. I think the old robot was right—this would be Man!” He looked at their excited faces, and his shoulders slumped. “But there isn’t time. Not even time to make a zygote and see what it would look like. Our appropriations won’t come through.”
 
-<a id="page558" />It should have been a bombshell, but he saw at once that they had already guessed it. Ceofor stood up slowly.
+<a id="page558"></a>It should have been a bombshell, but he saw at once that they had already guessed it. Ceofor stood up slowly.
 
 “We can take a look, Boss. We’ve got the sperm from the male that failed—all we have to do is modify those three, instead of making up a whole cell. We might as well have some fun before we go out looking for sand fleas that secrete hydrofluoric acid and menace our colonies. Come on, even in your new body I’ll beat you to a finished cell!”
 
@@ -14733,7 +14733,7 @@ Then he swung to Beswun. “The time field! Can it be reversed?”
 
 Beswun shook his head. “No. That’s what I was afraid of. Figure it this way: you speed things up ten thousand times and that means the molecules in there speed up just that much, literally. Now, 273° times ten thousand—and you have more than two million degrees of temperature. And those molecules have energy! They come busting out of there. No, can’t be done.”
 
-<a id="page559" />“How much can you do?” Senthree demanded.
+<a id="page559"></a>“How much can you do?” Senthree demanded.
 
 Beswun considered. “Ten times—maybe no more than nine. That gives you all the refractories would handle, if we set it up down in the old pit under the building—you know, where they had the annealing oven.”
 
@@ -14753,7 +14753,7 @@ Senthree gave in reluctantly, largely because the younger robot had more experie
 
 Ceofor dashed in with the precious cells for the prepared incubators that would nurture the bodies until maturity, when they would be ready for the educators. His body seemed to blur, jerk, and disappear. And almost at once he was back.
 
-Senthree stood watching for a moment more, but there was nothing to see. He hesitated again, then turned and moved out of the building. Across the street lay his little lodging place, where he could relax with his precious two books—almost complete—that had once been printed by Man. Tonight he would study that strange bit of Man’s history entitled “Gather, Darkness,” with its odd indications of a science that Man had once had which had surpassed even that of the robots now. It was pleasanter than the incomprehensibility of the mysterious one titled “Mein Kampf.” He’d let his power idle, and mull over it, and consider again the odd behavior of male and female who made such a complicated <a id="page560" />business of mating. That was probably more instinct—Man, it seemed, was filled with instincts.
+Senthree stood watching for a moment more, but there was nothing to see. He hesitated again, then turned and moved out of the building. Across the street lay his little lodging place, where he could relax with his precious two books—almost complete—that had once been printed by Man. Tonight he would study that strange bit of Man’s history entitled “Gather, Darkness,” with its odd indications of a science that Man had once had which had surpassed even that of the robots now. It was pleasanter than the incomprehensibility of the mysterious one titled “Mein Kampf.” He’d let his power idle, and mull over it, and consider again the odd behavior of male and female who made such a complicated <a id="page560"></a>business of mating. That was probably more instinct—Man, it seemed, was filled with instincts.
 
 For a long time, though, he sat quietly with the book on his lap, wondering what it would be like to have instincts. There must be many unpleasant things about it. But there were also suggestions that it could be pleasant. Well, he’d soon know by observation, even though he could never experience it. Man should have implanted one instinct in a robot’s brain, at least, just to show what it was like.
 
@@ -14777,7 +14777,7 @@ Senthree started to agree, a bit of a smile coming onto his face. It looked as i
 
 But a strange voice cut him off. “Hey, you robots. When do we eat around here?”
 
-They could talk! It must have been the male. And if it wasn’t the polite thanks and gratitude Senthree had expected, that didn’t matter. There had been all kinds of Men in the books, and some were polite while others were crude. Perhaps forced education from the tapes <a id="page561" />without fuller social experience was responsible for that. But it would all adjust in time.
+They could talk! It must have been the male. And if it wasn’t the polite thanks and gratitude Senthree had expected, that didn’t matter. There had been all kinds of Men in the books, and some were polite while others were crude. Perhaps forced education from the tapes <a id="page561"></a>without fuller social experience was responsible for that. But it would all adjust in time.
 
 He started to turn back to Ceofor, but the younger robot was no longer there, and the screen looked out on a blank wall. Senthree could hear the loud voice crying out again, rough and harsh, and there was a shrill, whining sound that might be the female. The two voices blended with the vague mutter of robot voices until he could not make out the words.
 

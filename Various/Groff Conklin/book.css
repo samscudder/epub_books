@@ -1,4 +1,4 @@
-body { font-family: Serif; font-size: 1em; }
+body { font-family: Serif; font-size: 1em; widows: 1; orphans: 1; }
 
 .flap { font-family: sans-serif; }
 .flap-title3 { text-indent: 0; text-align: left; font-size: 1rem; padding: 0; margin: 0; border: 0; font-weight: normal; }
