@@ -1,0 +1,104 @@
+body { font-family: Serif; font-size: 1em; }
+
+span.dropcaps3 { font-weight:normal; font-size:320%; float:left; margin-top:-0.3225em; margin-bottom:-0.3245em; margin-right: 0.1em; }
+span.dropcaps { font-weight:normal; font-size:220%; float:left; margin-top:-0.1em; margin-bottom:-0.1em; margin-right: 0.1em; line-height: 1; }
+
+.the_readers_corner h4 { text-align: left; font-size: 1.1rem; }
+.by { text-indent: 0; text-align: center; font-size: 1.1em; font-weight: bold; font-family: sans-serif; padding: 0; margin: 0; }
+.next_issue { text-align: center; font-family: sans-serif; padding-top: 1rem; text-indent: 0; }
+
+p { border: 0px; padding: 0px; margin: 0; text-indent: 1em; text-align: justify;}
+h5 { font-size: .75rem; font-weight: normal; padding: .5em 0 0 0; margin: 0; text-align: justify; }
+h4 { border: 0px; padding: 0px; margin: 1em 0; font-size: 1em; font-weight: normal; text-align: center; }
+h3 { text-align: justify; font-size: 1rem; margin-left: 0; margin-right: 0; font-weight: bold; padding: .5rem 1rem; }
+h2 { text-align: center; font-weight: normal; }
+h1 { margin: 0.5em; text-align: center; font-size: 1.8rem; font-weight: bold; font-family: sans-serif; }
+a { color: blue; }
+
+.left { text-align: left; }
+.center { text-align: center !important; text-indent: 0; }
+.right { text-align: right !important; }
+
+.box { border: 1px solid black; padding: 1em; }
+
+.hr { display: block; width: 75%; border: 1px solid black; background-color: black; margin: auto; margin: 1em 0;}
+.thin { padding-left: 15%; padding-right: 15%; }
+.spacebefore { margin-top: 1em; }
+
+#maintoc p { padding-left: 3em; padding-right: 3em; text-indent: 0; }
+#maintoc ol { list-style-type: none; margin: 1em 0 1em 0; padding-top: 0.2em; padding-bottom: 0.2em; }
+#maintoc li { padding-top: 0;}
+#maintoc a { text-decoration: none; }
+
+.story-intro { font-family: sans-serif; text-align: justify; text-indent: 0; font-size: 1rem; margin-left: 0; margin-right: 0; font-weight: bold; padding: .5rem 1rem; }
+
+.contents h4 { margin-top: 1em; }
+.contents p { padding-left: 1em; padding-right: 1em; text-indent: 0; margin-top: .3em; }
+.contents table { width: 100%; margin-top: 1em; }
+.contents th { font-weight: normal; font-size: .8rem; }
+.contents a { text-decoration: none; }
+.contents h2 { text-align: left; font-family: sans-serif; padding-bottom: 0; margin-bottom: 0; font-size: 1.5em; }
+.contents .copyright { padding: 0; text-indent: 0; margin: 0; font-size: 0.8em; }
+
+#story h1 { font-size: 3em; text-align: center; font-family: serif; text-transform: none; font-variant: small-caps; line-height: .9em; }
+#story h2 { font-size: 1.3em; }
+#story h3 { font-size: 1em; font-weight: bold; text-align: justify; padding-left: 1em; padding-right: 1em; text-align-last: center; }
+
+.caption { font-family: sans-serif; text-indent: 0; margin-bottom: 1rem; font-weight: bold; font-size: .8rem; }
+
+.footnote { font-size: .7rem; }
+
+.titlepage { font-family: sans-serif; }
+.titlepage .title { font-size: 3em; font-weight: 800; text-align: center; margin-bottom: 2em; }
+.titlepage .author { text-align: center; padding-bottom: 1em; font-weight: 100; }
+.titlepage .subtitle { text-align: center; font-size: 0.8em; font-weight: 200; padding: .5em 0; }
+.publisher { text-align: center; font-weight: bold; }
+
+.rearcover { font-family: sans-serif; margin: 0px; text-indent: 0px;  }
+.rearcover .title { font-size: 1.7em; font-weight: 900; text-align: left; text-indent: 0; }
+.rearcover .subtitle {text-align: left; text-indent: 0; }
+.rearcover ul { margin: 0; }
+
+.fl { text-indent: 0px; margin-top: 1em; }
+.blurb { text-indent: 0px; margin-top: 1em; font-weight: bold; margin-left: 2em; margin-right: 2em; text-align: justify; text-align-last: center; }
+.subtitle { font-weight: bold; margin-left: 1em; margin-right: 1em; }
+.indent { text-indent: 0px; margin-left: 2em; }
+.isbn { font-family: sans-serif; text-indent: 0px; font-weight: bold; font-size: 10pt;}
+.toc { margin-left:10px; text-indent: 0px; text-align: left;}
+.typewriter  {font-family: courier, times, serif; text-indent: 0px; margin-left: 5px; margin-right: 5px; font-size: .5em;}
+.smallcaps { font-variant: small-caps; font-size: 1.2em; }
+.uppercase { text-transform: uppercase; }
+.nocaps { font-variant: normal; }
+#typewriter {font-family: courier, times, serif; margin-left: 10px; margin-right: 10px;}
+#typewriter p {text-indent: 0px; margin-top: 5px;}
+.noindent { text-indent: 0px; }
+.reindent { text-indent: 1em !important; }
+.revindent { text-indent: -1em; margin-left: 1em; }
+
+.blank { padding-left: 2em; }
+
+.flap { font-family: sans-serif; }
+.flap .title { font-size: 1.7em; font-weight: 900; text-align: left; text-indent: 0; }
+.flap .subtitle {text-align: left; text-indent: 0; }
+
+.heading h1 { margin: 2em 0.5em; text-align: center; font-size: 1.5em; font-weight: bold; text-transform: uppercase; font-family: sans-serif; }
+.heading h2 { font-size: 2em; font-weight: normal; }
+
+.space { margin-top: 1em; }
+.quote { padding-left: 2em; }
+
+.xpart { box-sizing: border-box; float: left; height: 2em; padding-bottom: 1em; margin: 0; width: 40%; border-bottom: 1px solid black; }
+.xpartname { box-sizing: border-box; float: left; width: 60%; margin-top: 2em; border-left: 1px solid black; padding: 1em 0 2em 2em; border-bottom: 1px solid black; text-align: left; }
+
+.subtitle { font-family: sans-serif;  text-align: center; font-size: 1.2em;}
+.clear { clear: both; }
+
+#cover-image { text-align: center; margin: auto; }
+#cover-image img { height: 100%; }
+
+table { width: 100%; border-collapse: collapse; }
+table th { text-align: left; }
+
+.dinkus { text-align: center; text-indent: 0; margin-top: 1em; letter-spacing: 2em;}
+
+.section { text-indent: 0; padding-left: 0; font-family: sans-serif; font-weight: bold; padding-top: 1rem; }
