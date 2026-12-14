@@ -48,7 +48,7 @@ Surrounded by suspicious characters. such as the so-called magician’s assistan
 teaser
 
 .fl.underline
-DESCENT, WITH HANKY-PANKY
+<a id="page1"></a>DESCENT, WITH HANKY-PANKY
 
 .fl.thin
 “Eeeek!” Miss Goldspangle yelped, burying her face in Steed’s. “We’re sinking!”
@@ -64,7 +64,7 @@ The water was boiling about the top of the glass now, bubbling furiously. The li
 titlepage
 
 .author
-Keith Laumer
+<a id="page3"></a>Keith Laumer
 
 .big_title
 The  Avengers #6
@@ -83,8 +83,7 @@ BERKLEY PUBLISHING CORPORATION
 
 copyright
 
-COPYRIGHT © 1968 BY ABC TELEVISION LTD.
-
+<a id="page4"></a>COPYRIGHT © 1968 BY ABC TELEVISION LTD.
 
 All rights reserved
 
@@ -106,7 +105,7 @@ Printed in the United States of America
 halftitle
 
 .center.bigspace
-THE AVENGERS #6
+<a id="page5"></a>THE AVENGERS #6
 
 .center
 “The Drowned Queen”
@@ -153,9 +152,7 @@ contents
 
 chapter_01
 
-
-
-# <a id="page7" />Chapter One
+# <a id="page7"></a>Chapter One
 
 .fl
 There was a sense of alien hostility about the wide, featureless glass-slab door, as though beyond it lay mysteries mere man was never meant to fathom.
@@ -168,7 +165,7 @@ A lean bird of prey with jeweled claws and a varnished coiffure descended on him
 
 “I’m, ah, looking for a young lady,” Steed interjected into the sales pitch. “Auburn hair, trim figure, quite a lovely face, melodious voice, elegant manner in a swinging sort of way. Middle twenties.”
 
-<a id="page8" />“I’m frightfully sorry,” the saleswoman said in a subzero voice. “One must bring one’s own playthings. We merely supply the wrappings.”
+<a id="page8"></a>“I’m frightfully sorry,” the saleswoman said in a subzero voice. “One must bring one’s own playthings. We merely supply the wrappings.”
 
 “Tara King is hardly a plaything,” Steed corrected. “She happens to be. . .”
 
@@ -188,7 +185,7 @@ A lean bird of prey with jeweled claws and a varnished coiffure descended on him
 
 Steed cleared his throat, leaned close to the screen. “It’s not exactly what one might call a holiday,” he said in a low tone. “That is, it’s not to be entirely a pleasure trip. What I mean to say is—we’ll be working. Special security duty. Purely routine, the general assured me.”
 
-“Oh. I might have known. Still. . .” her tone regained <a id="page9" />some of its sprightliness. “Just to be a passenger on the world’s first submarine luxury liner on her maiden voyage is something to tell one’s grandchildren.”
+“Oh. I might have known. Still. . .” her tone regained <a id="page9"></a>some of its sprightliness. “Just to be a passenger on the world’s first submarine luxury liner on her maiden voyage is something to tell one’s grandchildren.”
 
 “Ah. . . we’re not precisely passengers, technically speaking. Actually, we’ll be operating under cover, posing as staff.”
 
@@ -204,7 +201,7 @@ Steed cleared his throat, leaned close to the screen. “It’s not exactly what
 
 Steed wandered back to the plate-glass front and stared uncomfortably out past the scarecrow mannikins draped in vividly colored impracticalities embellished with glass jewelery. Across the street, his stately ’29 Bentley waited at the kerb, looking curiously antiquated against the frothy backdrop of a window lettered in gold script *Modes Parisienne*. A fattish man in dark glasses and a shabby coat and mismatched trousers was working his way slowly along the walk toward the car, tapping his way with a heavy white cane. Steed winced as the blind man thumped the rubber tip against the vintage vehicle’s wing. Apparently confused by the unfamiliar contour, the man recoiled, dropping the stick. He fingered the air for a moment, then stooped out of sight behind the car, still groping.
 
-Steed pushed through the door, quickly crossing the street upwind of the man. The latter was just rising, gripping the recovered cane. He dusted his knees, clanged the <a id="page10" />cane against the Bentley’s running-board and set off at a brisk walk. Steed came up behind him in a few silent strides, took a five pound note from his pocket, and let the wind pluck it from his fingers. The bill fluttered past the hurrying man—who instantly lengthened his stride, and unerringly pinned the currency down with his cane.
+Steed pushed through the door, quickly crossing the street upwind of the man. The latter was just rising, gripping the recovered cane. He dusted his knees, clanged the <a id="page10"></a>cane against the Bentley’s running-board and set off at a brisk walk. Steed came up behind him in a few silent strides, took a five pound note from his pocket, and let the wind pluck it from his fingers. The bill fluttered past the hurrying man—who instantly lengthened his stride, and unerringly pinned the currency down with his cane.
 
 As the blind man paused, swiveling his head about for all the world like one looking to see if one has been observed, Steed eased up on his off-side and gripped his left arm above the elbow.
 
@@ -222,7 +219,7 @@ The man hung back, pivoting on his cane as Steed urged him forward.
 
 “Not ruddy likely!” The man jerked free, stooped for the bill and struck Steed’s knee a sharp blow with his face. He staggered back and brushed the smashed glass from his face. With a snarl, he swung his fist in a haymaker, missed as Steed leaned back, then whirled to run. Steed flipped up his umbrella, caught it by the tip and extended the crook in time to hook the fugitive’s ankle. He struck the pavement face first with a nasty crunch.
 
-“Steed!” Tara King’s voice sounded behind him. “You started without me!” She looked with a dismayed expression at the plump man groaning at her feet, his <a id="page11" />shattered shades lying nearby. “A blind man? Steed, that’s hardly cricket.”
+“Steed!” Tara King’s voice sounded behind him. “You started without me!” She looked with a dismayed expression at the plump man groaning at her feet, his <a id="page11"></a>shattered shades lying nearby. “A blind man? Steed, that’s hardly cricket.”
 
 “Poor chap must have tripped,” he said blandly. A dragonlike dowager gave Steed a glacial look as he hauled the man to his feet. “The idea of a ride in the Bentley seemed to alarm him.”
 
@@ -250,7 +247,7 @@ Tara smiled soothingly. “Come along, Steed. It’s a two hour drive to Southam
 
 “One or two more bogus blind men, and the little beggars will be wanting a granddad.”
 
-<a id="page12" />“Never fear. An old gypsy told me you weren’t destined to die on land.”
+<a id="page12"></a>“Never fear. An old gypsy told me you weren’t destined to die on land.”
 
 “Very encouraging. I don’t suppose you asked about my chances at sea?”
 
@@ -274,7 +271,7 @@ chapter_02
 
 
 
-# <a id="page13" />Chapter Two
+# <a id="page13"></a>Chapter Two
 
 .fl
 At Southampton, a special pier had been constructed to accommodate the world’s newest and most advanced luxury liner. At his first glimpse of the mighty vessel, Steed paused to give an appreciative whistle. Long and low she lay in the water, dazzling white in the autumn sun, aglitter with polished fittings and fluttering pennants. Her upperworks were low and streamlined; the contours of her hull rounded and slim. There was a gala air about the scene: Crewmen in immaculate whites moved about on deck; on the pier, a gay crowd chattered and waved, exchanging embraces and warming draughts from hip flasks.
@@ -285,7 +282,7 @@ At Southampton, a special pier had been constructed to accommodate the world’s
 
 “Actually, her tonnage is just over one hundred and twenty thousand,” a brisk voice said beside them. “Her length is twelve hundred and two feet, and her beam one hundred and twenty. Her top speed on the surface is only forty-five knots, but submerged she can clip off a steady sixty-five, rain or shine, ha-ha.”
 
-Steed turned to survey a short, youngish man in blinding whites, with gold-incrusted shoulder boards. “Compared with the *Atlantic Queen*,” their informant continued, “the <a id="page14" />*Elizabeth II* is a mere rowboat of 84,000 tons.”
+Steed turned to survey a short, youngish man in blinding whites, with gold-incrusted shoulder boards. “Compared with the *Atlantic Queen*,” their informant continued, “the <a id="page14"></a>*Elizabeth II* is a mere rowboat of 84,000 tons.”
 
 “Very impressive,” Steed said, noting the loops of gold braid encircling the man’s cuff. “I say, are you the captain?”
 
@@ -313,7 +310,7 @@ The official looked them up and down. “You *are* manifested?” he said doubtf
 
 “Of course. Mr. Steed—and Miss Tara King.”
 
-<a id="page15" />“Steed. Steed. Ah, yes. Here you are. J. Steed?” He gave him a surprised look. “You should have said you were ship’s complement. You’ll be on D deck, port side, next to the heat exchangers.”
+<a id="page15"></a>“Steed. Steed. Ah, yes. Here you are. J. Steed?” He gave him a surprised look. “You should have said you were ship’s complement. You’ll be on D deck, port side, next to the heat exchangers.”
 
 “You did say. . . heat exchangers?”
 
@@ -339,7 +336,7 @@ Tara and Steed exchanged glances. “Why don’t we ever get the easy ones?” h
 
 “Do you suppose someone doesn’t like us?”
 
-<a id="page16" />“Either that—or they trust us.”
+<a id="page16"></a>“Either that—or they trust us.”
 
 “In that case, I suppose we have no choice.”
 
@@ -355,7 +352,7 @@ chapter_03
 
 
 
-# <a id="page17" />Chapter Three
+# <a id="page17"></a>Chapter Three
 
 .fl
 The cabin to which the DAAP led Steed, after dropping Tara King in a brightly lit corridor filled with loud sounds and lounging mod types, was an austere cell eight feet on a side, equipped with dun-colored walls, a dun-colored rug, a desk, a chair, and a double-deck bunk on the lower half of which a dun-colored man reclined, smoking a large cigar. Steed observed this through a pall of pungent smoke emanating from the equally dun-colored stogie.
@@ -372,7 +369,7 @@ The cabin to which the DAAP led Steed, after dropping Tara King in a brightly li
 
 Steed opened the narrow closet door; garments bulged out. A scuffed Gladstone bag toppled at his feet.
 
-<a id="page18" />“Here, don’t go mucking about with my things,” Balani barked. “No respect for the rights of others!”
+<a id="page18"></a>“Here, don’t go mucking about with my things,” Balani barked. “No respect for the rights of others!”
 
 “Thoughtless of me,” Steed murmured. “By the way, do you mind if I let Rollo out for a romp?” He patted his suitcase.
 
@@ -392,7 +389,7 @@ Steed opened the narrow closet door; garments bulged out. A scuffed Gladstone ba
 
 “If I were you I’d do up the flap before faring forth,” Steed called after him, but Balani was already gone. Steed sighed and switched on the ventilator, then opened his bag, tossing an armful of Balani’s garments under the bed to make room in the closet for his own.
 
-He had almost finished when a sound caught his ear: A <a id="page19" />low buzzing, emanating from a pot of plastic petunias, He leaned close, heard a faint, crackly voice:
+He had almost finished when a sound caught his ear: A <a id="page19"></a>low buzzing, emanating from a pot of plastic petunias, He leaned close, heard a faint, crackly voice:
 
 “*. . . means there are two aboard. I don’t like it!*”
 
@@ -424,7 +421,7 @@ The girl darted a swift look around the cramped cabin. “Out where?”
 
 Steed gave his caller an inquiring look.
 
-“He signed on because he thought it would be good publicity for his act. He’s a magician, you know. Frightfully clever. But he’s also an agoraphobe, a claustrophobe, a <a id="page20" />hydrophobe, and a phobophobe.”
+“He signed on because he thought it would be good publicity for his act. He’s a magician, you know. Frightfully clever. But he’s also an agoraphobe, a claustrophobe, a <a id="page20"></a>hydrophobe, and a phobophobe.”
 
 “Phobophobe?”
 
@@ -462,7 +459,7 @@ chapter_04
 
 
 
-# <a id="page21" />Chapter Four
+# <a id="page21"></a>Chapter Four
 
 .fl
 They found the rail crowded with garlanded and confettied passengers, shouting and waving frantically at the throng on the pier below. A band played “Rule Britannia” over the deafening public-address system; the ship’s whistle emitted a mournful blast; a shrill cry went up. Steed felt the ship stir under him.
@@ -475,7 +472,7 @@ They found the rail crowded with garlanded and confettied passengers, shouting a
 
 “They’re wasting no time,” Steed commented. He caught sight of the plump Deputy Acting Assistant Purser hurrying along the deck, looking vastly important.
 
-<a id="page22" />“You there, Steed,” the official called. “All hands below decks at once! You too, Miss King.” He halted and blinked at the girl. “Your hair’s not red,” he said accusingly.
+<a id="page22"></a>“You there, Steed,” the official called. “All hands below decks at once! You too, Miss King.” He halted and blinked at the girl. “Your hair’s not red,” he said accusingly.
 
 “An acute observation,” Steed said in a congratulatory tone. “I wonder if you could suggest a suitable vantage point from which to view the dive.”
 
@@ -501,7 +498,7 @@ The DAAP looked startled. “Who told you about that?” he demanded in a low to
 
 The refuse disposal room was a long, rather narrow room lined with dustbins on three sides. The fourth wall, long and gently curving, was of glass; beyond it the surface of the sea was visible, boiling swiftly past.
 
-“We’re looking right out through the hull!” Miss <a id="page23" />Goldspangle exclaimed. “Good heavens, what if the glass cracked?”
+“We’re looking right out through the hull!” Miss <a id="page23"></a>Goldspangle exclaimed. “Good heavens, what if the glass cracked?”
 
 “Oh, there’d be no danger,” a thin, elderly man in a plain white uniform spoke up from a corner where he perched on a stool, almost hidden behind a rank of racked brooms. “An automatic watertight partition would seal the door. This compartment would be flooded, of course, but the ship would be perfectly safe.”
 
@@ -515,7 +512,7 @@ The water was boiling about the top of the glass now, bubbling furiously. The li
 
 “There, there, Miss Goldspangle, it’s all right,” he soothed, removing the clip from the butt of the gun and replacing the weapon. She sniffled, extracted his notecase from his coat and slipped it inside her décolletage. Or almost did. Steed moved at that moment, just sufficiently to cause the pilfered item to drop to the floor between them.
 
-<a id="page24" />“Dear me, how careless,” he said, disengaging himself from her clutch and stooping to recover his property. “Of me, I mean,” he amplified with a comfortable smile, as the girl blinked at him with a shocked expression. Suddenly her gaze focussed beyond him; she sniffed. “Look!” she yelped sharply, pointing.
+<a id="page24"></a>“Dear me, how careless,” he said, disengaging himself from her clutch and stooping to recover his property. “Of me, I mean,” he amplified with a comfortable smile, as the girl blinked at him with a shocked expression. Suddenly her gaze focussed beyond him; she sniffed. “Look!” she yelped sharply, pointing.
 
 Steed turned. A long, sleek, gray-black shape had appeared beyond the glass and was pacing the ship with effortless strokes of its flukes. It drew closer, almost bumping its bottle-nose against the glass, then curveted away. There were other shapes beyond it, above it, below—a whole school of them.
 
@@ -531,7 +528,7 @@ Steed turned. A long, sleek, gray-black shape had appeared beyond the glass and 
 
 “It makes me shudder,” the girl said, shuddering her way closer to Steed, “to think of those slimy things, waiting underwater, thinking their thoughts—about us, perhaps.”
 
-“Slimy? Hardly,” the old man said reprovingly. “They’re <a id="page25" />warm-blooded creatures, and far cleaner than man.” He made clucking sounds and pressed his nose against the glass. “Would you like to feed them a tidbit?” He asked Steed. “There’s a refuse ejector just here. On the trial cruises I often slipped down and tossed them a morsel. They’re very fond of stale bread.”
+“Slimy? Hardly,” the old man said reprovingly. “They’re <a id="page25"></a>warm-blooded creatures, and far cleaner than man.” He made clucking sounds and pressed his nose against the glass. “Would you like to feed them a tidbit?” He asked Steed. “There’s a refuse ejector just here. On the trial cruises I often slipped down and tossed them a morsel. They’re very fond of stale bread.”
 
 “Shall we, Miss Goldspangle?” Steed asked, urging her along to the metal plate set in the wall. The old fellow pushed a button; there was a brief gurgling sound; then the panel opened, revealing a damp, metal-lined cubical a foot on a side.
 
@@ -547,7 +544,7 @@ The old man sighed as he turned to the door. “The captain,” he said. “Good
 
 “Well!” Miss Goldspangle sniffed as the door closed. “How was I to know?”
 
-“Never mind,” Steed consoled her. “He’s probably not <a id="page26" />the only one aboard who looks like something other than what he is.”
+“Never mind,” Steed consoled her. “He’s probably not <a id="page26"></a>the only one aboard who looks like something other than what he is.”
 
 “What’s that suppose to mean?” the girl inquired, stiffening slightly.
 
@@ -559,7 +556,7 @@ chapter_05
 
 
 
-# <a id="page27" />Chapter Five
+# <a id="page27"></a>Chapter Five
 
 .fl
 The dining room was a vast, gilt-ceilinged room with rose-damask walls, a deep pile carpet and muted lighting. Soft music emanated from an unseen source and acres of white-linened tables, set with sparkling porcelain and crystal and polished silver, were accented by extravagant floral arrangements.
@@ -574,7 +571,7 @@ Miss Goldspangle touched Steed’s arm. “Who’s this?” A shy-looking middle
 
 “Do you mind if I join you?” he asked in a breathless voice, and pulled out a chair without waiting for a reply. There were beads of perspiration on his forehead. His rimless glasses were slightly fogged; he produced a large and not too clean handkerchief, began polishing the lenses vigorously, at the same time, Steed noted, angling them to catch reflections from behind him.
 
-<a id="page28" />“Delighted to have you,” Steed said. “I’m Steed. This is Miss Goldspangle.”
+<a id="page28"></a>“Delighted to have you,” Steed said. “I’m Steed. This is Miss Goldspangle.”
 
 “Funfinger,” the man said. “Thanks for your hospitality. I hate taking tea alone.”
 
@@ -607,7 +604,7 @@ Steed gathered the cards together.
 Steed spread the cards out and glanced at them. There were four aces and a black card. Words were written in ink across the latter:
 
 .space.thin
-<a id="page29" />HAVE MADE TERRIBLE DISCOVERY. MEET ME HALF AN HOUR AFTER DARK ON LIFEBOAT DECK. COME ALONE.
+<a id="page29"></a>HAVE MADE TERRIBLE DISCOVERY. MEET ME HALF AN HOUR AFTER DARK ON LIFEBOAT DECK. COME ALONE.
 
 .space
 “Very clever,” Steed said aimiably, folding the cards and tossing them on the table where Funfinger gathered them in. “Know any others?”
@@ -646,7 +643,7 @@ chapter_06
 
 
 
-# <a id="page30" />Chapter Six
+# <a id="page30"></a>Chapter Six
 
 .fl
 It was still three hours before sunset when Steed left Miss Goldspangle at her room on E deck. For a while he wandered about the ship apparently idly, inspecting lounges, dining rooms, miles of corridor, billiard rooms, the gymnasium, three swimming pools, half a dozen bars, a parade of shops on A deck, the library, the underwater entry hatches forward for use in emergency only, the nursery, three chapels, two cinemas and a dog pound. A friendly steward conducted him through crew quarters; the engineering officer, Mr. Tooch, a mournful-looking man with a long chin, showed him the massively shielded engine rooms, filled with polished copper piping and impressively large and complicated valves, and lined with dial-covered walls manned by alert seamen.
@@ -658,7 +655,7 @@ It was still three hours before sunset when Steed left Miss Goldspangle at her r
 “True. Nuclear power is still in its primitive stage. I foresee a time when power will be bled directly from the pile to turn the shaft—but that day is still far off, I’m afraid. Meantime, we do the best we can with the installations at our command, clumsy and temperamental though they are.”
 
 .space
-<a id="page31" />“Temperamental?”
+<a id="page31"></a>“Temperamental?”
 
 Tooch nodded glumly. “What we have here, in essence, is an explosive situation rather tentatively restrained from detonating by a feeble set of controls.” He waved a hand at the dials, each with its quivering needle. “So long as everything runs smoothly, well and good; but if any one of a number of things went, wrong—well, I prefer not to contemplate the consequences of a ten-megaton underwater blast.”
 
@@ -684,7 +681,7 @@ Tooch nodded glumly. “What we have here, in essence, is an explosive situation
 
 “In other words, if the engines stopped, we’d sink.”
 
-“Like a stone.” The engineer seemed suddenly to become aware of what he was saying. “But look here,” he went on in a tone of forced heartiness. “I’ve no business <a id="page32" />upsetting you with this sort of talk. Just forget I mentioned it, and enjoy the trip. And, ah, I hope you’ll say nothing of this to anyone. It’d mean the sack for me for sure, if old Wimperton got wind of it.”
+“Like a stone.” The engineer seemed suddenly to become aware of what he was saying. “But look here,” he went on in a tone of forced heartiness. “I’ve no business <a id="page32"></a>upsetting you with this sort of talk. Just forget I mentioned it, and enjoy the trip. And, ah, I hope you’ll say nothing of this to anyone. It’d mean the sack for me for sure, if old Wimperton got wind of it.”
 
 “If we sink, they can’t fire you,” Steed pointed out cheerfully as they retraced their steps toward the passenger area.
 
@@ -700,13 +697,13 @@ Tooch nodded glumly. “What we have here, in essence, is an explosive situation
 
 “But don’t forget to watch those dials.”
 
-“Good lord! I’d put them out of my mind completely! Keep your fingers crossed!” Tooch dashed away and Steed stepped out onto the promenade deck. It was wide, teak-planked, verandalike, with portholes at regular intervals, through which the surrounding oceanic depths could be viewed by somnolent passengers in deck chairs. Few of the latter were about at the moment. The light had faded to a deep purple, lit by eerily shining flecks of phosphorescence. Though the space was sealed tight, heated to a comfortable seventy degrees, and permeated by canned music like the rest of the ship, it managed to retain the raw, damp atmosphere typical of promenade decks, as if brisk North Atlantic gales swept freely here, bearing flying spume and sleet. Steed shivered and turned up his jacket collar. The ceiling lights went on just then, shedding a yellowish glow which added to the bleakness. He turned aft, strolling past rows of empty canvas chaise longues below windows on the <a id="page33" />other side of which lights gleamed in cosy lounges, past stenciled notices warning of the consequences of smoking aft of the red line, past wooden lockers full of life preservers, stacked shuffleboard cues and deck tennis gear. Near the stern, a railed companionway led up. Steed checked his watch; six-fifteen. Above, the sun had set. The hour for the rendezvous was at hand. He climbed the steel steps, awkwardly narrow and steep in deference to tradition, and emerged into a dim-lit, low-ceilinged space crowded with tarpaulin-covered shapes suspended rigidly in paint-clogged davits. *LIFEBOAT DECK*, a neat sign announced superfluously. *NO ADMITTANCE*, warned a second sign below the first.
+“Good lord! I’d put them out of my mind completely! Keep your fingers crossed!” Tooch dashed away and Steed stepped out onto the promenade deck. It was wide, teak-planked, verandalike, with portholes at regular intervals, through which the surrounding oceanic depths could be viewed by somnolent passengers in deck chairs. Few of the latter were about at the moment. The light had faded to a deep purple, lit by eerily shining flecks of phosphorescence. Though the space was sealed tight, heated to a comfortable seventy degrees, and permeated by canned music like the rest of the ship, it managed to retain the raw, damp atmosphere typical of promenade decks, as if brisk North Atlantic gales swept freely here, bearing flying spume and sleet. Steed shivered and turned up his jacket collar. The ceiling lights went on just then, shedding a yellowish glow which added to the bleakness. He turned aft, strolling past rows of empty canvas chaise longues below windows on the <a id="page33"></a>other side of which lights gleamed in cosy lounges, past stenciled notices warning of the consequences of smoking aft of the red line, past wooden lockers full of life preservers, stacked shuffleboard cues and deck tennis gear. Near the stern, a railed companionway led up. Steed checked his watch; six-fifteen. Above, the sun had set. The hour for the rendezvous was at hand. He climbed the steel steps, awkwardly narrow and steep in deference to tradition, and emerged into a dim-lit, low-ceilinged space crowded with tarpaulin-covered shapes suspended rigidly in paint-clogged davits. *LIFEBOAT DECK*, a neat sign announced superfluously. *NO ADMITTANCE*, warned a second sign below the first.
 
 Steed looked about carefully, but saw nothing other than steel decking, steel bulkheads, and shrouded boats. He moved off silently along the narrow aisle left between the latter and the featureless wall. There was no sound but the deep thrumming of the great engines far below, the all-encompassing hiss of water streaming past the driving hull. The lifeboats looked sturdy enough, Steed reflected, each with its own shiny brass propellor and humped deckhouse under the canvas, each painted in gleaming white, marked with a crisply stenciled number. But how would one go about launching them a few hundred feet under water?
 
 Steed halted suddenly, his eye caught by a boat different from the others, resting on greased rails in a small individual bay. He looked it over, noting the smooth curve of the hull, the pivoted guidance vanes at the stern. A door hung in oiled grooves, capable of sliding down and sealing off the small compartment. A similar panel was set in the outer hull itself.
 
-“Well,” Steed murmured to himself. “It seems we’re fitted with at least one submarine lifeboat. . .” His thoughts were interrupted by a faint creaking sound from the shadowy space between boats ahead. A footstep? But steel decking didn’t creak; not with the sound of an unoiled <a id="page34" />hinge. . . or of someone shifting in a wicker chair. The sound came again, a leisurely *creeeackkk*. . . a pause. . . *creeeackkk*. . .
+“Well,” Steed murmured to himself. “It seems we’re fitted with at least one submarine lifeboat. . .” His thoughts were interrupted by a faint creaking sound from the shadowy space between boats ahead. A footstep? But steel decking didn’t creak; not with the sound of an unoiled <a id="page34"></a>hinge. . . or of someone shifting in a wicker chair. The sound came again, a leisurely *creeeackkk*. . . a pause. . . *creeeackkk*. . .
 
 Steed emerged from beside the airlock. The stern of a lifeboat loomed to his right. He stepped into the space between it and its neighbor, moved along its curved side to the prow, ducked under and looked back along the adjacent space. For a moment, in the dim light, he thought that a man was standing there, turning slowly to face him. Then he saw his error. It *was* a man—Mr. Funfinger, to be precise—but his toes were not quite touching the floor. His head was cocked at an angle, as if he were alertly listening; but the taut length of hemp rope, bright and new, which extended upward from behind his right ear to a steel eyebolt in the ceiling made it quite clear that the reporter had overheard his last indiscretion.
 
@@ -722,14 +719,14 @@ chapter_07
 
 
 
-# <a id="page35" />Chapter Seven
+# <a id="page35"></a>Chapter Seven
 
 .fl
 Steed dropped flat and rolled under the lifeboat, not away from but toward the source of the shot. Under the ranked keels, he glimpsed a pair of feet moving quickly forward, beyond the next boat in line. Steed rose stwiftly to his feet, took two steps, and flattened himself against the side of the boat. A moment later a gun—a short-barreled Austrian Steyr .635 fitted with a home-made silencer—gripped in a small, white-gloved fist poked into view. Steed eased forward and brought his umbrella briskly down on the wrist. There was a yelp, and the gun clattered to the deck, skidding away a few feet. Steed jumped for it, brought it up and whirled, but its owner had already darted from view. Steed gave chase and caught a glimpse of feet just disappearing up a steel ladder bearing the words *FIRE CONTROL—NO PASSAGE*. As he started up, a hatch clanged down above. He tested it but found it clamped tight. Feet were pounding above, no doubt attracted by the shot. Steed turned and sprinted for the ladder by which he had climbed to the boat deck. He plunged down it in two jumps, and was leaning on the decorative rail gazing absorbedly out through a quartz window at the blackness beyond when the captain and a pair of white-uniformed officers pelted past and sprang up the steps. One of the latter turned back and called:
 
 “I say, sir—did you see a man with a gun?”
 
-“I’m afraid not,” Steed replied cheerfully. “But I spotted <a id="page36" />a champion white-nosed snook, the rare one with the paired ventral fins.”
+“I’m afraid not,” Steed replied cheerfully. “But I spotted <a id="page36"></a>a champion white-nosed snook, the rare one with the paired ventral fins.”
 
 The man gave him a blank look and scuttled out of sight.
 
@@ -747,7 +744,7 @@ Steed turned to see Tara King, looking exceedingly attractive in a starched whit
 
 chapter_08
 
-# <a id="page37" />Chapter Eight
+# <a id="page37"></a>Chapter Eight
 
 .fl
 Neptune’s Bar was an extravagantly decorated half-acre filled with tiny tables and loud music. Ensconced in a secluded booth under a festoon of counterfeit fish nets and papier-mâché tridents, Steed and Tara, the latter now in a svelt black velvet miniformal, sat sipping unlikely concoctions from tall, frosted glasses.
@@ -764,7 +761,7 @@ Neptune’s Bar was an extravagantly decorated half-acre filled with tiny tables
 
 “I meant. . . I mean, I didn’t mean. . .” Tara pressed her lips together. “Steed, I do believe you’re pulling my leg.”
 
-“A pleasure, I’m sure,” Steed said blandly. “But back to <a id="page38" />our dangling reporter: he asked me to meet him on the boat deck, but he failed to say why.”
+“A pleasure, I’m sure,” Steed said blandly. “But back to <a id="page38"></a>our dangling reporter: he asked me to meet him on the boat deck, but he failed to say why.”
 
 “Whatever the reason, it was enough to get him killed. And nearly you as well.”
 
@@ -794,7 +791,7 @@ Tara sighed. “If it weren’t for this silly business of working undercover, y
 
 “Properly used, I should think that array would enable you to extract a confession from almost anyone.”
 
-<a id="page39" />“Actually, I spent most of the afternoon listening to overweight matrons complaining about the servant problem, their husbands and the diseases of lap dogs,” Tara said. “However, I did happen to discover a chink in the wall separating the ladies’ side from the gentlemen’s section.”
+<a id="page39"></a>“Actually, I spent most of the afternoon listening to overweight matrons complaining about the servant problem, their husbands and the diseases of lap dogs,” Tara said. “However, I did happen to discover a chink in the wall separating the ladies’ side from the gentlemen’s section.”
 
 “I trust you stuffed it up with towels at once.”
 
@@ -822,7 +819,7 @@ Tara sighed. “If it weren’t for this silly business of working undercover, y
 
 “Sounds rather jolly. I’d like to try it myself.”
 
-<a id="page40" />“Don’t be silly. You’d be jailed at once. That game is only for local banditti.”
+<a id="page40"></a>“Don’t be silly. You’d be jailed at once. That game is only for local banditti.”
 
 “I suppose so. But on the other hand, no native generalissimo would dare carry a brolly.”
 
@@ -852,7 +849,7 @@ Steed followed her glance. A slim, white-haired woman had just entered the room 
 
 Steed sighed. “The left,” he said.
 
-“In that case—look over there.” Tara nodded to her left. A young woman in a severe black dress and heavy-rimmed glasses was just rising from her stool at the bar. Her left wrist was heavily bandaged. Steed studied her feet <a id="page41" />as she made her way across the room.
+“In that case—look over there.” Tara nodded to her left. A young woman in a severe black dress and heavy-rimmed glasses was just rising from her stool at the bar. Her left wrist was heavily bandaged. Steed studied her feet <a id="page41"></a>as she made her way across the room.
 
 “She was wearing sensible shoes on the boat deck,” he said. “But the ankles have a familiar look—I think. I only glimpsed them for a moment, you know.”
 
@@ -874,7 +871,7 @@ The girl raised her bandaged hand toward her hair, then lowered it and used the 
 
 “When did this happen, Mr. Tooch?”
 
-<a id="page42" />“Just after we submerged.”
+<a id="page42"></a>“Just after we submerged.”
 
 “You’re certain the wrist was injured?”
 
@@ -898,7 +895,7 @@ chapter_09
 
 
 
-# <a id="page43" />Chapter Nine
+# <a id="page43"></a>Chapter Nine
 
 .fl
 Half an hour later, Steed and Tara were in the B deck viewing gallery, gazing out through the thick glass. In the glow of the powerful spotlights which dazzled out through the green water, fading into obscurity at fifty feet, a pair of dolphins were visible, effortlessly keeping pace with the swift ship.
@@ -917,7 +914,7 @@ Half an hour later, Steed and Tara were in the B deck viewing gallery, gazing ou
 
 Footsteps sounded behind them, accompanied by an odour of burning butadiene.
 
-“Ha! There you are!” a voice barked. “I suppose you think you’re a most amusing fellow! Well, let me tell you I <a id="page44" />wasn’t fooled for a moment by you and your wild talk!”
+“Ha! There you are!” a voice barked. “I suppose you think you’re a most amusing fellow! Well, let me tell you I <a id="page44"></a>wasn’t fooled for a moment by you and your wild talk!”
 
 “Ah, Mr. Balani,” Steed greeted his erstwhile roommate. “Miss King, may I present Mr. Balani? Mr. Balani, Miss King. Mr. Balani dislikes noise, insects, liquor, and, er, animals.”
 
@@ -953,7 +950,7 @@ Footsteps sounded behind them, accompanied by an odour of burning butadiene.
 
 “Plastic bomb,” Steed put in.
 
-“Bent—” Balani said, and checked himself in mid-word. He jerked his cigar from his mouth. “You have bent minds, I was about to say,” he blurted. “What cheek! Do you always go about subjecting innocent persons to mind-washing techniques? I shall report you to the authorities at once!” The Indian looked wildly about for an ashtray; his eye fell on the refuse-ejection panel beside him. He jabbed the button; the door flopped open. He tossed in the cigar <a id="page45" />butt and slammed it shut just as Steed jumped to catch his hand.
+“Bent—” Balani said, and checked himself in mid-word. He jerked his cigar from his mouth. “You have bent minds, I was about to say,” he blurted. “What cheek! Do you always go about subjecting innocent persons to mind-washing techniques? I shall report you to the authorities at once!” The Indian looked wildly about for an ashtray; his eye fell on the refuse-ejection panel beside him. He jabbed the button; the door flopped open. He tossed in the cigar <a id="page45"></a>butt and slammed it shut just as Steed jumped to catch his hand.
 
 “Oh, dear,” Tara said as the butt swirled back past the window, to be snapped up by the big dolphin. A startled look appeared on the creature’s comic face. The mouth opened and shreds of tobacco were violently ejected. The dolphin turned to shoot a betrayed look through the quartz before turning back and sinking out of sight.
 
@@ -965,7 +962,7 @@ chapter_10.xhtml
 
 
 
-# <a id="page46" />Chapter Ten
+# <a id="page46"></a>Chapter Ten
 
 .fl
 “So far,” Steed said at dinner, “we’ve made remarkable progress. In the space of less than ten hours we’ve traveled over six hundred miles, and are farther from understanding than ever before.”
@@ -980,7 +977,7 @@ chapter_10.xhtml
 
 “A mere technicality,” Tara said firmly. “We were sent along to keep an eye on suspicious characters who might feel impelled to damage British prestige by interfering with the ship. There seems to be an adequate supply of suspicious characters, so that part’s all right. The rest is mere detail.”
 
-“Of course, you’re right, as always,” Steed patted her hand. “I suppose it’s just the feeling of being penned up under two hundred feet of water in a ship that’s due to sink in either nine or twenty-one hours, with a number of people <a id="page47" />who seem eager to attend my funeral. . .”
+“Of course, you’re right, as always,” Steed patted her hand. “I suppose it’s just the feeling of being penned up under two hundred feet of water in a ship that’s due to sink in either nine or twenty-one hours, with a number of people <a id="page47"></a>who seem eager to attend my funeral. . .”
 
 “Steed,” Tara said. “Do you suppose you could be, well, getting on? Perhaps the work is simply too much for you, at your age.”
 
@@ -1008,7 +1005,7 @@ Steed looked around. Miss Goldspangle was threading her way toward the table, lo
 
 “Close,” Tara said with a smile. “Try again.”
 
-<a id="page48" />“Miss Brown, I mean.”
+<a id="page48"></a>“Miss Brown, I mean.”
 
 “King,” Steed said hastily. “Fine old name, very regal and all that. Would you care for a drink, Miss Goldspangle?”
 
@@ -1034,7 +1031,7 @@ Miss Goldspangle looked at her sharply.
 
 “Capital,” Steed said. He took from his pocket the deck of cards he had found on the unfortunate Funfinger. “Do one for us, won’t you?”
 
-Miss Goldspangle stared at the grinning Death’s head on the pasteboards. She reached hesitantly for the deck with her right hand. She tapped the cards on the table, then, <a id="page49" />suddenly brisk, she proceeded to expertly riffle them and deal out five cards—one handed. Steed picked them up.
+Miss Goldspangle stared at the grinning Death’s head on the pasteboards. She reached hesitantly for the deck with her right hand. She tapped the cards on the table, then, <a id="page49"></a>suddenly brisk, she proceeded to expertly riffle them and deal out five cards—one handed. Steed picked them up.
 
 “Five aces,” he said. “If you count the joker.”
 
@@ -1058,7 +1055,7 @@ Miss Goldspangle paused, her eyes on his. They seemed suddenly opaque. Her mouth
 
 The plump matron totally ignored Tara. “We haven’t met,” she gushed, wagging a sausage-like finger under Steed’s nose, “but I know you by reputation, you wicked man!” The pudgy be-ringed hand on Steed’s arm clamped tighter as she tugged at him. “Now come along and show me all the latest dance crazes! I’m wild to do the Molassi!” She thrust the dog at Tara without looking at her.
 
-<a id="page50" />“Don’t you mean the Somali?” Steed inquired, rising unwillingly, hauled by the inexorable weight of two hundred and sixty-seven pounds of determined widow.
+<a id="page50"></a>“Don’t you mean the Somali?” Steed inquired, rising unwillingly, hauled by the inexorable weight of two hundred and sixty-seven pounds of determined widow.
 
 “Whatever they call it—just sweep me into your arms!” Steed caught a last glimpse of Miss Goldspangle’s ironic smile as Mrs. Thwaite-Funderpump applied a bear hug and wrenched him into a dizzying spin. For so large a woman, she was amazingly agile. Steed fought gamely to keep his feet under him as she whirled them through the other dancers like a cannonball caroming across a battlefield.
 
@@ -1074,7 +1071,7 @@ Looking around, Steed saw the dark alcove toward which the powerful female was g
 
 “What are you doing?” the massive matron gasped. “I have to—”
 
-“I just remembered this dance was promised. . .” Steed wanted to say more, but it was suddenly too difficult to talk, even to think. His voice trailed off. Round and round they whirled. The pressure was crushing him, the fumes <a id="page51" />stifling. The room was growing dark, except for some fireworks someone had loosed off. The air was full of chandeliers, spinning dizzily. One of them came arcing down and struck Steed a tremendous blow on the head, and then all the lights went out.
+“I just remembered this dance was promised. . .” Steed wanted to say more, but it was suddenly too difficult to talk, even to think. His voice trailed off. Round and round they whirled. The pressure was crushing him, the fumes <a id="page51"></a>stifling. The room was growing dark, except for some fireworks someone had loosed off. The air was full of chandeliers, spinning dizzily. One of them came arcing down and struck Steed a tremendous blow on the head, and then all the lights went out.
 
 ---
 
@@ -1082,7 +1079,7 @@ chapter_11
 
 
 
-# <a id="page52" />Chapter Eleven
+# <a id="page52"></a>Chapter Eleven
 
 .fl
 Heavenly voices were raised in celestial song. On second thought, it wasn’t precisely a song; more of an argument. And the voices were becoming more strident by the moment.
@@ -1097,7 +1094,7 @@ Heavenly voices were raised in celestial song. On second thought, it wasn’t pr
 
 “I had no idea Mrs. Thwaite-Funderpump’s type appealed to you so powerfully,” Tara said solicitously, tugging him upright. “And to think that all this time you’ve never mentioned your secret passion for the ample figure.”
 
-“I hated to make you feel inadequate,” Steed replied, forcing a little life into his voice. “After all, you can’t help being emaciated.” He got his feet on the floor and waited <a id="page53" />for the nauseous sensation to subside.
+“I hated to make you feel inadequate,” Steed replied, forcing a little life into his voice. “After all, you can’t help being emaciated.” He got his feet on the floor and waited <a id="page53"></a>for the nauseous sensation to subside.
 
 “This man is in a serious condition,” the doctor chirped. “I won’t be responsible if he’s moved.”
 
@@ -1137,7 +1134,7 @@ With Tara’s help, he managed a few tottering steps to the door, the doctor’s
 
 Steed pushed away from the wall and sucked air into his lungs.
 
-“There must have been a dart gun concealed in her décolletage,” Tara went on. “I caught a whiff of the stuff as <a id="page54" />soon as I reached you. A new synthetic heart paralyzant called Niviprine. I saw it demonstrated in the tech lab last week. It smells like overripe gardenias, but it’s lethal in very modest dosage—and it leaves no traces, of course. I removed the dart before anyone saw it.”
+“There must have been a dart gun concealed in her décolletage,” Tara went on. “I caught a whiff of the stuff as <a id="page54"></a>soon as I reached you. A new synthetic heart paralyzant called Niviprine. I saw it demonstrated in the tech lab last week. It smells like overripe gardenias, but it’s lethal in very modest dosage—and it leaves no traces, of course. I removed the dart before anyone saw it.”
 
 “What’s the antidote?”
 
@@ -1165,7 +1162,7 @@ They made their way there through the soft-lit, deep-carpeted corridors. Steed r
 
 “Let’s.”
 
-Steed did things with a short length of bent wire. The lock snicked. He pushed the door back and almost tripped <a id="page55" />over something small and limp lying just inside the door. Tara gasped as the light from the corridor shone on the rumpled body of the ill-tempered Pekingese.
+Steed did things with a short length of bent wire. The lock snicked. He pushed the door back and almost tripped <a id="page55"></a>over something small and limp lying just inside the door. Tara gasped as the light from the corridor shone on the rumpled body of the ill-tempered Pekingese.
 
 “Neck’s broken,” Steed said after a moment’s examination. “He’s bitten his last ankle.”
 
@@ -1189,7 +1186,7 @@ chapter_12
 
 
 
-# <a id="page56" />Chapter Twelve
+# <a id="page56"></a>Chapter Twelve
 
 .fl
 As Steed entered the corridor leading forward to officers’ country, a dark figure slipped from concealment fifty feet ahead of him, darted along the passage and paused cautiously at a cross-passage. Steed ducked into a doorway and watched the other’s stealthy advance. The skulker was of medium size, dressed in a dark suit; other than that, Steed could tell nothing about him. He reached the door to the captain’s quarters, looked both ways, then opened the door swiftly and stepped inside.
@@ -1198,7 +1195,7 @@ Silence ensued. Steed advanced to a position only a few yards from the door, fro
 
 Footsteps sounded. The captain appeared, coming briskly along the passage, whistling tunelessly, almost silently. He glanced at his wristwatch as he pushed through his cabin door. Half a second later, before Steed could make a move, there was a dull *thud!* like a sackful of sand hitting a mattress. Steed stepped out quickly, but before he had taken a step, the intruder burst from the room and dashed off in the opposite direction. Steed leaped after him, but passing the open door saw Captain Wimperton lying on the floor, out cold. As he hesitated, the attacker disappeared round a bend.
 
-Steed stepped into the room and checked the fallen man’s pulse. It was strong enough, but the victim’s <a id="page57" />breathing was ragged. He thumbed back an eyelid; the dilated pupil indicated concussion, possible skull fracture. Steed picked up the telephone, asked for the ship’s surgeon, then lit up a cigarette and blew smoke rings, frowning thoughtfully. The last glimpse of the bludgeoner as he darted around the corner had given the impression of a very young man, with a delicate jawline. . .
+Steed stepped into the room and checked the fallen man’s pulse. It was strong enough, but the victim’s <a id="page57"></a>breathing was ragged. He thumbed back an eyelid; the dilated pupil indicated concussion, possible skull fracture. Steed picked up the telephone, asked for the ship’s surgeon, then lit up a cigarette and blew smoke rings, frowning thoughtfully. The last glimpse of the bludgeoner as he darted around the corner had given the impression of a very young man, with a delicate jawline. . .
 
 Or could it have been a woman. . . ?
 
@@ -1238,7 +1235,7 @@ chapter_13
 
 
 
-# <a id="page58" />Chapter Thirteen
+# <a id="page58"></a>Chapter Thirteen
 
 .fl
 “Tragic,” Hoskins muttered, staring morosely at the obese corpse of Mrs. Thwaite-Funderpump, swathed in its voluminous Dior original, now rumpled and torn. “Apparently she put up a vigorous struggle, poor creature. Who would want to harm anyone so useless? That is to say, so harmless. And they didn’t even bother to remove her necklace. The motive couldn’t have been robbery.”
@@ -1253,7 +1250,7 @@ chapter_13
 
 “I find it easier to postulate one psychopathic murderer aboard than two,” the surgeon said.
 
-The DAAP shook his head dolefully. “It’s difficult to <a id="page59" />believe: The captain struck down, a reporter hanged on the boat deck, now this. It’s all very unsettling.”
+The DAAP shook his head dolefully. “It’s difficult to <a id="page59"></a>believe: The captain struck down, a reporter hanged on the boat deck, now this. It’s all very unsettling.”
 
 “Quite,” Hoskins agreed. “Still, the facts exist and we must deal with them. I’ll call in the security people and let them see what they can turn up in the way of clues. Glimp, go circulate among the passengers and see what you can turn up.”
 
@@ -1263,7 +1260,7 @@ Steed left half a dozen ship’s security men busily sifting dust and peering th
 
 Glimp, the DAAP, appeared at the far side of the room. He sauntered across to the bar at the opposite end from Steed’s position, ordered a mild and bitter, took a swallow or two, and sat staring glumly at the mermaids etched on the big mirror facing him. Behind him, Miss Goldspangle sat alone now, powdering her nose. The fat man was headed for the door, limping heavily and muttering to himself. Glimp eyed the girl in the mirror for a minute or two; then rose and strolled over to her table.
 
-Steed’s attention was distracted for a few moments as the barman inquired as to his thirst and took instructions <a id="page60" />for the proper preparation of a chutney and soda. When he looked back, the DAAP was seated in the fat man’s chair, leaning toward the girl, listening with a scowl of concentration as she spoke, accompanying herself with emphatic gestures.
+Steed’s attention was distracted for a few moments as the barman inquired as to his thirst and took instructions <a id="page60"></a>for the proper preparation of a chutney and soda. When he looked back, the DAAP was seated in the fat man’s chair, leaning toward the girl, listening with a scowl of concentration as she spoke, accompanying herself with emphatic gestures.
 
 “Really?” The Deputy Acting Assistant Purser’s voice was a breathless squeak.
 
@@ -1277,7 +1274,7 @@ Three minutes passed in silence; then there was the tramp of disciplined feet at
 
 Hoskins emerged from the office, Glimp behind him, wide-eyed. Miss Goldspangle was beside him, looking satisfied.
 
-“Staff quarters, E deck aft,” the acting captain snapped. He set off in the lead, the riot squad at his heels, Glimp and Miss Goldspangle bringing up the rear. Steed backed away and descended quickly to the deck below. He hurried aft, rode the lift down to E deck and stepped out into a dim-lit corridor <a id="page61" />filled with the blare of brassy music. A trio of untrimmed youths crowded the passage; they smiled cheerfully at him around their mouthpieces and over their guitars as he made his way past them. Hoskins stepped from the freight elevator along the passage, his troops behind him, and advanced toward Steed’s position. The latter gave the mate a cheery wave.
+“Staff quarters, E deck aft,” the acting captain snapped. He set off in the lead, the riot squad at his heels, Glimp and Miss Goldspangle bringing up the rear. Steed backed away and descended quickly to the deck below. He hurried aft, rode the lift down to E deck and stepped out into a dim-lit corridor <a id="page61"></a>filled with the blare of brassy music. A trio of untrimmed youths crowded the passage; they smiled cheerfully at him around their mouthpieces and over their guitars as he made his way past them. Hoskins stepped from the freight elevator along the passage, his troops behind him, and advanced toward Steed’s position. The latter gave the mate a cheery wave.
 
 “Fancy meeting you here,” he said affably over the shrill of amplifier feedback.
 
@@ -1297,7 +1294,7 @@ Hoskins emerged from the office, Glimp behind him, wide-eyed. Miss Goldspangle w
 
 “You’re not grooving behind rock and roll?” Steed inquired wonderingly. “In that case—but I mustn’t pry, must I?”
 
-“No, you must not. But you may as well know—” He leaned close to speak in Steed’s ear: “I’m here to arrest the <a id="page62" />maniac who attacked the captain and did in Mrs. You-know-who.”
+“No, you must not. But you may as well know—” He leaned close to speak in Steed’s ear: “I’m here to arrest the <a id="page62"></a>maniac who attacked the captain and did in Mrs. You-know-who.”
 
 “Fast work, Mr. Hoskins. But are you quite sure—”
 
@@ -1321,7 +1318,7 @@ chapter_14
 
 
 
-# <a id="page63" />Chapter Fourteen
+# <a id="page63"></a>Chapter Fourteen
 
 .fl
 Steed loitered in the passage until the squad reappeared from the room, formed up in a hollow square surrounding their prisoner.
@@ -1344,7 +1341,7 @@ The squad had halted. All eyes were on Steed, except Tara. She patted back a yaw
 
 “It’s just that it would be such a waste of. . .” His eyes lingered on Tara’s slim figure, her piquant face, her glistening long hair. “. . . of manpower,” he finished.
 
-“I’ll take that thought under consideration,” Hoskins <a id="page64" />said. “In the meantime, Mr. Steed—be careful. I’ve got my eye on you!”
+“I’ll take that thought under consideration,” Hoskins <a id="page64"></a>said. “In the meantime, Mr. Steed—be careful. I’ve got my eye on you!”
 
 “May I, er, visit the prisoner?” Steed called after the departing group.
 
@@ -1372,7 +1369,7 @@ Tooch pointed to the ceiling. “There’s a storm up there, Mr. Steed! A raging
 
 “Well, in a case like that we might,” Steed said soothingly. “But why fret over imaginary situations?”
 
-“There’s nothing imaginary about the *Anya Kejevnikov*! She’s a Polish tramp, seven thousand tons, down by the stern and taking on water! There are twelve men aboard, including a radio operator who’s filling the air waves with heart-rending pleas for assistance. She’s precisely one mile from our present position—and two hundred feet up! Still, <a id="page65" />as I said, Captain Wimperton can be trusted not to act rashly.”
+“There’s nothing imaginary about the *Anya Kejevnikov*! She’s a Polish tramp, seven thousand tons, down by the stern and taking on water! There are twelve men aboard, including a radio operator who’s filling the air waves with heart-rending pleas for assistance. She’s precisely one mile from our present position—and two hundred feet up! Still, <a id="page65"></a>as I said, Captain Wimperton can be trusted not to act rashly.”
 
 “Umnn,” Steed said noncommittally. “Suppose someone else were in command—the first mate, for instance?”
 
@@ -1386,7 +1383,7 @@ chapter_15
 
 
 
-# <a id="page66" />Chapter Fifteen
+# <a id="page66"></a>Chapter Fifteen
 
 .fl
 “It’s madness,” Tooch babbled. “Captain Wimperton would never have attempted anything so insane. It’s criminal irresponsibility! He’s risking the lives of three thousand cash customers for the sake of twelve enemy aliens!”
@@ -1409,7 +1406,7 @@ Steed eyed the engineer obliquely. “You don’t, by any chance, happen to know
 
 Tooch did not answer.
 
-<a id="page67" />The bulkhead vibrated like a gong, as a giant wave smashed against the side of the ship.
+<a id="page67"></a>The bulkhead vibrated like a gong, as a giant wave smashed against the side of the ship.
 
 “We’re on the surface!” Tooch yelled. “She can’t stand up to this kind of pounding. I’ve got to tell them. . .” He started off at a wobbly run, and Steed followed.
 
@@ -1423,7 +1420,7 @@ In the passage, white- and green-faced passengers plucked at Tooch’s uniform a
 
 “They’ve already gone down!” Tooch gobbled. “Too bad. Now we can submerge—”
 
-“Communications reports their signal still coming in <a id="page68" />loud and clear,” the second officer, a small, bow-legged man with a bald head, stated flatly. “Why don’t the beggars acknowledge our calls?”
+“Communications reports their signal still coming in <a id="page68"></a>loud and clear,” the second officer, a small, bow-legged man with a bald head, stated flatly. “Why don’t the beggars acknowledge our calls?”
 
 “Tell them to fire a flare!” Hoskins snapped.
 
@@ -1445,7 +1442,7 @@ Steed pushed past Tooch, who was dancing from one foot to the other and uttering
 
 “Mr. Hoskins, I fear you’ve fallen into a trap,” Steed said, side-stepping the sailor as he reached with simian arms. “I think you’ll find there are no distressed seamen here after all—”
 
-Patchweld recovered his balance, whirled, hopped on one foot, and dived. His arms encircled the spot where Steed had stood an instant before, as the latter sidestepped and palmed the big man’s back to assist his headlong <a id="page69" />charge. The sailor hurtled into the steel wall skull-first, rebounded, and fell fiat on his back. The second mate, leaping to join the fray, tripped over his subordinate and crashed into the chart table, sending papers and compasses flying. Hoskins uttered a yelp and sprang from his perch. As three crewmen seized him at once, Steed’s eyes fell on the small screen which showed the view on the giant liner’s port side. A churning wake of vivid white was streaking straight for the *Atlantic Queen*’s unprotected hull.
+Patchweld recovered his balance, whirled, hopped on one foot, and dived. His arms encircled the spot where Steed had stood an instant before, as the latter sidestepped and palmed the big man’s back to assist his headlong <a id="page69"></a>charge. The sailor hurtled into the steel wall skull-first, rebounded, and fell fiat on his back. The second mate, leaping to join the fray, tripped over his subordinate and crashed into the chart table, sending papers and compasses flying. Hoskins uttered a yelp and sprang from his perch. As three crewmen seized him at once, Steed’s eyes fell on the small screen which showed the view on the giant liner’s port side. A churning wake of vivid white was streaking straight for the *Atlantic Queen*’s unprotected hull.
 
 “Better have a look off the port bow, skipper,” Steed said as well as he was able past the stranglehold someone had clamped on him. “Someone seems to have launched a torpedo at us.”
 
@@ -1457,7 +1454,7 @@ Patchweld recovered his balance, whirled, hopped on one foot, and dived. His arm
 
 “Crash dive!” he yelled, and leaped for the master panel. Steed was forgotten as a strident alarm bell screamed and men jumped for their posts, slamming levers home and barking commands into speaking tubes. The ship shuddered, shook and rumbled; the deck slanted sharply underfoot as the huge vessel reacted almost instantaneously to the powerful emergency diving jets. Steed saw the torpedo swelling on the screen, leaping across the last few yards of water before the sea closed over the TV eye. Another second passed, a second, a third, as the great ship angled swiftly downward, her hull groaning to the strain —
 
-The sound was like the bursting of a vast paper bag. The steel deck-plates jumped; dust puffed from every seam. An <a id="page70" />immense, metallic *clang!* filled the universe. The ship sprang sideways, twisting like a live thing, mortally wounded.
+The sound was like the bursting of a vast paper bag. The steel deck-plates jumped; dust puffed from every seam. An <a id="page70"></a>immense, metallic *clang!* filled the universe. The ship sprang sideways, twisting like a live thing, mortally wounded.
 
 “Damage control!” Hoskins bleated, clawing his way back to the seat from which he had been thrown. His braided cap was missing, and there was a trickle of blood down the side of his jaw.
 
@@ -1483,7 +1480,7 @@ An eager crewman produced a large revolver. Its muzzle looked immense, an inch f
 
 “Funfinger told me.”
 
-<a id="page71" />“Funfinger, is it? Pity we can’t ask him! I suppose he passed this information along to you before he died, eh?”
+<a id="page71"></a>“Funfinger, is it? Pity we can’t ask him! I suppose he passed this information along to you before he died, eh?”
 
 “Well. . . no, not exactly—”
 
@@ -1515,7 +1512,7 @@ At that moment the second mate gave a sharp exclamation.
 
 In a silence broken only by the groan of straining seams, the distant shouts of excited passengers, and the hum of the air conditioning, the group stood as if frozen, while the ship sank downward through the black waters.
 
-“One hundred fathoms.” The second mate gave the reading in an expressionless tone. Somewhere, a fresh <a id="page72" />outburst of shouting sounded, accompanied by rumblings and the unmistakable gurgling of water.
+“One hundred fathoms.” The second mate gave the reading in an expressionless tone. Somewhere, a fresh <a id="page72"></a>outburst of shouting sounded, accompanied by rumblings and the unmistakable gurgling of water.
 
 “One hundred and twenty.”
 
@@ -1529,7 +1526,7 @@ chapter_16
 
 
 
-# <a id="page73" />Chapter Sixteen
+# <a id="page73"></a>Chapter Sixteen
 
 .fl
 “Well, fancy seeing you here, as the blind man said to the deaf-mute,” Tara said affably as Steed stepped through the heavy door which he had unlocked hastily with the aid of a bit of wire. “What’s going on in the outside world? I was beginning to think I was going to miss all the fun.”
@@ -1546,7 +1543,7 @@ chapter_16
 
 Tara raised her eyebrows. “Beset from within and without, eh? That means there are either two separate sets of villains in the piece, or that we have a suicide squad aboard, prepared to go down with their handiwork.”
 
-“At least two,” Steed agreed. “Judging from Mrs. <a id="page74" />Thwaite-Funderpump’s sudden demise, there’s more than one faction aboard, competing for the honor of sending the pride of Britain’s merchant fleet to the bottom. The captain is still unconscious, leaving the ship under the command of the mate, who seems confused. And by the way, I’m officially under arrest. Other than that, all is well.”
+“At least two,” Steed agreed. “Judging from Mrs. <a id="page74"></a>Thwaite-Funderpump’s sudden demise, there’s more than one faction aboard, competing for the honor of sending the pride of Britain’s merchant fleet to the bottom. The captain is still unconscious, leaving the ship under the command of the mate, who seems confused. And by the way, I’m officially under arrest. Other than that, all is well.”
 
 “Any idea yet who bashed the captain?”
 
@@ -1576,7 +1573,7 @@ Steed rubbed his chin thoughtfully. “I had thought Mrs Thwaite-Funderpump was 
 
 “Cautiously, now,” Steed said as he opened the door and peered out. “Hoskins has given his lads orders to shoot on sight.”
 
-<a id="page75" />As they made their way through the empty corridors of the stricken ship—corridors which moved uneasily underfoot as the vessel sank slowly but inexorably toward the black ooze of the bottom, half a mile down—a nervous voice crackled over the public-address system, advising all passengers to be calm, and to remain in their staterooms until the emergency had passed; an event, the speaker implied unconvincingly, which was probably only moments away.
+<a id="page75"></a>As they made their way through the empty corridors of the stricken ship—corridors which moved uneasily underfoot as the vessel sank slowly but inexorably toward the black ooze of the bottom, half a mile down—a nervous voice crackled over the public-address system, advising all passengers to be calm, and to remain in their staterooms until the emergency had passed; an event, the speaker implied unconvincingly, which was probably only moments away.
 
 “One way or the other,” Tara murmured agreement. “How much depth can the hull actually take, Steed?”
 
@@ -1606,7 +1603,7 @@ The nurse nodded briskly. “That’s none of my affair,” she stated flatly. �
 
 “That’s none of your concern!”
 
-“If we don’t succeed in talking to him,” Tara put in, “he <a id="page76" />may never speak again, to anyone. Whoever attacked him won’t be content with a mere concussion, I’m afraid.”
+“If we don’t succeed in talking to him,” Tara put in, “he <a id="page76"></a>may never speak again, to anyone. Whoever attacked him won’t be content with a mere concussion, I’m afraid.”
 
 “What do you mean? Are you suggesting that anyone—that anyone would dare. . . ?”
 
@@ -1648,7 +1645,7 @@ chapter_17
 
 
 
-# <a id="page77" />Chapter Seventeen
+# <a id="page77"></a>Chapter Seventeen
 
 .fl
 “I thought,” Tara said, rising unsteadily, “you said we wouldn’t reach bottom for an hour.”
@@ -1667,7 +1664,7 @@ The deck was now at an angle of fifteen degrees and still tilting slowly.
 
 “I’ll bet my car against your Bentley we stick,” Tara said.
 
-“This is outrageous,” the nurse snapped, struggling uphill to the captain’s bedside to hold him in place. “I shall <a id="page78" />report the entire incident to the captain. . .. as soon as he’s well, that is.”
+“This is outrageous,” the nurse snapped, struggling uphill to the captain’s bedside to hold him in place. “I shall <a id="page78"></a>report the entire incident to the captain. . .. as soon as he’s well, that is.”
 
 “Do,” Steed urged. “Meanwhile, breathe carefully. We seem to be approaching the moment of crisis.”
 
@@ -1695,7 +1692,7 @@ A third shot racketed in the enclosed space. The firing, Steed saw, was coming f
 
 “No, there’s only the one door.”
 
-<a id="page79" />“In that case, I don’t suppose you keep a bit of ether on hand?”
+<a id="page79"></a>“In that case, I don’t suppose you keep a bit of ether on hand?”
 
 “Ether? What do you want with ether?”
 
@@ -1711,7 +1708,7 @@ It was the work of a few moments to find the anaesthetic, decant a quart of the 
 
 “If they’ll occupy a few moments sorting themselves out,” Steed panted as they rounded a corner at full bore, “we may make it. . .”
 
-“Splendid,” Tara gasped, coming up fast on the outside <a id="page80" />as shots rang behind them. “Where are we going?”
+“Splendid,” Tara gasped, coming up fast on the outside <a id="page80"></a>as shots rang behind them. “Where are we going?”
 
 “Any suggestions?”
 
@@ -1725,7 +1722,7 @@ chapter_18
 
 
 
-# <a id="page81" />Chapter Eighteen
+# <a id="page81"></a>Chapter Eighteen
 
 .fl
 They took refuge in the auxiliary disposal room, winded by a quarter of an hour of dodging, ducking and detouring through the deserted corridors, to the accompaniment of the irate voice of Acting Captain Hoskins, PA-system amplified, urging all personnel to sally forth to assist in the apprehension of the two maniacs loose in the sunken ship.
@@ -1744,7 +1741,7 @@ They took refuge in the auxiliary disposal room, winded by a quarter of an hour 
 
 “Not likely!” Tara declared with vehemence.
 
-“Spoken with spirit,” Steed commended. “But where do we go from here? The ship is in the hands of a maniacal first mate who seems determined to kill us before we can <a id="page82" />drown or suffocate, the entire crew is roaming the corridors with orders to shoot on sight, and as if that weren’t enough, there’s the odd free-lance assassin also hunting our scalps. I mention this not in a spirit of defeatism, but merely to outline the perimeters within which we have to operate.”
+“Spoken with spirit,” Steed commended. “But where do we go from here? The ship is in the hands of a maniacal first mate who seems determined to kill us before we can <a id="page82"></a>drown or suffocate, the entire crew is roaming the corridors with orders to shoot on sight, and as if that weren’t enough, there’s the odd free-lance assassin also hunting our scalps. I mention this not in a spirit of defeatism, but merely to outline the perimeters within which we have to operate.”
 
 “You needn’t sound so complacent,” Tara said sharply. “This is one scrape we’re not likely to emerge from without getting our hair mussed.”
 
@@ -1774,7 +1771,7 @@ chapter_19
 
 
 
-# <a id="page83" />Chapter Nineteen
+# <a id="page83"></a>Chapter Nineteen
 
 .fl
 They watched in awed silence as spates and shoals of mermen, slightly obscured by the clouds of murky black ooze stirred up by their passing, paddled swiftly past, streaming toward the bow of the sunken ship. Beyond them, Steed could dimly discern the undulating contours of the sea mount on which the ship had come to rest, its shape that of a flat-topped, mesa-like plateau rising sheer from the depths.
@@ -1793,7 +1790,7 @@ There was another metallic clatter; Steed felt a faint tremor run through the de
 
 “Do you suppose the fishmen are trying to batter their way in?”
 
-<a id="page84" />“Waste of time,” Steed said. “Nothing short of dynamite would open a hole through those hull plates.”
+<a id="page84"></a>“Waste of time,” Steed said. “Nothing short of dynamite would open a hole through those hull plates.”
 
 “What makes you think they don’t have any?”
 
@@ -1819,7 +1816,7 @@ Steed looked sharply at Tara. “They won’t need it,” he said in realization
 
 “Yes—whoever is behind it must have access to some highly advanced equipment—” Steed broke off.
 
-“What is it, Steed? You look as if you’d just remembered <a id="page85" />you’d left the gas ring on under the tea.”
+“What is it, Steed? You look as if you’d just remembered <a id="page85"></a>you’d left the gas ring on under the tea.”
 
 “Come along, my dear,” Steed said in a new tone. “The situation is desperate enough to call for desperate measures—and I’ve just thought of one that qualifies perfectly.”
 
@@ -1829,7 +1826,7 @@ chapter_20
 
 
 
-# <a id="page86" />Chapter Twenty
+# <a id="page86"></a>Chapter Twenty
 
 .fl
 Ten minutes later, Steed and Tara, so far undetected in their stealthy progress toward their destination, found their way blocked by a party of sailors in the passage ahead, nervously fingering weapons while trying to look over both shoulders at once.
@@ -1848,7 +1845,7 @@ Steed broke a fingernail attempting to get a grip on the featureless plate. The 
 
 “Tara! Wait!” But she had already slipped back along the corridor to the intersection. For an instant, Steed hesitated: chivalry dictated that he leap to her side, but that would merely result in both of them being taken. Whereas if he could find that latch. . .
 
-He scanned the bare metal rectangle again, but saw not even a pinhole. Behind him, there was a sudden exclamation. <a id="page87" />Feet pounded. Steed glanced up in time to see Tara catch a charging sailor by an outstretched arm and flip him neatly over her hip to land in the angle of wall and floor like a crashed airplane.
+He scanned the bare metal rectangle again, but saw not even a pinhole. Behind him, there was a sudden exclamation. <a id="page87"></a>Feet pounded. Steed glanced up in time to see Tara catch a charging sailor by an outstretched arm and flip him neatly over her hip to land in the angle of wall and floor like a crashed airplane.
 
 “Poor fellow,” he muttered. “Someone should have warned him not to offer her a temptation like that.”
 
@@ -1866,7 +1863,7 @@ They ran aft past the tarpaulin-covered lifeboats, pulled up before the speciall
 
 “In you go,” Steed said, feeling over the smooth upper curve for the canopy release. He found it and gave Tara a leg up the curved side. He slid in beside her, settled himself in the padded bucket seat and punched the *CANOPY SEAL* button. With a whine, the curved plastic bubble closed over them.
 
-<a id="page88" />“Steed—what in the world. . .” Tara’s eye was caught by a metal plate set in the elaborate instrument panel: *Lifeboat, Mark 6, Submarine*, the incised letters spelled out.
+<a id="page88"></a>“Steed—what in the world. . .” Tara’s eye was caught by a metal plate set in the elaborate instrument panel: *Lifeboat, Mark 6, Submarine*, the incised letters spelled out.
 
 “Just the thing for underwater getaways,” Steed said proudly. “Now, if I can just sort out the controls. . .”
 
@@ -1888,7 +1885,7 @@ There was a sudden clatter against the lifeboat’s hull. Steed and Tara looked 
 
 “There’s nothing but ocean out here,” Tara said breathlessly. “Steed, perhaps we’d better talk this over—”
 
-<a id="page89" />Her words were interrupted by a surge which pressed them back in their seats. For a moment, the open hatch framed them; then they were through, coasting silently through the black water. With a sharp hum, the boat’s power unit started up. Steed grasped the wheel as the tiny submarine leaped smoothly forward, crossed over the edge of the submerged plateau, and headed outward over the deep oceanic abyss.
+<a id="page89"></a>Her words were interrupted by a surge which pressed them back in their seats. For a moment, the open hatch framed them; then they were through, coasting silently through the black water. With a sharp hum, the boat’s power unit started up. Steed grasped the wheel as the tiny submarine leaped smoothly forward, crossed over the edge of the submerged plateau, and headed outward over the deep oceanic abyss.
 
 ---
 
@@ -1896,7 +1893,7 @@ chapter_21
 
 
 
-# <a id="page90" />Chapter Twenty-One
+# <a id="page90"></a>Chapter Twenty-One
 
 .fl
 “Do you have your learner’s plate?” Tara asked between clenched teeth as the lifeboat responded to Steed’s efforts with a series of wobbly changes of directions of the sort calculated to separate the sailors from the landlubbers.
@@ -1917,7 +1914,7 @@ Steed swerved violently as a long, gray torpedo shape appeared from the murk and
 
 “I’m sure it’s quite simple, once one gets the hang of it,” Steed said, trying one of a pair of levers marked *DEPL* and *RETR*. There was a dull thump and a pair of saw-toothed blades extended from the bows, curving backward along the chines.
 
-“For cutting one’s way clear of seaweed or other obstructions, I suppose,” he suggested, retracting them. Another lever caused a jet of opaque yellow fluid to boil <a id="page91" />forth from an orifice at the bow.
+“For cutting one’s way clear of seaweed or other obstructions, I suppose,” he suggested, retracting them. Another lever caused a jet of opaque yellow fluid to boil <a id="page91"></a>forth from an orifice at the bow.
 
 “Dye marker,” Steed guessed. His finger poised over an important looking knob labeled *SP GN*.
 
@@ -1939,7 +1936,7 @@ Tara found a small locker between the contoured seats. It contained a stack of b
 
 “And breathing gear,” Steed noted from the corner of his eye. “Probably some sort of improved model diving suit.”
 
-“Warning: this suit unsafe below five hundred feet,” <a id="page92" />Tara read aloud. “Lovely. If we ever get up that high, it may come in handy.”
+“Warning: this suit unsafe below five hundred feet,” <a id="page92"></a>Tara read aloud. “Lovely. If we ever get up that high, it may come in handy.”
 
 “Perish the thought,” Steed said. “I’ll take my chances inside, thank you.”
 
@@ -1977,7 +1974,7 @@ The lifeboat was now coming around to complete a wide curve; the headlights glea
 
 chapter_22
 
-# <a id="page93" />Chapter Twenty-Two
+# <a id="page93"></a>Chapter Twenty-Two
 
 .fl
 “Our first responsibility,” Steed said, “is to report the seizure of the *Atlantic Queen*.”
@@ -1998,7 +1995,7 @@ Three green-scaled men were visible, a hundred feet from the lifeboat; they hove
 
 “What are they doing?” Tara asked sharply. “They seem to be spread out in a line all across our route; and there are some more of them above. . .”
 
-<a id="page94" />“Just curious, I imagine,” Steed started. “Still, it wouldn’t hurt to give them a wide berth. . .” He angled the boat sharply upward, at the same time increasing the speed. The line of men swept closer—
+<a id="page94"></a>“Just curious, I imagine,” Steed started. “Still, it wouldn’t hurt to give them a wide berth. . .” He angled the boat sharply upward, at the same time increasing the speed. The line of men swept closer—
 
 “Steed—look out! It’s a net!”
 
@@ -2016,7 +2013,7 @@ Steed tried the engines and was rewarded with a grinding sound and a flash of wa
 
 “Then why can’t we hear the cable dragging?”
 
-The nose of the unpowered boat was drooping. Through <a id="page95" />the thinning cloud of dye, only an unbroken vista of bottomless black showed ahead.
+The nose of the unpowered boat was drooping. Through <a id="page95"></a>the thinning cloud of dye, only an unbroken vista of bottomless black showed ahead.
 
 “Because,” Steed said, “we’ve gone over the edge.”
 
@@ -2042,7 +2039,7 @@ chapter_23
 
 
 
-# <a id="page96" />Chapter Twenty-Three
+# <a id="page96"></a>Chapter Twenty-Three
 
 .fl
 “There’s no use arguing the matter,” Steed said, doing up the last zipper which enclosed him in the ribbed, waterproof suit. “It’s a stroke of luck that we dropped over the edge, we seem to be temporarily out of sight of our friends with the nets; we can’t just sit here and wait for them to find us. It shouldn’t take a minute to clear the screws. Then we’ll be on our way.”
@@ -2065,7 +2062,7 @@ He crawled from his seat and began working his way feet-first into the narrow wa
 
 “Nothing to it,” Steed replied jauntily. “I’ll rap on the hull from time to time to let you know I’m all right.”
 
-<a id="page97" />“I’ll rap back,” Tara said. “To let *you* know *I’m* all right.”
+<a id="page97"></a>“I’ll rap back,” Tara said. “To let *you* know *I’m* all right.”
 
 “Splendid. When I want to come back in, I’ll rap one short and two long, just so you’ll know it’s me.”
 
@@ -2083,7 +2080,7 @@ chapter_24
 
 
 
-# <a id="page98" />Chapter Twenty-Four
+# <a id="page98"></a>Chapter Twenty-Four
 
 .fl
 When he managed to right himself, he was fifty feet from the boat, which was visible only by the dim glow of the instrument panel shining out through the canopy. He struck out strongly and came up alongside.
@@ -2092,7 +2089,7 @@ Tara waved to him. She looks worried, poor thing, Steed thought as he waved back
 
 Twenty-five minutes later, with half a dozen tough filaments cut through and one to go, Steed began to hope. He drew a deep breath to attack the final strand—and found his lungs straining against vacuum. A glance at the dial told the story: his air was gone. Still, if he moved fast, there was still time to regain the lock. But that would mean leaving the propellors fouled and useless. Whereas, if he used his remaining seconds to cut as far through the remaining cable as possible. . .
 
-His arm felt like lead. Already, a lightness filled his <a id="page99" />head. His lungs ached, working to draw air where there was no air to draw. But the saw was biting into the steel with each stroke. With failing vision, Steed watched the bright filings swirl away. Now he was halfway through. Poor Tara; she’d be frightfully annoyed with him if he didn’t come back. Only a little farther to go. . .
+His arm felt like lead. Already, a lightness filled his <a id="page99"></a>head. His lungs ached, working to draw air where there was no air to draw. But the saw was biting into the steel with each stroke. With failing vision, Steed watched the bright filings swirl away. Now he was halfway through. Poor Tara; she’d be frightfully annoyed with him if he didn’t come back. Only a little farther to go. . .
 
 With a feeble stir of panic, Steed came to himself. He was drifting ten feet from the boat. The saw was gone. The fire that burned in his chest was suffocating him. As the blackness closed in, he had a fleeting sense of angel hands taking him in tow, of cherubic choirs raised in songs of joy and thanksgiving. Then he was whirling away into a star-filled night.
 
@@ -2102,7 +2099,7 @@ chapter_25
 
 
 
-# <a id="page100" />Chapter Twenty-Five
+# <a id="page100"></a>Chapter Twenty-Five
 
 .fl
 There was a cold draft blowing down his neck. Steed raised a hand to pull the covers up to his chin, and heard a voice say, “Ha! He’s coming around.”
@@ -2119,7 +2116,7 @@ Again the cold blast jetted in Steed’s face. His eyes popped open. He was star
 
 “Wake up, Mr. Steed,” the voice said sharply. “We have matters to discuss.”
 
-Steed opened one eye. Balani was still there. There was another man behind him, a broad, pale, bloated man with <a id="page101" />an egg-bald skull, round as a cannonball, set directly on plump shoulders without benefit of a visible neck. The man’s eyes, resembling a pair of close-set black collar-buttons, stared unwinkingly at Steed through thick smoky-pink lenses.
+Steed opened one eye. Balani was still there. There was another man behind him, a broad, pale, bloated man with <a id="page101"></a>an egg-bald skull, round as a cannonball, set directly on plump shoulders without benefit of a visible neck. The man’s eyes, resembling a pair of close-set black collar-buttons, stared unwinkingly at Steed through thick smoky-pink lenses.
 
 “If you can’t disappear,” Steed murmured reasonably, “you might at least turn into a couple of houris.”
 
@@ -2137,7 +2134,7 @@ Steed opened his mouth to correct a number of false impressions, but caught hims
 
 “Aggravated by a hint of agoraphobia,” Steed added. “Penned up inside that sardine can, you know, but with all that empty space outside, pressing in—”
 
-<a id="page102" />“Enough!” Balani yelped. “I understand all too well!” He whipped out a vast dun-colored hanky and mopped his shining forehead.
+<a id="page102"></a>“Enough!” Balani yelped. “I understand all too well!” He whipped out a vast dun-colored hanky and mopped his shining forehead.
 
 “You expect me to believe you abandoned the relative safety of the boat for such reasons as these?” The fat man pursued the question relentlessly.
 
@@ -2155,7 +2152,7 @@ Steed opened his mouth to correct a number of false impressions, but caught hims
 
 “I am well aware of that,” the fat man snapped harshly. “I refer to any special instructions issued prior to sailing, or to possible special modes of communication known to your intelligence apparatus.”
 
-“Nothing of that sort, I’m afraid,” Steed said. “In point <a id="page103" />of fact, we didn’t expect to encounter any hazards at sea, so it seemed redundant to go to any special bother.”
+“Nothing of that sort, I’m afraid,” Steed said. “In point <a id="page103"></a>of fact, we didn’t expect to encounter any hazards at sea, so it seemed redundant to go to any special bother.”
 
 “Then why were you and the female spy, Miss King, placed aboard the vessel?”
 
@@ -2177,7 +2174,7 @@ Steed opened his mouth to correct a number of false impressions, but caught hims
 
 “Exactly!” Balani bellowed back.
 
-Herr Voom flicked a tiny, bright eye at Steed. “The <a id="page104" />subject’s craven pusillanimity has been amply demonstrated,” he grated. “He wouldn’t dare.”
+Herr Voom flicked a tiny, bright eye at Steed. “The <a id="page104"></a>subject’s craven pusillanimity has been amply demonstrated,” he grated. “He wouldn’t dare.”
 
 “Quite right, Herr Voom,” Steed said ingratiatingly. “My sole concern is a whole skin.”
 
@@ -2199,7 +2196,7 @@ Herr Voom flicked a tiny, bright eye at Steed. “The <a id="page104" />subject�
 
 “Of course they must tell! This confirms my diagnosis! Now get out at once! I am not to be disturbed for any reason!”
 
-<a id="page105" />“Bah!” Balani tossed the gun aside and stamped from the room. There was a complicated clatter as various locks snicked. Herr Voom settled himself comfortably in his chair and rubbed his hands together.
+<a id="page105"></a>“Bah!” Balani tossed the gun aside and stamped from the room. There was a complicated clatter as various locks snicked. Herr Voom settled himself comfortably in his chair and rubbed his hands together.
 
 “Now, Herr Steed,” he said. “Where were we?”
 
@@ -2209,7 +2206,7 @@ chapter_26
 
 
 
-# <a id="page106" />Chapter Twenty-Six
+# <a id="page106"></a>Chapter Twenty-Six
 
 .fl
 “It’s been a fascinating half hour,” Steed said thirty minutes later. “There’s just one point still to be cleared up. After you’ve succeeded in converting the *Queen* to a privateer, have quietly captured a fleet of Polaris subs, and have issued your ultimatums to the world’s capitals while resting secure from attack here in your underwater stronghold—after, in short, you have captured the world—what do you intend doing with it?”
@@ -2224,7 +2221,7 @@ chapter_26
 
 Voom tensed in his chair, his pale face quivering. “My eyeball?” He swallowed. “You’re lying! You were searched!”
 
-<a id="page107" />“It’s rather a clever installation,” Steed said blandly. “Of my own devising, you know. The impeller is surgically implanted, contains a hundred rounds, and is deadly accurate, as well as being quite indetectible by ordinary means. It was specially designed with you in mind.”
+<a id="page107"></a>“It’s rather a clever installation,” Steed said blandly. “Of my own devising, you know. The impeller is surgically implanted, contains a hundred rounds, and is deadly accurate, as well as being quite indetectible by ordinary means. It was specially designed with you in mind.”
 
 “Me? What do you know of me?”
 
@@ -2246,7 +2243,7 @@ Voom made a tentative move toward the button in the wall behind him.
 
 “What about shooting poison darts in people’s eyes?” Voom said quickly. “I’ll wager the Swiss wouldn’t approve that, eh?”
 
-“Nothing in the Articles about it,” Steed said. He rose, <a id="page108" />testing his legs. They seemed a bit wobbly at the knees, but otherwise normal. “Come along, Herr Voom,” he said. “Remember my weapon is aimed straight at your pupil. I shudder to contemplate what sort of havoc those glass splinters would wreak.”
+“Nothing in the Articles about it,” Steed said. He rose, <a id="page108"></a>testing his legs. They seemed a bit wobbly at the knees, but otherwise normal. “Come along, Herr Voom,” he said. “Remember my weapon is aimed straight at your pupil. I shudder to contemplate what sort of havoc those glass splinters would wreak.”
 
 Voom rose, his jelly-like body quivering. “Surgically implanted,” he bubbled. “Where?”
 
@@ -2270,7 +2267,7 @@ Herr Voom uttered a blubbery whimper, a sound not unlike stale air escaping from
 
 “Pity. I doubt if you’ll survive without it. Still, that’s the chance one takes when playing for high stakes, eh?”
 
-<a id="page109" />“Well, there might be just one,” Voom conceded, lifting a voluminous garment from the wall.
+<a id="page109"></a>“Well, there might be just one,” Voom conceded, lifting a voluminous garment from the wall.
 
 “I’ll dress first,” Steed said. “Then you.”
 
@@ -2284,7 +2281,7 @@ chapter_27
 
 
 
-# <a id="page110" />Chapter Twenty-Seven
+# <a id="page110"></a>Chapter Twenty-Seven
 
 .fl
 Voom, Steed observed, swimming a few yards behind the man, resembled an underwater Goodyear blimp—or possibly a beardless green Santa Claus. They paused a moment for Steed to get his bearings, a difficult task in a semi-opaque gloom, relieved only by the anonymous pattern of lights spaced over moss-covered façades of the low buildings; then Steed gestured in a direction he hoped would bring them to the spot where the lifeboat had gone over the edge. They had covered half the distance when a dark shape appeared from the darkness ahead, ten feet long, streamlined, high finned. Steed grinned and stretched out a hand as the monster swung close. The snout almost touched his fingertips, the vertical tail moving gently.
@@ -2293,7 +2290,7 @@ Vertical tail? Steed repeated. Snout? But dolphins had horizontal tails—and bo
 
 “Shark!” Voom’s voice screeched in Steed’s earphones. At the sound, carried clearly through the water, the big fish gave a flick of the tail which knocked the spear gun spinning from Steed’s hand and disappeared in the darkness. Steed made a vain grab after the weapon—and encountered Voom’s arm, like a steel-cased sausage. The fat man’s gauntleted hands closed on Steed’s throat. The bloated face was pushed close to his own, the features contorted in a combination of fury and triumph.
 
-“I knew you’d enjoy meeting my little pet, Belukizar,” <a id="page111" />his voice crackled in Steed’s ears. “I’ve made a point of feeding him regularly. He prefers live food, but in this case I reserve for myself the pleasure of executing you!”
+“I knew you’d enjoy meeting my little pet, Belukizar,” <a id="page111"></a>his voice crackled in Steed’s ears. “I’ve made a point of feeding him regularly. He prefers live food, but in this case I reserve for myself the pleasure of executing you!”
 
 Steed fought gamely, but the hands at his throat were like iron clamps. Already weakened by his earlier near-asphyxiation, he felt the thud of blood in his temples as pain lanced through his throat. Through a red haze, he saw the vast dark form come sailing toward him from behind Voom, the wide mouth curved in an anticipatory grin—
 
@@ -2309,7 +2306,7 @@ He had time to give one desperate stroke—then a sleek body brushed him so clos
 
 “Fight!” he shrieked. “Fight, you miserable coward!” He caught the predator by its upthrust fin and struck it a violent blow on its tender nose, then launched himself toward Steed. And as he did, the shark whirled, swift as a pouncing cat. Voom’s hands almost touched Steed. . .
 
-Almost. Steed was looking into the round face as the expression of fury changed on the instant to one of utter astonishment. Voom’s mouth opened, but only a faint <a id="page112" />squeal came out. His arms went slack; he drifted, a cloud of smoky red rising around him as the shark backed away, a booted foot protruding from the corner of its mouth.
+Almost. Steed was looking into the round face as the expression of fury changed on the instant to one of utter astonishment. Voom’s mouth opened, but only a faint <a id="page112"></a>squeal came out. His arms went slack; he drifted, a cloud of smoky red rising around him as the shark backed away, a booted foot protruding from the corner of its mouth.
 
 In horrified fascination, Steed watched as the fish gulped down the bite, turned and fixed its small eye on him, gave a flick of the tail. . .
 
@@ -2329,7 +2326,7 @@ chapter_28
 
 
 
-# <a id="page113" />Chapter Twenty-Eight
+# <a id="page113"></a>Chapter Twenty-Eight
 
 .fl
 “So, Mr. Smarty Englishman Steed, you have eliminated the mad Herr Voom, leaving the way clear for me,” the Indian spoke almost gaily. “And you were even thoughtful enough to supply the weapon.” He raised the spear gun Steed had lost and aimed it at his victim’s chest.
@@ -2346,7 +2343,7 @@ As he pressed the trigger, Steed hurled himself aside. The bolt clanged harmless
 
 There was a sharp *grunk!*, and a bright steel shaft was standing in the Indian’s chest as though it had grown there. The gun fell from his nerveless fingers, which now curled almost lovingly about the impaling quarrel. Balani’s mouth sagged open; his eyes fluttered and closed. He gave a final twitch and drifted, still, in the dark water.
 
-Steed turned, and his eyes met Tara’s. She was looking <a id="page114" />quite smug now, he thought. She pointed to a button on the panel—the one marked *SP GN*.
+Steed turned, and his eyes met Tara’s. She was looking <a id="page114"></a>quite smug now, he thought. She pointed to a button on the panel—the one marked *SP GN*.
 
 “So that’s what it was for,” Steed muttered hazily. He watched for a moment as Balani’s body began its long, slow fall toward the primeval ooze far below.
 
@@ -2362,7 +2359,7 @@ Steed gave her a brief account of his meeting with Herr Voom. “Like most egoma
 
 “Keep your fingers crossed,” Steed said, and cautiously touched the controls.
 
-The boat responded with a surge of power. He steered away from the cliff-face, then angled upward and drove for the lights of the ship, glowing cheerfully a few hundred yards away. The hatch through which they had departed stood open, just as they had left it. Steed settled the boat into its cradle and cut the power. At once, the outer door slid shut, sealing them in. The water drained <a id="page115" />away; the hatch popped up.
+The boat responded with a surge of power. He steered away from the cliff-face, then angled upward and drove for the lights of the ship, glowing cheerfully a few hundred yards away. The hatch through which they had departed stood open, just as they had left it. Steed settled the boat into its cradle and cut the power. At once, the outer door slid shut, sealing them in. The water drained <a id="page115"></a>away; the hatch popped up.
 
 “Safe at last,” Tara said, climbing down as the inner door slid up on the lighted boat deck.
 
@@ -2376,7 +2373,7 @@ chapter_29
 
 
 
-# <a id="page116" />Chapter Twenty-Nine
+# <a id="page116"></a>Chapter Twenty-Nine
 
 .fl
 “Don’t let’s act in haste, Miss Goldspangle,” Steed said. “Or may I call you Valerie, in view of all we’ve been through together?”
@@ -2393,7 +2390,7 @@ chapter_29
 
 “Stop there!” Miss Goldspangle snapped. “Stand where you are! You behind the door, come out with your hands up!”
 
-The door continued to swing outward. Something heavy, rounded, dully glistening, slid out through the opening, like a section of oversized fire hose covered with large black and <a id="page117" />brown scales. A second loop appeared, this one terminating in a blunt-snouted head, which opened in a mouth big enough to swallow a small dog. A forked tongue darted out.
+The door continued to swing outward. Something heavy, rounded, dully glistening, slid out through the opening, like a section of oversized fire hose covered with large black and <a id="page117"></a>brown scales. A second loop appeared, this one terminating in a blunt-snouted head, which opened in a mouth big enough to swallow a small dog. A forked tongue darted out.
 
 “A snake!” Miss Goldspangle screamed. In a single bound, she hurled herself at Steed, wrapped her arms around his neck, apparently attempting to sit in his lap, screeching all the while. As he staggered back under the impact, Tara jumped past him, directed a smart kick at the boa constrictor’s head, then crowded it back behind the door, snicking the latch. She stooped and came up with one of the guns the other girl had dropped.
 
@@ -2413,7 +2410,7 @@ He smiled blandly. “I’ve never felt younger,” he said happily. “Ladies, 
 
 “Old world gallantry turns me utterly off,” Tara said coldly, “As for you, Miss Goldspangle—just in case you suddenly remember you once did jujitsu demonstrations at the Palladium, I have a gun trained on your spine.”
 
-“She *is* jealous,” Steed said, leading the way. In the lounge, he pulled down a length of elegant gold-tasseled <a id="page118" />rope decorating the velvet drapes, and used it to lash Miss Goldspangle securely to a chair. As he finished, a sudden thought struck him.
+“She *is* jealous,” Steed said, leading the way. In the lounge, he pulled down a length of elegant gold-tasseled <a id="page118"></a>rope decorating the velvet drapes, and used it to lash Miss Goldspangle securely to a chair. As he finished, a sudden thought struck him.
 
 “Tara,” he said. “Do I recall correctly that Miss Goldspangle was holding a gun in each hand when we first encountered her just now?”
 
@@ -2441,7 +2438,7 @@ chapter_30
 
 
 
-# <a id="page119" />Chapter Thirty
+# <a id="page119"></a>Chapter Thirty
 
 .fl
 “Don’t waste your breath,” Hoskins rapped as Steed tried for the third time to speak. “I’ve got enough on you to warrant summary execution five times over! That fish suit alone you’re wearing would be evidence enough!”
@@ -2466,7 +2463,7 @@ chapter_30
 
 “Eh? You know very well you were the dastard who struck the captain down!”
 
-<a id="page120" />“Then why did I call the surgeon, and stand by until he arrived?”
+<a id="page120"></a>“Then why did I call the surgeon, and stand by until he arrived?”
 
 “To allay suspicion.”
 
@@ -2492,7 +2489,7 @@ Steed and Tara preceded the officer into the passage. They stood by while he bar
 
 “*Oh, he does, does he?*” a whispery voice came from the receiver. “*Just tell him to stand by, Mr. Hoskins. I’ll be along in a matter of seconds. . .*”
 
-“Good lord!” Steed blurted as the mate hung up and turned to face him. “Mr. Hoskins, I know you’re going to find this difficult to believe, in fact I find it rather difficult to <a id="page121" />say—”
+“Good lord!” Steed blurted as the mate hung up and turned to face him. “Mr. Hoskins, I know you’re going to find this difficult to believe, in fact I find it rather difficult to <a id="page121"></a>say—”
 
 “Silence!” Hoskins yelled, clapping one hand over his ear, while jabbing the pistol at Steed with the other. “You’d talk the horns off a brass goat! One more word and it’s summary justice for you on the spot!”
 
@@ -2516,7 +2513,7 @@ Steed and Tara preceded the officer into the passage. They stood by while he bar
 
 “Who else could have taken us off the regular shipping lanes to bring us direct to the spot where they were laying wait for us?” Hoskins broke in. “Mr. Steed, you’ve convinced me that at best, the captain has a number of questions to answer! When he gets here, I’ll—”
 
-Hoskins’ words were interrupted by a shot that boomed in the narrow passage. The mate clutched his chest, <a id="page122" />staggered back, and fell heavily on the floor. Captain Wimperton, his head looking oversized in its swathe of bandages, advanced, gun in hand.
+Hoskins’ words were interrupted by a shot that boomed in the narrow passage. The mate clutched his chest, <a id="page122"></a>staggered back, and fell heavily on the floor. Captain Wimperton, his head looking oversized in its swathe of bandages, advanced, gun in hand.
 
 “Clever of you to have deduced so much from a few words on the telephone,” he said in his most benign tone. “But it won’t do you any good now, Steed. You were too late, much too late.”
 
@@ -2536,7 +2533,7 @@ As Wimperton talked, Tara had edged sideways toward the closed door a few feet d
 
 “Ask Mrs. Thwaite-Funderpump,” Wimperton said shortly. “Get moving!”
 
-<a id="page123" />“Really, Captain,” Steed demurred. “We’ll never fit into the disposal chute.”
+<a id="page123"></a>“Really, Captain,” Steed demurred. “We’ll never fit into the disposal chute.”
 
 “You will if I cut you into small enough pieces,” Wimperton snapped.
 
@@ -2570,7 +2567,7 @@ A great coil of glistening snake slithered around his waist; another encircled h
 
 “I. . . I knew all along. . . it wasn’t the deck creaking,” he whispered in a severely strained voice. Steed averted his eyes from the purpling face. Tara was leaning against the wall, looking pale.
 
-<a id="page124" />“I’ve been tied to a stake by cannibals in the Congo,” she said. “I’ve faced a charging rhino with a jammed round in the chamber. I’ve even driven in rush hour traffic through Piccadilly. But nothing will ever equal the sensation of standing perfectly still while *that* crawled over my foot.” Steed had to step fast to catch her as she fell.
+<a id="page124"></a>“I’ve been tied to a stake by cannibals in the Congo,” she said. “I’ve faced a charging rhino with a jammed round in the chamber. I’ve even driven in rush hour traffic through Piccadilly. But nothing will ever equal the sensation of standing perfectly still while *that* crawled over my foot.” Steed had to step fast to catch her as she fell.
 
 ---
 
@@ -2578,7 +2575,7 @@ chapter_31
 
 
 
-# <a id="page125" />Chapter Thirty-One
+# <a id="page125"></a>Chapter Thirty-One
 
 .fl
 “You were quite right about needing a holiday,” Steed said, clinking champagne glasses with Tara as they sat together at a choice table in the dining room of the great ship, under way again as a result of six hours’ intensive labor by Mr. Tooch and the black gang.
@@ -2599,7 +2596,7 @@ chapter_31
 
 “Won’t His Nibs the general be pleased when he learns we didn’t go down with all hands, after all,” Tara said.
 
-“On the other hand, he’s likely to be somewhat chagrined when he learns that the ear into which he was <a id="page126" />pouring assurance before embarkation was already in the pay of the nefarious Herr Voom.”
+“On the other hand, he’s likely to be somewhat chagrined when he learns that the ear into which he was <a id="page126"></a>pouring assurance before embarkation was already in the pay of the nefarious Herr Voom.”
 
 “That *was* a bit of a slip,” Tara agreed. “Still, he can share in the glory of dropping depth charges on Voom’s undersea HQ—or whatever they do with captured enemy territory.”
 
@@ -2625,7 +2622,7 @@ Miss Goldspangle appeared at Steed’s elbow, looking stunning in a low-cut silv
 
 “Ha! In that case, I go have snort with Comrade Tooch. Onlass I miss my gass, is ripe for conversion to socialist viewpoint.” She departed haughtily, followed by her elongated pet.
 
-“Well, another few hours and we’ll be in New York,” Steed said. “What would you like to do first? Visit the <a id="page127" />UN, or possibly drop by the British Consulate General for a briefing?”
+“Well, another few hours and we’ll be in New York,” Steed said. “What would you like to do first? Visit the <a id="page127"></a>UN, or possibly drop by the British Consulate General for a briefing?”
 
 “I want to see Broadway,” Tara said emphatically. “Afterwards, we’ll visit a good restaurant, like Toots Shoes or “21.” Then we’ll climb the Empire State Building, have a look at the Brooklyn Bridge, and if possible, go to a ball game. Baseball, that is.”
 
@@ -2636,3 +2633,4 @@ Miss Goldspangle appeared at Steed’s elbow, looking stunning in a low-cut silv
 “But I’d like to learn,” Steed said.
 
 “Keep trying,” Tara gave him what might have been the ghost of a wink. “You just may make it yet.”
+

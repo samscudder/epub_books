@@ -48,7 +48,7 @@ Stranger and stranger things have began to appear: giant footprints of a monster
 teaser
 
 .center
-**The Torture Chamber**
+<a id="page1"></a>**The Torture Chamber**
 
 .fl.thin
 “Hello, Steed," a cheery voice said. "I suppose it’s too late to warn you, but we seem to have been led down the garden path."
@@ -67,7 +67,7 @@ Then Steed turned to find Professor Hamid standing there, holding a small chrome
 titlepage
 
 .author
-Keith Laumer
+<a id="page3"></a>Keith Laumer
 
 .big_title
 The  Avengers #5
@@ -86,7 +86,7 @@ BERKLEY PUBLISHING CORPORATION
 
 copyright
 
-COPYRIGHT © 1968 BY ABC TELEVISION LTD.
+<a id="page4"></a>COPYRIGHT © 1968 BY ABC TELEVISION LTD.
 
 
 All rights reserved
@@ -108,7 +108,7 @@ Printed in the United States of America
 halftitle
 
 .center.bigspace
-Keith Laumer
+<a id="page5"></a>Keith Laumer
 
 .center
 THE AVENGERS #5
@@ -156,7 +156,7 @@ contents
 
 chap_01
 
-# <a id="page7" />Chapter One
+# <a id="page7"></a>Chapter One
 
 .first-four-indent
 “Crises,” John Steed said, pouring tea into Emma Peel’s cup, “aren’t what they used to be. The old spirit of brinkmanship seems to be waning. Consider the current Peace Conference, for example. After convening at the urgent demand of the Afro-Asian powers, all of whom insisted that the alternative was instant Armageddon, there hasn’t been a really spirited threat of war by a third-rate member in over twenty-four hours.”
@@ -169,7 +169,7 @@ chap_01
 
 “The single note of stability,” Steed said. “We’ve continued to break for tea at four o’clock, as usual.”
 
-“It’s almost enough to shake one’s sense of security,” Emma agreed, raising her cup to Steed. She was looking quite charming in a sky-blue knitted creation with interesting interstices, Steed noted with approval. He was about to say so when a heavy rumble intruded on the conversation. It grew louder, rattling the teapot on its tray. The building seemed to tremble to its foundations as <a id="page8" />a vast, dark shadow flitted across the glass wall of Emma’s Hampstead penthouse. Steed looked at his watch.
+“It’s almost enough to shake one’s sense of security,” Emma agreed, raising her cup to Steed. She was looking quite charming in a sky-blue knitted creation with interesting interstices, Steed noted with approval. He was about to say so when a heavy rumble intruded on the conversation. It grew louder, rattling the teapot on its tray. The building seemed to tremble to its foundations as <a id="page8"></a>a vast, dark shadow flitted across the glass wall of Emma’s Hampstead penthouse. Steed looked at his watch.
 
 “Right on time,” he said. Emma’s raised eyebrows asked the question.
 
@@ -191,7 +191,7 @@ As he listened, Steed’s right eyebrow went up in a pained expression.
 
 “Your new assignment?” Emma asked, smiling innocently. “Interesting, I hope?”
 
-<a id="page9" />“It appears I’ve been selected to play nursemaid to that confounded gaggle of diplomats,” Steed said. “It seems there have been a number of rather curious happenings at the hotel where the conference is being held. I’m to hover about in the wings and watch for suspicious characters.”
+<a id="page9"></a>“It appears I’ve been selected to play nursemaid to that confounded gaggle of diplomats,” Steed said. “It seems there have been a number of rather curious happenings at the hotel where the conference is being held. I’m to hover about in the wings and watch for suspicious characters.”
 
 “Not bad,” Emma said admiringly. “The New Empire is supposed to be the finest hotel in the world. There’s even hot and cold running beer laid on, I’m told.”
 
@@ -213,7 +213,7 @@ Steed frowned thoughtfully. “Well, well,” he said. “The Afrit: that’s so
 
 “Exactly,” Emma agreed. “And before you ask—the menu for tea came from a delightful little Syrian delicatessen on the corner, specializing in Iranian and Tibetan food.”
 
-<a id="page10" />“This came from Tibet?” Steed eyed the impaled fish.
+<a id="page10"></a>“This came from Tibet?” Steed eyed the impaled fish.
 
 “No, from Ghana. But it’s time for you to be off now, Steed; the general will be expecting you. And I have a vital appointment with my hairdresser.”
 
@@ -233,7 +233,7 @@ Steed frowned thoughtfully. “Well, well,” he said. “The Afrit: that’s so
 
 chap_02
 
-# <a id="page11" />Chapter Two
+# <a id="page11"></a>Chapter Two
 
 .first-four-indent
 The Garden of Allah Fine Imported Delicacies Emporium was a narrow-fronted establishment filled with dim amber light and the mingled odors of exotic spices, hashish and frying sausage. A tall, lean, hawk-faced man appeared from behind a beaded curtain, plying a toothpick on a right upper molar. He inclined his head graciously as he approached Steed.
@@ -248,7 +248,7 @@ The Garden of Allah Fine Imported Delicacies Emporium was a narrow-fronted estab
 
 “Ah, the fame of our pickled octopus delight has reached you!” A long arm snaked out for a gallon jar filled with what looked like pathology specimens floating in murky fluid.
 
-<a id="page12" />“Red Chinese?” Steed inquired, fending the offering off with his umbrella.
+<a id="page12"></a>“Red Chinese?” Steed inquired, fending the offering off with his umbrella.
 
 “Urundian.” The shopkeeper put the jar aside hastily and snatched a flat tin from the shelf. “Burmese ka-swe,” he asked hopefully, “from Albania? Or what about a nice Pakistani snail curry, fresh from the factory in Laos? Or—”
 
@@ -278,7 +278,7 @@ The Syrian’s expression congealed into a look of opacity.
 
 “Fingerprints?” The man stared at his hands as if just discovering them.
 
-“Never mind,” Steed said casually, pocketing the tin of snails. “I’ll just lift them from this.” He dropped a ten shilling note on the counter, tipped his hat and turned away. There was a sound behind him. Steed stepped <a id="page13" />suddenly aside as the shopkeeper hurtled past him, hooked his foot in the crook of Steed’s umbrella, dived to the floor, and struck face-first with a terrible crash.
+“Never mind,” Steed said casually, pocketing the tin of snails. “I’ll just lift them from this.” He dropped a ten shilling note on the counter, tipped his hat and turned away. There was a sound behind him. Steed stepped <a id="page13"></a>suddenly aside as the shopkeeper hurtled past him, hooked his foot in the crook of Steed’s umbrella, dived to the floor, and struck face-first with a terrible crash.
 
 Steed turned the inert form over. The ivory-inlaid handle of a Bugandian ceremonial marrow pick protruded from the center of the Syrian’s vest.
 
@@ -296,14 +296,14 @@ He climbed into the seat of the ’29 Bentley parked at the curb and headed towa
 
 chap_03
 
-# <a id="page14" />Chapter Three
+# <a id="page14"></a>Chapter Three
 
 .first-four-indent
 The view from the one hundred and fiftieth floor observation lounge of the New Ernpire, John Steed reflected, gazing idly at it, rivaled the aspect from the twenty-thousand-foot level of Annapurna. He tasted the room-temperature beer Freddy the barman had just drawn from the famous running-beer tap, nodded approvingly. The spire of the Pan American Tower poking up through the soup wasn’t all that unlike the Nanda Devi, with the tip of the antenna atop New Scotland Yard representing a scaled-down Kanchenjunga. The element of lofty solitude, however, was lacking. From the dim blue screen of the ceiling-mounted telly, the droning voice of Sir Montague Merlin perorated, relayed from the vast conference hall ninety-one stories below.
 
 “What say I flick over to Music one?” Freddy murmured conspiratorily, breathing on the glass he was polishing. “Can’t say I’m much the wiser for listening to these broody delegates.”
 
-Steed tuned his ear to the speaker. “. . . if, as I say, on the other hand, we, that is to say those of us—and I do not, mind you, exclude—not knowingiy—any kindred soul who may, whatever our superficial differences, take a <a id="page15" />position consonant with the principies enunciated so brilliantly by my esteemed colleague, whose least restrained detractor could not, whatever his political coloring—”
+Steed tuned his ear to the speaker. “. . . if, as I say, on the other hand, we, that is to say those of us—and I do not, mind you, exclude—not knowingiy—any kindred soul who may, whatever our superficial differences, take a <a id="page15"></a>position consonant with the principies enunciated so brilliantly by my esteemed colleague, whose least restrained detractor could not, whatever his political coloring—”
 
 At Steed’s expression Freddy thumbed the button which replaced the gaunt visage of Sir Montague with a blast of sound and a high-angle shot of Pete Townshend breaking up a double-necked Gibson.
 
@@ -317,7 +317,7 @@ At Steed’s expression Freddy thumbed the button which replaced the gaunt visag
 
 The ogre in the mirror was advancing across the room, swelling as he came. Steed put the glass casually on the bar, freeing his right hand for action.
 
-The apparition halted directly behind him, belatedly glanced up. Their eyes met in the mirror. For a moment the stranger stared blankly. Then he made a convulsive movement toward his right hip. Steed whirled, and <a id="page16" />pressed the stiletto-sharp tip of his umbrella firmly against the man’s belt buckle.
+The apparition halted directly behind him, belatedly glanced up. Their eyes met in the mirror. For a moment the stranger stared blankly. Then he made a convulsive movement toward his right hip. Steed whirled, and <a id="page16"></a>pressed the stiletto-sharp tip of his umbrella firmly against the man’s belt buckle.
 
 “I shouldn’t do it if I were you,” he said pleasantly.
 
@@ -339,7 +339,7 @@ The gnome pulled forth a fat wallet, opened it, and accordioned out a three-foot
 
 “Yes and no,” Steed smiled noncommittally. “Yourself?”
 
-“Been here a week. Don’t like it.” The man poked a finger at Freddy. “A Coke, with ice. Lots of ice.” He <a id="page17" />turned back to Steed and a revolver had grown out of his hand.
+“Been here a week. Don’t like it.” The man poked a finger at Freddy. “A Coke, with ice. Lots of ice.” He <a id="page17"></a>turned back to Steed and a revolver had grown out of his hand.
 
 “Very neat.” Steed nodded approvingly, as Freddy goggled. “I wonder if you could pull your trigger before I pull mine. . .”
 
@@ -365,7 +365,7 @@ Steed nodded. “Where’d you get it?”
 
 Blenkiron frowned darkly. “It squeezed out of my toothpaste tube this morning when I went to brush my teeth.”
 
-“Mine was rolled up inside a kipper,” Steed said, and <a id="page18" />removed his finger from the gun, which Blenkiron pocketed. “I take it you’re with CIA?”
+“Mine was rolled up inside a kipper,” Steed said, and <a id="page18"></a>removed his finger from the gun, which Blenkiron pocketed. “I take it you’re with CIA?”
 
 “Nope. My agency is so secret it doesn’t have an initial. Let’s just say I’m a tourist with an interest in keeping the U.S. delegation alive.”
 
@@ -387,7 +387,7 @@ The two men rose and crossed to the exit panel which obligingly slid back to adm
 
 “Check.” Blenkiron prowled off, staring around suspiciously at the unadorned expanse of bare deck as he went. Steed strolled to the edge and leaned on the chromeplated rail, scanning the sheer, blank surface dropping away below, uninterrupted by windows or any other opening. If any mischief were planned, it would have to be from some other direction than that. Which left. . . He looked up at the low bank of cloud hanging mere yards, it seemed, above the helipad.
 
-<a id="page19" />“They won’t come from that direction,” Blenkiron said, completing his round. “The air taxi service has been called off for the duration of the conference.”
+<a id="page19"></a>“They won’t come from that direction,” Blenkiron said, completing his round. “The air taxi service has been called off for the duration of the conference.”
 
 “Hmmm,” Steed said thoughtfully. “Suppose someone chose to ignore the injunction?”
 
@@ -415,7 +415,7 @@ Blenkiron followed his gaze. The gum wrapper, folded double, hung fixed in the a
 
 “Looks like one of the new monofilament lines,” Blenkiron said, running a finger along it. “Under a whale of a stress, too. Wonder what’s holding it up?”
 
-<a id="page20" />“About .5 millimeter gauge,” Steed said. “Tensile strength, about a quarter of a ton.”
+<a id="page20"></a>“About .5 millimeter gauge,” Steed said. “Tensile strength, about a quarter of a ton.”
 
 “Maybe we could reel it in.”
 
@@ -441,7 +441,7 @@ Steed studied the tiny figure descending from the clouds. “I daresay he’s us
 
 There was a faint whirring sound as the newcomer approached, swooping down the line. His feet thudded against the roof less than ten feet from where Steed and Blenkiron crouched. He was dressed in tight black; a leather cap like an old-time aviator’s was strapped under his chin. He turned quickly as the reception committee stepped out; a pair of large brown eyes stared into Steed’s.
 
-“Hold it right there, Jack!” Blenkiron barked, and advanced, whipping a jingling set of handcuffs from under his coattail. With a deft movement he snapped one <a id="page21" />bracelet about the newcomer’s wrist. At once, the man belted him on the side of the head and leaped for the line. Steed lunged, hooked a finger in the knapsack on the intruder’s back; it fell free as the man shrugged out of his harness, sprang for the line trolley, and shot swiftly upward.
+“Hold it right there, Jack!” Blenkiron barked, and advanced, whipping a jingling set of handcuffs from under his coattail. With a deft movement he snapped one <a id="page21"></a>bracelet about the newcomer’s wrist. At once, the man belted him on the side of the head and leaped for the line. Steed lunged, hooked a finger in the knapsack on the intruder’s back; it fell free as the man shrugged out of his harness, sprang for the line trolley, and shot swiftly upward.
 
 “Hey!” Blenkiron yelped, staggering to his feet. “Those cuffs are U.S. property!” He whipped out his revolver and fired an ineffective round after the leather-capped figure, which dwindled away and disappeared back into the fog.
 
@@ -479,7 +479,7 @@ The bag yielded another dozen items comparable to the first, nothing more.
 
 chap_04
 
-# <a id="page22" />Chapter Four
+# <a id="page22"></a>Chapter Four
 
 .first-four-indent
 As Steed and Blenkiron left the elevator at the twentieth floor, they heard a sound like the roar of surf in the distance. Something soft and white and oddly shaped came drifting along the corridor toward them, lightly as a feather. Steed plucked it out of the air.
@@ -492,7 +492,7 @@ Another airy letter came floating along, and others behind it, tumbling along li
 
 “I don’t know,” Steed said. “They seem to be coming from this direction. . .” They ploughed through, turned a corner, encountered an excited delegate scrambling toward them, flailing wildly with both arms.
 
-“I’m goink home!” he bleated. “Is nozzing but words, words, words! And now letters, letters, letters!” More excited figures appeared through the obscuring cloud of characters. Steed and his companion reached the open doors of the conference hall and looked in at a scene of <a id="page23" />wild confusion. Letters, some six feet high, were heaped and piled almost to the ceiling. More letters were pouring from the door, bounding this way and that as yelling delegates attempted to fight their way through the press. The floor was covered with letters, trampled flat. A small M drifted up to Steed. He examined it. It appeared to be composed of a fine, rubbery, gas-filled foam. It collapsed under his fingers to a tiny shred of plastic.
+“I’m goink home!” he bleated. “Is nozzing but words, words, words! And now letters, letters, letters!” More excited figures appeared through the obscuring cloud of characters. Steed and his companion reached the open doors of the conference hall and looked in at a scene of <a id="page23"></a>wild confusion. Letters, some six feet high, were heaped and piled almost to the ceiling. More letters were pouring from the door, bounding this way and that as yelling delegates attempted to fight their way through the press. The floor was covered with letters, trampled flat. A small M drifted up to Steed. He examined it. It appeared to be composed of a fine, rubbery, gas-filled foam. It collapsed under his fingers to a tiny shred of plastic.
 
 “Steed, is this somebody’s idea of a joke?” Blenkiron demanded, fending off a three-foot W.
 
@@ -508,7 +508,7 @@ He pushed through to the side of a harassed-looking Foreign Office man.
 
 chap_05
 
-# <a id="page24" />Chapter Five
+# <a id="page24"></a>Chapter Five
 
 .first-four-indent
 A dense crowd surrounded the deep-carpeted entrance to the luxurious comfort station allocated to delegates above the rank of Counselor of Embassy, GS-15, and buck general.
@@ -525,7 +525,7 @@ A lean, sour-faced man gave Steed a hostile look as he came up, while half a doz
 
 “Number one stall.” Fletcher threw open the door and indicated a massive porcelain installation. “In the tank.”
 
-A loud ticking was clearly audible. Steed removed the tank lid gingerly, looked within. He smiled faintly, lifted <a id="page25" />out a scrolled and fretted box of dark wood, bearing on one side a dial, complete with Gothic numerals.
+A loud ticking was clearly audible. Steed removed the tank lid gingerly, looked within. He smiled faintly, lifted <a id="page25"></a>out a scrolled and fretted box of dark wood, bearing on one side a dial, complete with Gothic numerals.
 
 “Looks like a blasted cuckoo clock!” Fletcher barked.
 
@@ -551,7 +551,7 @@ The telephone rang. A pretty female clerk answered, covered the mouthpiece. “F
 
 “Look here,” Steed stalled, “are you this Afrit chap who’s been uttering various threats against the conferees?”
 
-<a id="page26" />“My dear Steed, a threat implies an element of uncertainty. Here, there is none. What I say, I will do.” There was a click and the hollow hum of a dead line.
+<a id="page26"></a>“My dear Steed, a threat implies an element of uncertainty. Here, there is none. What I say, I will do.” There was a click and the hollow hum of a dead line.
 
 “Who has access to the telephone switchboard, Fletcher?” Steed inquired.
 
@@ -585,7 +585,7 @@ A policeman rapped and came in, clearing his throat.
 
 “Well, what is it, Constable?” Fletcher said irritably.
 
-“I can’t say for sure, sir,” the man said, frowning. “But <a id="page27" />it appears—appears, mind you, sir—to be the footprints of a man.”
+“I can’t say for sure, sir,” the man said, frowning. “But <a id="page27"></a>it appears—appears, mind you, sir—to be the footprints of a man.”
 
 “Well, what’s remarkable in that?”
 
@@ -599,7 +599,7 @@ A policeman rapped and came in, clearing his throat.
 
 chap_06
 
-# <a id="page28" />Chapter Six
+# <a id="page28"></a>Chapter Six
 
 .first-four-indent
 “Well, I suppose you already have a theory, Steed,” Fletcher said ill-temperedly, staring down at the vast mud-brown print, one of a series spaced at six-foot intervals across the waxed dark-oak parquetry. The mud was powdery dry. There were a few breaks in the pattern where other feet had scuffed out the monster tracks. The portable lights brought in by Fletcher showed all this starkly.
@@ -612,7 +612,7 @@ chap_06
 
 “You expect me to believe in a twelve-foot, thousand-pound, barefooted man?” Fletcher exploded.
 
-“Not at all, my dear fellow,” Steed soothed. “Just the usual sort of man, wearing a set of costume party feet—<a id="page29" />or perhaps merely wielding a paintbrush dipped in imported mud.”
+“Not at all, my dear fellow,” Steed soothed. “Just the usual sort of man, wearing a set of costume party feet—<a id="page29"></a>or perhaps merely wielding a paintbrush dipped in imported mud.”
 
 “Hrmmphf,” Fletcher muttered. He followed the trail across to a discreet side door. “Here—what’s this?” He stooped, came up with a lopsided gold coin which he passed to Steed, who glanced at it.
 
@@ -644,7 +644,7 @@ chap_06
 
 “After all, those India-rubber feet came from somewhere, eh, Fletcher? And the coin as well.” Steed flipped the latter into his pocket. “Mr. Blenkiron and I will just nip around to a few specialty shops and see what we can turn up.”
 
-“Rubber feet,” Fletcher was muttering as they left the <a id="page30" />room. “Egyptian money. Human flies. Cuckoo clocks. . .”
+“Rubber feet,” Fletcher was muttering as they left the <a id="page30"></a>room. “Egyptian money. Human flies. Cuckoo clocks. . .”
 
 They made their way through a lounge crowded with angrily disputing advocates of world unity. Outside, a cordon of sharp-eyed police waved them through to the car park. Blenkiron eyed the massive Bentley dubiously as Steed strode purposefully toward it.
 
@@ -662,7 +662,7 @@ The proprietor of the third shop they entered nodded proudly at Steed’s inquir
 
 “They come in brown as well, for our coloured Commonwealth friends,” he pointed out. “And it’s my understanding the maker’s laying on a line of saffron-tinted feet to capture the Asiatic trade.”
 
-“Most enterprising, I’m sure,” Steed murmured, lifting the feet to look at the sole. *Made in Hong Kong*. “I <a id="page31" />wonder if you have anything larger; say in a twenty-two-inch model?”
+“Most enterprising, I’m sure,” Steed murmured, lifting the feet to look at the sole. *Made in Hong Kong*. “I <a id="page31"></a>wonder if you have anything larger; say in a twenty-two-inch model?”
 
 “These are just your size, Guv,” the entrepreneur expostulated. “If you’d care to slip into one—”
 
@@ -700,7 +700,7 @@ The proprietor of the third shop they entered nodded proudly at Steed’s inquir
 
 “Well—now that I recall, he did walk with a bit of a limp in the right leg.”
 
-<a id="page32" />“Umm. That’s helpful. Anything else?”
+<a id="page32"></a>“Umm. That’s helpful. Anything else?”
 
 “Oh yes. And a gold ring in his right ear—or was it his left ear?”
 
@@ -728,7 +728,7 @@ Back on the street, Blenkiron wagged his oddly shaped head dubiously.
 
 “How do you figure that?”
 
-“The original intended recipient of the feet was King <a id="page33" />Farouk, the former ruler of Egypt—from whence the coin also comes.”
+“The original intended recipient of the feet was King <a id="page33"></a>Farouk, the former ruler of Egypt—from whence the coin also comes.”
 
 “So?”
 
@@ -750,7 +750,7 @@ Back on the street, Blenkiron wagged his oddly shaped head dubiously.
 
 chap_07
 
-# <a id="page34" />Chapter Seven
+# <a id="page34"></a>Chapter Seven
 
 .first-four-indent
 “I’ll tell you the absolute truth, Major,” the small man with the bald head said sadly, removing the magnifying glass from his eye. “Such a coin you could buy in a hundred places, right here in the city.”
@@ -769,7 +769,7 @@ The small man spread his hands expressively. “Anybody could maybe think a coin
 
 “Did you say comic books?” Blenkiron looked at Steed meaningfully.
 
-<a id="page35" />“Four guineas,” Dave looked at the ceiling. “That my old father should hear me make such an offer.”
+<a id="page35"></a>“Four guineas,” Dave looked at the ceiling. “That my old father should hear me make such an offer.”
 
 “Dave,” Steed said gently, “what did he look like?”
 
@@ -803,7 +803,7 @@ Dave wagged his head from side to side and said, “Ummmm.” He rose and went i
 
 “And where’ll you be?”
 
-<a id="page36" />“Checking on the hair-goods manufacturers.”
+<a id="page36"></a>“Checking on the hair-goods manufacturers.”
 
 “Steed, this is a wild-goose chase!”
 
@@ -827,7 +827,7 @@ Five minutes later, Steed eased the Bentley to a halt before a faded sign celebr
 
 “Did anyone here, er, pitch an anvil out the window?” Steed asked with a placating smile.
 
-“Nobody here have anvir.” The host shook his head in <a id="page37" />emphatic negation, offering a menu. “You want have sweet and sour?”
+“Nobody here have anvir.” The host shook his head in <a id="page37"></a>emphatic negation, offering a menu. “You want have sweet and sour?”
 
 Steed strode to the window, noted the massive sash, cemented solidly to its frame by a coating of lumpy jadegreen paint.
 
@@ -839,7 +839,7 @@ Steed pressed a ten-bob note into the narrow hand, resumed his ascent. This time
 
 “You, there! Come down! I’ll have to ask you a few questions—”
 
-Steed withdrew his head, ducked out on the landing, took the next flight at top speed. It ended at a metal-clad door, locked. Steed tucked his umbrella under his arm and whipped out a flat leather case, extracted a slim lock pick. As feet pounded below, he tickled the mechanism, felt a rewarding *snick!* The door swung back, and Steed emerged onto a flat roof—and was facing two men. He had time only to note that they were swarthy, bearded, and wore badly cut suits, before the length of pipe one of them had been holding poised overhead swung down in a vicious arc toward his head. But even as the glancing blow fell, Steed had thrown himself sideways, bringing his umbrella out and around. The knobbed handle caught one of the men solidly on the side of the head, knocking <a id="page38" />him flat. The other, the pipe wielder, whirled, dived behind a parapet and was gone.
+Steed withdrew his head, ducked out on the landing, took the next flight at top speed. It ended at a metal-clad door, locked. Steed tucked his umbrella under his arm and whipped out a flat leather case, extracted a slim lock pick. As feet pounded below, he tickled the mechanism, felt a rewarding *snick!* The door swung back, and Steed emerged onto a flat roof—and was facing two men. He had time only to note that they were swarthy, bearded, and wore badly cut suits, before the length of pipe one of them had been holding poised overhead swung down in a vicious arc toward his head. But even as the glancing blow fell, Steed had thrown himself sideways, bringing his umbrella out and around. The knobbed handle caught one of the men solidly on the side of the head, knocking <a id="page38"></a>him flat. The other, the pipe wielder, whirled, dived behind a parapet and was gone.
 
 Keeping an eye on the groaning man, Steed recovered his bowler, hooked his umbrella over his arm.
 
@@ -865,7 +865,7 @@ The supine man groaned and opened his eyes. He looked around vacantly.
 
 “Foreigner,” the constable announced, making a note. Steed left the matter in the man’s hands, descended to the street. He looked around for Blenkiron, but the American had vanished. As Steed slid into the seat of the Bentley, he felt something in his side pocket. Taking it out, he saw that it was a small pastry—a Chinese fortune cookie, to be precise. He opened it and extracted a small roll of rice paper.
 
-<a id="page39" />DIVIDE AND CONQUER, the message read.
+<a id="page39"></a>DIVIDE AND CONQUER, the message read.
 
 “Yes,” Steed murmured. “I daresay.” He drove directly to the New Empire, parked and went in.
 
@@ -881,7 +881,7 @@ Steed nodded thoughtfully. He crossed the lobby, filled with delegates engaged i
 
 chap_08
 
-# <a id="page40" />Chapter Eight
+# <a id="page40"></a>Chapter Eight
 
 .first-four-indent
 Heads turned as Emma Peel entered the wide lounge, striking in a white patent-leather minisuit with chrome-plated lapels which set off her shoulder-length auburn hair to brilliant advantage. Steed met her with a glass in each hand, led her aside into a sheltered alcove.
@@ -898,7 +898,7 @@ Heads turned as Emma Peel entered the wide lounge, striking in a white patent-le
 
 Steed related the events of the last few hours.
 
-“Not that any of this is of any direct significance—<a id="page41" />except possibly the coin,” he concluded. “I mention it only to show you the scope of the opposition’s ingenuity.”
+“Not that any of this is of any direct significance—<a id="page41"></a>except possibly the coin,” he concluded. “I mention it only to show you the scope of the opposition’s ingenuity.”
 
 “In what are we being opposed?” Emma glanced around the room at the small knots of arm-waving delegates, their kindly faces contorted in rage. “My, isn’t it wonderful to observe international cooperation at work at close range, so to speak?”
 
@@ -916,7 +916,7 @@ Emma’s eyes were resting thoughtfully on a hulking, tight-suited man with a bl
 
 “Possibly he’s envisioning the next big breakthrough in brainwash techniques,” Emma conjectured.
 
-<a id="page42" />“It might be as well to learn more about our Russian guests,” Steed murmured.
+<a id="page42"></a>“It might be as well to learn more about our Russian guests,” Steed murmured.
 
 “The Russian Embassy maintains a permanent suite on the sixty-fifth floor,” Emma pointed out.
 
@@ -934,7 +934,7 @@ Steed put his glass on a convenient mantel and held the door for her.
 
 chap_09
 
-# <a id="page43" />Chapter Nine
+# <a id="page43"></a>Chapter Nine
 
 .first-four-indent
 “Have you ever seen such perfectly abominable lampshades?” Emma demanded, eying the gold-fringed purple and brown parchment and wire construction shedding a liver-coloured light on dark wallpaper, tasseled tapestries, rugs, bronze pots, and the vast, reptilian bulks of overstuffed chairs done in red, blue, and green velours.
@@ -947,7 +947,7 @@ Steed *tsk*ed, looking sadly at the contents of the bar, which was covered with 
 
 “Looks like part of an alarm clock,” Steed said. “I turned *this* up behind the Angostura bottle.” He showed a large false nose, with spectacles attached. An additional five minutes’ search produced a map of Disneyland, heavily annotated with black X marks, and a water pistol, fully loaded.
 
-<a id="page44" />“Not much to go on,” Steed commented, sending a stream of water across the room to irrigate a drooping rubber plant.
+<a id="page44"></a>“Not much to go on,” Steed commented, sending a stream of water across the room to irrigate a drooping rubber plant.
 
 Emma Peel opened a wall cabinet. From its dark interior, a pair of glassy eyes stared directly into hers. Then the dead man fell stiffly forward, slammed the rug like a log. Against the pale skin of the bald head, a raw wound showed black where the left ear had been severed.
 
@@ -965,7 +965,7 @@ Steed had removed the man’s watch and was examining the underside of the corps
 
 “Seems he was a reasonably high-ranking member of Russian military intelligence,” he said frowning. “It’s not like them to liquidate a chap and stuff him in among the bric-a-brac. . .”
 
-There was a sudden rattle of a key in the door. Steed flattened himself against the wall on the hinge side, while Emma took the other. The door swung in. A large man with bluish jowls halted on the threshold, staring at the body lying before him. Emma took a quick step and rammed stiff fingers into the Russian’s ribs. He *oof*ed and lunged for her, tripped over her foot, and struck the floor unconscious, rendered so by a deft chop to the back of <a id="page45" />the neck as he fell past her. Steed emerged and nodded approvingly.
+There was a sudden rattle of a key in the door. Steed flattened himself against the wall on the hinge side, while Emma took the other. The door swung in. A large man with bluish jowls halted on the threshold, staring at the body lying before him. Emma took a quick step and rammed stiff fingers into the Russian’s ribs. He *oof*ed and lunged for her, tripped over her foot, and struck the floor unconscious, rendered so by a deft chop to the back of <a id="page45"></a>the neck as he fell past her. Steed emerged and nodded approvingly.
 
 “Did he see you, do you suppose?” he inquired. “Or can we let him live?”
 
@@ -983,7 +983,7 @@ Steed stepped to it and picked it up. “*Da?*” he grunted. His eyebrow went u
 
 chap_10
 
-# <a id="page46" />Chapter Ten
+# <a id="page46"></a>Chapter Ten
 
 .first-four-indent
 “That’s right, another one,” Fletcher said disgustedly, five minutes later. “How did you find out?”
@@ -1002,7 +1002,7 @@ chap_10
 
 “Let’s keep it to ourselves for the time being,” Steed said. “Much better if we quietly turn it up and dispose of it, and no one the wiser.”
 
-<a id="page47" />“Well, let’s get on with it.” Fletcher motioned to a pair of uniformed constables who were anxiously watching an altercation between two gray-haired diplomatic types, one old-school tie, the other Ivy League. They took the service elevator down, stepped out into echoing gloom with the characteristic damp odour of underground chambers of all ages. Fletcher dispatched the two men to scout the premises, and prowled off toward the sound of heavy machinery, probably the air-conditioning compressors. Passing a heavy door, Steed paused to open it, looked around approvingly at ranked shelves of cobwebby bottles.
+<a id="page47"></a>“Well, let’s get on with it.” Fletcher motioned to a pair of uniformed constables who were anxiously watching an altercation between two gray-haired diplomatic types, one old-school tie, the other Ivy League. They took the service elevator down, stepped out into echoing gloom with the characteristic damp odour of underground chambers of all ages. Fletcher dispatched the two men to scout the premises, and prowled off toward the sound of heavy machinery, probably the air-conditioning compressors. Passing a heavy door, Steed paused to open it, looked around approvingly at ranked shelves of cobwebby bottles.
 
 “Have you your corkscrew with you, Mrs. Peel?”
 
@@ -1014,7 +1014,7 @@ There was a shout from the distance. Steed grabbed up a bottle and followed Emma
 
 Then Emma Peel was sliding out behind the fugitive, bringing a swift hand up, and down—
 
-The man had turned, quick as a cat, had seized her outstretched arm—and was doing a neat back-flip, propelled by his own powerful legs, in response to the <a id="page48" />irresistible pressure applied by Emma’s grip on his wrist. He hit flat on his back—and bounced to his feet. To one foot, more accurately. The other was flicking out in a deadly kick at Emma Peel’s chin. She leaned back, accepted the leg, lifted it, at the same time sweeping his other leg aside with a swing of her foot. The man landed on the back of his skull with a sound like a gourd striking a wash-tub.
+The man had turned, quick as a cat, had seized her outstretched arm—and was doing a neat back-flip, propelled by his own powerful legs, in response to the <a id="page48"></a>irresistible pressure applied by Emma’s grip on his wrist. He hit flat on his back—and bounced to his feet. To one foot, more accurately. The other was flicking out in a deadly kick at Emma Peel’s chin. She leaned back, accepted the leg, lifted it, at the same time sweeping his other leg aside with a swing of her foot. The man landed on the back of his skull with a sound like a gourd striking a wash-tub.
 
 “Slowing up, Mrs. Peel?” Steed asked with a raise of the eyebrow as he prodded the man with his umbrella. “For a moment I was almost prompted to interfere.”
 
@@ -1030,7 +1030,7 @@ Steed had stepped to the corner of the room to fetch a stepladder. A wild-haired
 
 “Blimey!” he said. “Won’t get much out of that one! ’E’s ’ad ’is blooming brains beat out!”
 
-“See to the chap in the passage, Constable,” Steed said. He parked his umbrella, laid aside his bowler, and put the ladder in place. Inside the dusty opening of the duct, a grim gray mechanism hung suspended by piano wire. <a id="page49" />While wind whistled in their faces, Steed and Fletcher detached it, lifted it out.
+“See to the chap in the passage, Constable,” Steed said. He parked his umbrella, laid aside his bowler, and put the ladder in place. Inside the dusty opening of the duct, a grim gray mechanism hung suspended by piano wire. <a id="page49"></a>While wind whistled in their faces, Steed and Fletcher detached it, lifted it out.
 
 “Nuclear, I’d say,” Fletcher panted. “One of the new tactical jobs, clear this block off with one bang.”
 
@@ -1054,7 +1054,7 @@ Fletcher grumbled assent. Steed and Emma Peel rode the lift up to the ground flo
 
 “Ah, but I must, my dear fellow,” Steed contradicted. He gave the revolving doors a spin, waved Emma ahead, stepped quickly through, then paused to ram the tip of his umbrella into the track carrying the lower edge of the spinning door. There was a dull thud, and the tax collector’s face spread for an instant across the abruptly halted glass like a child’s nose against a window. Then he rebounded in a heap.
 
-“Pesky fellows,” Steed said. “Difficult to imagine them <a id="page50" />as working for the same side.” The security guard waved the two past with a cheery smile. As they headed across the parking lot toward Steed’s car, a dusty taxi rolled in front of them and halted, blocking the path.
+“Pesky fellows,” Steed said. “Difficult to imagine them <a id="page50"></a>as working for the same side.” The security guard waved the two past with a cheery smile. As they headed across the parking lot toward Steed’s car, a dusty taxi rolled in front of them and halted, blocking the path.
 
 “For once, you can be useful, Benson!” Steed called, giving Mrs. Peel a hand in. “Swing round to the back for a moment, if you please.”
 
@@ -1076,7 +1076,7 @@ Benson chuckled. “Now, Mr. S., you know better than that, sir. When His Nibs w
 
 “You’d better go,” Emma said sweetly. “You have all of nineteen minutes left.”
 
-<a id="page51" />“You can turn the time to good account, Mrs. Peel, by getting our passenger awake!”
+<a id="page51"></a>“You can turn the time to good account, Mrs. Peel, by getting our passenger awake!”
 
 Steed strode across the cracked pavement, bounded up the steps, pushed through a massive oak and glass door. Rubber-carpeted steps led up. He ran up them, went along to the third floor, rapped and went in. An iron-gray man with a command-and-staff look sat behind a desk.
 
@@ -1105,7 +1105,7 @@ FOOLED YOU AGAIN
 
 “I prefer an onion myself,” Steed said abstractedly. “Really, sir, I hate to rush off, but—”
 
-<a id="page52" />“Don’t linger, Steed,” His Nibs said, waving him toward the door. “I rather thought this would fetch you round. Good luck—and don’t let’s lose points by letting any more comic valentines slip past us, eh?”
+<a id="page52"></a>“Don’t linger, Steed,” His Nibs said, waving him toward the door. “I rather thought this would fetch you round. Good luck—and don’t let’s lose points by letting any more comic valentines slip past us, eh?”
 
 “I wouldn’t think of it.”Steed dashed back to the waiting taxi. The unconscious man still snored in the corner.
 
@@ -1121,7 +1121,7 @@ At the next corner, Steed saw a movement from the corner of his eye.
 
 “Mr. S.,” Benson said reproachfully, eyeing Steed in the mirror, “you didn’t tell me it was to be *that* sort of trip.” He settled down to serious driving, while Emma Peel slapped the comatose passenger’s face, left, right, left, right.
 
-<a id="page53" />“You’d better twiddle some of those knobs, Steed,” she said. “I don’t think he’s going to come around in time. Only nine minutes left.”
+<a id="page53"></a>“You’d better twiddle some of those knobs, Steed,” she said. “I don’t think he’s going to come around in time. Only nine minutes left.”
 
 “I’ll save that as a last resort, Mrs. Peel. Keep trying.”
 
@@ -1137,7 +1137,7 @@ In the clear now, the small car was pulling inexorably ahead. Benson manoeuvred,
 
 “Good grief, Mr. S.,” Benson said, “this gentleman’s just an average, law-abiding British motorist!”
 
-“Of course I am, you wild man!” the little man yelled, swinging a pair of choppy punches which fell three feet <a id="page54" />short of Steed’s jaw. “What do you mean, cutting me off at the roundabout?”
+“Of course I am, you wild man!” the little man yelled, swinging a pair of choppy punches which fell three feet <a id="page54"></a>short of Steed’s jaw. “What do you mean, cutting me off at the roundabout?”
 
 “We’ll explain later,” Steed said. “For the moment, suffice it to say we’re on the Queen’s business.”
 
@@ -1155,7 +1155,7 @@ With a bound, the possum-playing captive leaped from the cab and sprinted for a 
 
 Emma was standing beside the taxi, waving at the cars now picking a route past the stalled machines.
 
-“What’s the time?” Steed snapped the question as he <a id="page55" />came up. Emma looked at her broad-banded magenta-faced watch.
+“What’s the time?” Steed snapped the question as he <a id="page55"></a>came up. Emma looked at her broad-banded magenta-faced watch.
 
 “Zero plus ten seconds,” she said casually. “But it’s all right. I fixed it with a hair clip.”
 
@@ -1163,7 +1163,7 @@ Emma was standing beside the taxi, waving at the cars now picking a route past t
 
 chap_11
 
-# <a id="page56" />Chapter Eleven
+# <a id="page56"></a>Chapter Eleven
 
 .first-four-indent
 John Steed and Emma Peel sat at a secluded corner table at the Elephant and Castle, over pewter mugs of mild and bitter.
@@ -1176,7 +1176,7 @@ John Steed and Emma Peel sat at a secluded corner table at the Elephant and Cast
 
 “Bad headlines, that. I daresay Fletcher will come up with the full story on it as soon as he gets through to Grosvenor Square.”
 
-<a id="page57" />Steed was pursing his lips thoughtfully. “I think we were meant to find the bomb,” he said. “That telephone call I intercepted in Koslov’s flat: ostensibly, it was an informant tipping off our Russian friends to get out before the blast—but what if it was made by someone who knew we were there. . .?”
+<a id="page57"></a>Steed was pursing his lips thoughtfully. “I think we were meant to find the bomb,” he said. “That telephone call I intercepted in Koslov’s flat: ostensibly, it was an informant tipping off our Russian friends to get out before the blast—but what if it was made by someone who knew we were there. . .?”
 
 “Come to think of it, Koslov was a bit obvious, calling himself to our attention,” Emma agreed. “And the bomb was suspiciously easy to find—and disarm.”
 
@@ -1194,7 +1194,7 @@ John Steed and Emma Peel sat at a secluded corner table at the Elephant and Cast
 
 Outside the pub, Steed fitted himself into the passenger’s seat of Emma’s racy Lotus Elan, leaned back looking bored as she hurled the small car through the London night traffic. They parked a street away from the wig-maker’s shop, covered the remaining distance on foot. At the corner, Steed touched Emma’s arm.
 
-“I think the circuitous approach is indicated,” he said softly, and led the way past a window with black hangings and an ominous sign reading REMOVALS FROM ASYLUMS AND HOSPITALS. The door opened to modest persuasion with a length of bent wire. Inside they passed <a id="page58" />between rows of elongated boxes resting on trestles bearing placarded prices comparable to those of automobiles. They found a narrow stair, went up four stories, and emerged on a railed catwalk edging a steeply gabled tile roof.
+“I think the circuitous approach is indicated,” he said softly, and led the way past a window with black hangings and an ominous sign reading REMOVALS FROM ASYLUMS AND HOSPITALS. The door opened to modest persuasion with a length of bent wire. Inside they passed <a id="page58"></a>between rows of elongated boxes resting on trestles bearing placarded prices comparable to those of automobiles. They found a narrow stair, went up four stories, and emerged on a railed catwalk edging a steeply gabled tile roof.
 
 Five minutes later, after a silent approach and a heart-stopping leap across a ten-foot abyss between buildings, they stood at the spot where Steed had been assaulted with an iron bar earlier in the day. The stair-head door opened easily. They went down into darkness, accompanied by a slight creaking of the wooden stairs. A cat leaped away before them with a yowl. A dense odour of chow mein filled the air.
 
@@ -1214,7 +1214,7 @@ Steed teased the lock open, reached up to still the bell dangling over the door 
 
 Steed surveyed himself in a tarnished mirror hanging at an angle on the wall. He adjusted his bowler at a jauntier angle and checked both profiles.
 
-<a id="page59" />“I’m afraid it won’t do,” he said. “I look altogether too dashing.”
+<a id="page59"></a>“I’m afraid it won’t do,” he said. “I look altogether too dashing.”
 
 “How would you like me as a blonde?” Emma asked, fitting a silver pageboy over her own red-brown tresses.
 
@@ -1246,7 +1246,7 @@ Emma laughed merrily. “Then—all the while we were manoeuvring *you* here, *y
 
 “And we did,” Emma said.
 
-<a id="page60" />“Quite,” Steed said, and dived sideways as Emma, with a sweep of her hand, snatched a set of long curls from the nearest stand and whipped them in a stinging arc across Mr. Ching’s face. The gun went off with a flash and a boom, and glass tinkled in the background. Ching yelped sharply as Emma took him by the neck and wrist and upended him. Steed stepped in and rapped the unfortunate man over the skull as he attempted to crawl away.
+<a id="page60"></a>“Quite,” Steed said, and dived sideways as Emma, with a sweep of her hand, snatched a set of long curls from the nearest stand and whipped them in a stinging arc across Mr. Ching’s face. The gun went off with a flash and a boom, and glass tinkled in the background. Ching yelped sharply as Emma took him by the neck and wrist and upended him. Steed stepped in and rapped the unfortunate man over the skull as he attempted to crawl away.
 
 “I wonder,” Steed said, “if he was telling the truth. . .”
 
@@ -1274,7 +1274,7 @@ Steed pulled her back inside. “We’ll use another door,” he said. “Just i
 
 chap_12
 
-# <a id="page61" />Chapter Twelve
+# <a id="page61"></a>Chapter Twelve
 
 .first-four-indent
 They were back at the New Empire, having a quiet drink in the bar, the stillness broken only by the excited shouts of the negotiators crowding the room.
@@ -1289,7 +1289,7 @@ Steed made introductions. The oldster identified himself as Hamid al Hamid ben H
 
 “*Professor* Hamid?” Emma inquired. “Heavens, I was just reading about you in the *Times Sunday Supplement*. Your work sounded quite fascinating, unravelling the human brain and all that.”
 
-<a id="page62" />The professor looked disconcerted. “I fear the drama of my small experiments was exaggerated. There’s nothing so very exciting, really, about map-making—even when it’s the interior of the skull that’s being charted.”
+<a id="page62"></a>The professor looked disconcerted. “I fear the drama of my small experiments was exaggerated. There’s nothing so very exciting, really, about map-making—even when it’s the interior of the skull that’s being charted.”
 
 “The way you made those cuddly little bunnies snap at your fingers,” Emma shuddered in a flatteringly feminine way. “And making the cat eat lettuce and carrots.”
 
@@ -1305,7 +1305,7 @@ Steed made introductions. The oldster identified himself as Hamid al Hamid ben H
 
 “Good heavens!” Emma said, looking thoughtful. “Then it would be possible to hook a circuit into, say, your recollections of your twelfth birthday party, and relive it whenever the button was pushed! How lovely!”
 
-“It’s not quite so simple as that,” the professor reproved benignly. “But, who knows? Someday—” The scientist’s further predictions were interrupted by the arrival of a large olive-faced man in a tight tuxedo who <a id="page63" />took the old gentleman’s reed-thin arm, and bent to hiss words in his ear, meanwhile eyeing Steed with hostility.
+“It’s not quite so simple as that,” the professor reproved benignly. “But, who knows? Someday—” The scientist’s further predictions were interrupted by the arrival of a large olive-faced man in a tight tuxedo who <a id="page63"></a>took the old gentleman’s reed-thin arm, and bent to hiss words in his ear, meanwhile eyeing Steed with hostility.
 
 “I. . . I fear I must be going. . .” Professor Hamid quavered as his acquaintance virtually propelled him away. Steed’s and Emma’s looks met.
 
@@ -1321,14 +1321,14 @@ Steed made introductions. The oldster identified himself as Hamid al Hamid ben H
 
 chap_13
 
-# <a id="page64" />Chapter Thirteen
+# <a id="page64"></a>Chapter Thirteen
 
 .first-four-indent
 Ten miles west of Ruislip, the Bentley bearing Steed and Emma Peel ploughed through the night following the taillights ahead. The exhaust puttered softly; the wind whistled about their ears. Steed slowed, switched off his headlamps, coasting down a long hill. The car ahead swung left into a side road, went a few hundred yards, turned left again and stopped. Steed rolled past the turnoff, pulled into the side yard of a disused cottage and halted in the dense shadow of a clump of leafless trees. Silently, he and Emma dismounted, started back along toward the side road.
 
 It was a fifteen-minute walk along the edge of a hammocky field paralleling the road to the point where a high brick wall interfered with further progress. Ten more minutes were required to find a close-growing tree, climb up and drop to the ground on the inside, and make a cautious approach to the house looming high and dark at the crest of a rise.
 
-There were lights on in several windows, one on the ground floor. They came up to it obliquely, flattened themselves against the wall as a tall, silent-moving figure appeared at the rear corner of the house. The yellow <a id="page65" />gleam of an electric torch speared out, flicked nervously over weed-grown sod, probed dark clumps of brittle shrubbery. The light switched off and the man went away.
+There were lights on in several windows, one on the ground floor. They came up to it obliquely, flattened themselves against the wall as a tall, silent-moving figure appeared at the rear corner of the house. The yellow <a id="page65"></a>gleam of an electric torch speared out, flicked nervously over weed-grown sod, probed dark clumps of brittle shrubbery. The light switched off and the man went away.
 
 Steed slid to the window and by standing on tiptoe, managed a look inside. Two men sat at a table, playing cards. one was squat, flat-nosed, scar-faced, with a shaven skull. The other was the man Steed had glimpsed on the rooftop—the one who had tried to brain him with a pipe.
 
@@ -1346,7 +1346,7 @@ Steed slid to the window and by standing on tiptoe, managed a look inside. Two m
 
 They went on along the corridor. It took them ten minutes to scout the ground floor, finding nothing worthy of comment other than a hundred or so gallon jugs of what appeared to be distilled water, a number of empty pizza tins, and a large tank labeled with the letter H.
 
-<a id="page66" />The cellar was no more rewarding. There was a heap of rope snippets, a pot of odouriferous glue, and several empty five-gallon buckets reeking of varnish. In a roomy chamber on the first floor they discovered a sewing machine and quantities of gossamer white nylon.
+<a id="page66"></a>The cellar was no more rewarding. There was a heap of rope snippets, a pot of odouriferous glue, and several empty five-gallon buckets reeking of varnish. In a roomy chamber on the first floor they discovered a sewing machine and quantities of gossamer white nylon.
 
 “Someone running up a bridal gown?” Steed wondered. The other rooms on the floor were ordinary bedrooms, mostly dusty and neglected, but two had been cleaned and showed signs of recent occupancy.
 
@@ -1362,7 +1362,7 @@ There was a sound from the stairway behind him. Steed stepped quickly inside the
 
 “Ruff,” said the dog. “Arr-ar-ar,” the rooster said. Or, Steed paused and looked back, was it the other way around. . . ?
 
-But there was no time to investigate. Feet were clumping outside the door; voices sounded, one angry, the other pleading. Steed flattened himself against the wall in a shadowy corner and waited. But the feet failed to pass. <a id="page67" />The door opened and two men walked in. One was a tall, wide, sallow-skinned man with big hands and muscle-roped arms. The other was Professor Hamid. They walked past the first row of cages, passed from sight.
+But there was no time to investigate. Feet were clumping outside the door; voices sounded, one angry, the other pleading. Steed flattened himself against the wall in a shadowy corner and waited. But the feet failed to pass. <a id="page67"></a>The door opened and two men walked in. One was a tall, wide, sallow-skinned man with big hands and muscle-roped arms. The other was Professor Hamid. They walked past the first row of cages, passed from sight.
 
 “What’s happened to the rats?” a voice thick with fury snarled suddenly. “They’re sick!”
 
@@ -1390,7 +1390,7 @@ The little man lowered the bloodstained bar and managed a smile. “Ah, yes. A c
 
 “Rum sort of place,” Steed said casually. “Seems to be a dress factory.”
 
-<a id="page68" />Hamid came toward Steed, limping slightly. He noticed Steed noticing, gave a deprecating smile, nodding toward the fallen man. “He had rather large boots,” he explained.
+<a id="page68"></a>Hamid came toward Steed, limping slightly. He noticed Steed noticing, gave a deprecating smile, nodding toward the fallen man. “He had rather large boots,” he explained.
 
 “A rather uneven match,” Steed commented, eyeing the casualty.
 
@@ -1412,7 +1412,7 @@ He whirled at a faint sound behind him. A swarthy, bearded face loomed up from t
 
 “Nicely placed, Professor,” Steed said, scooping up the dropped gun. “Shall we go on?”
 
-They went quickly but silently down the stairs. At the <a id="page69" />far end of a long passage, Professor Hamid stopped, tried a door.
+They went quickly but silently down the stairs. At the <a id="page69"></a>far end of a long passage, Professor Hamid stopped, tried a door.
 
 “Locked,” he said. “What a pity we don’t have a key.”
 
@@ -1438,7 +1438,7 @@ He dived forward as if propelled by a rocket, landed on his head and lay still.
 
 chap_14
 
-# <a id="page70" />Chapter Fourteen
+# <a id="page70"></a>Chapter Fourteen
 
 .first-four-indent
 “Really,” Emma said, “you could have warned me it was you.”
@@ -1459,7 +1459,7 @@ Emma and Steed exchanged glances.
 
 “Whatever you say,” Emma agreed.
 
-<a id="page71" />In the hall, one man covered them with a bulky .45 automatic while two others cautiously patted their pockets. They took Steed’s gun but left him his umbrella.
+<a id="page71"></a>In the hall, one man covered them with a bulky .45 automatic while two others cautiously patted their pockets. They took Steed’s gun but left him his umbrella.
 
 “Geet going,” the gun handler ordered. They went along toward the stairs. At the top, Emma put a casual hand on the newel post, pivoted sharply, leaped over the banister and brought her foot around in an arc that connected with the gunman’s jaw. He bounced sideways and the gun spat into the plaster ceiling. Steed grappled the man next in line, spun him, propelled him against the wall to rebound and go flat, as Emma leaped astride the banister and swooped downward. The third man had hauled out a gun, sprang to aim down the stair. Steed planted a foot in his seat, sent him off in a flying leap, as arms wrapped around him from behind. He tramped down hard on an arch, clasped hands with himself, and rammed first one elbow and then the other hard into a stomach. The grip relaxed. He started for the steps and a shower of stars exploded in his head.
 
@@ -1469,7 +1469,7 @@ Steed looked in the direction of the voice. A squat man with scars across his sh
 
 “I’ve heard of building a cabin cruiser in the basement,” Steed said, “but a balloon in the attic. . .”
 
-The man grinned an unpleasant grin. A second man walked over to the wall, threw a lever. With a click and a <a id="page72" />hum and a rumble, the skylight opened, folding back like barn doors to reveal the night sky. The man turned a valve and a loud hissing sound started up. The cloth stirred, beginning to swell.
+The man grinned an unpleasant grin. A second man walked over to the wall, threw a lever. With a click and a <a id="page72"></a>hum and a rumble, the skylight opened, folding back like barn doors to reveal the night sky. The man turned a valve and a loud hissing sound started up. The cloth stirred, beginning to swell.
 
 “A novel route of escape,” Steed commented. He sniffed. “Is that smoke, do you suppose?” he inquired conversationally.
 
@@ -1485,7 +1485,7 @@ With an impolite exclamation, the gun holder whirled, then shouted to the men wo
 
 “I think I overdid it,” she gasped. “Something down there burns like crazy.”
 
-<a id="page73" />“This way.” Steed caught her hand and they ran for the attic stairs, barely visible in the swirling smoke. At the top, Steed went flat, risked a look. Three men were struggling with the gasbag, now billowing up through the open hatch. One leaped aboard, while the two others scrambled for the inert body of the Professor. They lifted him, bore him to the wicker gondola.
+<a id="page73"></a>“This way.” Steed caught her hand and they ran for the attic stairs, barely visible in the swirling smoke. At the top, Steed went flat, risked a look. Three men were struggling with the gasbag, now billowing up through the open hatch. One leaped aboard, while the two others scrambled for the inert body of the Professor. They lifted him, bore him to the wicker gondola.
 
 Steed leaped up, dashed forward in time to take a rope end across the jaw as one of the men cut the mooring line. With a musical *pong!* the other rope broke; instantly, the basket leaped upward, the Professor’s body draped over the side, one man halfway in; it scraped the side of the opening, almost capsized, then was gone into the black sky.
 
@@ -1503,7 +1503,7 @@ When he staggered to his feet, Emma was bending over him.
 
 “Oh, I came down the fire escape,” she said sweetly. “But I must say, your route was more dramatic.” A shower of sparks fell around them. The grass was smoldering.
 
-“Let’s get out of here,” Steed suggested. They <a id="page74" />withdrew to a distance of a hundred yards, watched as the roof fell in, followed by the collapse of the walls.
+“Let’s get out of here,” Steed suggested. They <a id="page74"></a>withdrew to a distance of a hundred yards, watched as the roof fell in, followed by the collapse of the walls.
 
 “Did anyone get out?” Steed asked.
 
@@ -1523,7 +1523,7 @@ Fortunately, the light breeze was blowing in the same direction. As they sprang 
 
 “I think—yes, I’m sure! It’s dropping lower! I must have hit it!”
 
-Tall trees loomed ahead. The balloon swept toward them. The gondola, swinging in a wide arc, crashed through branches, sending leaves flying, skipped, then smashed in among a dense tangle of boughs. The bag wobbled, tugged, settled. With a rending and breaking of wood, punctuated by explosive *bangs!* the basket dropped <a id="page75" />a few feet, lodged half on its side, ten feet from the ground.
+Tall trees loomed ahead. The balloon swept toward them. The gondola, swinging in a wide arc, crashed through branches, sending leaves flying, skipped, then smashed in among a dense tangle of boughs. The bag wobbled, tugged, settled. With a rending and breaking of wood, punctuated by explosive *bangs!* the basket dropped <a id="page75"></a>a few feet, lodged half on its side, ten feet from the ground.
 
 Steed pulled the big car in under the wreck. All was silent above. Then there was a stirring, a faint groan. A small, inoffensive-looking face appeared over the edge of the basket.
 
@@ -1549,7 +1549,7 @@ Steed pulled the big car in under the wreck. All was silent above. Then there wa
 
 chap_15
 
-# <a id="page76" />Chapter Fifteen
+# <a id="page76"></a>Chapter Fifteen
 
 .first-four-indent
 Steed let all six cylinders out to their utmost on the drive back toward the city lights. It was less than half an hour before he swung the vast, snorting machine into the Strand, half a block from the side entrance to the New Empire. A light beamed suddenly; a hoarse voice shouted. Steed floorboarded the accelerator.
@@ -1558,7 +1558,7 @@ As he did, there was a snarl of engines; two dark cars shot out from concealment
 
 “Why, it’s Major Steed,” a surprised voice said. “And Mrs. Peel,” another cried.
 
-<a id="page77" />“We’d a report you were dead,” someone amplified. “Must have been an error somewhere along the line.”
+<a id="page77"></a>“We’d a report you were dead,” someone amplified. “Must have been an error somewhere along the line.”
 
 “What’s all this in aid of?” Steed inquired, as two men helped the Professor down.
 
@@ -1580,7 +1580,7 @@ Steed took Emma’s hand and assisted her down. They crossed the street to the h
 
 “As for the hornets released in the dining room, it was just someone’s idea of a joke,” Fletcher bored on. “A good shot of bug spray took care of the matter. Pity about spoiling all that soup, but you can’t have everything.”
 
-<a id="page78" />“Fletcher,” Steed said loudly, “where is Professor Hamid?”
+<a id="page78"></a>“Fletcher,” Steed said loudly, “where is Professor Hamid?”
 
 “Hamid? Hamid? Oh, you mean the little wog you had with you. I believe some friends of his took him in hand. They drove off in a black Rolls. Why?”
 
@@ -1598,7 +1598,7 @@ Steed took Emma’s hand and assisted her down. They crossed the street to the h
 
 chap_16
 
-# <a id="page79" />Chapter Sixteen
+# <a id="page79"></a>Chapter Sixteen
 
 .first-four-indent
 “I don’t believe you!” Fletcher was snorting for the twenty-fifth time. “Professor Hamid? The poor fellow couldn’t fight his way out of a swarm of butterflies!”
@@ -1615,7 +1615,7 @@ chap_16
 
 “Are you daft?” the M.I.5 man yelled. “One minute you say Hamid is the man we want, and the next—”
 
-<a id="page80" />“Now, now. What you need is a drop of brandy,” Steed soothed. “Let’s go inside and sit down quietly somewhere and discuss the matter like gentlemen.”
+<a id="page80"></a>“Now, now. What you need is a drop of brandy,” Steed soothed. “Let’s go inside and sit down quietly somewhere and discuss the matter like gentlemen.”
 
 “And ladies,” Emma amended.
 
@@ -1641,7 +1641,7 @@ At a comfortable booth in the Imperial Saloon Bar, just off the main lounge wher
 
 “Bah! There was no one in the hotel but the staff—all thoroughly checked out for three generations, clean bills of health all round—and the delegates themselves.” Fletcher broke off as Emma nodded encouragingly.
 
-<a id="page81" />“But—they’re all diplomatic members of embassy staffs!”
+<a id="page81"></a>“But—they’re all diplomatic members of embassy staffs!”
 
 “So? My dear Fletcher, are you under the impression that diplomats are above that sort of thing?”
 
@@ -1677,7 +1677,7 @@ Steed looked at her thoughtfully. “Ah yes, the footprints,” he murmured. “
 
 chap_17
 
-# <a id="page82" />Chapter Seventeen
+# <a id="page82"></a>Chapter Seventeen
 
 .first-four-indent
 “Clever,” Emma said. “They made a clear trail, leading nowhere—except away from where the mischief had been done.”
@@ -1696,7 +1696,7 @@ A uniformed policeman offered his torch; Steed shone it in the opening.
 
 chap_18
 
-# <a id="page83" />Chapter Eighteen
+# <a id="page83"></a>Chapter Eighteen
 
 .first-four-indent
 It was attached to the supply pipe, under a patch of loose tiles which had been recemented but had not yet set.
@@ -1715,7 +1715,7 @@ It was attached to the supply pipe, under a patch of loose tiles which had been 
 
 “Well, no, but—”
 
-<a id="page84" />A messenger came hurrying up, handed over a sealed envelope to Fletcher, who, glad of an interruption, opened it, read it, snorted, and stuffed it in his pocket.
+<a id="page84"></a>A messenger came hurrying up, handed over a sealed envelope to Fletcher, who, glad of an interruption, opened it, read it, snorted, and stuffed it in his pocket.
 
 “Aren’t you going to share?” Emma asked.
 
@@ -1739,7 +1739,7 @@ Fletcher frowned darkly, thrust the paper at Steed, who glanced at it and nodded
 
 chap_19
 
-# <a id="page85" />Chapter Nineteen
+# <a id="page85"></a>Chapter Nineteen
 
 .first-four-indent
 The apparatus mounted in the air duct a foot above where the bomb had been wired was a curiously shaped pump, with a self-contained power pack and a number of knobs, dials, and levers. A hose led to a large feed bottle of viscous white fluid which, on closer examination, proved to consist of a mass of soft, embryonic letters, packed together in a volatile liquid like overcooked noodles in alphabet soup.
@@ -1748,7 +1748,7 @@ The apparatus mounted in the air duct a foot above where the bomb had been wired
 
 Fletcher ran his fingers through his rapidly thinning hair. “Why?” he yelped. “Why all this carnival-cum-madhouse? Why not a simple, honest attack with mustard gas, for example? Or a hearty infusion of cyanide into the whisky supply? Something a man can get his teeth into?”
 
-“I suspect that somehow it’s intended as a hint,” Steed said. “Perhaps at a subconscious level. Our friend the Afrit is secretly concerned that his cleverness will never <a id="page86" />be appreciated, and thus he’s strewing clues about in the hope of being admired.”
+“I suspect that somehow it’s intended as a hint,” Steed said. “Perhaps at a subconscious level. Our friend the Afrit is secretly concerned that his cleverness will never <a id="page86"></a>be appreciated, and thus he’s strewing clues about in the hope of being admired.”
 
 “I’ll oblige him,” Fletcher promised darkly. “With a hundred years in solitary he’ll have ample time to admire himself!”
 
@@ -1768,7 +1768,7 @@ Back upstairs, cosily ensconced in a corner table in the dim-lit blue-and-gold d
 
 “Well, that’s a great relief,” Steed said. “Perhaps we can all get a little sleep tonight after all.”
 
-<a id="page87" />Fletcher looked suspiciously from him to Mrs. Peel. “You don’t look as though you were drooping with fatigue,” he said. “I suppose you have some hare-brained scheme up your sleeves?”
+<a id="page87"></a>Fletcher looked suspiciously from him to Mrs. Peel. “You don’t look as though you were drooping with fatigue,” he said. “I suppose you have some hare-brained scheme up your sleeves?”
 
 “Actually, Mrs. Peel, and I were thinking of a drive. Weren’t we, Mrs. Peel?”
 
@@ -1790,7 +1790,7 @@ Fletcher stalked away. Emma and Steed grinned at each other and dipped into thei
 
 chap_20
 
-# <a id="page88" />Chapter Twenty
+# <a id="page88"></a>Chapter Twenty
 
 .first-four-indent
 A few minutes later, cruising along beside the Thames in Emma’s white Lotus and admiring the glow of streetlamps through the damp miasma off the river, Steed uttered a satisfied sigh. “Can’t understand a chap like Blenkiron,” he said. “Fancy not thrilling to the magic of the London night.”
@@ -1807,7 +1807,7 @@ A few minutes later, cruising along beside the Thames in Emma’s white Lotus an
 
 Steed sighed, less happily this time. “It was just an idle thought. Pull up at the next zebra crossing, if you don’t mind, Mrs. Peel, and I’ll get out and carry on alone. After all, you *are* on holiday.”
 
-<a id="page89" />“I *was* on holiday,” Emma corrected.
+<a id="page89"></a>“I *was* on holiday,” Emma corrected.
 
 “I suppose we *could* go hover back of the potted palms for the rest of the night,” Steed said doubtfully.
 
@@ -1839,7 +1839,7 @@ Emma pulled the car in beside Steed’s battered Bentley, from which he averted 
 
 “No—don’t turn around!”
 
-There was a sound of scuffling behind Steed, a grunt, <a id="page90" />muttered curses. The door on the far side of the big car opened, there were sounds of more scuffling, and a yelp. The door slammed.
+There was a sound of scuffling behind Steed, a grunt, <a id="page90"></a>muttered curses. The door on the far side of the big car opened, there were sounds of more scuffling, and a yelp. The door slammed.
 
 “Good-bye, Mr. Steed,” the voice said and a third anvil struck him square on the back of the skull.
 
@@ -1851,12 +1851,12 @@ Steed smiled, gently fingering his aching head. “Capital,” he said softly. �
 
 chap_21
 
-# <a id="page91" />Chapter Twenty-One
+# <a id="page91"></a>Chapter Twenty-One
 
 .first-four-indent
 The Lotus started up at a touch of a button. Steed grimaced as he swung the light car out of the lot. He missed the feeling of bulk and solidity the Bentley afforded. He couldn’t understand why a young woman of Emma Peel’s discernment would choose such a machine, when she might as easily have had a Bentley—or at least a ’37 Mercedes-Benz 540-K say, if one really insisted on racier lines. Still, the little thing did go, Steed had to concede as it leaped ahead at the touch of the throttle. On the dash—mere padded leather in place of the polished Circassian walnut of the Bentley—the oil and water pressures registered normal, the tachometer hovered at 2400 rpm., the speedometer indicated 90 kilometers (not bad for the middle of the city) and the green light at the lower lefthand corner blinked a reassuring signal. It was tuned to a transmitter set in a button on Emma Peel’s jacket, and it indicated that at the present moment she was half a mile ahead, headed due west.
 
-At a distance of a hundred yards behind the Rolls, Steed dimmed his headlights, throttled back and held his interval. They raced across the city, encountering only light traffic at this hour, following a devious course. After <a id="page92" />a brisk twenty-minute run, the big car swung into a drive which slanted sharply down. From a block away, Steed watched a steel garage door slide up. The Rolls moved ahead. The door closed behind it.
+At a distance of a hundred yards behind the Rolls, Steed dimmed his headlights, throttled back and held his interval. They raced across the city, encountering only light traffic at this hour, following a devious course. After <a id="page92"></a>a brisk twenty-minute run, the big car swung into a drive which slanted sharply down. From a block away, Steed watched a steel garage door slide up. The Rolls moved ahead. The door closed behind it.
 
 “Well,” Steed murmured to himself, “here we are in West Ruislip after all.”
 
@@ -1870,7 +1870,7 @@ A high, formerly white door opened onto a smaller room, filled with much-used fo
 
 Steed crossed this room, went through another door, found himself in a hall, narrow, dark, smelling of Mediterranean cookery of the less expensive variety.
 
-“Eenie, meenie, miney, moe,” he said, and turned to the left. The passage ended in a door. At close range, Steed saw dim light shining under it. He put his ear to it, <a id="page93" />heard nothing. This, he calculated, reviewing the layout of the rooms he had passed through, should coincide with the location of the underground garage. Deftly, he picked the lock, eased past the door and descended a flight of steep wooden steps into a large brick-walled room. The Rolls Royce was parked just inside the steel door, heat radiating from its engine. Steed wiped a finger through the dust on the wing and said *tsk*.
+“Eenie, meenie, miney, moe,” he said, and turned to the left. The passage ended in a door. At close range, Steed saw dim light shining under it. He put his ear to it, <a id="page93"></a>heard nothing. This, he calculated, reviewing the layout of the rooms he had passed through, should coincide with the location of the underground garage. Deftly, he picked the lock, eased past the door and descended a flight of steep wooden steps into a large brick-walled room. The Rolls Royce was parked just inside the steel door, heat radiating from its engine. Steed wiped a finger through the dust on the wing and said *tsk*.
 
 There were two doors set in the brick walls. Steed went to the nearest. It opened easily onto a storeroom stacked with dusty bundles of leaflets. Steed picked one up.
 
@@ -1884,7 +1884,7 @@ Steed sighed, settled himself comfortably in the rear seat of the Rolls and prep
 
 chap_22
 
-# <a id="page94" />Chapter Twenty-Two
+# <a id="page94"></a>Chapter Twenty-Two
 
 .first-four-indent
 He awoke with the feeling that hours had passed. Somewhere, mice scuttled. Near at hand, metal creaked. A section of wall was moving, swinging back like a brick door. A furtive-looking man came through it, looked nervously around, went to the barred door. He reached up high, fingered a brick above the lintel. There were soft mechanical sounds. The man pushed the door open and went through.
@@ -1893,7 +1893,7 @@ Steed waited five minutes before following. The door opened into a damp-walled p
 
 The door was standing ajar. Steed gave it a gentle push with one finger. As it swung open, an alarm bell clanged raucously, near at hand. Brilliant lights sprang up, giving Steed a view of a long room, white-tiled, windowless, with a large drain in the center of the floor. At first glance, he thought it was a gym; a second glance disclosed that the nature of the apparatus ranged along the walls was not directed toward physical fitness. Quite the contrary.
 
-Cages, racks, arrangements of rods and levers, of <a id="page95" />blades and screws and punches and gouges. Iron boots, braziers, a full range of thumbscrews, devices for torsion and for compression, machines which crushed and machines which shredded. And all designed, quite obviously, to accommodate the human frame.
+Cages, racks, arrangements of rods and levers, of <a id="page95"></a>blades and screws and punches and gouges. Iron boots, braziers, a full range of thumbscrews, devices for torsion and for compression, machines which crushed and machines which shredded. And all designed, quite obviously, to accommodate the human frame.
 
 “Hello, Steed,” a cheery voice said. “I suppose it’s too late to warn you, but we seem to have been led down the garden path.”
 
@@ -1909,7 +1909,7 @@ Steed turned slowly, so as not to encourage any impulsive shooting. Professor Ha
 
 “Well, Professor, I rather hoped we’d find you in,” Steed said briskly. “As I recall, our last conversation was broken off rather abruptly.”
 
-“I was sorry to rush off,” the old man said apologetically. “But there were a number of last-minute details I had to see to.” He motioned with the gun. “Step inside, if <a id="page96" />you don’t mind, Major. Cozier there, don’t you think? And we can all be together.”
+“I was sorry to rush off,” the old man said apologetically. “But there were a number of last-minute details I had to see to.” He motioned with the gun. “Step inside, if <a id="page96"></a>you don’t mind, Major. Cozier there, don’t you think? And we can all be together.”
 
 Steed strolled down the length of the room, aware of the deadly little man close behind him, of the agonies being silently endured by Emma Peel and the American agent.
 
@@ -1927,7 +1927,7 @@ Steed strolled down the length of the room, aware of the deadly little man close
 
 “In my religion we use no alcohol,” Hamid said coolly. He winked. “Fortunately I do not take my religion too seriously.” He reached under the table and did something. A man appeared at the door. Hamid barked a command in a curious tongue consisting largely of glottal clicks.
 
-“Was that Omnilingua you were speaking?” Steed <a id="page97" />inquired affably, not looking at Emma’s face where she hung ten feet away, slowly rotating.
+“Was that Omnilingua you were speaking?” Steed <a id="page97"></a>inquired affably, not looking at Emma’s face where she hung ten feet away, slowly rotating.
 
 “Omnilingua was an earlier hobby,” Hamid said placidly. “The first and only truly democratic and unbiased world language. It is made up of elements of over two hundred little-known dialects, spoken by over half the world’s population.”
 
@@ -1943,7 +1943,7 @@ The man’s hand made a swift motion and a foot-long blade was in his fist. Hami
 
 “That slim white throat is something of a temptation,” he mused, then barked at Ali as the man started forward. “One must be careful of what one says,” he said in a confidential tone. “These fellows of mine are completely literal-minded. They do precisely what I command, nothing more, nothing less. For example, would you like to see Ali cut off his own hand?” Hamid watched Steed interestedly.
 
-<a id="page98" />“Not really,” Steed said, looking bored. Ali stood impassively by, looking ready to cut a throat or dismember himself with equal indifference.
+<a id="page98"></a>“Not really,” Steed said, looking bored. Ali stood impassively by, looking ready to cut a throat or dismember himself with equal indifference.
 
 “You’re right,” Hamid said. “Why waste a useful tool on mere exhibitionism, eh?” He dismissed the man, who put the knife away and left silently, seemingly unmoved by the discussion.
 
@@ -1961,7 +1961,7 @@ Steed nodded, sniffing his glass. “Not very original, Professor,” he said mi
 
 Professor Hamid’s smile thinned. “It’s true similar objectives have been entertained by smaller minds in the past, but not until now has a really first-rate intellect been engaged in the modest problems involved.”
 
-<a id="page99" />“I was just wondering,” Steed said, “aren’t the present world powers likely to resent your taking over? I mean after all, they have a certain vested interest in things as they are.”
+<a id="page99"></a>“I was just wondering,” Steed said, “aren’t the present world powers likely to resent your taking over? I mean after all, they have a certain vested interest in things as they are.”
 
 “Their interests must yield to their successor,” the old gentleman said in a tone of reasonableness. “Egypt yielded to Rome, Spain to Britain; so it is with all power structures. I represent merely the next stage in world history. You see, I am no egotist. I accept the truth that all human institutions are mortal. Doubtless in a thousand or so years some new conqueror will topple my dynasty as well. But by that time, such matters will no longer be of interest to you and me, Major Steed.” Hamid used his chuckle again. “In fact, long before that you will have ceased to follow events.”
 
@@ -1975,7 +1975,7 @@ Hamid shook his head, not in negation but with a weary smile, as of one going ag
 
 “Precisely. Now, I have no objection to missiles; they were rather useful propaganda in their day, effectively delaying war. But consider for a moment what *might* have been achieved with the funds and skills squandered on their development. The elimination of disease is only a beginning. Increased longevity follows—and beyond that—who knows? Immortality? The stars? Time travel?”
 
-<a id="page100" />“And you propose to bring this all about? I must say it sounds rather fascinating.”
+<a id="page100"></a>“And you propose to bring this all about? I must say it sounds rather fascinating.”
 
 “All that is necessary is to release the powers of science from the thralldom of war preparation. To achieve this, quite obviously a single world government is required. I propose to supply that need.”
 
@@ -1999,7 +1999,7 @@ Hamid glowered momentarily, then forced a bland expression back on his face.
 
 “Who else indeed?” Steed murmured. “But how will that advance the cause of Omnilingua, Professor?”
 
-<a id="page101" />Hamid registered mild reproof. “I should think that would be apparent, Major. I will assume leadership of the surviving peoples of the world and initiate the new era of enlightenment. It’s a great personal sacrifice, of course, but one which I am prepared to make in the interest of lofty principie.”
+<a id="page101"></a>Hamid registered mild reproof. “I should think that would be apparent, Major. I will assume leadership of the surviving peoples of the world and initiate the new era of enlightenment. It’s a great personal sacrifice, of course, but one which I am prepared to make in the interest of lofty principie.”
 
 “I see. And how do you propose to achieve this office? Elections? A military coup? Divine right?”
 
@@ -2011,13 +2011,13 @@ Hamid glowered momentarily, then forced a bland expression back on his face.
 
 “I don’t suppose. . .?”
 
-“Now, now, Major. Don’t pry.” Hamid looked severe. While he was doing that, Steed grasped the edge of the table and heaved it suddenly into the little man’s lap. Hamid leaped backward, as agile as a monkey. Steed’s rush carried him past Emma’s suspended form; their hands brushed. In the next instant, two tall, mightily muscled coffee-faced men leaped into the room in response to the Professor’s shout. Steed sent a chair skittering into the path of one, but the attacker leaped it, his grab just missing Steed as he lunged with his umbrella, tripping a lever on a stainless steel bone-breaking press which promptly flopped open in time to catch the second man a terrific clout on the side of the head. Hamid yelled, the first man whirled to make another lunge at Steed, who ducked, causing the immense fist to smack solidly against the open mouth of his master. Hamid did a back-flip, fetched up <a id="page102" />against an iron maiden painted to resemble Sophia Loren. Steed just had time to note with satisfaction that the Professor was no longer smiling; then a net dropped from above him and bore him down in its tangles.
+“Now, now, Major. Don’t pry.” Hamid looked severe. While he was doing that, Steed grasped the edge of the table and heaved it suddenly into the little man’s lap. Hamid leaped backward, as agile as a monkey. Steed’s rush carried him past Emma’s suspended form; their hands brushed. In the next instant, two tall, mightily muscled coffee-faced men leaped into the room in response to the Professor’s shout. Steed sent a chair skittering into the path of one, but the attacker leaped it, his grab just missing Steed as he lunged with his umbrella, tripping a lever on a stainless steel bone-breaking press which promptly flopped open in time to catch the second man a terrific clout on the side of the head. Hamid yelled, the first man whirled to make another lunge at Steed, who ducked, causing the immense fist to smack solidly against the open mouth of his master. Hamid did a back-flip, fetched up <a id="page102"></a>against an iron maiden painted to resemble Sophia Loren. Steed just had time to note with satisfaction that the Professor was no longer smiling; then a net dropped from above him and bore him down in its tangles.
 
 ---
 
 chap_23
 
-# <a id="page103" />Chapter Twenty-Three
+# <a id="page103"></a>Chapter Twenty-Three
 
 .first-four-indent
 The apparatus into which Steed found himself strapped was a variation on the old steel caterpillar so favored by medieval religious counselors. The new, improved model was power-driven, however, and equipped with padded arm and leg clamps, to ensure that the victim could be tortured in complete comfort.
@@ -2026,7 +2026,7 @@ The apparatus into which Steed found himself strapped was a variation on the old
 
 “You’ll forgive my laughter, Professor,” Steed said, managing a wan smile in spite of the numerous blunt metal pegs now grinding into his spine. “But I’m afraid you’ve spoiled the whole effect with that last touch about starting World War III. Granted it’s a laudable goal—but quite unattainable, of course. Up till then I’d found your story delightfully imaginative.”
 
-Hamid’s mouth twisted. “You imagine you can goad me into revealing my plans?” His wrinkled face broke <a id="page104" />into a smile. “And so you can—all in good time. We have. . .” his eyes strayed to the wall clock—“several minutes remaining. How better to spend the interval than with you and your friends attempting to guess the answer, and my tightening up the adjustments on the, ah, massage device each time you miss?”
+Hamid’s mouth twisted. “You imagine you can goad me into revealing my plans?” His wrinkled face broke <a id="page104"></a>into a smile. “And so you can—all in good time. We have. . .” his eyes strayed to the wall clock—“several minutes remaining. How better to spend the interval than with you and your friends attempting to guess the answer, and my tightening up the adjustments on the, ah, massage device each time you miss?”
 
 “No, thank you, Professor.” Steed performed a creditable yawn. “I’m tired of the game. The gentlemen of the police will be along any moment now to gather you in. I’ll just catch a few winks while waiting.”
 
@@ -2046,7 +2046,7 @@ Hamid laughed. “I know you, Major! You work alone—you and this lovely lady I
 
 “I confess I *am* rather curious as to the reasons for your arranging to trickle tranquilizers into the beer pipes back at the New Empire,” Steed commented off-handedly.
 
-<a id="page105" />Professor Hamid looked startled; then he smoothed his features. “So—you turned that up, did you? That was rather clever of you, Major. Still, it was merely a back-up system, not essential to the main purpose. And finding it kept you out of mischief for a time, eh?”
+<a id="page105"></a>Professor Hamid looked startled; then he smoothed his features. “So—you turned that up, did you? That was rather clever of you, Major. Still, it was merely a back-up system, not essential to the main purpose. And finding it kept you out of mischief for a time, eh?”
 
 “That, and the others,” Steed agreed. “It seems to me you made a mistake there, Professor. If you hadn’t been so devilish clever with your bogus clues, we might not have discovered the canisters at all.”
 
@@ -2058,7 +2058,7 @@ Hamid smiled. “It’s *your* time which is running out, my dear Major.” He p
 
 “Closed circuit,” the Professor explained. “Twenty seconds. Get ready. Mrs. Peel, do you have an adequate view? Excellent.” The Professor sighed happily. “Ten seconds. Nine. Eight. . .”
 
-“If that’s the target for some sort of bomb,” Steed said, <a id="page106" />“it was a poor choice. The air base at High Greenham would have seemed a more likely spot.”
+“If that’s the target for some sort of bomb,” Steed said, <a id="page106"></a>“it was a poor choice. The air base at High Greenham would have seemed a more likely spot.”
 
 Hamid whirled, his mouth open. “What do you—” he started, and broke off, goggling past Steed. He leaped from his chair with a yell that was cut off as a pair of handcuffs hissed past Steed’s head and struck him square in his bruised mouth, knocking him down. Steed twisted his neck. Emma Peel, her hands free, was swinging her body upward to attack the ropes around her ankles.
 
@@ -2070,7 +2070,7 @@ Hamid was scrambling to his feet. He shouted orders to the man seated at the sid
 
 “Sto’ he’, you i’iot!” Hamid was dancing with rage and the pain of his battered lips. With a yell of frustration, he leaped at Emma Peel, seized her streaming hair, dragged her head back, bared his steel teeth which, Steed saw with horror, were razor sharp—and lunged for her throat. At the last possible instant, she twisted aside, slamming a side-of-hand blow at the old man, which sent him reeling back toward Blenkiron’s cage. He caught himself, paused before charging in for the kill—and the American’s hand, straining at the end of its long arm, seized him by the collar and dragged him back.
 
-Hamid twisted his head back over his shoulder; snarling like a rabid dog, he clashed his steel teeth a fraction of an inch from Blenkiron’s wrist. Blenkiron took a half twist in the collar; Hamid clawed at his fingers, snapped again, missed again, seized the entrapping arm with both <a id="page107" />hands, swung his feet clear of the floor; Blenkiron’s arm sagged. The teeth clanged again, and this time a thin line of blood flowed from the American’s naked wrist.
+Hamid twisted his head back over his shoulder; snarling like a rabid dog, he clashed his steel teeth a fraction of an inch from Blenkiron’s wrist. Blenkiron took a half twist in the collar; Hamid clawed at his fingers, snapped again, missed again, seized the entrapping arm with both <a id="page107"></a>hands, swung his feet clear of the floor; Blenkiron’s arm sagged. The teeth clanged again, and this time a thin line of blood flowed from the American’s naked wrist.
 
 Hamid sagged for a moment, gathering strength for the final effort. Emma raked loose a final coil of rope, swung her legs down, and stood, swaying dizzily. She caught herself, lunged for Hamid as he bared his knife-edge teeth.
 
@@ -2086,7 +2086,7 @@ Together, they released Blenkiron, hauled him from his cage. He scrambled, got h
 
 On the TV screen, a scene of utter chaos reigned. A double-decker bus bearing the legend GUINNESS MAKES YOU STRONG was wedged crossways in the street. A second bus, apparently attempting to bypass it, was tilting perilously, one set of wheels on the curb. A policeman was jumping up and down, waving his truncheon, while both bus drivers, a pair of irate conductors, and a gaggle of passengers leaned from the windows, seemingly all shouting at once. Other vehicles were packed in a solid, unmoving mass around the two stalled behemoths. Doors were popping open and drivers leaping out to join what was rapidly becoming an unruly mob. The sound of their mingled cries rose like a raucous surf roar.
 
-“Do you suppose the Professor’s mad scheme was to tie up midmorning traffic?” Emma asked, wonderingly. <a id="page108" />“It’s diabolical enough, but hardly calculated to send the ICBM’s screaming over the pole.”
+“Do you suppose the Professor’s mad scheme was to tie up midmorning traffic?” Emma asked, wonderingly. <a id="page108"></a>“It’s diabolical enough, but hardly calculated to send the ICBM’s screaming over the pole.”
 
 She sank into a chair, picked up the brandy bottle from the small serving table, and took a small nip from the neck.
 
@@ -2110,7 +2110,7 @@ Emma was eyeing him with a curious expression. “Twang el ghe bruph elg nho red
 
 “Whanksport raspihan!” Emma said urgently. “Ulversnout degreep ik ilmid.”
 
-<a id="page109" />“Mrs. Peel,” Steed asked, frowning, “are you all right?”
+<a id="page109"></a>“Mrs. Peel,” Steed asked, frowning, “are you all right?”
 
 Blenkiron muttered something, staring from one to the other.
 
@@ -2136,7 +2136,7 @@ Emma caught Steed’s arm and said something urgently, pointing at the Professor
 
 “It’s no use asking him,” Steed said. “He drank from the same bottle.” He took the paper and pencil, jotted a message:
 
-<a id="page110" />*We must inform M.I.5 and the Defence Ministry at once. Also the PM and anyone else you can think of including the U.S. President.*
+<a id="page110"></a>*We must inform M.I.5 and the Defence Ministry at once. Also the PM and anyone else you can think of including the U.S. President.*
 
 Emma and Blenkiron nodded. Steed led the way toward the door while Emma assisted Blenkiron to hobble after him. “Mrulspat froom gilnuk,” Emma was murmuring to herself, meaning, Steed assumed, “It will be interesting to see how we get past the armed goons the good Professor has stationed all through the building.” She paused and looked questioningly at Steed.
 
@@ -2148,7 +2148,7 @@ The large man’s mouth opened half an inch. He stared blandly at his master as 
 
 They had almost reached the far end when Steed looked back. “Oh-oh, he’s writing something!” They jumped through the door, slammed and barred it. Almost at once, heavy fists were hammering on it. A gun boomed, and bits flew from the lock.
 
-“Into the Rolls!” Steed snapped (although it came from his lips rather differently), and opened the right side <a id="page111" />door, assisted Emma and Blenkiron in. He dashed round the car, jumped into the driver’s seat, started up. As the barred door bulged under the attack, he gunned the heavy car back, bracing for a shock. But instead the metal door shot upward, triggered automatically, allowing them to hurtle under it, up the steep drive, and out into the street. Brakes squealed. A Morris Minor almost stood on its nose, coming to a stop six inches from the gleaming bonnet of the big car. Its door flew open and a small, plump-faced clerical type in a trilby hat and baggy tweeds sprang out, shaking his fist and shouting meaningless words.
+“Into the Rolls!” Steed snapped (although it came from his lips rather differently), and opened the right side <a id="page111"></a>door, assisted Emma and Blenkiron in. He dashed round the car, jumped into the driver’s seat, started up. As the barred door bulged under the attack, he gunned the heavy car back, bracing for a shock. But instead the metal door shot upward, triggered automatically, allowing them to hurtle under it, up the steep drive, and out into the street. Brakes squealed. A Morris Minor almost stood on its nose, coming to a stop six inches from the gleaming bonnet of the big car. Its door flew open and a small, plump-faced clerical type in a trilby hat and baggy tweeds sprang out, shaking his fist and shouting meaningless words.
 
 “You too, eh?” Steed murmured to himself. He lifted his bowler in salute and gunned away down the narrow street.
 
@@ -2156,12 +2156,12 @@ They had almost reached the far end when Steed looked back. “Oh-oh, he’s wri
 
 chap_24
 
-# <a id="page112" />Chapter Twenty-Four
+# <a id="page112"></a>Chapter Twenty-Four
 
 .first-four-indent
 The next few minutes’ drive was of the kind usually only encountered in nightmares and Mexico City. Sober British motorists, driven half mad by the incomprehensible remarks hurled at them by their fellows in place of the usual cheery insults, instructions and suggestions, turned to more direct measures. Affronted Jaguars crunched belligerently against offending Austin-Healeys. Indignant Sprites collided defiantly with MGs. Proud Humbers failed to yield to lesser cars. Amid the clang of crumpling metal and the tinkle of breaking glass, spirited Morgans hurled themselves at lumbering vans while stout-hearted Triumph Renowns shattered themselves against the steel barricades of interloping Buicks, Dodges, and Mercurys. Half a dozen blocks from the New Empire, the Rolls came to a final halt, wedged solidly among the battered hulks of a thousand smashed autos.
 
-Steed tried the doors, found them blocked solidly by the adjacent wrecks. He lowered the windows and was looking into the musty interior of a prewar Austin. The irate owner, glad of an opportunity to vent his frustrated emotions on something softer than a radiator grille, attempted to skull Steed with a spanner, but missed his <a id="page113" />swing in the confined space and smashed his own thumb. Steed tumbled him, shouting, into the back seat and crawled through, then lent Emma a hand. Blenkiron, somewhat recovered now, followed. Three cars later, they emerged in a convertible; thereafter they continued in the open air, stepping from bonnet to bonnet to the accompaniment of shrill cries from behind cracked windscreens, and the hollow crunch of collapsing metal from the cheaper models.
+Steed tried the doors, found them blocked solidly by the adjacent wrecks. He lowered the windows and was looking into the musty interior of a prewar Austin. The irate owner, glad of an opportunity to vent his frustrated emotions on something softer than a radiator grille, attempted to skull Steed with a spanner, but missed his <a id="page113"></a>swing in the confined space and smashed his own thumb. Steed tumbled him, shouting, into the back seat and crawled through, then lent Emma a hand. Blenkiron, somewhat recovered now, followed. Three cars later, they emerged in a convertible; thereafter they continued in the open air, stepping from bonnet to bonnet to the accompaniment of shrill cries from behind cracked windscreens, and the hollow crunch of collapsing metal from the cheaper models.
 
 The front of the New Empire was a scene of riot. Purple-faced security men scuffled with wild-eyed delegates of a hundred hues. Frantic managerial personnel leaped and danced, shouting gibberish, in an attempt to restrain lesser ranks from deserting posts in lift and kitchen. Blank-eyed spectators of the inarticulate variety gaped, thrusting for a better view, while portly dignitaries of various schools alternately shouted for service and laid about them with umbrellas, portfolios and rolled copies of *The Times*. Steed and Emma helped Blenkiron through, assisted by the tip of the former’s tightly rolled umbrella and an occasional *yawara* or *atewaza* stroke by the latter. There was a brief engagement fought at the revolving door, but by taking advantage of the inability of the opposing policemen to push in unison, Steed succeeded in forcing an entry. Inside, Fletcher’s bony face loomed from the crowd.
 
@@ -2179,7 +2179,7 @@ Steed replied: *Speech centers affected. Must get word to PM, etc.*
 
 Fletcher read the paper and gnawed his cheek, rolling his eyes. In the background a radio blared nonsense.
 
-<a id="page114" />“The first thing is to get clear of this din,” Steed thought. Holding Emma’s hand and urging Fletcher along by the elbow, with Blenkiron trailing, he pushed through to the lift. In silence they rode up to the Security Officer’s suite on the twenty-third floor. Fletcher ignored the excited squeakings, bleatings and babblings of the half dozen clerical personnel still on duty there, went across to the blue-line telephone and dialed a number. He listened, winced, hung up without speaking, dialed another number. By the third call, the wince had developed into a full-fledged cringe.
+<a id="page114"></a>“The first thing is to get clear of this din,” Steed thought. Holding Emma’s hand and urging Fletcher along by the elbow, with Blenkiron trailing, he pushed through to the lift. In silence they rode up to the Security Officer’s suite on the twenty-third floor. Fletcher ignored the excited squeakings, bleatings and babblings of the half dozen clerical personnel still on duty there, went across to the blue-line telephone and dialed a number. He listened, winced, hung up without speaking, dialed another number. By the third call, the wince had developed into a full-fledged cringe.
 
 Steed meanwhile had seated himself at a typewriter. While Emma looked over his shoulder, he typed somewhat haltingly in a journalistic two-finger style:
 
@@ -2193,7 +2193,7 @@ Emma switched on the telly. The screen flickered blankly, then lit up with a let
 
 DUE TO TECHNICAL DIFFICULTIES, REGULARLY SCHEDULED CONVERSATIONS WILL NOT BE HEARD AT THIS HOUR. INSTEAD, A PROGRAM OF NONSENSE WILL BE SUBSTITUTED UNTIL FURTHER NOTICE.
 
-*Ha! They’re carrying this popularization scheme too* <a id="page115" />*far!* Fletcher scribbled in ragged longhand across the back of an envelope.
+*Ha! They’re carrying this popularization scheme too* <a id="page115"></a>*far!* Fletcher scribbled in ragged longhand across the back of an envelope.
 
 I URGE THE PEOPLE IN THESE ISLANDS TO REMAIN CALM, the screen now spelled out. I HAVE, BE ASSURED, BEEN CLOSETED WITH THE CABINET FOR THE PAST HALF HOUR PURSUING VARIOUS ALTERNATIVE PROPOSALS FOR THE PROSECUTION OF CORRECTIVE MEASURES TO ENSURE A PROMPT RESUMPTION OF NORMAL CONDITIONS THROUGHOUT THE COUNTRY, AND I FEEL I MAY SAY WITHOUT FEAR OF CONTRADICTION—OF SUCCESSFUL CONTRADICTION, THAT IS TO SAY—THAT AN ANNOUNCEMENT OF GENERAL INTEREST WILL BE MADE WITHIN A SHORT TIME.
 
@@ -2203,13 +2203,13 @@ Emma came and stood beside him. *Poor Professor Hamid,* she wrote on a steno pad
 
 *Save your sympathy,* Steed started, but broke off as a low rumble sounded beyond the glass. He scanned the skies, made out the tiny silvery shape of an airplane droning across the city at high altitude from the west. “Right on schedule,” he thought. “At least Fastslap hasn’t been affected by—” He stopped, struck by a sudden, dawning realization. He whirled and Emma was staring at him wide-eyed.
 
-“Dear me,” Steed thought. “It seems we underestimated <a id="page116" />the Professor after all. That fellow’s headed straight for Moscow with a load of H-bombs—and I’ll wager a dozen of Tokay there’s not a man in Britain who can pronounce the recall signal!”
+“Dear me,” Steed thought. “It seems we underestimated <a id="page116"></a>the Professor after all. That fellow’s headed straight for Moscow with a load of H-bombs—and I’ll wager a dozen of Tokay there’s not a man in Britain who can pronounce the recall signal!”
 
 ---
 
 chap_25
 
-# <a id="page117" />Chapter Twenty-Five
+# <a id="page117"></a>Chapter Twenty-Five
 
 .first-four-indent
 It seemed to Steed that he stood for an eternity with his brain whirling, while Emma, Blenkiron and Fletcher stared in horror after the swiftly vanishing bomber. With an effort, he turned to Fletcher, scribbled a note:
@@ -2230,7 +2230,7 @@ Steed paced the room until a second message came in:
 
 “Like that, eh?” Steed mumbled. “Right, then, Mrs. Peel. It seems that now we’re *really* needed!”
 
-Emma was looking at him with an expression of <a id="page118" />intense concentration. She caught up her pad and pencil. *Mr. Blenkiron drank no brandy, I believe?* she wrote.
+Emma was looking at him with an expression of <a id="page118"></a>intense concentration. She caught up her pad and pencil. *Mr. Blenkiron drank no brandy, I believe?* she wrote.
 
 Steed nodded, thinking, “Which means he can still speak English—of a sort.”
 
@@ -2250,7 +2250,7 @@ Fletcher looked shocked and rattled out the message. More minutes passed like st
 
 *On reconsideration, your request approved.* Then, after a suitably impressive pause, it transmitted the code word.
 
-“Take over, Blenkiron,” Steed urged the little man to the instrument. He read the final message, nodded. There was the sound of a voice from the other end, crackling over the drumming of engines. Blenkiron held the receiver from his ear, waiting for a pause in the excited <a id="page119" />speech. When it came, he quickly said a single word which sounded to Steed like “stug hinch.”
+“Take over, Blenkiron,” Steed urged the little man to the instrument. He read the final message, nodded. There was the sound of a voice from the other end, crackling over the drumming of engines. Blenkiron held the receiver from his ear, waiting for a pause in the excited <a id="page119"></a>speech. When it came, he quickly said a single word which sounded to Steed like “stug hinch.”
 
 The voice yammered again. Blenkiron repeated his word. He said it again, louder. He shouted it. Then he shrugged, put the phone down, and wrote: *Those birds are talking the same kind of junk as the rest of you.*
 
@@ -2278,7 +2278,7 @@ Erma nodded, jerked a thumb over her shoulder, and headed for the door at a run.
 
 chap_26
 
-# <a id="page120" />Chapter Twenty-Six
+# <a id="page120"></a>Chapter Twenty-Six
 
 .first-four-indent
 In the lift, Emma pushed the button savagely. In silence they rocketed upward, braked to a halt, stepped out into the bleak little chamber occupying the topmost level of the lofty structure. The tub of plastic foam, oozing fluffy gobs like Harpo Marx curls, rested near the door marked HELIPAD ACCESS-AUTHORIZED PERSONNEL ONLY. Erma opened a wall locker, tossed an orange-dyed flight suit at Steed, pulled one on herself, added a crash helmet. Together they hefted the tub, went through the door, up a flight of steel steps and out into the brisk, wintry gale and a vast view of gray clouds above and below. The two small helicopters were still moored on the helipad. There were no attendants in sight.
@@ -2289,7 +2289,7 @@ They loaded their cargo into the nearer of the two machines. As they finished, F
 
 chap_27
 
-# <a id="page121" />Chapter Twenty-Seven
+# <a id="page121"></a>Chapter Twenty-Seven
 
 .first-four-indent
 Squall winds buffeted the light craft, sluggish with its heavy load. Navigating by instruments, Emma ascended to three thousand feet, which placed the copter between cloud layers, then took up a heading of 120° and adjusted power for full revs. Steed, meanwhile, twiddled the radio, brought in an authoritative voice loud and clear: “Up hrub naspovits!” it barked. “Up hrub, sost up noplots! Sost up noplots! Up hrub, ikwam!”
@@ -2298,7 +2298,7 @@ Squall winds buffeted the light craft, sluggish with its heavy load. Navigating 
 
 Below, the peaceful Middlesex landscape showed for a moment through a rent in the overcast. A beam of pale sun gleamed down through a hole above. On the rare occasions that holes in various layers momentarily coincided, Steed reflected that the British countryside had its summer.
 
-The copter rocked in the wind. The rotors beat the air steadily. Steed wrestled the projecting apparatus into position between his knees, and after studying the controls, <a id="page122" />set the nozzle for maximum dispersion, the pressure regulator for full capacity. He cleared the ends of the feed lines and connected them up. As he finished, there was a growing roar that drowned the buzz of the copter’s engines. A jet fighter plane flashed into view, climbing vertically out of the clouds below. It did a snap roll as it passed the heli; Steed caught a glimpse of a white-helmeted face staring out through the canopy.
+The copter rocked in the wind. The rotors beat the air steadily. Steed wrestled the projecting apparatus into position between his knees, and after studying the controls, <a id="page122"></a>set the nozzle for maximum dispersion, the pressure regulator for full capacity. He cleared the ends of the feed lines and connected them up. As he finished, there was a growing roar that drowned the buzz of the copter’s engines. A jet fighter plane flashed into view, climbing vertically out of the clouds below. It did a snap roll as it passed the heli; Steed caught a glimpse of a white-helmeted face staring out through the canopy.
 
 Seconds later, another jet roared out of the clouds, banked vertically, executed a wide circle about the heli, which rocked and bounced in the turbulence. Emma steered grimly, not even looking at the interlopers as they settled down, one above and one below, circling to keep pace with the slower craft.
 
@@ -2310,7 +2310,7 @@ The clock on the instrument panei now read 1102.
 
 “Roger, Mrs. Peel,” Steed said to her uncomprehending ears. There was a change in the sound of the chopping blades. The clouds above approached while those below receded. In two minutes they were surrounded by streamers of cloud. The jets closed in to a quarter-mile distance, as if worried by the sudden climb. Then the clouds closed about them like gray chowder. The jets could no longer see them, Steed knew. But their radar still had them in view, and their heat-seeking missiles could seek them out unerringly even through cream of asparagus. He crossed his fingers and smiled reassuringly at Emma.
 
-As they broke through the top, the fighters were there ahead of them. One came rushing silently at them, <a id="page123" />swooped past no more than fifty feet above. The shock wave hit like an exploding wall of water that spun the heli, flipped it half around, tossed it away. As Emma righted the craft, the second jet made a pass from the opposite side; again they skittered like a shuttlecock in the backwash.
+As they broke through the top, the fighters were there ahead of them. One came rushing silently at them, <a id="page123"></a>swooped past no more than fifty feet above. The shock wave hit like an exploding wall of water that spun the heli, flipped it half around, tossed it away. As Emma righted the craft, the second jet made a pass from the opposite side; again they skittered like a shuttlecock in the backwash.
 
 *They want us to descend*, Steed wrote. Emma read and shook her head. Steed patted her shoulder. The heli was still climbing, but slowly. Emma pointed to the altimeter. It showed seven thousand feet. *We’ll have to lighten ship*, she wrote. She pulled off a shoe and tossed it overboard.
 
@@ -2318,7 +2318,7 @@ Steed looked around the cabin, opened the small sliding panel beside him, and to
 
 The wind whipped the smoke away. A few small pieces rattled down, clattering off the rotors. A parachute opened nearby. The pilot shook his fist as he floated down past them.
 
-<a id="page124" />But Steed’s attention was caught by something else; a streak of white smoke, elongating ahead. One of the fighter plane’s missiles, ignited by the blast and blown clear, was shooting across the sky in a great arc, turning to head back toward the nearest heat source—which, Steed realized with a curious sensation of unreality, was the engine of the heli. He tapped Emma’s arm, pointed. She nodded, gave Steed a brave smile, closed her eyes and put her fingers in her ears.
+<a id="page124"></a>But Steed’s attention was caught by something else; a streak of white smoke, elongating ahead. One of the fighter plane’s missiles, ignited by the blast and blown clear, was shooting across the sky in a great arc, turning to head back toward the nearest heat source—which, Steed realized with a curious sensation of unreality, was the engine of the heli. He tapped Emma’s arm, pointed. She nodded, gave Steed a brave smile, closed her eyes and put her fingers in her ears.
 
 “Good idea,” Steed mumbled, and followed suit. Then curiosity reasserted itself. He opened one eye, saw the redpainted warhead rushing at him from less than a mile away.
 
@@ -2330,14 +2330,14 @@ And saw the surviving fighter plane slanting upward toward them from the clouds,
 
 chap_28
 
-# <a id="page125" />Chapter Twenty-Eight
+# <a id="page125"></a>Chapter Twenty-Eight
 
 .first-four-indent
 There were five minutes left before the bomber’s flight plan required it to break off its circling flight and take up its course for Moscow. The copter was at fifteen thousand feet now, its engines laboring in the thin air. Their position, Steed estimated, was within ten miles of the rendezvous point. Both he and Emma Peel scanned the sky, searching for the swift silver shape of the big ship.
 
 And there—a glint of light far above! Emma put the copter in a tight turn toward the slowly circling bomber. At the same time, Steed thrust the snout of the foam generator out through the hatch and pressed the appropriate levers. The apparatus coughed, bucked, then spouted a flood of gleaming white foam out into the thin blue air.
 
-Steed looked back. The gob of foam had spread out, swelling, expanding, writhing into the shape impressed on it in the factory, until a vast A hung in the sky while Emma held course steadily, Steed changed settings, fired again. A second letter took shape, and a third, and a fourth and a fifth. Steed paused to rub some circulation back into his frozen fingers, then resumed work. Another letter, another, and another, while the great ship droned across half a mile above. He added a final L. With a <a id="page126" />glutinous *schlookkk!* the hose emitted a string of commas, exclamation points, and the odd quotation mark and fell still.
+Steed looked back. The gob of foam had spread out, swelling, expanding, writhing into the shape impressed on it in the factory, until a vast A hung in the sky while Emma held course steadily, Steed changed settings, fired again. A second letter took shape, and a third, and a fourth and a fifth. Steed paused to rub some circulation back into his frozen fingers, then resumed work. Another letter, another, and another, while the great ship droned across half a mile above. He added a final L. With a <a id="page126"></a>glutinous *schlookkk!* the hose emitted a string of commas, exclamation points, and the odd quotation mark and fell still.
 
 “The alignment could be improved, I suppose,” Steed mumbled proudly. “But the message should be clear enough!”
 
@@ -2355,7 +2355,7 @@ Emma clutched Steed’s arm. The sound of the big plane’s engine had changed. 
 
 chap_29
 
-# <a id="page127" />Chapter Twenty-Nine
+# <a id="page127"></a>Chapter Twenty-Nine
 
 .first-four-indent
 Once again, Steed and Emma Peel were in the latter’s apartment, having a drink before dinner.
@@ -2370,7 +2370,7 @@ Once again, Steed and Emma Peel were in the latter’s apartment, having a drink
 
 “I suppose the fact that a .01 percent concentration of alcohol in the blood cancels the effect of the drug renders it useless as a weapon,” Emma said, almost regretfully.
 
-“In its present form—but our chemistry boys may come up with a whiskey-proof variant at any time. <a id="page128" />Meanwhile, we must maintain our immunity.” Steed lifted his brandy glass in salute.
+“In its present form—but our chemistry boys may come up with a whiskey-proof variant at any time. <a id="page128"></a>Meanwhile, we must maintain our immunity.” Steed lifted his brandy glass in salute.
 
 The music issuing from the TV screen had ceased, and a voice had taken its place:
 

@@ -34,7 +34,7 @@ THE FLOATING GAME is an original adventure based on ABC Television’s world-fam
 teaser
 
 .thin
-The man nodded to himself and then thoughtfully dropped his cigar into the black water below the boat. ‘I don’t want to see you again, Mr Steed. Ever. And if I catch you interfering in things that don’t concern you I’ll cut off your hands at the wrists.’
+<a id="page1"></a>The man nodded to himself and then thoughtfully dropped his cigar into the black water below the boat. ‘I don’t want to see you again, Mr Steed. Ever. And if I catch you interfering in things that don’t concern you I’ll cut off your hands at the wrists.’
 The fat man turned silently and walked back into the darkness. He walked gracefully and lightly for a man of his bulk. Steed decided that he was a very dangerous enemy. He went for the nearest telephone and put a call through.
 ‘Mrs Peel,’ he said, ‘we’re needed.’
 
@@ -43,7 +43,7 @@ The fat man turned silently and walked back into the darkness. He walked gracefu
 titlepage
 
 .author
-*John Garforth*
+<a id="page3"></a>*John Garforth*
 
 # *The Floating Game*
 
@@ -58,7 +58,7 @@ titlepage
 copyright
 
 .fl
-The Floating Game
+<a id="page4"></a>The Floating Game
 
 .fl
 *A Panther Book*
@@ -105,7 +105,7 @@ contents
 
 chapter 01
 
-# <a id="page7" />1
+# <a id="page7"></a>1
 
 He wanted to look decent when they found him. No point in being found dead in your underpants. He hoped he wouldn’t be sick either. . .. Sir Arthur selected a floppy bow tie with restrained flecks of mauve across it, and then spent a tedious four minutes tying it. He smiled wryly—yes, wryly, that was the word, as he reflected that he wouldn’t need to struggle with ties again.
 
@@ -113,7 +113,7 @@ Astonishing how calm you are, once you’ve really decided! All those fears and 
 
 Sir Arthur went through into the lounge. It wouldn’t hurt, of course, he had made sure of that. The bottle of whisky was already half empty, and he poured himself another glass. He stood by the uncurtained window and looked across Westminster to the House of Commons. He could just see the top of Big Ben between office blocks, and the red light indicated that the House was still sitting. Ah well, he would not be perorating in there again either. Sir Arthur Smeck-Hudson, M.P. Deceased.
 
-It was snowing as well, but that didn’t matter. Nothing mattered now, so long as it didn’t hurt. The harsh light reflected from the snow, the bleak night scene, was curiously appropriate to his mood. Sir Arthur turned indifferently back into his lounge. He ought to be thinking of the <a id="page8" />suicide note, before he was too fuddled to compose it correctly.
+It was snowing as well, but that didn’t matter. Nothing mattered now, so long as it didn’t hurt. The harsh light reflected from the snow, the bleak night scene, was curiously appropriate to his mood. Sir Arthur turned indifferently back into his lounge. He ought to be thinking of the <a id="page8"></a>suicide note, before he was too fuddled to compose it correctly.
 
 My life has become intolerable. But who was he writing this for? He had no wife to care whether he lived or died, no woman who loved him. No friends worthy of the name. Tamara? Not now. He hadn’t seen his relatives in years. The only people who would care would be those he owed money to, and the M.I.5. Dear Policeman. It is better this way. I can’t bear the idea of dragging my name and profession down into the gutter. . ..
 
@@ -121,7 +121,7 @@ Politics had killed his feeling for language. How could he express what his life
 
 There are no words to express what you feel when your life has been thrown away. And a man of fifty seven doesn’t cry. Well, not any more. He began counting the tablets in the bottle, lining them up in ranks like white soldiers in a surgery. There seemed to be forty-three although he couldn’t be sure. He was beginning to feel distinctly intoxicated. Sloshed. Bloody glad to be shot of it all. As long as it didn’t—. All right, I’m a coward.
 
-I’m committing suicide to avoid a public scandal and national disgrace. He had been a fool and this was the only decent way to end it. Like a Roman. Sir Arthur found tears welling up in his eyes again. And, as he thought self-pityingly about those distinguished years before he met Tamara they trickled ridiculously down his cheeks. He had <a id="page9" />been rich, successful, dignified. . . and now he was shabby, squalid and embarrassing.
+I’m committing suicide to avoid a public scandal and national disgrace. He had been a fool and this was the only decent way to end it. Like a Roman. Sir Arthur found tears welling up in his eyes again. And, as he thought self-pityingly about those distinguished years before he met Tamara they trickled ridiculously down his cheeks. He had <a id="page9"></a>been rich, successful, dignified. . . and now he was shabby, squalid and embarrassing.
 
 Sir Arthur put the first tablet in his mouth, rinsed the whisky about it for a moment and then swallowed. A second tablet, then a third. So this was it.
 
@@ -141,7 +141,7 @@ When the man in the black suit came into the room Sir Arthur could scarcely focu
 
 “Lea’ m’alone.”
 
-“No, really, I’m very pleased with you. You’re so sensible. I came here tonight to kill you, and you’ve saved <a id="page10" />me a lot of conscience pangs. I shall now sleep untroubled. Excellent whisky as well.”
+“No, really, I’m very pleased with you. You’re so sensible. I came here tonight to kill you, and you’ve saved <a id="page10"></a>me a lot of conscience pangs. I shall now sleep untroubled. Excellent whisky as well.”
 
 The slow deliberate chimes of Big Ben rolled out across the world and Sir Arthur counted foolishly up to eleven. They belonged to an England he understood, where Westminster represented traditional authority and Eton stood for eternal values and the Church welded together an empire, when an officer was a gentleman and *The Times* was the voice of the age. He should never have strayed into the nineteen sixties.
 
@@ -153,7 +153,7 @@ The man in the black suit drained his glass and replaced it on the silver tray. 
 
 chapter 02
 
-# <a id="page11" />2
+# <a id="page11"></a>2
 
 “Sir Arthur Smeck-Hudson, or – as his intimates called him affectionately, S.H., was a man whose life was dedicated to public service. He was a soldier and a statesman, fighting for those ideals he believed in whatever the personal cost, against communism in Spain, against fascism when the time came, and against socialism when the war was over. He will be remembered by his numerous friends and thousands of grateful constituents. . .”
 
@@ -163,7 +163,7 @@ Funeral orations are always boring, either unnecessary or untrue. John Steed lea
 
 It was a singularly uninteresting church anyway. A pre-Raphaelite Jesus set the tone of precious insensitivity by the font, the stained glass windows would have made a Pepsi Cola bottle look original and the wrought iron round the altar was imitation-Tijou, done by a nineteenth-century blacksmith after a quick visit to Hampton Court. There were too many churches in London that had been built simply to pack in the surplus masses after the industrial revolution had caused a spiritual crisis.
 
-<a id="page12" />“The Prime Minister has recorded this touching tribute. . .”
+<a id="page12"></a>“The Prime Minister has recorded this touching tribute. . .”
 
 The seven friends were appropriately philistine. They were three journalists, a stout man from the Russian Embassy, a thin man from M.I.5., and a dubious looking character with a bald head. Steed didn’t like the look of him; there was an unhealthy glow of perspiration on his white scalp. And the woman in the back pew was Miss Petrova, a heroine of the popular press since she had defected to the west twelve months ago.
 
@@ -171,7 +171,7 @@ When the hymn singing started Steed ambled out into the churchyard. The funeral 
 
 It was three weeks since the old man had said to him, “There’s a rogue politician straying from the herd, Steed. Lives near you in Westminster Mews. Keep an eye on the feller. He’s been going downhill for about a year and now he’s in real trouble.” So Steed had kept a bewildered eye on the feller.
 
-The churchyard was a silent square in the heart of London, and Steed watched a couple of typists passing a lunch hour in feeding the pigeons with their sandwiches. They were being too generous. No wonder they looked so thin, with matchstick legs protruding from those delightful mini-skirts, like birds. Their footsteps would <a id="page13" />probably leave cross marks in the snow. The steady noise of the traffic seemed a long way off.
+The churchyard was a silent square in the heart of London, and Steed watched a couple of typists passing a lunch hour in feeding the pigeons with their sandwiches. They were being too generous. No wonder they looked so thin, with matchstick legs protruding from those delightful mini-skirts, like birds. Their footsteps would <a id="page13"></a>probably leave cross marks in the snow. The steady noise of the traffic seemed a long way off.
 
 The character with the bald head came out of the church, mopping his expansive face with a massive white handkerchief. He wasn’t the friendly type, and when Steed fell into step beside him he quickened his pace.
 
@@ -191,7 +191,7 @@ Tamara Petrova passed on her way home. She looked like the sort of nurse that te
 
 Steed waited outside the churchyard in his custom-built pre-war Bentley until the rest of the mourners emerged. He was almost convinced that his job was over; you can’t keep an eye on a man who is dead; but from force of habit he decided to find out a little more of what his job had been. Steed leaned over the window and raised his hat. “Can I give you a lift?” he asked as Fletcher, the M.I.5 man strutted past.
 
-Fletcher stopped abruptly. “Good Lord. Steed! Fancy <a id="page14" />seeing you in this tank. I suppose it’s bullet proof. Ha ha.” He banged the coachwork experimentally and then climbed up into the seat. “Where’s the man who walks in front with the flag? Ha ha.”
+Fletcher stopped abruptly. “Good Lord. Steed! Fancy <a id="page14"></a>seeing you in this tank. I suppose it’s bullet proof. Ha ha.” He banged the coachwork experimentally and then climbed up into the seat. “Where’s the man who walks in front with the flag? Ha ha.”
 
 It was part of Steed’s job to be pleasant with people like Fletcher, so he drawled something about giving the chap the day off to go to his grandmother’s funeral. Fletcher brayed again. Fletcher was the kind of draft-fodder that had been put into Military Intelligence because he lacked the physique for commando training. The army still thought that non-athletic types must be bright. Of course, Steed had been in Military Intelligence during the whatsit, but that only proved that the army makes mistakes.
 
@@ -209,7 +209,7 @@ Fletcher slapped the wooden panel of the door a couple of times to show that he 
 
 “Good lord, I hope not!”
 
-Fletcher clearly had no idea what he was expected to see at the funeral, or if he did know anything he was cleverly <a id="page15" />revealing nothing. Steed listened to him for awhile, agreed that it was a gay life being a man about town and said that he had never felt the lure of a steady job. The fact that he did have gainful employment Steed didn’t like to mention; a gentleman doesn’t discuss his business. He dropped Fletcher off at King’s Cross.
+Fletcher clearly had no idea what he was expected to see at the funeral, or if he did know anything he was cleverly <a id="page15"></a>revealing nothing. Steed listened to him for awhile, agreed that it was a gay life being a man about town and said that he had never felt the lure of a steady job. The fact that he did have gainful employment Steed didn’t like to mention; a gentleman doesn’t discuss his business. He dropped Fletcher off at King’s Cross.
 
 “By the way,” said Fletcher as he closed the door, “I gather you’ve done a few jobs in this undercover lark.”
 
@@ -223,7 +223,7 @@ He wouldn’t have been so sensitive if he had known that Smeck-Hudson was merel
 
 “Good afternoon,” Steed called to the doorman. “January weather we’re having!” He waved his umbrella and strode up the stairs to the second floor. The porter said it was parky and made a gesture suspiciously like tugging his forelock; he didn’t interfere.
 
-A slivver of perspex down the side of the lock and a sharp push. Steed let himself into the flat as if he owned it. <a id="page16" />He always assumed that burglars get caught because they look like criminals. He hummed a few bars of the prelude to Lohengrin as he leaned back against the door. Now came the tedious part of searching systematically through the drawers and mattresses and suit linings. He wondered whether to turn on the radio, but that would be tempting providence and it was Woman’s Hour.
+A slivver of perspex down the side of the lock and a sharp push. Steed let himself into the flat as if he owned it. <a id="page16"></a>He always assumed that burglars get caught because they look like criminals. He hummed a few bars of the prelude to Lohengrin as he leaned back against the door. Now came the tedious part of searching systematically through the drawers and mattresses and suit linings. He wondered whether to turn on the radio, but that would be tempting providence and it was Woman’s Hour.
 
 Half an hour later he sat on the single bed and examined all his sad discoveries. Sir Arthur Smeck-Hudson had been an inveterate collector of trivia, old letters about nothing and old bills, bus tickets and holiday snapshots, the documentation of an honest life. But there was also conclusive proof that he had been broke, and that something like a hundred thousand pounds had been spent in his last year.
 
@@ -231,7 +231,7 @@ That isn’t the sort of money that you can drink away. It takes a deliberate ef
 
 It was such a dourly impersonal flat, all oak panelling and antique furniture, heavy oil paintings and thick carpet, the sort of things that money can buy. It felt like a solicitor’s office. Steed wished that there was just one etching of the Zulu War on the wall, a postcard on the bathroom door saying ‘This is It’ or a copy of *Fanny Hill* among the books. There’s more to the printed word than *The History of the English Speaking Peoples*. Even *Mein Kampf* would give balance. S.H. hadn’t gone downhill in the right direction. His cocktail cabinet contained only whisky, and that a non-proprietary brand.
 
-Steed sipped carefully at a large Scotch on the rocks. The fellow had drunk without aesthetic refinement. As he had dressed with a puritanical intent to conceal his body. <a id="page17" />And eaten to keep body and soul together. In the Smeck-Hudson kitchen Steed had found a bottle of sauce. The man was just not likeable.
+Steed sipped carefully at a large Scotch on the rocks. The fellow had drunk without aesthetic refinement. As he had dressed with a puritanical intent to conceal his body. <a id="page17"></a>And eaten to keep body and soul together. In the Smeck-Hudson kitchen Steed had found a bottle of sauce. The man was just not likeable.
 
 Tamara Petrova had not been attracted to the man, unless she was a very odd woman.
 
@@ -247,7 +247,7 @@ This threw the American cousin; he rushed over to the door and stood there as if
 
 “Don’t bother to pick up the gun,” said Steed. “Just stand up slowly and then open the door. It sounds as if somebody wants to come in.”
 
-<a id="page18" />“They’ll ask you questions as well,” growled the man.
+<a id="page18"></a>“They’ll ask you questions as well,” growled the man.
 
 “I doubt it.”
 
@@ -268,7 +268,7 @@ There was a large florid man in chauffeur’s uniform at the wheel.
 
 “He could always drop me an invitation. . .”
 
-Steed sighed fatalistically and sat beside Benson. The man drove as if he thought the car was a joke. “You ought to save up, Mr. S., and buy yourself a little Volkswagen for Christmas.” Benson had been the traditional cockney bat-man during the war, keeping the officers laughing from Cairo to Tobruk with reminiscences of the Mile End Road, and when the misunderstanding had been cleared up Benson had remained with His Nibs, still serving him with proletarian devotion. It was a sentimental tale. “Don’t look so worried, Mr. S. You’ll soon be noshing it up in <a id="page19" />those posh tearooms while I’m next door in the working man’s caff.”
+Steed sighed fatalistically and sat beside Benson. The man drove as if he thought the car was a joke. “You ought to save up, Mr. S., and buy yourself a little Volkswagen for Christmas.” Benson had been the traditional cockney bat-man during the war, keeping the officers laughing from Cairo to Tobruk with reminiscences of the Mile End Road, and when the misunderstanding had been cleared up Benson had remained with His Nibs, still serving him with proletarian devotion. It was a sentimental tale. “Don’t look so worried, Mr. S. You’ll soon be noshing it up in <a id="page19"></a>those posh tearooms while I’m next door in the working man’s caff.”
 
 “Hard luck!”
 
@@ -294,7 +294,7 @@ Steed sipped it carefully and then nodded. “I believe they offer a dividend as
 
 “I won’t, sir.” He beamed charmingly and ordered a glass of lemon tea. “China, of course.”
 
-The retired major-general glowered unhappily. “I <a id="page20" />suppose that funeral put you off your appetite, eh? Depressing things, funerals. Still, as long as you’ve got to the bottom of this business. . .”
+The retired major-general glowered unhappily. “I <a id="page20"></a>suppose that funeral put you off your appetite, eh? Depressing things, funerals. Still, as long as you’ve got to the bottom of this business. . .”
 
 Steed had to admit that he was nowhere near the bottom. “I’m not even sure that Smeck-Hudson had been passing information to the Russians. He was compromised, of course, but he may have committed suicide rather than betray his country. He seems to have been that sort of man.”
 
@@ -310,7 +310,7 @@ Steed lit a small imported panatella and puffed at it for several seconds. “Yo
 
 “I don’t think he passed on any information,” said Steed. “I was passing the time of day with Fletcher after the funeral—.”
 
-“I know, M.I.5 have declared themselves satisfied. No further action to be taken. I know.” The old man smiled rather chillingly and took a newspaper from his briefcase. <a id="page21" />He was no longer an old buffer playing a game. “Have you seen this?”
+“I know, M.I.5 have declared themselves satisfied. No further action to be taken. I know.” The old man smiled rather chillingly and took a newspaper from his briefcase. <a id="page21"></a>He was no longer an old buffer playing a game. “Have you seen this?”
 
 “No, it looks like *Pravda* and my Russian is shaky—”
 
@@ -334,7 +334,7 @@ His Nibs beamed encouragingly. “Nothing at all. Although the Petrova woman is 
 
 “They don’t pick on just anybody—”
 
-“They seem to be mainly interested in propaganda value rather than state secrets. That information about the R.S.G.s for instance isn’t nearly as important as the fact that they got it from an ex-Home Secretary. The Russians <a id="page22" />love a lord or an M.P. So you’ll have to be transparently corruptible, and we’ll need to arrange your future.”
+“They seem to be mainly interested in propaganda value rather than state secrets. That information about the R.S.G.s for instance isn’t nearly as important as the fact that they got it from an ex-Home Secretary. The Russians <a id="page22"></a>love a lord or an M.P. So you’ll have to be transparently corruptible, and we’ll need to arrange your future.”
 
 Steed smiled. “I knew my record would be noticed sooner or later. Lord Steed, eh? My mother would be very proud.”
 
@@ -354,7 +354,7 @@ The will to power had never been very strong in Steed, and his respect for polit
 
 chapter_03
 
-# <a id="page23" />3
+# <a id="page23"></a>3
 
 “What do you think about hanging, Mr. Steed?”
 
@@ -368,7 +368,7 @@ Steed had smiled blandly and admitted that it can lead to difficulties. “I kno
 
 An intense schoolmistress had found that a fascinating analogy. “And what do you think about teenagers?”
 
-“When you reach my age, madam, you only envy them.” This had gone down rather well because the old thing was past middle age. Steed had dealt with roads, education (”I didn’t enjoy it myself but I suppose childhood isn’t all innocent fun”), housing and the war against crime. And the committee had gradually responded to him, deceived by the casual air of authority into thinking that he would <a id="page24" />cut a fine figure in the House of Commons and so reflect credit on them. “I find the suppressed hysteria of ordinary citizens far more alarming than most of the problems they get hysterical about,” Steed sighed.
+“When you reach my age, madam, you only envy them.” This had gone down rather well because the old thing was past middle age. Steed had dealt with roads, education (”I didn’t enjoy it myself but I suppose childhood isn’t all innocent fun”), housing and the war against crime. And the committee had gradually responded to him, deceived by the casual air of authority into thinking that he would <a id="page24"></a>cut a fine figure in the House of Commons and so reflect credit on them. “I find the suppressed hysteria of ordinary citizens far more alarming than most of the problems they get hysterical about,” Steed sighed.
 
 The only difficult one was an unsuccessful barrister who obviously had his own ambitions for a career in Westminster. He had carefully placed his wristwatch on the table and asked Steed to make a fifteen minute speech outlining his ideas to reassure those hysterical floating voters. That had appeared to be the standard procedure.
 
@@ -384,7 +384,7 @@ The only difficult one was an unsuccessful barrister who obviously had his own a
 
 “But what about politics?” the barrister had asked.
 
-“They wouldn’t be very important, would they?” Steed had given them all a radiant smile, returned his watch to his pocket, picked up his curly rimmed bowler and saluted with his umbrella. “Shall I wait outside while you deliberate?” At the door he had turned back. “Oh by the way,” <a id="page25" />he had added as an afterthought, “my only real disadvantage is that I’m not awfully good with babies. But I’m charming with their mothers.”
+“They wouldn’t be very important, would they?” Steed had given them all a radiant smile, returned his watch to his pocket, picked up his curly rimmed bowler and saluted with his umbrella. “Shall I wait outside while you deliberate?” At the door he had turned back. “Oh by the way,” <a id="page25"></a>he had added as an afterthought, “my only real disadvantage is that I’m not awfully good with babies. But I’m charming with their mothers.”
 
 The occasion had ended in great triumph. It transpired that the barrister was disliked by the rest of the committee and they felt that he had been put down. And afterwards in the pub across the road Steed had impressed them all with his political awareness by telling them about Lloyd George and the occasions between the wars when the great man had stayed with his father for weekends. They hadn’t minded that L.G. was a Liberal.
 
@@ -394,7 +394,7 @@ He hailed a taxi and gave the driver an address in Pimlico.
 
 It was half past twelve at night, but Steed was following in the path of a man who had burnt the candle through till morning – like a child, he reflected, afraid of the dark. The continuous round of clubs and pubs that Steed had been following these last few days had kept him out of bed until five every morning, and a few hours in Brawhill was no excuse for an early night.
 
-The Mississippi was the shadiest gambling joint of the whole lot, where the most unpleasant people played for the highest stakes. But it was luxurious, to encourage lavishness. It was a boat on the Thames done out like an American river boat; the steam engine didn’t work and the magnificent paddle-wheels never turned, but the <a id="page26" />ornamentation was genuine and the staterooms (named after American states) were quite authentic. The only gesture to current fashion was the anachronism of the staff’s costume – they were dressed as cowboys and cowgirls. But the gamblers didn’t mind.
+The Mississippi was the shadiest gambling joint of the whole lot, where the most unpleasant people played for the highest stakes. But it was luxurious, to encourage lavishness. It was a boat on the Thames done out like an American river boat; the steam engine didn’t work and the magnificent paddle-wheels never turned, but the <a id="page26"></a>ornamentation was genuine and the staterooms (named after American states) were quite authentic. The only gesture to current fashion was the anachronism of the staff’s costume – they were dressed as cowboys and cowgirls. But the gamblers didn’t mind.
 
 Steed sighed as he prepared to leave the taxi. He prided himself on knowing spirits, holding his liquor and being a gentleman at all times. But the course of duty overrides even the ten commandments. Steed staggered from the cab, laughed inanely and slurred his speech as he told the driver to keep the change. Then he lurched up the gangplank and waved Smeck-Hudson’s membership card at a man who looked like Lee Marvin.
 
@@ -406,7 +406,7 @@ Steed had another argument with the cloak room girl, who wanted to take his umbr
 
 He kept his umbrella and went down into the main saloon. There was something delectable about so many girls in tight riding trousers, studded belts and wearing spurs. Unless supposing all gamblers weren’t masochists? Steed glanced at the roulette wheel and then made a detour of the room, examining the customers and fixing the geography of the place in his mind. It was his second visit and he had to get down to work.
 
-<a id="page27" />There were ten people sitting absorbed at the roulette table, listening to the pigeon French of the croupier and pushing their chips in silence onto the squares, watching the wheel hypnotically, and the cigarette smoke proved they were breathing. The same scene exactly as Monte Carlo or Las Vegas or Hong Kong, the same people. Overweight men with fleshy hands perspiring under the brilliant lights, the skeletons of listless women with death-mask faces, and the young men losing money to prove their manhood. The customarily dubious-looking officials looked even more like outlaws in their wild west drag.
+<a id="page27"></a>There were ten people sitting absorbed at the roulette table, listening to the pigeon French of the croupier and pushing their chips in silence onto the squares, watching the wheel hypnotically, and the cigarette smoke proved they were breathing. The same scene exactly as Monte Carlo or Las Vegas or Hong Kong, the same people. Overweight men with fleshy hands perspiring under the brilliant lights, the skeletons of listless women with death-mask faces, and the young men losing money to prove their manhood. The customarily dubious-looking officials looked even more like outlaws in their wild west drag.
 
 “I don’t see Mike O’Hara tonight,” Steed said to one of them.
 
@@ -430,7 +430,7 @@ The croupier was a girl in her mid-twenties with auburn hair; she knew her job, 
 
 “No, drinking, actually.”
 
-“You could do with a turn on deck to sober up, buddy <a id="page28" />boy,” said a drawling voice behind him. “Help me up with him, Schlesinger.”
+“You could do with a turn on deck to sober up, buddy <a id="page28"></a>boy,” said a drawling voice behind him. “Help me up with him, Schlesinger.”
 
 Steed was aided unobtrusively but quickly up the stairs and out of the saloon, with a pantomime gunman hustling him on each side. There was nothing obvious that he could object to, except for the cold weather blasting along the river. It wasn’t the sort of occasion to admire the lights in the distance from Battersea Power Station and the rest of the deck seemed to be deserted. Steed allowed himself to be taken down to the lower deck, and there they waited while a sinisterly large shadow loomed towards them behind the glow of a cigar.
 
@@ -446,7 +446,7 @@ Steed hiccupped gently. “I’d say you were a very nervous man. Do you take th
 
 “Mainly, it seems, for the customers.”
 
-<a id="page29" />The American stared at him for a long half minute. “Why did you ask after Mike O’Hara?”
+<a id="page29"></a>The American stared at him for a long half minute. “Why did you ask after Mike O’Hara?”
 
 Steed laughed inebriately and sat on a safety belt that had S.S. Mississippi painted in illuminated lettering round it. “It’s funny you should ask me that. He was an American as well – like you, a jolly suspicious sort of fellow. Do you know, I last met him at poor dead Bongo Hudson’s nest, and he behaved in the most extraordinary way. Flourished a gun and all that. Fancy a sniff of brandy?” Steed unscrewed the handle of his umbrella and offered them a drink, but they refused. “Well,” he continued refreshed, “your friend Mike was so noisy that the neighbours called the police. I mean, they’re a very select class of people in Westminster. You can’t behave as you would in Chicago, you know.”
 
@@ -466,7 +466,7 @@ The fat man turned silently and walked back into the darkness. He walked gracefu
 
 chapter_04
 
-# <a id="page30" />4
+# <a id="page30"></a>4
 
 “Mrs. Peel,” he said as he opened the door, “we’re needed.”
 
@@ -476,7 +476,7 @@ chapter_04
 
 Emma smiled graciously and gave him her black fur coat. It was a complete justification of winter. Underneath she was wearing a purple wool boucle jacket and dress that fitted elegantly over the slim curves of her body. The white boots made the cold weather seem desirable as well. But the elaborately feminine aura was dispelled as she sniffed delightedly and said, “Whatever you’re cooking, Steed, it smells marvellous! I’ve decided I’m hungry.”
 
-She threw herself onto the sofa, tossed her boots into a corner and curled her feet up under her like an expensive, auburn haired panther. Steed sighed as he poured two aperitifs. It was fortunate that the one real ethic of their profession was never to fall in love. But perhaps when they were both very old, and living in retirement, he might rise up from his wheelchair and leap on Emma. She was twenty-eight now, a widow whose husband had been killed when the jet he was testing had disintegrated, and <a id="page31" />she lived in modest luxury on the fortune that her father had left her. Emma Peel’s only indulgence was a taste for danger, and Steed sometimes suspected that that was only because she thought he wasn’t capable of looking after himself.
+She threw herself onto the sofa, tossed her boots into a corner and curled her feet up under her like an expensive, auburn haired panther. Steed sighed as he poured two aperitifs. It was fortunate that the one real ethic of their profession was never to fall in love. But perhaps when they were both very old, and living in retirement, he might rise up from his wheelchair and leap on Emma. She was twenty-eight now, a widow whose husband had been killed when the jet he was testing had disintegrated, and <a id="page31"></a>she lived in modest luxury on the fortune that her father had left her. Emma Peel’s only indulgence was a taste for danger, and Steed sometimes suspected that that was only because she thought he wasn’t capable of looking after himself.
 
 “I’m going to become an M.P.” he murmured casually.
 
@@ -504,7 +504,7 @@ Even while he was adding a little more white wine to the lemon sauce and using i
 
 “No. In my home a woman’s place is *not* in the kitchen. Wait in the living room for the experience of a gourmet’s lifetime. You wouldn’t know how to carry on this capon with lemons.”
 
-Emma returned obediently, taking the *Good Huswives Handmaid* with her. It was published in 1597 and Steed <a id="page32" />was sentimentally using the recipe to remind himself of his Elizabethan cottage in Wiltshire as he hadn’t seen it since before Christmas. And it succeeded; by the time they began the meal Steed’s good humour was restored and Emma was suitably admiring again.
+Emma returned obediently, taking the *Good Huswives Handmaid* with her. It was published in 1597 and Steed <a id="page32"></a>was sentimentally using the recipe to remind himself of his Elizabethan cottage in Wiltshire as he hadn’t seen it since before Christmas. And it succeeded; by the time they began the meal Steed’s good humour was restored and Emma was suitably admiring again.
 
 “I’m replacing Smeck-Hudson,” he explained, “so that the people who killed him can have a go at killing me.” He sketched in the details of the last few days.
 
@@ -522,7 +522,7 @@ Emma smiled ironically. “You don’t think he’ll cut off my hands?”
 
 “You don’t suppose I’ll look as if I’m selling petrol?”
 
-Steed laughed delightedly. “That’s exactly what I said! They were very amused.” He got up from the table and gestured Emma to the Regency chair by the fire. It was time to relax after the serious business of eating. “Brandy? Panatella? I’d look after Krystal myself, but I’ve been <a id="page33" />blundering about these last few days expressly to draw attention to myself. You’ll have to be the one who slips quietly into their lives from abroad. They must never suspect that you’re planted.”
+Steed laughed delightedly. “That’s exactly what I said! They were very amused.” He got up from the table and gestured Emma to the Regency chair by the fire. It was time to relax after the serious business of eating. “Brandy? Panatella? I’d look after Krystal myself, but I’ve been <a id="page33"></a>blundering about these last few days expressly to draw attention to myself. You’ll have to be the one who slips quietly into their lives from abroad. They must never suspect that you’re planted.”
 
 A patient lift of the eyebrow. “What’s this about abroad?”
 
@@ -537,7 +537,7 @@ The whole street was derelict. A few of the houses at one end had been razed to 
 
 Half-way along the street Steed paused, and then went into the shell of a house. He wondered how people managed to carry baths and car wreckage into these gardens. He wondered why the smell of derelict humanity was always like an untended lavatory, as if the sewer were the symbol of society.
 
-Steed tried to close the shattered front door, and gave up when he realised that he was disturbing a creature on the floor of the hallway. An aged or young ruin of a man, unshaven, muttering to himself, with bright insane eyes that forced you to recognise how far a man can be pushed into <a id="page34" />other worlds. Steed held his breath and went on up the stairs.
+Steed tried to close the shattered front door, and gave up when he realised that he was disturbing a creature on the floor of the hallway. An aged or young ruin of a man, unshaven, muttering to himself, with bright insane eyes that forced you to recognise how far a man can be pushed into <a id="page34"></a>other worlds. Steed held his breath and went on up the stairs.
 
 There were another half dozen of these meths men before he reached the top floor. But they ignored him, oblivious to anything but their constant search for crude spirit; they didn’t even talk to each other. They would only be touched now by death.
 
@@ -561,7 +561,7 @@ Steed nodded, put the list in his pocket and passed appropriate remarks about th
 
 “Oh well, look after yourself.”
 
-<a id="page35" />Thorburn snorted ungraciously; his work was getting him down. “Incidentally, I found out who the croupier is. French girl called Annette Lantier, and her visa expires next week.”
+<a id="page35"></a>Thorburn snorted ungraciously; his work was getting him down. “Incidentally, I found out who the croupier is. French girl called Annette Lantier, and her visa expires next week.”
 
 “Clever old chap. Make sure it isn’t renewed, won’t you? Just in case I forget to mention it. Well, good night.”
 
@@ -573,7 +573,7 @@ Steed returned into the fresh air feeling somewhat depressed. He glanced bleakly
 
 The laughter and music from the Mississippi sounded discordant. Steed walked further along the embankment and waited, gazing into the Thames. He liked the Thames. Lechlade, Windsor, the Festival Hall and the old fishing village of Leigh; the river passed through a comforting span of English life. He liked the way the light dispersed in the water, shimmering in the icy black currents. What a shame it didn’t freeze over any more, for the public roasting of an ox and supper on skates. Although that would be a disaster to shipping and ruin Britain’s balance of payments.
 
-Steed lit a panatella and watched a bad tempered couple emerge from the gambling boat. They had seemingly lost when the woman had been on a winning streak, and only <a id="page36" />Curt Krystal was laughing. Someone had fallen, the man said, and changed the whole course of their fate. “They should have picked him up and thrown him overboard!”
+Steed lit a panatella and watched a bad tempered couple emerge from the gambling boat. They had seemingly lost when the woman had been on a winning streak, and only <a id="page36"></a>Curt Krystal was laughing. Someone had fallen, the man said, and changed the whole course of their fate. “They should have picked him up and thrown him overboard!”
 
 A church clock nearby struck eleven, and while it was striking Big Ben began and a few seconds later another joined in, clocks from all directions in a symphony of electronic music, and the roar of motor cars, the occasional hoot of a horn made it unmistakeably Stockhausen’s idea of London. Steed realised with surprise how noisy the evening was.
 
@@ -585,7 +585,7 @@ Steed had to leap aside suddenly to avoid a wild Morris Oxford that shot round f
 
 “Murderer!” Tamara Petrova shouted after the receding car. “Stop! You’ve killed him!”
 
-But the car didn’t stop, and the argument on the pavement reached a rapid pitch of hysteria, as if any activity <a id="page37" />was better than just watching the man in the gutter bleed to death. There was nothing that Steed could add to the situation, so he drove off as soon as the police arrived.
+But the car didn’t stop, and the argument on the pavement reached a rapid pitch of hysteria, as if any activity <a id="page37"></a>was better than just watching the man in the gutter bleed to death. There was nothing that Steed could add to the situation, so he drove off as soon as the police arrived.
 
 .space
 Emma Peel read the news of Cyril Maxton’s death in the airmail edition of the *Daily Telegraph* next morning. He was a minor official in the Home Office, aged 47, a bachelor, and worth a paragraph as a news item. Emma carried on nibbling her croissant while she concentrated on the serious problem of what to wear for the Mediterranean winter. She had hoped it would be warm enough to skip the first morning’s classes and go for a swim, but even Monte Carlo is less exotic in the winter than a summer’s day. She decided that duty must prevail.
@@ -598,7 +598,7 @@ Well, it was nice to know that her top status was acknowledged. She selected a b
 
 chapter_05
 
-# <a id="page38" />5
+# <a id="page38"></a>5
 
 Steed paused half-way up the front path and picked a winter rose for his buttonhole. Nothing like a flower to impress the opposite sex. Then he twirled his umbrella in a complex action that ended by his prodding the doorbell. He was calling to pay respects to a strange lady for the first time in twenty odd years. It was positively rejuvenating. He stepped back and viewed the rambling Victorian house with approval; he liked those interesting corners, weird towers and sudden jutting walls.
 
@@ -614,7 +614,7 @@ The lace curtains moved in the front bay window. But nobody answered the door. A
 
 Tamara was baffled. “To leave what?”
 
-“My card. You know, it’s an old English custom. This <a id="page39" />is my card.” He produced a visiting card like a conjuror and flipped it triumphantly into her palm. “That establishes our friendship, you see. It’s symbolic.”
+“My card. You know, it’s an old English custom. This <a id="page39"></a>is my card.” He produced a visiting card like a conjuror and flipped it triumphantly into her palm. “That establishes our friendship, you see. It’s symbolic.”
 
 “Of what?” Tamara scrutinised the card, glanced at Steed and then looked back to the card. “It doesn’t say what you do.”
 
@@ -636,7 +636,7 @@ Madame Petrova smiled. “Come in and have a brandy.”
 
 For a hideous moment Steed thought she was being frisky. “Oh, in the House of Commons, that’s all. I’ve been adopted as parliamentary candidate for Brawhill “
 
-“I see.” With superb literal-mindedness Tamara handed <a id="page40" />him a brandy and stood there to watch him drink it. It didn’t seem as if he was intended to stay for long.
+“I see.” With superb literal-mindedness Tamara handed <a id="page40"></a>him a brandy and stood there to watch him drink it. It didn’t seem as if he was intended to stay for long.
 
 “Cheers. Yes, it was very sad about S.H. He must have been pushed pretty hard to kill himself like that. And a nasty shock for you, eh?”
 
@@ -650,7 +650,7 @@ For a hideous moment Steed thought she was being frisky. “Oh, in the House of 
 
 “Yes, that occurred to me.” Steed relaxed on the chaise longue. “Is that vague whirr I hear the grind of a generator? But I mustn’t ask too many questions. My apologies. It’s just that one forgets that a beautiful woman is also a research scientist. Do you have much chance to keep up to date in this country?”
 
-“I keep my hand in. You must meet my assistants.” Tamara smiled frostily, and pressed the service button by <a id="page41" />the mantelpiece. “So many people take an interest in me that I need what you might call protection.”
+“I keep my hand in. You must meet my assistants.” Tamara smiled frostily, and pressed the service button by <a id="page41"></a>the mantelpiece. “So many people take an interest in me that I need what you might call protection.”
 
 The door opened and Tamara’s three assistants came in. They were women. Steed rose to his feet and bowed to the three Chinese girls in their white silk judo-gi outfits. They bowed back, but they didn’t say anything. Neither did they smile. Steed declared himself enchanted and wondered how many ghastly weapons they could conceal in those loose-fitting robes. He decided not to find out. Mrs. Peel could no doubt deal with them if it came to the point. A gentleman never fights with women.
 
@@ -672,7 +672,7 @@ Steed was about to make the usual remarks about freedom and individual liberty, 
 
 “Mr. Steed, I don’t understand what you are talking about, and I’d like to know what you’ve come here for. I was warned about you, and I know that you aren’t an idiot. I should like you to tell me what you want.”
 
-<a id="page42" />“I see that I can’t fool you,” said Steed. “I’m not surprised the Russians were sorry to lose you.” He smiled diffidently, and helped himself to another brandy. “I suppose I’m worried about taking over from Smeck-Hudson in the House. In some respects I’d rather not step into his shoes, you see. I’m a coward. So I’ve spent a couple of evenings reassuring myself about him, in case I was heading for an early death.”
+<a id="page42"></a>“I see that I can’t fool you,” said Steed. “I’m not surprised the Russians were sorry to lose you.” He smiled diffidently, and helped himself to another brandy. “I suppose I’m worried about taking over from Smeck-Hudson in the House. In some respects I’d rather not step into his shoes, you see. I’m a coward. So I’ve spent a couple of evenings reassuring myself about him, in case I was heading for an early death.”
 
 Tamara was watching him even more suspiciously, and her fair skin darkened slightly with emotion. She was stroking the hair of one of the Chinese girls, idly, as if she were a kitten. “As we’ve already discussed, Mr. Steed, why be suspicious of me?”
 
@@ -684,7 +684,7 @@ Tamara was watching him even more suspiciously, and her fair skin darkened sligh
 
 “And you suppose—?”
 
-“Yes, I think I know how it was done.” Steed beamed proudly and offered his feminine audience a panatella <a id="page43" />while they were enjoying the exposition. To his surprise Tamara accepted one. She was a woman after Tallulah Bankhead’s heart. “I think they used lysergic acid to break him during that fortnight. It’s an old trick that the Germans used during the war, although you ladies will be too young to remember. It’s a drug that reduces a person to helpless addiction and drives him mad when it’s withheld. Not really a nice thing to do to a friend.”
+“Yes, I think I know how it was done.” Steed beamed proudly and offered his feminine audience a panatella <a id="page43"></a>while they were enjoying the exposition. To his surprise Tamara accepted one. She was a woman after Tallulah Bankhead’s heart. “I think they used lysergic acid to break him during that fortnight. It’s an old trick that the Germans used during the war, although you ladies will be too young to remember. It’s a drug that reduces a person to helpless addiction and drives him mad when it’s withheld. Not really a nice thing to do to a friend.”
 
 Tamara was icily indifferent. “Does this concern me?”
 
@@ -696,7 +696,7 @@ Steed retrieved his umbrella and bowler from the hall, gave the girls a cheery g
 
 chapter_06
 
-# <a id="page44" />6
+# <a id="page44"></a>6
 
 When the man tried to kill him Steed was at home reading an improving book. He had thought of going back to search Tamara’s house, because something was clearly wrong there. But his sense of duty had triumphed. He hadn’t fancied meeting three Chinese women in mortal combat and staying at home had seemed a safer proposition. Westminster Mews was normally such a civilised place.
 
@@ -704,7 +704,7 @@ Steed put Bach’s Brandenburg Concerto on the stereo record player and situated
 
 “Planning, that’s what it’s all about,” Steed’s agent had assured him. “Whenever a problem is insoluble then you talk about planning and everybody is happy. You know what the English middle-class vote is like. They all want two cars and they want a green and pleasant land. They want *other* people prevented from having cars, but they can’t afford to upset General Motors. So gen yourself up on planning, boy.”
 
-The agent was a seedy man called Wilson with seven successes in the House so far. He had assured Steed that a candidate only needs to gen himself up on one subject. <a id="page45" />“That will impress them with your grasp, old boy, so they won’t notice you’re waffling about defence and hospitals.”
+The agent was a seedy man called Wilson with seven successes in the House so far. He had assured Steed that a candidate only needs to gen himself up on one subject. <a id="page45"></a>“That will impress them with your grasp, old boy, so they won’t notice you’re waffling about defence and hospitals.”
 
 “What,” Steed had asked in distaste, “are your politics?”
 
@@ -714,7 +714,7 @@ Steed was sipping his second brandy; the fourth concerto was resolving itself ma
 
 Then the grandfather clock at the top of the stairs began striking, and went on striking. Somebody had found his way into the garage below the flat. Steed sighed and went out onto the landing. He had so few pleasant evenings at home. He flicked off the alarm and waited for the intruder to come up the back stairs. But every job, he supposed, has its disadvantages.
 
-A slight creak announced the man’s arrival on the other side of the door. He was turning the handle, slowly, with the infinite stealth of a man without accomplices. Then gradually the door opened. Steed concealed himself behind the grandfather clock just in case the safety system didn’t work. Bach was reaching one of his perfect conclusions, in a timeless rebuke to these lapses into human savagery. Then the intruder pushed the door half-way open and the four feet square of floor gave way beneath him. He <a id="page46" />hung onto the handle as he fell and the gun in his other hand fired off into nowhere. Then he landed ten feet below in the tiny room that had once been a kiln when Westminster Mews had been stables.
+A slight creak announced the man’s arrival on the other side of the door. He was turning the handle, slowly, with the infinite stealth of a man without accomplices. Then gradually the door opened. Steed concealed himself behind the grandfather clock just in case the safety system didn’t work. Bach was reaching one of his perfect conclusions, in a timeless rebuke to these lapses into human savagery. Then the intruder pushed the door half-way open and the four feet square of floor gave way beneath him. He <a id="page46"></a>hung onto the handle as he fell and the gun in his other hand fired off into nowhere. Then he landed ten feet below in the tiny room that had once been a kiln when Westminster Mews had been stables.
 
 Steed went back to finish his brandy and hear the final notes of the concerto. The prisoner would be quite safe in the kiln until Steed felt like releasing him.
 
@@ -729,7 +729,7 @@ The man was a dishevelled Sicilian who would pass for a peasant in any company. 
 
 “My cousin owns the Mississippi Club in London,” Don Mario explained tersely. “He needs a croupier and you have been recommended to me.”
 
-<a id="page47" />Emma smiled, but it didn’t charm Don Mario.
+<a id="page47"></a>Emma smiled, but it didn’t charm Don Mario.
 
 “You have your certificate from L’Ecole?”
 
@@ -748,7 +748,7 @@ Don Mario spat the end of his cigar in the general direction of the ash tray. �
 “I will send you to my cousin,” said Don Mario, “but if he discovers you have fake credentials he will be very angry. You will be washed up by the tide one morning, and that would be painful.” He heaved himself to his feet and waddled round to the door. “So you will report some things to me, and then I won’t let him know. Good evening, Mrs Peel.”
 
 .space
-Steed finished his lunch and then went down the back stairs to the garage. The intruder had been in the kiln for fifteen hours and it was time to find out what there was to <a id="page48" />find out. The fellow had been well behaved; only one spell of shouting at around breakfast.
+Steed finished his lunch and then went down the back stairs to the garage. The intruder had been in the kiln for fifteen hours and it was time to find out what there was to <a id="page48"></a>find out. The fellow had been well behaved; only one spell of shouting at around breakfast.
 
 “Come out of there,” Steed instructed as he opened the small brick door.
 
@@ -770,7 +770,7 @@ From his pockets Steed discovered that the man was called Alf Knight and he live
 
 “We’ll dispense with your apologies,” said Steed. “Just tell me why you came here.”
 
-<a id="page49" />“I didn’t want to kill you, guv. I don’t even know who you are. But I was in a jam, you see, and they said. . .”
+<a id="page49"></a>“I didn’t want to kill you, guv. I don’t even know who you are. But I was in a jam, you see, and they said. . .”
 
 “They?”
 
@@ -794,7 +794,7 @@ Steed took the poor fool upstairs, gave him a few crusts of bread and a cup of c
 
 chapter_07
 
-# <a id="page50" />7
+# <a id="page50"></a>7
 
 “I thought you didn’t like places like this,” Emma said with a superior smile.
 
@@ -808,7 +808,7 @@ The tension between them had flared briefly when they met at the airport. Emma w
 
 “Ah, delighted. Mrs. Peel.” The white coated doctor looked up from the tiny operating table. He winked at them both in turn and twitched his right shoulder. “I won’t be a moment with this subject.”
 
-<a id="page51" />Steed had never felt sympathy for rats before, but the hundreds of sad, button eyes staring at him seemed to ask it. He murmured something about sacrifices on the altar of a new religion, and Dr. James glared at him.
+<a id="page51"></a>Steed had never felt sympathy for rats before, but the hundreds of sad, button eyes staring at him seemed to ask it. He murmured something about sacrifices on the altar of a new religion, and Dr. James glared at him.
 
 “We do have a licence from the Ministry, Mr. Steed.”
 
@@ -824,7 +824,7 @@ Once the new rat had been wired up he was placed in a glass case and put through
 
 “Don’t be reactionary,” Emma said briskly. “I’ve seen plenty of catatonics in mental institutions. Brilliant people who’ve suddenly cracked up. And nothing could be done for them!”
 
-“I thought people like that were electrocuted,” said Steed. “Although in pre-history one American tribe bashed their psychopaths on the foreheads with a pointed <a id="page52" />rock. Those who survived weren’t cured but they were more socially amenable. It was a way of keeping down trouble-makers.” Steed smiled proudly at his erudition, but he noticed a dangerous flush coming into Emma’s cheeks. “They call it a pre-frontal lobotomy,” he continued hastily.
+“I thought people like that were electrocuted,” said Steed. “Although in pre-history one American tribe bashed their psychopaths on the foreheads with a pointed <a id="page52"></a>rock. Those who survived weren’t cured but they were more socially amenable. It was a way of keeping down trouble-makers.” Steed smiled proudly at his erudition, but he noticed a dangerous flush coming into Emma’s cheeks. “They call it a pre-frontal lobotomy,” he continued hastily.
 
 “Quite. You make it sound like a nature cure.”
 
@@ -840,7 +840,7 @@ Steed had last seen rats like those, controlled by electrodes and learning such 
 
 Steed had assured the man that they would be in real trouble if they were caught, and that was some consolation. Thorburn had reported that Tamara was at the Mississippi, but the Chinese girls were likely to be at home. “And by the way, don’t call me a cop. I’m sensitive about things like that.”
 
-Alf had quietened down when they reached the house <a id="page53" />and he became absorbed in his professional task. He took three minutes to open the kitchen window, then he clambered in and opened the back door to Steed.
+Alf had quietened down when they reached the house <a id="page53"></a>and he became absorbed in his professional task. He took three minutes to open the kitchen window, then he clambered in and opened the back door to Steed.
 
 “It’s all fitted out with burglar alarms,” he whispered, “but nothing like your place. We just have to be quiet.”
 
@@ -856,7 +856,7 @@ The concealed door swung open and a blaze of light switched on. Steed waited for
 
 “Gor Christ,” said Alf, “a bleedin’ zoo. Don’t they smell?”
 
-The cages filled with rats, the operating table, the instrument panels and the wires. It was a fully equipped <a id="page54" />laboratory, if anything more up to date than the London University research establishment, and the equipment was Russian. It was a tribute to the universality of knowledge that the experiments were much the same, with the extra touch that one of the subjects was a man.
+The cages filled with rats, the operating table, the instrument panels and the wires. It was a fully equipped <a id="page54"></a>laboratory, if anything more up to date than the London University research establishment, and the equipment was Russian. It was a tribute to the universality of knowledge that the experiments were much the same, with the extra touch that one of the subjects was a man.
 
 The man was in a torpor, and he only mumbled when Steed tried to shake him into a response. His bed was a pile of straw in the corner of the room, and he was obviously so far from normal life that he wasn’t even tied up. He was unshaven, unwashed, and waiting for death.
 
@@ -872,7 +872,7 @@ The three Chinese bodyguards were ranged in front of the door, and one of them h
 
 “Isn’t this rather taking advantage of a gentleman?” Steed asked amiably. “I mean, what does a chap do when he’s faced with three girls in those pyjama things?” He had a rough idea, and he backed away to the side of the room. Alf groaned and sat up with a great effort. “You can’t get away with this, you know, not for long.”
 
-It was true. Tamara’s efforts at espionage were so crude <a id="page55" />that Steed was seriously worried. There was obviously a lot more involved than a few secrets from a few top civil servants. After all, the woman was even thinking of writing her memoirs, and where would she be by that time? In Holloway, or back in Russia, perhaps.
+It was true. Tamara’s efforts at espionage were so crude <a id="page55"></a>that Steed was seriously worried. There was obviously a lot more involved than a few secrets from a few top civil servants. After all, the woman was even thinking of writing her memoirs, and where would she be by that time? In Holloway, or back in Russia, perhaps.
 
 One of the Chinese girls twisted Alf’s arm up behind his head and sprang him to his feet with another scream. The other was smiling as she followed Steed round the edge of the cages.
 
@@ -890,7 +890,7 @@ Alf mumbled that he was.
 
 “All right, pick up that man and follow me!”
 
-They ran to the foot of the cellar stairs where Steed retrieved his umbrella. He tripped up the first girl with the handle of his brolly, pushed the three of them together and back down the stairs. While they squirmed about on <a id="page56" />the floor with several rats, Steed led the way to the ground floor.
+They ran to the foot of the cellar stairs where Steed retrieved his umbrella. He tripped up the first girl with the handle of his brolly, pushed the three of them together and back down the stairs. While they squirmed about on <a id="page56"></a>the floor with several rats, Steed led the way to the ground floor.
 
 “Come on, man, he can’t weigh more than seven stone!”
 
@@ -909,7 +909,7 @@ Steed was becoming haunted by men in white coats and the surgical spirit smell o
 
 “What have they done to this man?”
 
-“They’ve given him a drug known as sodium amytol, which is useful when you’re dealing with paranoid <a id="page57" />schizophrenia. We have to break down the defence mechanisms, you see, and avoid all the normal thought processes and attitudes that have been built up over many years. The easiest way to do this is either to obliterate them, which is done by a sizeable electric shock, or to take the patient back to babyhood and then let him, as it were, grow up again mentally. Quite often a patient develops more naturally the second time, and mental quirks that were produced by a specific social environment don’t recur.”
+“They’ve given him a drug known as sodium amytol, which is useful when you’re dealing with paranoid <a id="page57"></a>schizophrenia. We have to break down the defence mechanisms, you see, and avoid all the normal thought processes and attitudes that have been built up over many years. The easiest way to do this is either to obliterate them, which is done by a sizeable electric shock, or to take the patient back to babyhood and then let him, as it were, grow up again mentally. Quite often a patient develops more naturally the second time, and mental quirks that were produced by a specific social environment don’t recur.”
 
 “So what,” Steed asked, looking at the man on the bed, “has gone wrong?”
 
@@ -929,7 +929,7 @@ The doctor bit his lip. “I wonder if you’re right.”
 
 He seemed a little pained at Steed’s unsympathetic attitude to medicine. But he summoned two burly male nurses and told them to take the patient into radiography.
 
-Steed followed, muttering to himself about the medical research they did at Auschwitz, and the almost healthy attitude of the past when people had simply <a id="page58" />laughed at lunatics. He chain-smoked four panatellas while they fiddled with wires, currents and strength-impulses. The patient screamed, twitched, fell unconscious, became hysterical, reacted in various ways that demonstrated the range of human behaviour and probably enlarged the frontiers of human knowledge.
+Steed followed, muttering to himself about the medical research they did at Auschwitz, and the almost healthy attitude of the past when people had simply <a id="page58"></a>laughed at lunatics. He chain-smoked four panatellas while they fiddled with wires, currents and strength-impulses. The patient screamed, twitched, fell unconscious, became hysterical, reacted in various ways that demonstrated the range of human behaviour and probably enlarged the frontiers of human knowledge.
 
 After half an hour the man told them that his name was Hank Robinson. Success. He turned out to be an American. But during the half hour or so that the institution could afford to keep this equipment running he was far more concerned with his own problems. He kept asking questions, such as where he was and what had happened, what were they going to do with him?
 
@@ -941,7 +941,7 @@ Steed carried on talking to him, quietly, reasonably, trying not to make any pro
 
 Hank Robinson was an ambitious American who had come to England when the gambling clubs had become legal. And the Mafia had got him. He had owned a joint on the south coast, expanded, established a chain of small houses and then tried to open up in London. That had been his last mistake.
 
-“I was dragged off to some place near Brighton, where they tortured me and did all sorts of weird things, I don’t remember what. There were about ten people there, and we all got beaten up and given drugs, funny stuff, by these Chinese girls. . .. It was like a factory, only I don’t <a id="page59" />remember much. I think I was taken away from there. To somewhere else. They cut me up, did operations. . ..”
+“I was dragged off to some place near Brighton, where they tortured me and did all sorts of weird things, I don’t remember what. There were about ten people there, and we all got beaten up and given drugs, funny stuff, by these Chinese girls. . .. It was like a factory, only I don’t <a id="page59"></a>remember much. I think I was taken away from there. To somewhere else. They cut me up, did operations. . ..”
 
 He began crying again. He was scared of all these people, and within five minutes he was asking for his mother. She would look after him. He trembled, wet his bed, and then became a baby. Maybe he was better off that way.
 
@@ -951,7 +951,7 @@ Steed went home feeling disturbed and indignant. Tamara’s casual contempt for 
 
 chapter_08
 
-# <a id="page60" />8
+# <a id="page60"></a>8
 
 Emma Peel worked as a croupier for several nights before anything happened to convince her that the Mississippi was connected with Tamara Petrova’s activities. The club was scarcely law-abiding, of course, and Curt Krystal was a villain, but she could not see it as a hive of espionage. Russian agents, surely, would choose a more discreet ‘front’ than a corner of London’s gang-land!
 
@@ -961,7 +961,7 @@ The house won, every night, and Emma could see with utter certainty that some me
 
 So much for the myth established by cowboy films.
 
-The only possible explanation was that gamblers *wanted* to lose. Emma knew that with a little intelligent study they could sometimes win, and they *could* stop when the game was running in their favour, they could even go home when they had lost as much as they could afford. But no; they lost. The sensible gamblers stayed, <a id="page61" />presumably, in the bingo halls and the whist drives. Only suicidal masochists played the big games – millionaires who felt guilty of their riches, business men who resented their money and playboys who craved humiliation. Something like that.
+The only possible explanation was that gamblers *wanted* to lose. Emma knew that with a little intelligent study they could sometimes win, and they *could* stop when the game was running in their favour, they could even go home when they had lost as much as they could afford. But no; they lost. The sensible gamblers stayed, <a id="page61"></a>presumably, in the bingo halls and the whist drives. Only suicidal masochists played the big games – millionaires who felt guilty of their riches, business men who resented their money and playboys who craved humiliation. Something like that.
 
 Emma had known men who enjoyed hunting dangerous animals, she had braved the rough seas in small boats with her father at the age of eleven, and she had understood her husband, whose wildness had eventually killed him. All men gamble with something.
 
@@ -973,7 +973,7 @@ The same attitude explained why Curt Krystal enjoyed his work. He loved to watch
 
 Emma smiled stoically. “Not often.”
 
-But sex did seem to be basic in this business, and Emma found it bewildering. The most popular legend of the <a id="page62" />casino was its Shylock Stakes, which a few people had seen played and everybody talked about in hushed tones. It was the obsession of the pathological gambler, the ultimate stake that a man can risk. When a man has lost everything he can then chance his pound of flesh.
+But sex did seem to be basic in this business, and Emma found it bewildering. The most popular legend of the <a id="page62"></a>casino was its Shylock Stakes, which a few people had seen played and everybody talked about in hushed tones. It was the obsession of the pathological gambler, the ultimate stake that a man can risk. When a man has lost everything he can then chance his pound of flesh.
 
 “Oh well, we all despise the customers, dear.” Cynthia was a chirpy cowgirl who had taken Emma under her protection. “I just make sure that when they’re throwing their money away a bit of it comes in my direction.”
 
@@ -989,7 +989,7 @@ Cynthia was a small girl with red hair and a body like a seaside postcard, all c
 
 Alf Knight? Emma tried to remember what Steed had said about him. “What did he come in for?”
 
-“They brought him in.” Cynthia struggled to squeeze <a id="page63" />her flesh into a green plastic sheath. “I heard Mr. Krystal saying that he would nail Alf’s feet to the floor. Poor old Alf. Just because he owes a couple of hundred.”
+“They brought him in.” Cynthia struggled to squeeze <a id="page63"></a>her flesh into a green plastic sheath. “I heard Mr. Krystal saying that he would nail Alf’s feet to the floor. Poor old Alf. Just because he owes a couple of hundred.”
 
 Emma Peel said good morning to Cynthia on the gang plank and went back to fetch her spurs. “I want to have the points filed down,” she explained. “I drew blood this evening, from a German industrialist who kept calling me Pocohontas.” She went aboard behind three small women who were chattering to each other in Chinese.
 
@@ -1005,7 +1005,7 @@ She waited for several minutes, steadying the boat and accustoming herself to th
 
 Alf Knight was strapped in a chair in the middle of the office. He was stark naked and screaming with pain at the interrogation methods of the Chinese girls. Emma Peel could just see Curt Krystal on the far side, lounging with one of his henchmen and listening to the yells. The gang boss didn’t seem unduly worried about Alf’s double-cross.
 
-“All we want to know,” he drawled casually, “is who <a id="page64" />this guy Steed is working for, and why he’s poking around.”
+“All we want to know,” he drawled casually, “is who <a id="page64"></a>this guy Steed is working for, and why he’s poking around.”
 
 “I don’t know, guv—” He broke off with a shriek as one of the girls pressed a spot in his neck. “He said something about government money – that’s all I know.”
 
@@ -1027,7 +1027,7 @@ Emma listened to these proceedings with impotent feelings of nausea. She wondere
 
 “You see, guv, it was like this. . .”
 
-Emma let the boat drift a hundred yards downstream and then went off to Westminster. She felt rather pleased to be getting Steed out of bed at five in the morning. He <a id="page65" />would realise what unholy hours she was keeping to preserve his beloved country.
+Emma let the boat drift a hundred yards downstream and then went off to Westminster. She felt rather pleased to be getting Steed out of bed at five in the morning. He <a id="page65"></a>would realise what unholy hours she was keeping to preserve his beloved country.
 
 As she walked down Westminster Mews she had a strange sensation of being watched, and a shadow passed the end of the passage as she rang Steed’s bell. But it must have been her fancy. Nobody was around at this hour of night. Steed came to the door looking disappointingly urbane in his blue velvet dressing gown, as if he had been waiting all night for just this pleasure.
 
@@ -1045,7 +1045,7 @@ Emma told him about the unspeakable way Alf Knight had been treated by the slug-
 
 “But you can’t. . .”
 
-Steed yawned, just to show that he was human. “I’ve been warned off. It seems that M.I.5 have taken exception to the way I’ve been blundering about and now that <a id="page66" />I’ve stirred things up a bit I’m being moved so that you can look after the situation.”
+Steed yawned, just to show that he was human. “I’ve been warned off. It seems that M.I.5 have taken exception to the way I’ve been blundering about and now that <a id="page66"></a>I’ve stirred things up a bit I’m being moved so that you can look after the situation.”
 
 “I haven’t the foggiest idea what it’s all about.”
 
@@ -1063,7 +1063,7 @@ Emma shuddered. “I don’t see the sense of sending you to Brawhill. It will w
 
 “Never mind,” Steed laughed. “I have faith in you, Mrs. Peel. I’m sure that by the time I’m elected to parliament you’ll have the whole thing wrapped up.”
 
-Emma found that she was drowsily nodding off, on the sofa. Even when he was being most insular she couldn’t help feeling secure in Steed’s presence. She would be sleeping like a baby within ten minutes, and then what would the daily woman say? She asked him whether the <a id="page67" />record had come through from America about Krystal.
+Emma found that she was drowsily nodding off, on the sofa. Even when he was being most insular she couldn’t help feeling secure in Steed’s presence. She would be sleeping like a baby within ten minutes, and then what would the daily woman say? She asked him whether the <a id="page67"></a>record had come through from America about Krystal.
 
 “Oh yes, didn’t I tell you? He seems to be a top man in the Mafia. That would account for the Sicilian who appointed you to the job. Krystal worked his way up through the casinos of Las Vegas, and he became so big that they’ve created this empire for him to avoid an internal war. He was given the British Empire, so to speak.” Steed chuckled irritatingly at his own joke.
 
@@ -1075,7 +1075,7 @@ Emma found that she was drowsily nodding off, on the sofa. Even when he was bein
 
 chapter_09
 
-# <a id="page68" />9
+# <a id="page68"></a>9
 
 Steed was certain that Alf Knight would never try to kill him; Alf had the sergeant major mentality and he was becoming quite devoted to Major John Steed (retd.). Curt Krystal had given him two instructions, to kill and to report, perhaps to ensure that Alf carried out the lesser instruction. Alf reported every day from Brawhill in letters of monolithic illiteracy.
 
@@ -1083,7 +1083,7 @@ Steed was certain that Alf Knight would never try to kill him; Alf had the serge
 
 Steed only read the first report and after that he relied on Alf’s discretion. He had other problems on his mind, such as his agent’s assumption that Steed would bring the whole construction of party politics crashing to the ground. “There are definite rules to this game, old man,” Mr. Wilson repeated three times in the first two days.
 
-The agent had obtained a list from somewhere of all the people in the constituency who would vote for Steed, another list of all those who wouldn’t, and a third list of <a id="page69" />floating voters. In practice the lists were invariably wrong and this meant he wasted time discussing politics instead of paying three hundred courtesy calls a day.
+The agent had obtained a list from somewhere of all the people in the constituency who would vote for Steed, another list of all those who wouldn’t, and a third list of <a id="page69"></a>floating voters. In practice the lists were invariably wrong and this meant he wasted time discussing politics instead of paying three hundred courtesy calls a day.
 
 “And I don’t see why we have to trail the streets with this character always in tow,” said Wilson for the third time. “Is he a bodyguard or something?”
 
@@ -1097,7 +1097,7 @@ The meetings hall of Brawhill Secondary Modern School was the same as all the ot
 
 “What this country needs is men with courage and independence, originality and a fresh approach,” said Councillor Waite, who had sacked men for less, “politicians who will combine the best of the past with the forces of the future, to produce a Britain with vigour, dynamism and abrasiveness. Here is such a man – Major John Steed.”
 
-A smattering of polite applause as Steed adjusted his buttonhole and walked round to the side of the table. He wondered how children who spent their lives in this <a id="page70" />dreary school could possibly develop a vision of the perfect society. Sylvia loves Eric was carved on the table and below that someone had recorded a four letter word, and a little to the left, knickers.
+A smattering of polite applause as Steed adjusted his buttonhole and walked round to the side of the table. He wondered how children who spent their lives in this <a id="page70"></a>dreary school could possibly develop a vision of the perfect society. Sylvia loves Eric was carved on the table and below that someone had recorded a four letter word, and a little to the left, knickers.
 
 He wondered for the twentieth time what would interest them. “The answer to seven across,” he announced solemnly, “*Mrs. Leo Hunter*, is lioness. I did that crossword in bed this morning when I should have been visiting the local prison.” The man in the back row glanced up impassively, then wrote in the word lioness.
 
@@ -1109,7 +1109,7 @@ He was developing a taste for the appreciative laughter that some of his cracks 
 
 “What about arming the police?” someone called out.
 
-“If the army’s standard of marksmanship is anything to <a id="page71" />go by,” said Steed, “they’d miss every time and the streets would be a constant hazard of stray bullets.”
+“If the army’s standard of marksmanship is anything to <a id="page71"></a>go by,” said Steed, “they’d miss every time and the streets would be a constant hazard of stray bullets.”
 
 One of the games that Steed played with himself was to try to provoke a response from the hatchet face at the back, but he never had smiled, and now as Steed launched into the final peroration on making Britain safe for old ladies and the under-privileged alike he knew that he wouldn’t draw a tear from the man. “Vote for me and I’ll take the vengeance out of justice. Every vote for me is a step towards ending pointless fights between differently dressed adolescents and towards making our homes safe from interference.”
 
@@ -1125,7 +1125,7 @@ All had taken his revenge on the party agent.
 
 Steed rang down for a bottle of brandy, lit a panatella, and instructed Alf to follow him into his own room. “If you will steal yourself a new suit,” he said wearily, “you should steal one that is more discreet. That hideous, vulgar pattern makes you look like an unsuccessful bookmaker.” He then went through the motions of telling Alf about the advantages of honesty, because Alf would expect it.
 
-<a id="page72" />“Well he riled me this morning, you see. I meant to go straight, you see—”
+<a id="page72"></a>“Well he riled me this morning, you see. I meant to go straight, you see—”
 
 “The main reason you should go straight is that you’re so damned inefficient. Hold your head up, man, and look honest!” The sudden military tone startled Alf, but he couldn’t look honest. He fidgeted his feet and glanced furtively at Steed out of the corner of his eyes. “No wonder you’ve spent nearly ten years altogether in gaol. How much money have you earned from crime?”
 
@@ -1137,7 +1137,7 @@ Alf scratched his head. “About – I don’t know. A few hundred quid.”
 
 Steed sent him off to bed and then relaxed with a large brandy. You couldn’t expect a good Napoleon in Brawhill, but a Remy Martin goes down well after a day of political nonsense. Steed looked across the city square to the town hall, the theatre and the Victorian office blocks. They were all the same, these provincial cities, they must have been built in the same year by the same architect. How odd that they should be so comfortable, and in a way so earnest, like the Bishopsgate area of London. A shame that the snow had all melted away beneath the trains and the heavy traffic.
 
-<a id="page73" />He had been worried about something, but now he couldn’t remember what it was. Oh yes, the hatchet face with the *Daily Telegraph*. Steed was sure that he worked for M.I.5, you could always tell by the air of being an Englishman abroad; even in London they looked like an Englishman abroad. And Steed wanted to know why M.I.5 had objected to him so strongly that he had been sent up here out of the way.
+<a id="page73"></a>He had been worried about something, but now he couldn’t remember what it was. Oh yes, the hatchet face with the *Daily Telegraph*. Steed was sure that he worked for M.I.5, you could always tell by the air of being an Englishman abroad; even in London they looked like an Englishman abroad. And Steed wanted to know why M.I.5 had objected to him so strongly that he had been sent up here out of the way.
 
 Tomorrow he would have a chat with the fellow.
 
@@ -1159,7 +1159,7 @@ The man grunted.
 
 “Exciting? Was once referring to perhaps as a stimulant. Seven letters.”
 
-The man glared, folded up his newspaper and pushed away his cup of tea. “I can’t make out whether you’re a <a id="page74" />fool, Mr. Steed, or a dangerous lunatic. But whichever you are I find it a strain on my nerves.”
+The man glared, folded up his newspaper and pushed away his cup of tea. “I can’t make out whether you’re a <a id="page74"></a>fool, Mr. Steed, or a dangerous lunatic. But whichever you are I find it a strain on my nerves.”
 
 “You should change your job. I know a couple of fellows in M.I.5 and they’ve been getting steadily more neurotic for years.”
 
@@ -1175,7 +1175,7 @@ But within an hour Steed was back on the streets, shaking hands with the inherit
 
 chapter_10
 
-# <a id="page75" />10
+# <a id="page75"></a>10
 
 “Mrs. Peel,” he said softly, “I’d like to know where you went the night before last. After you left here.”
 
@@ -1191,7 +1191,7 @@ She wondered whether it would solve anything to pitch him through the port hole.
 
 “I’ll tell you why, Mrs. Peel.” For some reason Krystal suddenly took a bottle of Scotch and two glasses from his drawer. A non-proprietary brand. And his dough-face split into a sinister smile. “Because he was prying.”
 
-Emma accepted the drink. She hadn’t expected this <a id="page76" />suspiciously friendly move. But she told herself not to be so nervous and waited to see what would happen.
+Emma accepted the drink. She hadn’t expected this <a id="page76"></a>suspiciously friendly move. But she told herself not to be so nervous and waited to see what would happen.
 
 “In one sense, Mrs. Peel, I have been watching you, because you have style. I find you very attractive.” He walked round behind her and scrutinised Emma’s defiant body. “You excite my customers.” Another prod with the paper knife. “Yes,” he said approvingly, “so unattainable, so English. You are like a thoroughbred racehorse. I should like to work more closely with you.”
 
@@ -1207,7 +1207,7 @@ I’ve seen the films – Edward G. Robinson. Nobody messes with Little Caesar. 
 
 “I know, Curt, you’re someone,” Emma said sweetly. “Just remember that I’m someone as well. I’m Emma Peel.” She took the sweating palm from her waist and went to the door. “I’m sure we’ll work very well together.”
 
-<a id="page77" />She opened the door with a sharp jerk and thrust out her foot as the man stumbled in to meet her blow to the carotid artery. She was showing off, perhaps, but it worked. “Don’t shoot!” she heard Krystal snap as she went back to the roulette wheel.
+<a id="page77"></a>She opened the door with a sharp jerk and thrust out her foot as the man stumbled in to meet her blow to the carotid artery. She was showing off, perhaps, but it worked. “Don’t shoot!” she heard Krystal snap as she went back to the roulette wheel.
 
 The only problem was that Krystal would be just as close to Emma as she was to him. It was obviously part of his scheme, because he had his doubts. Emma decided that she herself wouldn’t have believed that story about Steed pestering her. But then she knew Steed; he made sure people pestered him. Thank God she had established her indifference to Krystal’s thugs.
 
@@ -1219,7 +1219,7 @@ She climbed in the car beside him, but they didn’t move. Krystal was staring a
 
 “I thought of it when I was visiting your Oxford. They have similar barges moored on the Thames, just rotting, used by the students for changing rooms. I believe they were left there by the livery companies of London. Such a shame to neglect them like that.” He tore his eyes from the monument to his own power; the pause for reflection was over. “Oakhill Park, Hampstead,” he commanded.
 
-The chauffeur’s head perched squarely on his shoulders with no fancy neck to break up the line, and his ears jutted out to keep up the peaked cap. Emma always found the back view of chauffeurs slightly comic. She wondered how he manoeuvred this fantastic car when there was <a id="page78" />traffic on the roads. “An ideal car for large families,” Emma commented.
+The chauffeur’s head perched squarely on his shoulders with no fancy neck to break up the line, and his ears jutted out to keep up the peaked cap. Emma always found the back view of chauffeurs slightly comic. She wondered how he manoeuvred this fantastic car when there was <a id="page78"></a>traffic on the roads. “An ideal car for large families,” Emma commented.
 
 “American standards are different now,” Krystal said heavily, “from what they were before the War of Independence.”
 
@@ -1239,7 +1239,7 @@ They swept through the streets in silence for several minutes, startled once by 
 
 She breathed in quickly and he just missed her nipples. “I’m looking forward to it.” She jumped out of the car, waved as if it had been a perfectly marvellous evening, and went up to her penthouse on the top floor. Eight storeys up. It was on the roof really.
 
-She closed the front door and leant against it, breathing <a id="page79" />heavily. There was something splendidly remote up here, on the roof of London, and sometimes when she stood looking out of the massive wall of glass that was the southern side she understood the exhilaration her husband had felt, that made it necessary for him to fly higher and higher, faster and faster, until it killed him. And when she got like that she felt a gnawing sense of anguish in the pit of her stomach, almost a pain that was empty and defeated – yet it was pleasant because she was with him again, or at least sharing things he had felt and it seemed as if they were close. But he was dead. And she had to prevent herself from crying, because crying was also pleasant, it brought the idea of him closer and she was emotionally involved with him again. After four years, she thought irritably, and still she was liable to all this stuff at five o’clock in the morning. She rang up Steed.
+She closed the front door and leant against it, breathing <a id="page79"></a>heavily. There was something splendidly remote up here, on the roof of London, and sometimes when she stood looking out of the massive wall of glass that was the southern side she understood the exhilaration her husband had felt, that made it necessary for him to fly higher and higher, faster and faster, until it killed him. And when she got like that she felt a gnawing sense of anguish in the pit of her stomach, almost a pain that was empty and defeated – yet it was pleasant because she was with him again, or at least sharing things he had felt and it seemed as if they were close. But he was dead. And she had to prevent herself from crying, because crying was also pleasant, it brought the idea of him closer and she was emotionally involved with him again. After four years, she thought irritably, and still she was liable to all this stuff at five o’clock in the morning. She rang up Steed.
 
 “Hello,” she said brightly, “I thought I ought to let you know the latest developments.”
 
@@ -1257,7 +1257,7 @@ Emma told him as she was getting undressed.
 
 “I want you to find out exactly who these people are. They must be coming over here for more than a gambling spree.”
 
-<a id="page80" />“Why?”
+<a id="page80"></a>“Why?”
 
 “Because of the timing. Tamara Petrova has apparently disappeared and three foreign newspapers are serialising her life story. In it she claims to be a spy. There’s quite a scandal developing, and it seems to be our job to hush the whole thing up.”
 
@@ -1272,7 +1272,7 @@ The fifteen jet set gamblers did not look like the inheritors of Al Capone’s e
 
 Over tea they analysed the games they were going to have that night. It was all extremely to the point, and any intrusion of subjects such as making money, or thinking about the political situation, would have been in bad taste. They mentioned once that any tax on players instead of on casinos would be an international disaster, but that hardly rated as political awareness.
 
-Two of them had brought their wives, fluffy brainless <a id="page81" />things who glared at Emma with all the hatred of neglected toys. The older one, Martha, sat in a corner all day playing patience while the other, Billie, went off to get her hair done by Vidal Sassoon and to buy one of those crazy dresses you know with holes in it. God-dammit she’d read about swinging London. The two of them jerked rhythmically to the constant beat of pop music, which they preferred very loud, and they drank a bottle of gin a day, each. Eventually Emma tried to ignore them, before she became obsessed with the place of women in society.
+Two of them had brought their wives, fluffy brainless <a id="page81"></a>things who glared at Emma with all the hatred of neglected toys. The older one, Martha, sat in a corner all day playing patience while the other, Billie, went off to get her hair done by Vidal Sassoon and to buy one of those crazy dresses you know with holes in it. God-dammit she’d read about swinging London. The two of them jerked rhythmically to the constant beat of pop music, which they preferred very loud, and they drank a bottle of gin a day, each. Eventually Emma tried to ignore them, before she became obsessed with the place of women in society.
 
 “We’re going down to the south coast tonight, Mrs. Peel.” Curt Krystal made the announcement on Saturday evening after a sudden telephone call and a hasty conference with the party. “These are simple tourists,” Krystal explained, “they have heard about your Prince of Wales and his Royal Pavilion, so naturally they want to look at the joint.”
 
@@ -1282,7 +1282,7 @@ There was no simple way of finding out why the Mafia had set up a Russian defect
 
 “You know, Emma,” said Krystal as they were speeding through Epsom, “I get the feeling you still haven’t taken to me.”
 
-“You don’t understand English women,” said Emma. “We behave differently from girls like Billie. Perhaps you <a id="page82" />would prefer someone like her. Is America packed out with her type?”
+“You don’t understand English women,” said Emma. “We behave differently from girls like Billie. Perhaps you <a id="page82"></a>would prefer someone like her. Is America packed out with her type?”
 
 “She’s frigid.” Krystal stared at the open E-type in front of them and watched the blonde hair blowing in the icy wind. “And when a girl like Billie is frigid she’s nothing.” He turned to glance at the car behind them, but Martha’s face did nothing to improve the temperature.
 
@@ -1296,7 +1296,7 @@ She risked opening a new conversation. “I was reading in one of the newspapers
 
 That was all. Not a word about the Sicilian origins. And Emma knew that it derived in much the same way as Mussolini’s fascist party, as a peasant movement to fight oppression, and like fascism it had rapidly become a terrorist organisation to keep the peasants in their place. It had become a political organisation in Sicily on the extreme right wing. It was only a political organisation in America to the extent that it bought politicians when the need arose, just as it bought justice or work. It supplied in return dope, sex and casinos. By some values of exchange that was better than most political parties.
 
-“What impresses an English woman, Emma? If a man <a id="page83" />is powerful, and on the point of becoming as powerful as governments, and if that doesn’t impress her, what do you recommend?”
+“What impresses an English woman, Emma? If a man <a id="page83"></a>is powerful, and on the point of becoming as powerful as governments, and if that doesn’t impress her, what do you recommend?”
 
 Emma shivered. “A government usually impresses people who don’t give a damn by locking them up or shooting them.”
 
@@ -1310,7 +1310,7 @@ The hearty Americans exchanged money on the result of the drive down, because Pr
 
 “Excellent.” Emma smiled at the careful way the agent had filled the rooms with expensive old furniture and antique trinkets. It was like a film set. But Curt Krystal swept through the hall like a squire out of Fielding, bawling orders and announcing their presence, so completely at home that Emma wondered whether they would have to go out hunting in the morning.
 
-“Shin Peng, tell the mistress we’re here and have her see me in the library in fifteen minutes. Albert, I want you. The rest of you go through with Tsu Ming and have something to eat. And Emma, if you find the iceberg’s <a id="page84" />transistor too much you can always give us a tune on the harpsichord; the music room is over there.”
+“Shin Peng, tell the mistress we’re here and have her see me in the library in fifteen minutes. Albert, I want you. The rest of you go through with Tsu Ming and have something to eat. And Emma, if you find the iceberg’s <a id="page84"></a>transistor too much you can always give us a tune on the harpsichord; the music room is over there.”
 
 Krystal was proud of his house, and the jet set were overawed as well, because they had seen advertisements in all the American papers to come to England and see earls and barons in establishments like this. Man, this was class. Billie said zowie, look at the sexy suit of armour.
 
@@ -1326,7 +1326,7 @@ Martha bawled from the lounge that the oasis was found, and the gaming table was
 
 The players divided up into two tables of six, and Emma made sure she was at the table with Rick. The other four were standard types – they had taken to poker at the age of sixteen and it was part of the process of growing up to read Nelson Algren and try to look like Frank Sinatra – you can’t shake that off just because you’ve become rich. They all looked as if they had golden arms and in their case it wasn’t heroin. But they weren’t helpless addicts either; they played a tougher game than Emma had encountered before. They knew how to play, and when to bet, when to turn up a card and when to buy a card to complete a flush. They weren’t showing off.
 
-Emma Peel was wearing a diamond ring, which she fiddled with nervously, twirling it round her middle finger and pressing it against the cards during the first <a id="page85" />thirty minutes of play. It was the Braille system of marking a deck, and it took about thirty minutes. But after half an hour every ace had its imprint on the top left hand corner, every king its imprint a centimetre lower down, every queen a centimetre below that, and so on until every denomination could be felt as she dealt the cards.
+Emma Peel was wearing a diamond ring, which she fiddled with nervously, twirling it round her middle finger and pressing it against the cards during the first <a id="page85"></a>thirty minutes of play. It was the Braille system of marking a deck, and it took about thirty minutes. But after half an hour every ace had its imprint on the top left hand corner, every king its imprint a centimetre lower down, every queen a centimetre below that, and so on until every denomination could be felt as she dealt the cards.
 
 After two hours Rick had lost fifty thousand pounds and he was watching everybody to discover who was cheating. But he was looking for somebody who was cheating to win, whereas Emma only cheated when she knew he had a winning hand, at other times the game took its natural course. After three hours Rick was passing cheques, and an hour later he was looking for a fight.
 
@@ -1342,7 +1342,7 @@ He was sufficiently rattled to lose naturally for the next hour or so, and Emma 
 
 “I can wipe the table with any of you. . . do you think I’m a fifty dollars a week sucker. . . come on, what are you, a hundred bucks up and you want to go to bed. . . this isn’t bingo night in Boston, you know. . . sit down and shut up.”
 
-Emma sat down and took ten thousand dollars from him. And the commotion had served a double purpose, because the game at the other table had broken off temporarily while they all came over to watch Rick losing his manhood. And a few minutes later Billie came down in <a id="page86" />her nightdress to watch and scold. Curt Krystal sensed a pleasurable humiliation and he stood behind Emma for the rest of the game. The players remained icily calm, but the spectators were whipping themselves up into a frenzy, of one kind or another.
+Emma sat down and took ten thousand dollars from him. And the commotion had served a double purpose, because the game at the other table had broken off temporarily while they all came over to watch Rick losing his manhood. And a few minutes later Billie came down in <a id="page86"></a>her nightdress to watch and scold. Curt Krystal sensed a pleasurable humiliation and he stood behind Emma for the rest of the game. The players remained icily calm, but the spectators were whipping themselves up into a frenzy, of one kind or another.
 
 “If you ruin us, Rick, husband mine, I’ll walk on you with the first man who shows me his wallet. . .”
 
@@ -1356,7 +1356,7 @@ Two heavyweights from Chicago dragged Billie from the room to prevent her abuse 
 
 Emma watched the shattered youth stumble to his feet. He groped his way blindly to the drinks and poured out a massive Scotch. It had taken nine hours to ruin him, and she felt a surge of pity – he was so good looking, so young. The idea of breaking him was clever, in the abstract, but there was something terrible in seeing him broken. He was isolated now from the rest, and it was a distance that even hysteria wouldn’t bridge.
 
-<a id="page87" />“Surely,” Al murmured, “there’s no point in stopping the game now?” The mood had caught on.
+<a id="page87"></a>“Surely,” Al murmured, “there’s no point in stopping the game now?” The mood had caught on.
 
 Rick leaned towards him and shook his head, like a drunken man. “What do you want, my life or something? I’m cleaned out. I’ll have to sell my home to pay these bills. I’ll have to sell everything.” He drank another tumbler of Scotch, as if he was thirsty. “What can I play for? Even my rackets will be taken away from me now. I’m nobody.”
 
@@ -1372,7 +1372,7 @@ Rick waved him back to the table and sat down himself with the bottle of whisky 
 
 The cards were dealt, two to each player, and Rick dealt himself a ten and a jack. Emma sat out, because what would she want with a fluffy girl in the yellow-teddy bear belt? Curt Krystal was the only person who might beat Rick, if he knew that the next card to be turned up was an ace.
 
-Rick was as ashen faced as a man can be without his heart stopping. He watched the other players turn up their cards as if he was watching his life tossed away. And they were laughing, that made it worse. It was all a hilarious game to these strangers. He watched Krystal lean forward <a id="page88" />and reach with a pudgy hand for the next card. Rick had lost.
+Rick was as ashen faced as a man can be without his heart stopping. He watched the other players turn up their cards as if he was watching his life tossed away. And they were laughing, that made it worse. It was all a hilarious game to these strangers. He watched Krystal lean forward <a id="page88"></a>and reach with a pudgy hand for the next card. Rick had lost.
 
 “Oh God.” Rick buried his head in his hands.
 
@@ -1390,7 +1390,7 @@ It was a signal to Rick, and he hauled himself to his feet. “You bastards,” 
 
 “It was that clit of a dealer, she stacked the cards!” Rick suddenly advanced on Emma with his whisky bottle at the ready. “Why did you do it to me?” he asked, almost pleadingly. Then he lunged at her head.
 
-Emma seized his arm with both hands, thrust her leg behind him and slapped him to the floor. It was the reverse bent arm lock, and Tamara applauded knowledgeably. Rick stayed on the floor nursing a damaged shoulder, <a id="page89" />sniffling occasionally, muttering to himself in Italian.
+Emma seized his arm with both hands, thrust her leg behind him and slapped him to the floor. It was the reverse bent arm lock, and Tamara applauded knowledgeably. Rick stayed on the floor nursing a damaged shoulder, <a id="page89"></a>sniffling occasionally, muttering to himself in Italian.
 
 “You must be Emma Peel,” she said regally. “I like a woman to be cruel. We shall enjoy each other. Did Curt tell you you’re staying with me until I leave the country?”
 
@@ -1402,7 +1402,7 @@ Emma seized his arm with both hands, thrust her leg behind him and slapped him t
 
 chapter_11
 
-# <a id="page90" />11
+# <a id="page90"></a>11
 
 Steed waited until the afternoon and then rang Emma again. There was still no answer from her flat. Oh well, she was probably too busy enjoying herself; maybe she had forgotten; the line might have been engaged. He had a glass of milk while he debated with himself for another ten minutes, and then he decided that she needed tracing. That’s the trouble with young women, he thought wearily, they always need looking after.
 
@@ -1410,7 +1410,7 @@ He took an old fashioned cigarette lighter from the bottom of his case and sat b
 
 It took him half an hour to establish that she had gone off on Friday night with three car loads of Americans and had not been seen again. Steed tapped out his thanks and promised Thorburn a bottle of meths for Christmas. Then he put the contraption away. Perhaps his attitude was reactionary, he reflected; after all, if he had cast his principles aside and put a homing device on Emma he would have less difficulty now in finding her.
 
-<a id="page91" />Steed made three phone calls putting men onto Curt Krystal’s known haunts and then set off for London. Alf travelled beside him and the man from M.I.5 trailed behind. The Bentley was fitted with a supercharged 1966 Rolls Royce engine, slightly modified, and the sight of his 1929 rhinocerus doing eighty miles an hour down the motorway excited disbelief in the drivers he passed.
+<a id="page91"></a>Steed made three phone calls putting men onto Curt Krystal’s known haunts and then set off for London. Alf travelled beside him and the man from M.I.5 trailed behind. The Bentley was fitted with a supercharged 1966 Rolls Royce engine, slightly modified, and the sight of his 1929 rhinocerus doing eighty miles an hour down the motorway excited disbelief in the drivers he passed.
 
 Just outside Luton he stopped and made three more phone calls. Krystal had a house in Golders Green but it had been empty since Friday. The chartered plane had landed at Rochford and it was still there, expecting to return to Chicago on Monday. And no party of Americans had been seen in any of the bigger London clubs.
 
@@ -1422,7 +1422,7 @@ Alf was cautious. “How big is he?”
 
 Steed turned off the main road and went down the deserted lane towards Sloman woods. After a few minutes he drew up beside the bridle path that led through the trees into the heart of the forest. He paused to make sure that hatchet face was following, then he took a rope and a crowbar from the boot of the car and gave them to Alf to carry. “Now, come with me and make as much noise as possible,” said Steed.
 
-Alf was a city man at heart, and the naked branches, frozen soil, the different browns and blacks of the forest in winter had no magic for him. He was more concerned with the cold, and the gasps of white breath so sharply visible, the murmur of icy wind, set him chattering about bleedin eskimos. But they carried on, past occasional drifts of snow <a id="page92" />and over brittle swamps until they reached a sudden chalk pit.
+Alf was a city man at heart, and the naked branches, frozen soil, the different browns and blacks of the forest in winter had no magic for him. He was more concerned with the cold, and the gasps of white breath so sharply visible, the murmur of icy wind, set him chattering about bleedin eskimos. But they carried on, past occasional drifts of snow <a id="page92"></a>and over brittle swamps until they reached a sudden chalk pit.
 
 “You see, Alf, the romance of the English countryside. I used to play in this wood thirty odd years ago, and it hasn’t changed.”
 
@@ -1442,7 +1442,7 @@ Steed tied the rope to the branch while Alf warmed himself with the iron bar, he
 
 Alf scratched his head. “I thought you were one of them.”
 
-“I’m not in the same department.” Steed smiled wryly. <a id="page93" />“Healthy competition, you know, like school houses and different regiments.” Alf looked blank, as well he might. “These rivalries get pretty rough sometimes.”
+“I’m not in the same department.” Steed smiled wryly. <a id="page93"></a>“Healthy competition, you know, like school houses and different regiments.” Alf looked blank, as well he might. “These rivalries get pretty rough sometimes.”
 
 There was a shout from across the pit, and Steed saw the man in black tumble forward as the ground gave way under him, then his feet caught up in the noose and he swung neatly upside down. A beautiful operation, and Steed beamed proudly at Alf Knight.
 
@@ -1458,7 +1458,7 @@ The man’s wallet, cigarette lighter and a gun had fallen to the ground. Steed 
 
 Alf tugged his forelock, said sorry guv, and thumped the man in the kidneys with the crowbar. He screamed, but he didn’t start talking. “No, Alf, really!” Steed protested. “Couldn’t you be a little more subtle? I know you’re doing your best, but perhaps we could strip him of his clothes and then pour cold water over him. Much more civilised than this vulgar brutality, and in this weather it might be effective.”
 
-<a id="page94" />Alf was less put out than Steed expected, and he began removing Pinkerton’s heavy overcoat with enthusiasm. Pinkerton struggled and yelled, but Alf managed to make a neat pile of clothes on the ground before he was stopped by a problem in logic. How do you remove trousers and pants when the ankles are trussed together?
+<a id="page94"></a>Alf was less put out than Steed expected, and he began removing Pinkerton’s heavy overcoat with enthusiasm. Pinkerton struggled and yelled, but Alf managed to make a neat pile of clothes on the ground before he was stopped by a problem in logic. How do you remove trousers and pants when the ankles are trussed together?
 
 “Make a bundle of them round his feet,” Steed advised.
 
@@ -1480,7 +1480,7 @@ After a few more cans of icy wet snow Pinkerton was ready to talk. Alf was almos
 
 “Was Smeck-Hudson a security leak?”
 
-“No. We got back all his papers as soon as he went off the rails. That’s all I know. I’ve been following you around <a id="page95" />because that was my assignment; I don’t know why they wanted you out of the way. Something’s going on, but I don’t know what.”
+“No. We got back all his papers as soon as he went off the rails. That’s all I know. I’ve been following you around <a id="page95"></a>because that was my assignment; I don’t know why they wanted you out of the way. Something’s going on, but I don’t know what.”
 
 “Lies,” said Steed.
 
@@ -1502,7 +1502,7 @@ Steed sighed. “I suppose that’s something. How do you find the punch?”
 
 “Do you know what Fletcher said?” He laughed cynically, until tears ran down his face and he was exhausted. “He said you aren’t dangerous. He said you’re a happy innocent who’s heading for trouble, that’s all. Not dangerous. . .”
 
-<a id="page96" />Steed finished his punch and led Alf back out into the night.
+<a id="page96"></a>Steed finished his punch and led Alf back out into the night.
 
 .space
 Emma knew that she was a prisoner here. But she was so exhausted after the marathon game of poker that she slept until eight o’clock the following evening. In her half-waking moments she remembered that Steed would be worrying because she hadn’t rung him, and in her dreams she argued that it was impossible to ring him anyway, and then the problem would swirl off into the distance, she was asleep again.
@@ -1517,7 +1517,7 @@ They nudged each other and tittered. “In our country,” one of them managed t
 
 Well, at least they were friendly.
 
-Emma shooed them out of the room and then went across the landing to have a bath. This was the sort of home, so splendidly remote in the old Sussex countryside, that Emma felt completely relaxed in, if only the details weren’t so wrong. She lay back in the steaming water and <a id="page97" />listened to the fifteen men cart-horsing around the house. The Fenjal smelled perfect as the water lapped sensuously round her body. Yes, the only trouble with absolute luxury was the other people who could also afford it.
+Emma shooed them out of the room and then went across the landing to have a bath. This was the sort of home, so splendidly remote in the old Sussex countryside, that Emma felt completely relaxed in, if only the details weren’t so wrong. She lay back in the steaming water and <a id="page97"></a>listened to the fifteen men cart-horsing around the house. The Fenjal smelled perfect as the water lapped sensuously round her body. Yes, the only trouble with absolute luxury was the other people who could also afford it.
 
 She looked out of the window while she dried herself vigorously with a towel. There was a thick blanket of snow on the ground from two weeks ago and Emma felt an overwhelming desire to run naked into the garden and roll in a deep snowdrift. Her blood was tingling with life, and the icy temperature somehow added to her sense of exhilaration.
 
@@ -1531,7 +1531,7 @@ But when she came out of the bathroom Krystal was waiting for her.
 
 It was a superbly period dining room, surprisingly simple in line and heavy with wooden beams, large mahogony cupboards and an oak tiled floor. Krystal lowered his body into a chair at the other end of the table, fifteen feet away. “You’ll enjoy this,” he bawled, “it’s an old American dish called Spanish fried chicken. I don’t know why it’s called Spanish.”
 
-An aged retainer who must have come with the house brought in the casserole, and it smelled good. He poured Emma a glass of Jamaican Long and then served the food. Strips of ham, onion and tomatoes, and unidentifiable <a id="page98" />herbs as well as the pieces of chicken. Emma tasted and pronounced the meal delicious.
+An aged retainer who must have come with the house brought in the casserole, and it smelled good. He poured Emma a glass of Jamaican Long and then served the food. Strips of ham, onion and tomatoes, and unidentifiable <a id="page98"></a>herbs as well as the pieces of chicken. Emma tasted and pronounced the meal delicious.
 
 “Just to show that hamburgers and hot dogs aren’t the only dishes to come out of America. By the way, this room was renovated by an American designer!”
 
@@ -1555,7 +1555,7 @@ An aged retainer who must have come with the house brought in the casserole, and
 
 Krystal laughed. “I’ve already enrolled you as a member. After last night’s exhibition I couldn’t let you masquerade as a law-abiding woman.”
 
-<a id="page99" />Emma gulped at the Jamaican Long and the rum caught the back of her throat.
+<a id="page99"></a>Emma gulped at the Jamaican Long and the rum caught the back of her throat.
 
 “That was the most dishonest hundred grand that I’ve ever seen a woman earn, and it was done with real English style. The others are still wondering how you managed it.” Krystal obvigusly found it the biggest joke since Al Capone was imprisoned for a tax irregularity. “But they’ll never know, because I destroyed the deck.”
 
@@ -1573,7 +1573,7 @@ Emma laughed. “Do you think he’ll become president of the United States?”
 
 Half an hour later Krystal heaved himself up from the table. “Shall we join the ladies?” He took Emma’s arm again and led her into the lounge where Tamara was relaxing with her three Chinese playmates. “Tamara has taken to you in a big way, Emma. She wants to take you away from me.”
 
-Tamara Petrova was transformed. During the day she had bobbed her hair so that it looked the height of Beatle fashion and it was parted on the right. She wore no makeup, and the navy blue trouser suit was the final touch in converting her into a stunningly handsome man. Emma had to remind herself that Tamara was a buxom woman, <a id="page100" />because she almost didn’t flinch when Tamara kissed her on both cheeks.
+Tamara Petrova was transformed. During the day she had bobbed her hair so that it looked the height of Beatle fashion and it was parted on the right. She wore no makeup, and the navy blue trouser suit was the final touch in converting her into a stunningly handsome man. Emma had to remind herself that Tamara was a buxom woman, <a id="page100"></a>because she almost didn’t flinch when Tamara kissed her on both cheeks.
 
 “Darling,” she said like Charles Boyer, “has Curt told you about our plans for you?”
 
@@ -1591,7 +1591,7 @@ Curt grinned idiotically at Emma and said that he never argued with a jealous wo
 
 “I’m a bit unintelligent myself,” said Emma, moving away from Tamara’s romantic pats. “What is he trying to achieve?”
 
-The look that Tamara gave her made Emma freeze for <a id="page101" />a moment, because its absolute ruthlessness and calculation was quite separate from the obvious physical attraction that Tamara also felt. “He’s dabbling in politics, darling. The Mafia has never been able to resist political dabbling, and now it seems to be playing with international affairs. Out of sheer patriotism, of course. They seem to think that Britain is going communist – gradually, with its Labour Party and its welfare state and the decline of the class structure, so the simple idiots who run the Mafia decided to discredit the government, undermine public morale and stampede the country into a right wing reaction.”
+The look that Tamara gave her made Emma freeze for <a id="page101"></a>a moment, because its absolute ruthlessness and calculation was quite separate from the obvious physical attraction that Tamara also felt. “He’s dabbling in politics, darling. The Mafia has never been able to resist political dabbling, and now it seems to be playing with international affairs. Out of sheer patriotism, of course. They seem to think that Britain is going communist – gradually, with its Labour Party and its welfare state and the decline of the class structure, so the simple idiots who run the Mafia decided to discredit the government, undermine public morale and stampede the country into a right wing reaction.”
 
 So that was it; that was why Tamara had been so deliberately clumsy in leading Smeck-Hudson astray and so obvious in her spy role. But it was also it, because they couldn’t allow Emma to wander abroad knowing this. “What are these plans you have for me?”
 
@@ -1602,7 +1602,7 @@ So that was it; that was why Tamara had been so deliberately clumsy in leading S
 “Darling, don’t be a prude. We’re going to America together, as man and wife.” Emma, of course, as the wife. It seemed that Tamara was expert as passing for a man, and poor dear Rick’s passport was being adapted to enable them to return to the U.S.A. with the jet set gamblers. “You see, my love, I’m likely to be arrested if I stay in this country, and you are likely to be killed. So we are leaving tomorrow. I hope,” she whispered, “we shall be very happy together.”
 
 .space
-Steed sat looking out across the English Channel. He <a id="page102" />couldn’t see the sea, but he could hear its surprisingly noisy roar, and from the crashing of the waves he judged it to be high tide. Far out beyond the three mile limit were the lights of a ship moving imperceptibly towards the Atlantic. And behind them, further along the promenade, was the noise of a beat group in a pub sending its mating call into the night.
+Steed sat looking out across the English Channel. He <a id="page102"></a>couldn’t see the sea, but he could hear its surprisingly noisy roar, and from the crashing of the waves he judged it to be high tide. Far out beyond the three mile limit were the lights of a ship moving imperceptibly towards the Atlantic. And behind them, further along the promenade, was the noise of a beat group in a pub sending its mating call into the night.
 
 “I suppose,” Steed said as a last resort, “Krystal didn’t give you his change of address?”
 
@@ -1616,7 +1616,7 @@ Alf was outraged. “What me, guv? Wotchermean? I ain’t got nothing to do with
 
 Steed watched the villainous little man shuffle off towards the station. Poor old Alf. Steed lit a panatella and waited. There was fifteen minutes to wait. Alf was too trusting, that was his trouble, he assumed he was the only crook in an honest world. But Steed resolved to look after him during the next few hours.
 
-Fifteen minutes later Steed cruised up to the station and parked in the forecourt. He didn’t have to wait long this time. At five minutes to eleven he saw Alf coming back out of the station between two very large men. Alf was arguing volubly but his escort didn’t seem interested. <a id="page103" />They bundled him into a Cadillac and drove away. They didn’t see Steed.
+Fifteen minutes later Steed cruised up to the station and parked in the forecourt. He didn’t have to wait long this time. At five minutes to eleven he saw Alf coming back out of the station between two very large men. Alf was arguing volubly but his escort didn’t seem interested. <a id="page103"></a>They bundled him into a Cadillac and drove away. They didn’t see Steed.
 
 Generals have to do things like that, using a knight as bait, putting a phone call through to the Mississippi to draw the gangsters out of their hideout.
 
@@ -1630,7 +1630,7 @@ Apart from the fact that he could see no sign of Alf Knight there was nothing ab
 
 Steed decided on disruptive action, which required the use of a telephone, and the last one he had noticed was a mile back. But there was time. Steed ambled leisurely back to the car and went into the village. A large brandy in the Prince of Wales and the use of the telephone.
 
-<a id="page104" />“Hello, is that the police?” Steed asked in a deplorable American accent. “My name is Krystal and I live at the Old Barn, a mile out on Sandy Lane. Can you send a few men out to pick up a burglar I’ve caught breaking into my house – his name is Alfred Knight.”
+<a id="page104"></a>“Hello, is that the police?” Steed asked in a deplorable American accent. “My name is Krystal and I live at the Old Barn, a mile out on Sandy Lane. Can you send a few men out to pick up a burglar I’ve caught breaking into my house – his name is Alfred Knight.”
 
 It worked. The station sergeant called him General and promised to send a car immediately. Steed drawled his thanks out of the side of his mouth and finished the brandy. He could see in the mirror over the bar that he was being watched, by a swarthy young man who used too much hair oil. The young man followed him out of the pub and climbed into the Bentley beside him.
 
@@ -1648,7 +1648,7 @@ A rather typical young-executive’s-wife followed them and sat in the back seat
 
 “We aren’t talking about my problems. Just answer the question.”
 
-Steed chuckled confidentially and pressed the starter. <a id="page105" />“To be perfectly honest, I was just trying to cause a little trouble for Krystal. He’s an old friend of mine—”
+Steed chuckled confidentially and pressed the starter. <a id="page105"></a>“To be perfectly honest, I was just trying to cause a little trouble for Krystal. He’s an old friend of mine—”
 
 “Where are you going, buddy boy?”
 
@@ -1672,7 +1672,7 @@ Rick made the mistake of leaning over the back of his seat to slap her face, and
 
 “Sorry about that, but he was being difficult,” said Steed as he tied Rick’s hands to his ankles. “Can I buy you a drink? You look as if you need one.”
 
-Steed listened to her grievances for half an hour, and by that time he had lost sympathy with her. But he pieced the story together, and by closing time was happy to return Billie to her groggy but disarmed husband. It seemed that Emma had been up to her Peel again. And so <a id="page106" />not unnaturally they wanted to get her out of the country. Steed would have felt the same, he decided.
+Steed listened to her grievances for half an hour, and by that time he had lost sympathy with her. But he pieced the story together, and by closing time was happy to return Billie to her groggy but disarmed husband. It seemed that Emma had been up to her Peel again. And so <a id="page106"></a>not unnaturally they wanted to get her out of the country. Steed would have felt the same, he decided.
 
 “What does your husband do?” Steed asked.
 
@@ -1701,7 +1701,7 @@ Billie looked shocked. One of them; socialised medicine and national assistance.
 
 “I’m sorry you’ve been misled, sergeant, but you can safely leave Mr. Knight with me.”
 
-Alf Knight suddenly dropped the outrage. “Yes, well, <a id="page107" />I don’t mind coming down to the station and making a statement. I mean, you’ve got your job to do, haven’t you?”
+Alf Knight suddenly dropped the outrage. “Yes, well, <a id="page107"></a>I don’t mind coming down to the station and making a statement. I mean, you’ve got your job to do, haven’t you?”
 
 “Keep quiet.”
 
@@ -1717,7 +1717,7 @@ Krystal was grinning broadly.
 
 And Emma dared not intervene. They were suspicious enough of her already. She tensed her lips. He was on their side anyway.
 
-The whine ceased abruptly and Alf was stretching upwards, veins standing out on his scarlet face. He seemed to be reaching up in agony, and Tsu Ming held him in that posture with a three-finger grip on his spinal column until it snapped and he fell back onto the floor. He never made a sound, but he floundered for a bit like a fish on a <a id="page108" />river bank. That was a hold they leave out of the handy judo manuals.
+The whine ceased abruptly and Alf was stretching upwards, veins standing out on his scarlet face. He seemed to be reaching up in agony, and Tsu Ming held him in that posture with a three-finger grip on his spinal column until it snapped and he fell back onto the floor. He never made a sound, but he floundered for a bit like a fish on a <a id="page108"></a>river bank. That was a hold they leave out of the handy judo manuals.
 
 “Now,” said Krystal, “I guess a spot of hunting might be appropriate, to round out the evening.”
 
@@ -1731,7 +1731,7 @@ Krystal was chillingly authoritative, and Emma realised why he had been given th
 
 He held his audience in suspense while he poured a Black Hand Bourbon for himself. “I came up the same way as you guys, with a gun and a steel nerve and more brains than the guys who are dead now. And I can still use my gun – I haven’t lost my nerve. You men may have spent so long with your string of dolls’ houses and your dope rings that you’ve forgotten. But you’ll remember someday that you got where you are by being tough, and that was the way you should have stayed – tough and at the top.”
 
-<a id="page109" />Aw chuck it – okay, we’ll have your man hunt – I can still hit a man at sixty yards in the dark – so who is this guy?
+<a id="page109"></a>Aw chuck it – okay, we’ll have your man hunt – I can still hit a man at sixty yards in the dark – so who is this guy?
 
 The idea caught on pretty rapidly, and soon they reminded Emma of a Sunday morning meet outside the George & Dragon, with the baying of hounds and the thought of the fox creating a mood of bloody anticipation. They cracked a few jokes and told the women to stay by the Christmas tree until they came back with the bastard.
 
@@ -1755,7 +1755,7 @@ A voice in the garden shouted, “On the roof,” as Steed was easing his way vi
 
 chapter_12
 
-# <a id="page110" />12
+# <a id="page110"></a>12
 
 John Steed fell down and down through a bottomless black shaft, and his brain swirled painfully into oblivion. It might have been days or an eternity later when he heard Curt Krystal’s voice saying, “He’s alive. Keep quiet while I bring him round.” It was reassuring to have a second opinion, because Steed didn’t feel very much alive.
 
@@ -1773,7 +1773,7 @@ Steed blinked his eyes open and found a circle of faces peering down at him, exp
 
 “Why can’t I move?”
 
-<a id="page111" />Krystal chuckled. “You’re strapped to the operating table.” He pressed a button and the table rose at an angle so that Steed could see the rest of his body. It looked intact. “We have to take precautions, because you’ll soon be undergoing a pretty rigorous course of treatment. And of course somebody might try to help you. Maybe. But if a certain young lady *is* working with you it’s small consolation, because she’ll be in Chicago by tonight.”
+<a id="page111"></a>Krystal chuckled. “You’re strapped to the operating table.” He pressed a button and the table rose at an angle so that Steed could see the rest of his body. It looked intact. “We have to take precautions, because you’ll soon be undergoing a pretty rigorous course of treatment. And of course somebody might try to help you. Maybe. But if a certain young lady *is* working with you it’s small consolation, because she’ll be in Chicago by tonight.”
 
 “Which young lady is that?”
 
@@ -1791,7 +1791,7 @@ The room was oddly shaped, with its ceiling curling down at one end into the wal
 
 “We shall improve Anglo-American relations, Mr. Steed.”
 
-Steed sighed. There was no point in trying to pretend <a id="page112" />any more. “I know, you want me to undermine British morale. But surely to do that you need publicity, preferably from a big trial? So why are you sending Madame Petrova off to America? Surely that won’t boost the kind of security scandal you’re trying to create?”
+Steed sighed. There was no point in trying to pretend <a id="page112"></a>any more. “I know, you want me to undermine British morale. But surely to do that you need publicity, preferably from a big trial? So why are you sending Madame Petrova off to America? Surely that won’t boost the kind of security scandal you’re trying to create?”
 
 Krystal shook his head. “It was part of our agreement. But only you and I know where she is going. To everyone else she will simply have disappeared, maybe back to Russia. Isn’t that good enough? The people will say your pinko government can’t even arrest its spies when it reads about them in the papers.”
 
@@ -1803,7 +1803,7 @@ The three Chinese girls came into the cellar prepared for business. They were dr
 
 “There are procedures, Mr. Steed. You will talk when my girls have done their work. Why do you think I employ them?” He left the room with a jocular wag of his podgy forefinger.
 
-“My name is Shin Peng,” said one of the girls. “Shall we begin now?” She fetched a bamboo rod from a <a id="page113" />cupboard in the corner. “This we call in China a bastinado. It causes great pain without breaking the skin. Except first it will be necessary for Tsu Ming to bare your back and thighs. Do not worry, she will do it with complete impersonality.”
+“My name is Shin Peng,” said one of the girls. “Shall we begin now?” She fetched a bamboo rod from a <a id="page113"></a>cupboard in the corner. “This we call in China a bastinado. It causes great pain without breaking the skin. Except first it will be necessary for Tsu Ming to bare your back and thighs. Do not worry, she will do it with complete impersonality.”
 
 Tsu Ming removed his jacket, shirt and vest with the expertise of a trained nurse giving a blanket bath, adjusting the leather bonds and then replacing them without giving Steed a chance to break loose. As she turned him over Steed was surprised to find that he was very weak from the incident in the grounds.
 
@@ -1814,7 +1814,7 @@ The pleasures of this kind of thing always seemed improbable when it started. St
 Shin Peng ran a hand across his brow, but the burning blows continued. “We continue for the recognised period, Mr. Steed. It has to be that way. This is an art in China.” The oriental bitch, she was being bloody British about it all.
 
 .space
-Emma gathered from the way they were speaking among themselves that Steed was still alive. But she also knew that he would need help pretty quickly if it were to be much use. Those girls weren’t just ordinary playmates.
+Emma gathered from the way they were speaking <a id="page114"></a>among themselves that Steed was still alive. But she also knew that he would need help pretty quickly if it were to be much use. Those girls weren’t just ordinary playmates.
 
 “Darling, have you seen our passport? We look like the ideal couple.” Tamara showed her the adapted passport they had taken from Rick. “I must say it makes you look hard, but perhaps that’s as it should be. You look like a reformed spu. But my gentle expression balances for you. Am I not handsome? We must remember to be Rick and Billie from now until we reach Chicago.”
 
@@ -1826,7 +1826,7 @@ The farewells didn’t take long, because their minds were on other things, such
 
 “I’m sure we shall,” said Emma. “Au revoir.”
 
-They sped off at something like sixty miles an hour along the narrow lane and through the village. They almost played bumper cars, and when they came to the <a id="page115" />main road Emma’s chauffeur edged a pursuing Daimler into a Keep Left sign. Emma was surprised. His ears still kept up the peaked cap and his head went straight down into his collar, but he seemed more interested in the race than last time. Tamara must have bribed him.
+They sped off at something like sixty miles an hour along the narrow lane and through the village. They almost played bumper cars, and when they came to the <a id="page115"></a>main road Emma’s chauffeur edged a pursuing Daimler into a Keep Left sign. Emma was surprised. His ears still kept up the peaked cap and his head went straight down into his collar, but he seemed more interested in the race than last time. Tamara must have bribed him.
 
 The ride to London was one of the most dangerously expert she had ever experienced off the race track. The driver’s short cuts and back wheel skids were an aesthetic pleasure to see and a chilling fright to experience. By the time they reached Dorking the rest of the field was out of sight.
 
@@ -1838,7 +1838,7 @@ The chauffeur must have stamped heavily on the brake because they rolled across 
 
 Then quite suddenly the grip was relaxed and Tamara slid to the floor beside her.
 
-<a id="page116" />“You nearly got yourself killed,” the chauffeur said irritably. “Why did you interfere?”
+<a id="page116"></a>“You nearly got yourself killed,” the chauffeur said irritably. “Why did you interfere?”
 
 Emma glanced wearily at the spanner in his hand. “I had no intention of going to America.”
 
@@ -1870,13 +1870,13 @@ Romansky claimed to be a private citizen doing his duty, and he told the police 
 · · · · ·
 
 .space
-<a id="page117" />Steed saw a man’s body disintegrate, a leg floated away from his thigh and his head exploded, while music after the style of Webern plinked and plonked on the sound track. A dozen obscene shapes floated across the walls and assembled on the ceiling into a picture of a woman, and that floated down as if it would smother him. Then a blinding flash destroyed the recognisable shapes in vivid flames.
+<a id="page117"></a>Steed saw a man’s body disintegrate, a leg floated away from his thigh and his head exploded, while music after the style of Webern plinked and plonked on the sound track. A dozen obscene shapes floated across the walls and assembled on the ceiling into a picture of a woman, and that floated down as if it would smother him. Then a blinding flash destroyed the recognisable shapes in vivid flames.
 
 He knew the technique; it was meant to undermine his recognition of order, as the surrealists had wanted to, by giving people faces like cauliflowers or bodies assembled in a different way, to destroy confidence in normality. Normality, after all, is what we are accustomed to, and if we become accustomed to a head expanding like a balloon until it bursts, then that is normal.
 
 Words flashed across the screen; DUTY, DUSTY, DIRTY, DUTY, BEAUTY, DIRTY. And an advertisement for a beautiful fountain pen became a phallic symbol, grew, exploded. BEAUTY, DIRTY, DUTY. The phallic symbol exploded again, and screams buckled the sound track. Steed relaxed; it was the answer to all problems. With the more harmless (non-physical) forms of brainwashing the way to avert real damage is to succumb immediately. It was like agreeing to everybody and everything – you agree to nothing. Steed relaxed and closed his eyes, but not for long. A sudden white flash made him flinch and open them. And the effort was just as wearing on his nerves as the film show. People turned into reptiles, and lizards spoke with the words of men. In a few hours this could become disturbing.
 
-Somebody had read their Freud; a slipper became a mouth that devoured a small man whole, a woman became a tarantula and a baby with teeth chewed a lemon. Steed never had liked the cinema very much, and Shin Peng’s <a id="page118" />back row reassurances, “Just submit, Mr. Steed, don’t fight it,” made him shudder.
+Somebody had read their Freud; a slipper became a mouth that devoured a small man whole, a woman became a tarantula and a baby with teeth chewed a lemon. Steed never had liked the cinema very much, and Shin Peng’s <a id="page118"></a>back row reassurances, “Just submit, Mr. Steed, don’t fight it,” made him shudder.
 
 .space
 “So you’re the notorious Mrs. Peel! Well well well. As dramatic as rumour has it! I suppose you wouldn’t oblige me by tearing up a telephone directory—”
@@ -1901,7 +1901,7 @@ Emma flopped into a chair and forced herself to relax. “All right,” she sigh
 
 The tall, effete and exasperating Fletcher ambled out of the room whistling ‘*Greensleeves*’. “I’ll see whether we can get old Steed out of that place, but of course we can’t upset Mr. Krystal. Have to be discreet, you know.” He stopped complacently before the sleeping bodies of Tamara and the chauffeur.
 
-<a id="page119" />“Are they drugged?” Emma asked.
+<a id="page119"></a>“Are they drugged?” Emma asked.
 
 “L.S.D., I’m afraid. They’re both well known addicts.”
 
@@ -1925,7 +1925,7 @@ Emma and Fletcher followed behind in an inconspicuous Jaguar. They spent nearly 
 
 “That’s roughly the same thing as Krystal wanted: scandal, sensation and so on, but he didn’t want Tamara done as a spy.”
 
-<a id="page120" />“Done?”
+<a id="page120"></a>“Done?”
 
 “And you, I suppose, are hushing the whole thing up!”
 
@@ -1940,7 +1940,7 @@ When she turned back the car was enveloped in flames, and she could still see th
 .space
 Steed found that he wasn’t suffering any more. His mind was slipping and snapping from one subject to another and from this kind of awareness to that level of consciousness. Things happened, like he was asked who he was and he didn’t quite remember, and he was hit on the soles of his feet with a rod and he thought they had done that to him before, only *maybe* this was before.
 
-Someone had told him he always obeyed what Curt Krystal instructed him to do. Did he? Yes, probably he did. Well, it was a good trait, showed discipline. “This is <a id="page121" />an instruction. . .” That’s a good lad. He couldn’t remember who Krystal was, but the voice droned on, and a soothing female voice told him to relax and that was nice. Steed couldn’t work out why he was so unhappy. But they said he had been naughty.
+Someone had told him he always obeyed what Curt Krystal instructed him to do. Did he? Yes, probably he did. Well, it was a good trait, showed discipline. “This is <a id="page121"></a>an instruction. . .” That’s a good lad. He couldn’t remember who Krystal was, but the voice droned on, and a soothing female voice told him to relax and that was nice. Steed couldn’t work out why he was so unhappy. But they said he had been naughty.
 
 “Are you going to do as you’re told?”
 
@@ -1953,7 +1953,7 @@ That was a strain. But now it was much earlier; familiar though. Nice. No sight,
 No! Please don’t. . . what’s happening? I don’t want to be born! Please. . .
 
 .space
-Steed was floating in a tank of water with his breathing apparatus leading into his rubber suit like an umbilical cord. Emma had kicked Curt Krystal in the groin as he came up the stairs towards her, and then she had felt her way through the folds of flesh in his neck to stop the blood to his head. He had fainted without more than a grunt. But now Emma was angry. Steed had mufflers over <a id="page122" />his eyes and ears, things like boxing gloves on his hands to kill the sense of touch, and she knew what that treatment did to the mind. She turned to face the three Chinese girls feeling very ruthless.
+Steed was floating in a tank of water with his breathing apparatus leading into his rubber suit like an umbilical cord. Emma had kicked Curt Krystal in the groin as he came up the stairs towards her, and then she had felt her way through the folds of flesh in his neck to stop the blood to his head. He had fainted without more than a grunt. But now Emma was angry. Steed had mufflers over <a id="page122"></a>his eyes and ears, things like boxing gloves on his hands to kill the sense of touch, and she knew what that treatment did to the mind. She turned to face the three Chinese girls feeling very ruthless.
 
 They were evenly matched. Emma ducked and twisted as the first one came at her; she threw her straight over the left shoulder, but the Chinese girl landed perfectly and then came at her from behind. Emma quickly allowed the second girl to give her an expert stomach throw, then she rolled to the third and brought her down with her feet before the girl had worked out who was who. It was slightly absurd, and an audience would have applauded all four of them.
 
@@ -1965,7 +1965,7 @@ Fletcher wasn’t watching, however; he was staring at the tank and trying to pr
 
 Steed struggled weakly as they lifted him out. “No! Please don’t. . . what’s happening?” He was shouting something idiotic about being born as he realised that two men were taking a hood off his face. He blinked nervously. “What’s all this?” He could see women flying all over the room, leaping about and shouting. Then one of the men fetched him a drink of burning liquid that hit the top of his head and made everything spin again.
 
-Next time he focused his eyes on the room the <a id="page123" />aerobatics had stopped. A girl in a white baggy trouser suit was lying in a corner, another was being held by the tall, thin man who kept sneezing, and another was in that tank of water.
+Next time he focused his eyes on the room the <a id="page123"></a>aerobatics had stopped. A girl in a white baggy trouser suit was lying in a corner, another was being held by the tall, thin man who kept sneezing, and another was in that tank of water.
 
 “Mrs. Peel,” the other man snapped, “be careful of her! Trained operatives of her standard are hard to come by. Stop pushing her under!”
 
@@ -1975,7 +1975,7 @@ Mrs. Peel? Yes, that sounded familiar. She was smiling at him. “We’re all sa
 
 chapter_13
 
-# <a id="page124" />13
+# <a id="page124"></a>13
 
 It was raining in Brawhill on polling day, but Steed wasn’t worried about its effect on the voting. He had told Horace Wilson that his mind had been changed. “Changed? You can’t just vanish during the last three days of the campaign. . . Take my word for it, you’ll come bottom of the list.” Steed hoped to God he was right.
 
@@ -1993,7 +1993,7 @@ Steed adjusted his bowler, cleared an escape route with his umbrella and pulled 
 
 “You can’t leave them to roam the English countryside with no official existence,” Emma gasped. “After all, they are alive.”
 
-<a id="page125" />“What I always say is,” Steed pronounced aphoristically, “that if you’re still alive you haven’t much to complain about.”
+<a id="page125"></a>“What I always say is,” Steed pronounced aphoristically, “that if you’re still alive you haven’t much to complain about.”
 
 The other two candidates loomed out of the counting station to exchange the correct chat with Steed and to gape at Emma. She was quite sensational, in a glossy black bombe hat with a silver buckle that matched her knee length aluminium boots. The dark glasses, unnecessary at midnight, seemed restrained compared with her black and mauve Lister fun-fur coat. The Liberal candidate gasped, and extended a tentative hand.
 
@@ -2014,7 +2014,7 @@ The town crier’s voice rang out above the din, praying silence for the returni
 
 I hereby declare that Mr. Appleby is therefore elected. . .”
 
-The crowds cheered and the television cameras whirred, the reporters went wild in an effort to get close to the Liberal member for Brawhill. The opinion pollsters paled and the psephologists began talking of straws in the wind. <a id="page126" />Steed unscrewed the handle of his umbrella and took a swig of brandy. The occasion called for a celebration.
+The crowds cheered and the television cameras whirred, the reporters went wild in an effort to get close to the Liberal member for Brawhill. The opinion pollsters paled and the psephologists began talking of straws in the wind. <a id="page126"></a>Steed unscrewed the handle of his umbrella and took a swig of brandy. The occasion called for a celebration.
 
 “You’ve thrown the seat away,” Horace Wilson bewailed. “You’ve given it to the Liberals on a silver platter.”
 
@@ -2026,7 +2026,7 @@ Steed beamed sportingly and shook hands with the Liberal. Then he said how much 
 
 The audience, knowing that everything Steed said was a colossal joke, roared appreciatively. It made him wonder whether he really was serious. “Whenever anybody laughs at me, to paraphrase the master, I always feel that I must be right.” Ha ha, bravo. “Now that this election is over I’d like to tell you that politics is bunk. As Henry Ford once said. Or to quote Goering, whenever anybody mentions compromise I reach for my revolver.” Jolly good. What a wag. And the crowd applauded. “Because there has only ever been one serious book about politics; not Marx or Keynes or your damned memoirs – *The Soul of Man under Socialism* by Wilde is the only serious book ever written on the subject. Perhaps in a hundred years you will vote for a man who stands for that, and until then. . . goodbye.”
 
-As Steed left the hall with Emma he could hear Grahame trying to capitalise on the speech by claiming that he was the Labour candidate. . .
+As Steed left the hall with Emma he could hear Grahame <a id="page127"></a>trying to capitalise on the speech by claiming that he was the Labour candidate. . .
 
 In the wet side street a newspaper hoarding flapped soggily, “Mafia boss killed in Essex crash.” Emma smiled; it was better than the real truth: Mafia agent and Russian spy.
 
@@ -2039,3 +2039,4 @@ In the wet side street a newspaper hoarding flapped soggily, “Mafia boss kille
 Emma turned on the car radio, but the announcer was talking about a Liberal landslide so she turned it off again. They drove in silence out of Brawhill and into the flat Midland countryside. It was black, wet and monotonous. But their time was free; Emma had lost her job and Steed had avoided the House of Commons. She began whistling cheerfully. It seemed almost pioneering to be chugging through the deserted plains of Leicestershire in the old Bentley. Then the engine spluttered, coughed a few times, and cut out.
 
 They were stranded.
+
