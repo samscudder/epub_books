@@ -1757,7 +1757,7 @@ The Doctor glanced round the rather crowded TARDIS. ‘We had to bring them all 
 
 ‘On with what?’ asked Doctor Two.
 
-‘Putting our heads together and finding a solution —hey?’
+‘Putting our heads together and finding a solution—hey?’
 
 Watched by all the others in the TARDIS, the two Doctors froze. Each had one hand touching the other’s temples, one hand resting on the scanner screen. There was a moment’s silence, while the air seemed to throb with mental energy. The two Doctors stepped back, looking at each other with sudden excitement.
 
@@ -1779,7 +1779,7 @@ The two Doctors were laying plans.
 
 ‘We’d have to switch off the force-field generator,’ said the second Doctor thoughtfully.
 
-The Doctor nodded. ‘And that will leave us defence-less.’
+The Doctor nodded. ‘And that will leave us defenceless.’
 
 <a id="page116"></a>Doctor Two nodded. ‘We’ll have to risk it, all the same.’
 
