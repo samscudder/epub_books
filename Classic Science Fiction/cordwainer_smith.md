@@ -571,29 +571,23 @@ She kissed him again, knowing his disappointment. “Take good care of yourself,
 
 He scanned, and slipped into his transparent aircoat. At the window he paused, and waved. She called, “Good luck!” As the air flowed past him he said to himself,
 
-This is the first time I’ve felt flight in—eleven years. Lord, but it’s easy to fly if you can feel yourself live!” Central Tie-in glowed white and austere far ahead. Martel peered. He saw no glare of incoming ships from the up-and-out, no shuddering flare of space-fire out of
+“This is the first time I’ve felt flight in—eleven years. Lord, but it’s easy to fly if you can feel yourself live!”
 
-control, Everything was quiet, as it should be on an off-duty night.
+Central Tie-in glowed white and austere far ahead. Martel peered. He saw no glare of incoming ships from the up-and-out, no shuddering flare of space-fire out of <a id="page10"></a>control. Everything was quiet, as it should be on an off-duty night.
 
-And yet Vomnet had called. He had called an emergency higher than space. There wan no such thing. But Vomact had called it.
+And yet Vomact had called. He had called an emergency higher than space. There was no such thing. But Vomact had called it.
 
-When Martel got there, he found about half the scanners present, two dozen or so of them. He lifted the talking finger. Most of the Scanners were standing face to face, talking in pairs as they read lips. A few of the old, impatient ones were scribbling on their tablets and then thrusting the tnblcls Into other people’s faces. All the faces wore the dull dead relaxed look of a haberman. When Martel entered the room, he knew that most of the others laughed in the deep Isolated privacy of their own minds, each thinking things it would be useless to express In formal words. It had been a long time since a scanner showed up at a meeting cranchcd.
+When Martel got there, he found about half the scanners present, two dozen or so of them. He lifted the talking finger. Most of the scanners were standing face to face, talking in pairs as they read lips. A few of the old, impatient ones were scribbling on their tablets and then thrusting the tablets into other people’s faces. All the faces wore the dull dead relaxed look of a haberman. When Martel entered the room, he knew that most of the others laughed in the deep isolated privacy of their own minds, each thinking things it would be useless to express in formal words. It had been a long time since a scanner showed up at a meeting cranched.
 
-Vomnet was not there: probably, thought Martel, he was still on the phone calling others, ‘flic light of the phone flashed on and off; the bell rang. Martel felt odd when he realized that of all those nr
+Vomact was not there: probably, thought Martel, he was still on the phone calling others. The light of the phone flashed on and off; the bell rang. Martel felt odd when he realized that of all those present, he was the only one to hear that loud bell. It made him realize why ordinary people did not like to be around groups of habermans or scanners. Martel looked around for company.
 
-<le
+His friend Chang was there, busy explaining to some old and testy scanner that he did not know why Vomact had called. Martel looked farther and saw Parizianski. He walked over, threading his way past the others with a dexterity that showed he could feel his feet from the inside, and did not have to watch them. Several of the others stared at him with their dead faces, and tried to smile. But they lacked full muscular control and their faces twisted into horrid masks. (Scanners usually knew better than to show expression on faces which they could no longer govern. Martel added to himself, *I swear* I’ll *never smile again unless I’m cranched.*)
 
-one to hear that loud hell. It ma
+Parizianski gave him the sign of the talking finger. Looking face to face, he spoke:
 
-esent, he was the only him realize why ordinary people did not like to be nround groups of haber-mans or scanners. Martel looked around for company. Ills friend Own# was there, busy explaining to some old and testy scanner that he did not know why Vomnet had called. Martel looked farther and saw Parizianskl, lie walked over, threading his way pnst the others with a dexterity that shown! he could feel his feet from the inside, and did not liavc to watch them. Several of the others stared at him with their dead faces, and tried to smile. Hut they lacked full muscular control and their faces twisted Into horrid masks. (Scanners usunlly knew better than to show expression on faces which they could no longer govern. Martel added to himself, I twear I'll never trtiile attain unlrx.r Vm rranrhed.)
+“You come here cranched?”
 
-Parizianskl gave him the sign of the talking finger. I -'Hiking face to face, he spoko:
-
-“You coma here cranchcd?"
-
-Parizianskl could not hear his own voice, so the words roared like the words on a broken and screeching phone; Martel was startled, but knew that the Inquiry
-
-was well meant. No one could be better-natured than the burly Pole
+Parizianski could not hear his own voice, so the words roared like the words on a broken and screeching phone; Martel was startled, but knew that the inquiry <a id="page11"></a>was well meant. No one could be better-natured than the burly Pole.
 
 “Vomact called. Top emergency.”
 
@@ -607,117 +601,79 @@ was well meant. No one could be better-natured than the burly Pole
 
 “Then all this—it is not for Space? You could not go up-and-out? You are like ordinary men?”
 
-it
+“That’s right.”
 
-'That’s right.”
-
-Mi
-
-Then why did he call us?” Some pre-haberman habit ade Parizianski wave his arms in inquiry. The hand struck the back of the old man behind them. The slap could be heard throughout the room, but only Martel heard it. Instinctively, he scanned Parizianski and the old scanner, and they scanned him back. Only then did the old man ask why Martel had scanned him. When Martel explained that he was under the wire, the old an moved swiftly away to pass on the news that there was a cranched scanner present at the tie-in.
+“Then why did he call us?” Some pre-haberman habit made Parizianski wave his arms in inquiry. The hand struck the back of the old man behind them. The slap could be heard throughout the room, but only Martel heard it. Instinctively, he scanned Parizianski and the old scanner, and they scanned him back. Only then did the old man ask why Martel had scanned him. When Martel explained that he was under the wire, the old man moved swiftly away to pass on the news that there was a cranched scanner present at the tie-in.
 
 Even this minor sensation could not keep the attention of most of the scanners from the worry about the top emergency. One young man, who had scanned his first transit just the year before, dramatically interposed himself between Parizianski and Martel. He dramatically flashed his tablet at them:
 
-Is Vmct mad?
+*Is Vmct mad?*
 
 The older men shook their heads. Martel, remembering that it had not been too long that the young man had been haberman, mitigated the dead solemnity of the denial with a friendly smile. He spoke in a normal voice, saying:
 
 “Vomact is the senior of scanners. I am sure that he could not go mad. Would he not see it on his boxes first?”
 
-Martel had to repeat the question, speaking slowly and mouthing his words before the young scanner could
+Martel had to repeat the question, speaking slowly and mouthing his words before the young scanner could understand the comment. The young man tried to make his face smile, and twisted it into a comic mask. But he took up his tablet and scribbled:
 
-understand the comment. The young his face smile, and twisted it into a comic took up his tablet and scribbled:
+*Yr rght.*
 
-Yrrght.
+Chang broke away from his friend and came over, his <a id="page12"></a>half-Chinese face gleaming in the warm evening. (It’s strange, thought Martel, that more Chinese don’t become scanners. Or not so strange perhaps, if you think that they never fill their quota of habermans. Chinese love good living too much. The ones who do scan are all good ones.) Chang saw that Martel was cranched, and spoke with voice:
 
-an tried to make ask. But he
+“You break precedents. Luci must be angry to lose you?”
 
-Chang broke away from his friend and came over, his
-
-99
-
-half-Chinese face gleaming in the warm evening. (It’s strange, thought Martel, that more Chinese don’t become scanners. Or not so strange perhaps, if you think that
-
-ever fill their quota of habermans. Chinese love
-
-nch. The ones who do scan are all
-
-they
-
-good living too good ones.) Chang saw that Martel was cranched, and spoke with voice:
-
-You break precedents. Luci you?
-
-She took it well. Chang, that’s strange.
+“She took it well. Chang, that’s strange.”
 
 “What?”
 
-I’m cranched, and I can hear. Your voice sounds all right. How did you learn to talk like—like an ordinary person?”
+“I’m cranched, and I can hear. Your voice sounds all right. How did you learn to talk like—like an ordinary person?”
 
 “I practiced with soundtracks. Funny you noticed it. I think I am the only scanner in or between the Earths who can pass for an ordinary man. Mirrors and soundtracks. I found out how to act.”
 
-“But you don’t. . .?”
+“But you don’t . . .?”
 
-“No. I don’t feel, or taste, or hear, or smell things, any more than you do. Talking doesn’t do me much good. But I notice that it cheers up the people around
+“No. I don’t feel, or taste, or hear, or smell things, any more than you do. Talking doesn’t do me much good. But I notice that it cheers up the people around me.”
 
-««■
-
-4<
-
-U
-
-ust be angry to lose
-
-i»
-
-99
-
-e.
-
-“It would make a difference in the life of Luci.
+“It would make a difference in the life of Luci.”
 
 Chang nodded sagely. “My father insisted on it. He said, ‘You may be proud of being a scanner. I am sorry you are not a man. Conceal your defects.’ So I tried. I wanted to tell the old boy about the up-and-out, and what we did there, but it did not matter. He said, ‘Airplanes were good enough for Confucius, and they are for me too.’ The old humbug! He tries so hard to be a Chinese when he can’t even read Old Chinese. But he’s got wonderful good sense, and for somebody going on two hundred he certainly gets around.”
 
-Martel smiled at the thought: “In his airplane?” Chang smiled back. This discipline of his facial muscles was amazing; a bystander would not think that Chang was a haberman, controlling his eyes, cheeks, and lips by cold intellectual control. The expression had the spontaniety of life. Martel felt a flash of envy for Chang when he looked at the dead cold faces of Pari-zianski and the others. He knew that he himself looked
+Martel smiled at the thought: “In his airplane?”
 
-leant nothing. He took up his tablet and showed it to Martel and Chang.
-
-fine: but why shouldn’t he? He was cranched. Turning to Parizianski he said,
+Chang smiled back. This discipline of his facial muscles was amazing; a bystander would not think that Chang was a haberman, controlling his eyes, cheeks, and lips by cold intellectual control. The expression had the spontaneity of life. Martel felt a flash of envy for Chang when he looked at the dead cold faces of Parizianski and the others. He knew that he himself looked <a id="page13"></a>fine: but why shouldn’t he? He was cranched. Turning to Parizianski he said,
 
 “Did you see what Chang said about his father? The old boy uses an airplane.”
 
-Parizianski made motions with his mouth, but the sounds
+Parizianski made motions with his mouth, but the sounds meant nothing. He took up his tablet and showed it to Martel and Chang.
 
-Bzx bzz. Ha ha. Gd oV boy.
+*Bzz bzz. Ha ha. Gd ol’ boy.*
 
 At that moment, Martel heard steps out in the corridor. He could not help looking toward the door. Other eyes followed the direction of his glance.
 
 Vomact came in.
 
-The group shuffled to attention in four parallel lines. They scanned one another. Numerous hands reached across to adjust the electrochemical controls on chest-boxes which had begun to load up. One scanner held out a broken finger which his counter-scanner had discovered, and submitted it for treatment and splinting.
+The group shuffled to attention in four parallel lines. They scanned one another. Numerous hands reached across to adjust the electrochemical controls on chestboxes which had begun to load up. One scanner held out a broken finger which his counter-scanner had discovered, and submitted it for treatment and splinting.
 
-Vomact had taken out his staff of office. The cube at the top flashed red light through the room, the lines reformed, and all scanners gave the sign meaning, Present and readyl
+Vomact had taken out his staff of office. The cube at the top flashed red light through the room, the lines reformed, and all scanners gave the sign meaning, *Present and ready!*
 
-Vomact countered with the stance signifying, I am the senior and take command.
+Vomact countered with the stance signifying, *I am the senior and take command.*
 
-Talking fingers rose in the counter-gesture, We concur and commit ourselves.
+Talking fingers rose in the counter-gesture, *We concur and commit ourselves.*
 
-Vomact raised his right arm, dropped the wrist as though it were broken, in a queer searching gesture, meaning: Any men around? Any habermans not tied? All clear for the scanners?
+Vomact raised his right arm, dropped the wrist as though it were broken, in a queer searching gesture, meaning: *Any men around? Any habermans not tied? All clear for the scanners?*
 
-Alone of all those present, the cranched Martel heard the queer rustle of feet as they all turned completely around without leaving position, looking sharply at one another and flashing their beldights into the dark corners of the great room. When again they faced Vomact, he made a further sign:
+Alone of all those present, the cranched Martel heard the queer rustle of feet as they all turned completely around without leaving position, looking sharply at one another and flashing their beltlights into the dark corners of the great room. When again they faced Vomact, he made a further sign:
 
-A ll clear. Follow my words.
+*All clear. Follow my words.*
 
-Martel noticed that he alone relaxed. The others could not know the meaning of relaxation with the minds blocked off up there in their skulls, connected only with the eyes, and the rest of the body connected with the mind only by controlling non-sensory nerves and the in-
-
-strum eirt boxes on their chests. Martel realized that cranched as he was, he had expected to hear Vomact’s voice: the senior had been talking for some time. No sound escaped his lips. (Vomact never bothered with sound.)
+Martel noticed that he alone relaxed. The others could not know the meaning of relaxation with the minds blocked off up there in their skulls, connected only with the eyes, and the rest of the body connected with the mind only by controlling non-sensory nerves and the <a id="page14"></a>instrument boxes on their chests. Martel realized that, cranched as he was, he had expected to hear Vomact’s voice: the senior had been talking for some time. No sound escaped his lips. (Vomact never bothered with sound.)
 
 “. . . and when the first men to go up-and-out went to the moon, what did they find?”
 
 “Nothing,” responded the silent chorus of lips.
 
-“Therefore they went farther, to Mars and to Venus. The ships went out year by year, but they did not come back until the Year One of Space. Then did a ship come back with the first effect Scanners, I ask you, what is the first effect?”
+“Therefore they went farther, to Mars and to Venus. The ships went out year by year, but they did not come back until the Year One of Space. Then did a ship come back with the first effect. Scanners, I ask you, what is the first effect?”
 
-“No cme knows. No one knows.”
+“No one knows. No one knows.”
 
 “No one will ever know. Too many are the variables. By what do we know the first effect?”
 
@@ -741,35 +697,29 @@ Vomact again: “And who stopped the need for death?”
 
 “And how, O Scanners, is flesh controlled?”
 
-“By the boxes set in the flesh, the controls set i
-
-chest, the signs made to rule the living body, the signs by which the body lives.”
+“By the boxes set in the flesh, the controls set in the chest, the signs made to rule the living body, the signs by which the body lives.”
 
 “How does a haberman live and live?”
 
-“The haberman lives by control of the boxes.” “Whence come the habermans?”
+“The haberman lives by control of the boxes.”
 
-Martel felt in the coming response a great roar of broken voices echoing through the room as the scanners,
+“Whence come the habermans?”
 
-habermans themselves, put sound behind their mouth-mgs:
+Martel felt in the coming response a great roar of broken voices echoing through the room as the scanners, <a id="page15"></a>habermans themselves, put sound behind their mouthings:
 
-99
-
-“Habermans are the scum of mankind. Habermans are the weak, the cruel, the credulous, and the unfit. Habermans are the sentenced-to-more-than-death. Haber-ans live in the mind alone. They are killed for space but they live for space. They master the ships that connect the Earths. They live in the great pain while ordinary men sleep in the cold, cold sleep of the transit.
+“Habermans are the scum of mankind. Habermans are the weak, the cruel, the credulous, and the unfit. Habermans are the sentenced-to-more-than-death. Habermans live in the mind alone. They are killed for space but they live for space. They master the ships that connect the Earths. They live in the great pain while ordinary men sleep in the cold, cold sleep of the transit.”
 
 “Brothers and Scanners, I ask you now: are we habermans or are we not?”
 
-“We are habermans in the flesh. We are cut apart, brain and flesh. We are ready to go to the up-and-out All of us have gone through the haberman device.”
+“We are habermans in the flesh. We are cut apart, brain and flesh. We are ready to go to the up-and-out. All of us have gone through the haberman device.”
 
 “We are habermans then?” Vomact’s eyes flashed and glittered as he asked the ritual question.
 
-entality of Mankind.” ust the others say to us?” ust say to us, ‘You are the bravest of the ost skillful of the skilled. All mankind owes
+Again the chorused answer was accompanied by a roar of voices heard only by Martel: “Habermans we are, and more, and more. We are the chosen who are habermans by our own free will. We are the agents of the Instrumentality of Mankind.”
 
-Again the chorused answer was accompanied by a roar of voices heard only by Martel: “Habermans we are, and more, and more. We are the chosen who are habermans by our own free will. We are the agents of the Instru
+“What must the others say to us?”
 
-“What “They brave, the
-
-ost honor to the scanner, who unites the Earths of ankind. Scanners are the protectors of the habermans. They are the judges in the up-and-out. They make men live in the place where men need desperately to die. They are the most honored of mankind, and even the chiefs of the Instrumentality are delighted to pay thei homage!”
+“They must say to us, ‘You are the bravest of the brave, the most skillful of the skilled. All mankind owes most honor to the scanner, who unites the Earths of mankind. Scanners are the protectors of the habermans. They are the judges in the up-and-out. They make men live in the place where men need desperately to die. They are the most honored of mankind, and even the chiefs of the Instrumentality are delighted to pay them homage!’ ”
 
 Vomact stood more erect: “What is the secret duty of the scanner?”
 
@@ -777,21 +727,19 @@ Vomact stood more erect: “What is the secret duty of the scanner?”
 
 “How to destroy?”
 
-“Twice to the Overload, back and Dead”
+“Twice to the *Overload*, back and *Dead.*”
 
 “If habermans die, what the duty then?”
 
-The scanners all compressed their lips for answer. (Silence was the code.) Martel, who—long familiar with the code—was a little bored with the proceedings, noticed that Chang was breathing too heavily; he
+The scanners all compressed their lips for answer. (Silence was the code.) Martel, who—long familiar with the code—was a little bored with the proceedings, noticed that Chang was breathing too heavily; he <a id="page16"></a>reached over and adjusted Chang’s lung-control and received the thanks of Chang’s eyes. Vomact observed the interruption and glared at them both. Martel relaxed, trying to imitate the dead cold stillness of the others. It was so hard to do, when you were cranched.
 
-reached over and adjusted Chang’s lung-control and received the thanks of Chang’s eyes. Vomact observed the interruption and glared at them both. Martel relaxed, trying to imitate the dead cold stillness of the others. It was so hard to do, when you were cranched.
+“If others die, what the duty then?” asked Vomact.
 
-“If others die, what the duty then?” asked Vomact
-
-“Scanners together inform the Instrumentality. Scanners together accept the punishment Scanners together settle the case.”
+“Scanners together inform the Instrumentality. Scanners together accept the punishment. Scanners together settle the case.”
 
 “And if the punishment be severe?”
 
-“Then no slips go.”
+“Then no ships go.”
 
 “And if scanners be not honored?”
 
@@ -801,17 +749,17 @@ reached over and adjusted Chang’s lung-control and received the thanks of Chan
 
 “Then no ships go.”
 
-“And if the Others and the Instrumentality are not i all ways at all times mindful of their proper obligation to the scanners?”
+“And if the Others and the Instrumentality are not in all ways at all times mindful of their proper obligation to the scanners?”
 
 “Then no ships go.”
 
-“And what O Scanners, if no ships go?”
+“And what, O Scanners, if no ships go?”
 
 “The Earths fall apart. The Wild comes back in. The Old Machines and the Beasts return.”
 
 “What is the first known duty of a scanner?”
 
-“Not to sleep in the up-and-out”
+“Not to sleep in the up-and-out.”
 
 “What is the second duty of a scanner?”
 
@@ -819,13 +767,15 @@ reached over and adjusted Chang’s lung-control and received the thanks of Chan
 
 “What is the third duty of a scanner?”
 
-“To use the wire of Eustace Crunch only with care, only with moderation.” Several pair of eyes looked quickly at Martel before the mouthed chorus went on. ‘To cranch only at home, only among friends, only for the purpose of remembering, of relaxing, or of begetting.”
+“To use the wire of Eustace Cranch only with care, only with moderation.” Several pair of eyes looked quickly at Martel before the mouthed chorus went on. “To cranch only at home, only among friends, only for the purpose of remembering, of relaxing, or of begetting.”
 
 “What is the word of the scanner?”
 
-“Faithful though surrounded by death. “What is the motto of the scanner?”
+“Faithful though surrounded by death.”
 
-‘Awake though surrounded by silence.”
+“What is the motto of the scanner?”
+
+“Awake though surrounded by silence.”
 
 “What is the work of the scanner?”
 
@@ -833,21 +783,21 @@ reached over and adjusted Chang’s lung-control and received the thanks of Chan
 
 “How do you know a scanner?”
 
-“We know ourselves. We are dead though we live. And we talk with the tablet and the nail.”
+<a id="page17"></a>“We know ourselves. We are dead though we live. And we talk with the tablet and the nail.”
 
 “What is this code?”
 
-“This code is the friendly ancient wisdom of scanners, briefly put that we may be mindful and be cheered by
-
-our loyalty to one another.”
+“This code is the friendly ancient wisdom of scanners, briefly put that we may be mindful and be cheered by our loyalty to one another.”
 
 At this point the formula should have run: “We complete the code. Is there work or word for the scanners?” But Vomact said, and he repeated:
 
 “Top emergency. Top emergency.”
 
-They gave him the sign, Present and ready!
+They gave him the sign, *Present and ready!*
 
-He said, with every eye straining to follow his lips: “Some of you know the work of Adam Stone?”
+He said, with every eye straining to follow his lips:
+
+“Some of you know the work of Adam Stone?”
 
 Martel saw lips move, saying: “The Red Asteroid. The Other who lives at the edge of Space.”
 
@@ -855,93 +805,63 @@ Martel saw lips move, saying: “The Red Asteroid. The Other who lives at the ed
 
 Beltlights flashed on all over the room as scanners sought the right to speak. Vomact nodded to one of the older men. “Scanner Smith will speak.”
 
-Smith stepped slowly up into the light, watching his own feet. He turned so that they could see his face. He spoke: “I say that this is a lie. I sav that Stone is a liar. I say that the instrumentality must not be deceived.”
+Smith stepped slowly up into the light, watching his own feet. He turned so that they could see his face. He spoke: “I say that this is a lie. I say that Stone is a liar. I say that the Instrumentality must not be deceived.”
 
 He paused. Then, in answer to some question from the audience which most of the others did not see, he said:
 
 “I invoke the secret duty of the scanners.”
 
-Smith raised his right hand for emergency attention: “I say that Stone must die.”
+Smith raised his right hand for emergency attention:
 
-Martel, still cranched, shuddered as he heard the boos, groans, shouts, squeaks, grunts and moans which came from the scanners who forgot noise in their excite-ent and strove to make their dead bodies talk to one another’s deaf ears. Beltlights flashed wildly all over the room. There was a rush for the rostrum and scanners tilled around at the top, vying for attention until Pari-
+“I say that Stone must die.”
 
-zianski—by sheer bulk—shoved the others aside and down, and turned to mouth at the group.
+Martel, still cranched, shuddered as he heard the boos, groans, shouts, squeaks, grunts and moans which came from the scanners who forgot noise in their excitement and strove to make their dead bodies talk to one another’s deaf ears. Beltlights flashed wildly all over the room. There was a rush for the rostrum and scanners milled around at the top, vying for attention until <a id="page18"></a>Parizianski—by sheer bulk—shoved the others aside and down, and turned to mouth at the group.
 
 “Brother Scanners, I want your eyes.”
 
 The people on the floor kept moving, with their numb bodies jostling one another. Finally Vomact stepped up in front of Parizianski, faced the others, and said:
 
-U
+“Scanners, be scanners! Give him your eyes.”
 
-w
+Parizianski was not good at public speaking. His lips moved too fast. He waved his hands, which took the eyes of the others away from his lips. Nevertheless, Martel was able to follow most of the message:
 
-Scanners, be scanners! Give him your eyes. Parizianski was not good at public speaking. His lips oved too fast. He waved his hands, which took the eyes of the others away from his lips. Nevertheless, Martel was able to follow most of the message:
-
-«
-
-. . can’t do this. Stone may have succeeded. If he has succeeded, it means the end of the scanners. It means the end of the habermans, too. None of us will have to fight in the up-and-out. We won’t have anybody else going under the wire for a few hours or days of being human. Everybody will be Other. Nobody will have to cranch, never again. Men can be men. The habermans can be killed decently and properly, the way en were killed in the old days, without anybody keeping them alive. They won’t have to work in the up-and-out! There will be no more great pain—think of it! No . . . more . . . great . . . pain! How do we know that Stone is a liar—” Lights began flashing directly into his eyes. (The rudest insult of scanner to scanner was this.)
+“. . . can’t do this. Stone may have succeeded. If he has succeeded, it means the end of the scanners. It means the end of the habermans, too. None of us will have to fight in the up-and-out. We won’t have anybody else going under the wire for a few hours or days of being human. Everybody will be Other. Nobody will have to cranch, never again. Men can be men. The habermans can be killed decently and properly, the way men were killed in the old days, without anybody keeping them alive. They won’t have to work in the up-and-out! There will be no more great pain—think of it! No . . . more . . . great . . . pain! How do we know that Stone is a liar—” Lights began flashing directly into his eyes. (The rudest insult of scanner to scanner was this.)
 
 Vomact again exercised authority. He stepped in front of Parizianski and said something which the others could not see. Parizianski stepped down from the rostrum. Vomact again spoke:
 
-“I think that some of the scanners disagree with 01 brother Parizianski. I say that the use of the rostrum be suspended till we have had a chance for private discussion. In fifteen minutes I will call the meeting back to order.”
+“I think that some of the scanners disagree with our brother Parizianski. I say that the use of the rostrum be suspended till we have had a chance for private discussion. In fifteen minutes I will call the meeting back to order.”
 
 Martel looked around for Vomact when the senior had rejoined the group on the floor. Finding the senior, Martel wrote swift script on his tablet, waiting for a chance to thrust the tablet before the senior’s eyes. He had written:
 
-Am crnchd. Rspet fly requst prmissn Iv now, stnd by fr orders.
+*Am crnchd. Rspctfly requst prmissn lv now, stnd by fr orders.*
 
-Being cranched did strange things to Martel. Most
+Being cranched did strange things to Martel. Most <a id="page19"></a>meetings that he attended seemed formal, hearteningly ceremonial, lighting up the dark inward eternities of habermanhood. When he was not cranched, he noticed his body no more than a marble bust notices its marble pedestal. He had stood with them before. He had stood with them effortless hours, while the long-winded ritual broke through the terrible loneliness behind his eyes, and made him feel that the scanners, though a confraternity of the damned, were none the less forever honored by the professional requirements of their mutilation.
 
-eetings that he attended seemed formal, hearteningly ceremonial, lighting up the dark inward eternities of ha-bermanhood. When he was not cranched, he noticed his body no more than a marble bust notices its marble pedestal. He had stood with them before. He had stood with them effortless hours, while the long-winded ritual broke through the terrible loneliness behind his eyes, and made him feel that the scanners, though a confraternity of the damned, were none the less forever honored by the professional requirements of their mutilation.
+This time, it was different. Coming cranched, and in full possession of smell-sound-taste-feeling, he reacted more or less as a normal man would. He saw his friends and colleagues as a lot of cruelly driven ghosts, posturing out the meaningless ritual of their indefeasible damnation. What difference did anything make, once you were a haberman? Why all this talk about habermans and scanners? Habermans were criminals or heretics, and scanners were gentlemen-volunteers, but they were all in the same fix—except that scanners were deemed worthy of the short-time return of the cranching wire, while habermans were simply disconnected while the ships lay in port and were left suspended until they should be awakened, in some hour of emergency or trouble, to work out another spell of their damnation. It was a rare haberman that you saw on the street—someone of special merit or bravery, allowed to look at mankind from the terrible prison of his own mechanified body. And yet, what scanner ever pitied a haberman? What scanner ever honored a haberman except perfunctorily in the line of duty? What had the scanners as a guild and a class ever done for the habermans, except to murder them with a twist of the wrist whenever a haberman, too long beside a scanner, picked up the tricks of the scanning trade and learned how to live at his own will, not the will the scanners imposed? What could the Others, the ordinary men, know of what went on inside the ships? The Others slept in their cylinders, mercifully unconscious until they woke up on whatever other Earth they had consigned themselves to. What <a id="page20"></a>could the Others know of the men who had to stay alive within the ship?
 
-This time, it was different. Coming cranched, and in full possession of smell-sound-taste-feeling, he reacted ore or less as a normal man would. He saw his friends and colleagues as a lot of cruelly driven ghosts, posturing out the meaningless ritual of their indefeasible damnation. What difference did anything make, once you were a haberman? Why all this talk about habermans and scanners? Habermans were criminals or heretics,
+What could any Other know of the up-and-out? What Other could look at the biting acid beauty of the stars in open space? What could they tell of the great pain, which started quietly in the marrow, like an ache, and proceeded by the fatigue and nausea of each separate nerve cell, brain cell, touchpoint in the body, until life itself became a terrible aching hunger for silence and for death?
 
-and scanners were gentlei all in the same fix
+He was a scanner. All right, he was a scanner. He had been a scanner from the moment when, wholly normal, he had stood in the sunlight before a subchief of the Instrumentality, and had sworn:
 
-en-volunteers, but they were
-
-ed
-
-xcept that scanners were dee worthy of the short-time return of the cranching wire, while habermans were simply disconnected while the ships lay in port and were left suspended until they should be awakened, in some hour of emergency or trouble, to work out another spell of their damnation. It was a rare haberman that you saw on the street—someone of special merit or bravery, allowed to look at mankind from the terrible prison of his own mechanified body. And yet, what scanner ever pitied a haberman? What scanner ever honored a haberman except perfunctorily in the line of duty? What had the scanners as a guild and a class ever done for the habermans, except to murder them with a twist of the wrist whenever a haber-an, too long beside a scanner, picked up the tricks of the scanning trade and learned how to live at his own will, not the will the scanners imposed? What could the Others, the ordinary men, know of what went on inside inside the ships? The Others slept in their cylinders, ercifully unconscious until they woke up on whatever other Earth they had consigned themselves to. What
-
-could the Others know of the men who had to stay alive within the ship?
-
-What could any Other know of the up-and-out? What Other could look at the biting acid beauty of the stars in open space? What could they tell of the great pain, which started quietly in the marrow, like an ache, and proceeded by die fatigue and nausea of each separate nerve cell, brain cell, touchpoint in the body, until life itself became a terrible aching hunger for silence and for death?
-
-He was a scanner. All right, he was a scanner. He had been a scanner from the moment when, wholly nor-al, he had stood in the sunlight before a subchief of the Instrumentality, and had sworn:
-
-u
-
-I pledge my honor and my life to mankind. I sacrifice myself willingly for the welfare of mankind. In accepting the perilous austere honor, I yield all my rights without exception to the honorable chiefs of the Instru-entality and to the honored confraternity of scanners.”
+“I pledge my honor and my life to mankind. I sacrifice myself willingly for the welfare of mankind. In accepting the perilous austere honor, I yield all my rights without exception to the honorable chiefs of the Instrumentality and to the Honored Confraternity of Scanners.”
 
 He had pledged.
 
 He had gone into the haberman device.
 
-He remembered his hell. He had not had such a bad one, even though it had seemed to last a hundred-million years, all of them without sleep. He had learned to feel with his eyes. He had learned to see despite the heavy eyeplates set back of his eyeballs to insulate his eyes from the rest of him. He had learned to watch his skin. He still remembered the time he had noticed dampness on his shirt, and had pulled out his scanning
+He remembered his hell. He had not had such a bad one, even though it had seemed to last a hundred-million years, all of them without sleep. He had learned to feel with his eyes. He had learned to see despite the heavy eyeplates set back of his eyeballs to insulate his eyes from the rest of him. He had learned to watch his skin. He still remembered the time he had noticed dampness on his shirt, and had pulled out his scanning mirror only to discover that he had worn a hole in his side by leaning against a vibrating machine. (A thing like that could not happen to him now; he was too adept at reading his own instruments.) He remembered the way that he had gone up-and-out, and the way that the great pain beat into him, despite the fact that his touch, smell, feeling, and hearing were gone for all ordinary purposes. He remembered killing habermans, and keeping others alive, and standing for months beside the honorable scanner-pilot while neither of them slept. He remembered going ashore on Earth Four, and remembered that he had not enjoyed it, and had realized on that day that there was no reward.
 
-mirror only to discover that he had worn a hole side by leaning against a vibrating machine. (A thing like that could not happen to him now; he was too adept at reading his own instruments.) He remembered the way that he had gone up-and-out, and the way that the great pain beat into him, despite the fact that his touch, smell, feeling, and hearing were gone for all ordinary purposes. He remembered killing habermans, and keeping others alive, and standing for months beside the honorable scanner-pilot while neither of them slept. He remembered going ashore on Earth Four, and remembered that he had not enjoyed it, and had realized on that day that there was no reward.
+<a id="page21"></a>Martel stood among the other scanners. He hated their awkwardness when they moved, their immobility when they stood still. He hated the queer assortment of smells which their bodies yielded unnoticed. He hated the grunts and groans and squawks which they emitted from their deafness. He hated them, and himself.
 
-his
+How could Luci stand him? He had kept his chestbox reading *Danger* for weeks while he courted her, carrying the cranch wire about with him most illegally, and going direct from one cranch to the other without worrying about the fact his indicators all crept up to the edge of *Overload*. He had wooed her without thinking of what would happen if she did say, “Yes.” She had.
 
-Martel stood among the other scanners. He hated their awkwardness when they moved, their immobility when they stood still. He hated die queer assortment of smells which their bodies yielded unnoticed. He hated the grunts and groans and squawks which they emitted from their deafness. He hated them, and himself.
-
-((
-
-How could Luci stand him? He had kept his chestbox reading Danger for weeks while he courted her, carrying the cranch wire about with him most illegally, and going direct from one cranch to the other without worrying about the fact his indicators all crept to the edge of Overload. He had wooed her without thinking of what would happen if she did say, “Yes.” She had.
-
-‘And they lived happily ever after.” In old books they did, but how could they, in life? He had had eighteen days under die wire in the whole of the past year
-
-yet she had loved him. She still loved hi She fretted about hi
-
-He knew it. months that he
-
-through the long was in the up-and-out. She tried to make home mean something to him even when he was haberman, make food pretty when it could not be tasted, make herself lovable when she could not be kissed—or might as well not, since a haberman body meant no more than furniture. Luci was patient
+“And they lived happily ever after.” In old books they did, but how could they, in life? He had had eighteen days under the wire in the whole of the past year! Yet she had loved him. She still loved him. He knew it. She fretted about him through the long months that he was in the up-and-out. She tried to make home mean something to him even when he was haberman, make food pretty when it could not be tasted, make herself lovable when she could not be kissed—or might as well not, since a haberman body meant no more than furniture. Luci was patient
 
 And now, Adam Stone! (He let his tablet fade: how could he leave, now?)
 
 God bless Adam Stone?
 
-Martel could not help feeling a little sorry for himself. No longer would the high keen call of duty carry him through two hundred or so years of the Others’ time, two million private eternities of his own. He could slouch and relax. He could forget high space, and let the up-and-out be tended by Others. He could cranch, as much as he dared. He could be almost normal—almost •for one year or five years or no years. But at least he could stay with Luci. He could go with her into the Wild, where there were Beasts and Old Machines still roving the dark places. Perhaps he would die in the excitement of the hunt, throwing spears at an ancient man-shonyagger as it leapt from its lair, or tossing hot spheres at the tribesmen of the Unforgiven who still roamed the Wild. There was still life to live, still a good normal death to die, not the moving of a needle out in the silence and agony of space!
+Martel could not help feeling a little sorry for himself. No longer would the high keen call of duty carry him through two hundred or so years of the Others’ time, two million private eternities of his own. He could slouch and relax. He could forget high space, and let the up-and-out be tended by Others. He could cranch as much as he dared. He could be almost normal—almost—for one year or five years or no years. But at least he could stay with Luci. He could go with her into the Wild, where there were Beasts and Old Machines still roving the dark places. Perhaps he would die in the excitement of the hunt, throwing spears at an ancient manshonyagger as it leapt from its lair, or tossing hot spheres at the tribesmen of the Unforgiven who still roamed the Wild. There was still life to live, still a good <a id="page22"></a>normal death to die, not the moving of a needle out in the silence and agony of space!
 
 He had been walking about restlessly. His ears were attuned to the sounds of normal speech, so that he did not feel like watching the mouthings of his brethren. Now they seemed to have come to a decision. Vomact was moving to the rostrum. Martel looked about for Chang, and went to stand beside him. Chang whispered.
 
@@ -951,43 +871,27 @@ They both scanned Martel, but the instruments held steady and showed no sign of 
 
 The great light flared in its call to attention. Again they formed ranks. Vomact thrust his lean old face into the glare, and spoke:
 
-“Scanners and Brothers, I call for a vote.” He held himself in the stance which meant: / am the senior and take command.
+“Scanners and Brothers, I call for a vote.” He held himself in the stance which meant: *I am the senior and take command.*
 
-A beltlight flashed in protest It was old Henderson. He
+A beltlight flashed in protest.
 
-oved to the rostrum,
-
-was
-
-with Vomact’s nod of approval
-
-spoke to Vomact and—turned full-face to repeat his question:
+It was old Henderson. He moved to the rostrum, spoke to Vomact, and—with Vomact’s nod of approval—turned full-face to repeat his question:
 
 “Who speaks for the scanners out in space?”
 
 No beltlight or hand answered.
 
-Henderson and Vomact face to face, conferred for a few moments. Then Henderson faced them again:
+Henderson and Vomact, face to face, conferred for a few moments. Then Henderson faced them again:
 
-“I yield to the senior in command. But I do not yield to a meeting of the Confraternity. There are sixty-eight scanners, and only forty-seven present of whom one is cranched and U. D. I have therefore proposed that the senior in command assume authority only over an emergency committee of the Confraternity, not over a meeting. Is that agreed and understood by the honorable scanners?”
+“I yield to the senior in command. But I do not yield to a meeting of the Confraternity. There are sixty-eight scanners, and only forty-seven present, of whom one is cranched and U. D. I have therefore proposed that the senior in command assume authority only over an emergency committee of the Confraternity, not over a meeting. Is that agreed and understood by the honorable scanners?”
 
-Hai
+Hands rose in assent.
 
-I •
-
-Is rose in assent Chang murmured in Martel’s ear, “Lot of difference that makes! Who can tell the difference between a eeting and a committee?” Martel agreed with the words, but was even more impressed with the way that Chang, while haberman, could control his own voice.
+Chang murmured in Martel’s ear, “Lot of difference that makes! Who can tell the difference between a meeting and a committee?” Martel agreed with the words, but was even more impressed with the way that Chang, while haberman, could control his own voice.
 
 Vomact resumed chairmanship: “We now vote on the question of Adam Stone.
 
-scanning
-
-“First, we can assume that he has not succeeded, and that his claims are lies. We know that from our practical experience as scanners. The pain of space is only part of
-
-(But the essential part, the basis of it all,
-
-“and we can rest assured that Stone
-
-thought Martel.) cannot solve the problem of space discipline.”
+<a id="page23"></a>“First, we can assume that he has not succeeded, and that his claims are lies. We know that from our practical experience as scanners. The pain of space is only part of scanning,” (*But the essential part, the basis of it all,* thought Martel.) “and we can rest assured that Stone cannot solve the problem of space discipline.”
 
 “That tripe again,” whispered Chang, unheard save by Martel.
 
@@ -995,83 +899,55 @@ thought Martel.) cannot solve the problem of space discipline.”
 
 “Therefore, if Adam Stone has conquered the pain of space, so that Others can wreck our confraternity and bring to space the trouble and ruin which afflicts Earths, I say that Adam Stone is wrong. If Adam Stone succeeds, scanners live in vain!
 
-• *
+“Secondly, if Adam Stone has not conquered the pain of space, he will cause great trouble in all the Earths. The Instrumentality and the subchiefs may not give us as many habermans as we need to operate the ships of mankind. There will be wild stories, and fewer recruits, and, worst of all, the discipline of the Confraternity may relax if this kind of nonsensical heresy is spread around.
 
-“Secondly, if Adam Stone has not conquered the pain of space, he will cause great trouble in all the Earths. The Instrumentality and the subchiefs may not give us as many habermans as we need to operate the ships of ankind. There will be wild stories, and fewer recruits, and, worst of all, the discipline of the Confraternity may relax if this kind of nonsensical heresy is spread aroui “Therefore, if Adam Stone has succeeded, he threatens the ruin of the Confraternity and should die.
+“Therefore, if Adam Stone has succeeded, he threatens the ruin of the Confraternity and should die.
 
 “I move the death of Adam Stone.”
 
-And Vomact made the sign, The honorable scanners are pleased to vote.
+And Vomact made the sign, *The honorable scanners are pleased to vote.*
 
 Martel grabbed wildly for his beltlight. Chang, guessing ahead, had his light out and ready; its bright beam, voting No, shone straight up at the ceiling. Martel got his light out and threw its beam upward in dissent. Then he looked around. Out of the forty-seven present, he could see only five or six glittering.
 
-Two more lights went on. Vomact stood as erect as a frozen corpse. Vomact’s eyes flashed as he stared back and forth over the group, looking for lights. Several more went on. Finally Vomact took the closing stance: May it please the scanners to count the vote.
+Two more lights went on. Vomact stood as erect as a frozen corpse. Vomact’s eyes flashed as he stared back and forth over the group, looking for lights. Several more went on. Finally Vomact took the closing stance:
 
-Three of the older men went up on the rostrum with
+*May it please the scanners to count the vote.*
 
-Vomact They looked over the room. (Martel thought: These damned ghosts are voting on the life of a real man, a live man! They have no right to do it. I’ll tell the Instrumentality! But he knew that he would not He thought of Luci and what she might gain by the triumph of Adam Stone: the heart-breaking folly of the vote was then almost too much for Martel to bear.)
+Three of the older men went up on the rostrum with <a id="page24"></a>Vomact. They looked over the room. (Martel thought: *These damned ghosts are voting on the life of a real man, a live man! They have no right to do it. I’ll tell the Instrumentality!* But he knew that he would not. He thought of Luci and what she might gain by the triumph of Adam Stone: the heart-breaking folly of the vote was then almost too much for Martel to bear.)
 
-All three of the tellers held up their hands in unani-ious agreement on the sign of the number: Fifteen against.
+All three of the tellers held up their hands in unanimous agreement on the sign of the number: Fifteen against.
 
 Vomact dismissed them with a bow of courtesy. He turned and again took the stance: I am the senior and take command.
 
-Marveling at his own daring, Martel flashed his belt-light on. He knew that any one of the bystanders might reach over and twist his heartbox to Overload for such an act He felt Chang’s hand reaching to catch him by the aircoat. But he eluded Chang’s grasp and ran, faster than a scanner should, to the platform. As he ran, he wondered what appeal to make. It was no use talking common sense. Not now. It had to be law.
+Marveling at his own daring, Martel flashed his beltlight on. He knew that any one of the bystanders might reach over and twist his heartbox to *Overload* for such an act. He felt Chang’s hand reaching to catch him by the aircoat. But he eluded Chang’s grasp and ran, faster than a scanner should, to the platform. As he ran, he wondered what appeal to make. It was no use talking common sense. Not now. It had to be law.
 
-He jumped up on the rostrum beside Vomact, and took the stance: Scanners, an Illegality!
+He jumped up on the rostrum beside Vomact, and took the stance: *Scanners, an Illegality!*
 
-He violated good custom while speaking, still in the stance: “A committee has no right to vote death by a ajority vote. It takes two-thirds of a full meeting.
+He violated good custom while speaking, still in the stance: “A committee has no right to vote death by a majority vote. It takes two-thirds of a full meeting.”
 
 He felt Vomact’s body lunge behind him, felt himself falling from the rostrum, hitting the floor, hurting his knees and his touch-aware hands. He was helped to his feet. He was scanned. Some scanner he scarcely knew took his instruments and toned him down.
 
 Immediately Martel felt more calm, more detached, and hated himself for feeling so.
 
-He looked up at the rostrum. Vomact maintained the stance signifying: Order!
+He looked up at the rostrum. Vomact maintained the stance signifying: *Order!*
 
-II
+The scanners adjusted their ranks. The two scanners next to Martel took his arms. He shouted at them, but they looked away, and cut themselves off from communication altogether.
 
-comma-
+Vomact spoke again when he saw the room was quiet: “A scanner came here cranched. Honorable Scanners, I apologize for this. It is not the fault of our <a id="page25"></a>great and worthy scanner and friend, Martel. He came here under orders. I told him not to de-cranch. I hoped to spare him an unnecessary haberman. We all know how happily Martel is married, and we wish his brave experiment well. I like Martel. I respect his judgment. I wanted him here. I knew you wanted him here. But he is cranched. He is in no mood to share in the lofty business of the scanners. I therefore propose a solution which will meet all the requirements of fairness. I propose that we rule Scanner Martel out of order for his violation of rules. This violation would be inexcusable if Martel were not cranched.
 
-altogether.
+“But at the same time, in all fairness to Martel, I further propose that we deal with the points raised so improperly by our worthy but disqualified brother.”
 
-Vomact spoke again when he saw the room was quiet: “A scanner came here cranched. Honorable Scanners, I apologize for this. It is not the fault of our
+Vomact gave the sign, The honorable scanners are pleased to vote. Martel tried to reach his own beltlight; the dead strong hands held him tightly and he struggled in vain. One lone light shone high: Chang’s, no doubt.
 
-The scanners adjusted their ranks. The two scanners next to Martel took his arms. He shouted at the they looked away, and cut themselves off fro nicatioc
+Vomact thrust his face into the light again: “Having the approval of our worthy Scanners and present company for the general proposal, I now move that this committee declare itself to have the full authority of a meeting, and that this committee further make me responsible for all misdeeds which this committee may enact, to be held answerable before the next full meeting, but not before any other authority beyond the closed and secret ranks of scanners.”
 
-to spare him an unnecessary haberman. We an Know how happily Martel is married, and we wish his brave experiment well. I like Martel. I respect his judgment. I wanted him here. I knew you wanted him here. But he is cranched. He is in no mood to share in the lofty business of the scanners. I therefore propose a solution which will meet all the requirements of fairness. I propose that we rule Scanner Martel out of order for his violation of rules. This violation would be inexcusable if Martel were not cranched.
-
-great and worthy scanner and friend, Martel. He came here under orders. I told him not to de-cranch. I hoped
-
-aH
-
-“But at the same time, in all fairness to Martel, I further propose that we deal with the points raised so ii properly by our worthy but disqualified brother.
-
-Vomact gave the sign, The honorable scanners are pleased to vote. Martel tried to reach his own beltlight; the dead strong hands held him tightly and he struggled in vain. One lone light shone high: Chang’s no doubt.
-
-e re-
-
-ay en-eeting,
-
-but not before any other authority beyond the closed and secret ranks of scanners.”
-
-Flamboyantly this time, his triumph evident, Vomact assumed the vote stance.
+Flamboyantly this time, his triumph evident, Vomact assumed the *vote* stance.
 
 Only a few lights shone: far less, patently, than a minority of one-fourth.
 
-Vo
+Vomact spoke again. The light shone on his high calm forehead, on his dead relaxed cheekbones. His lean cheeks and chin were half-shadowed, save where the lower light picked up and spotlighted his mouth, cruel even in repose. (Vomact was said to be a descendant of some ancient lady who had traversed, in an illegitimate and inexplicable fashion, some hundreds of years of time in a single night. Her name, the Lady Vomact, had passed into legend; but her blood and her archaic lust for mastery lived on in the mute masterful <a id="page26"></a>body of her descendant. Martel could believe the old tales as he stared at the rostrum, wondering what untraceable mutation had left the Vomact kin as predators among mankind.) Calling loudly with the movement of his lips, but still without sound, Vomact appealed:
 
-Vomact thrust his face into the light again: “Having the approval of our worthy Scanners and present company for the general proposal, I now move that this committee declare itself to have the full authority of a meeting, and that this committee further make sponsible for all misdeeds which this committee act, to be held answerable before the next full
-
-cal
-
-act spoke again. The light shone on his high forehead, on his dead relaxed cheekbones. His
-
-lean cheeks and chin were half-shadowed, save where the lower light picked up and spotlighted his mouth, cruel even in repose. (Vomact was said to be a descendant of some ancient lady who had traversed, in an illegitimate and inexplicable fashion, some hundreds of years of time in a single night. Her name, the Lady Vomact, had passed into legend; but her blood and her archaic lust for mastery lived on in the mute masterful
-
-body of her descendant. Martel could believe the old tales as he stared at the rostrum, wondering what un-traceable mutation had left the Vomact kin as predators among mankind.) Calling loudly with the movement of his lips, but still without sound, Vomact appealed:
-
-cc
-
-The honorable committee is now pleased to reaffin the sentence of death issued against the heretic and enemy, Adam Stone.” Again the vote stance.
+“The honorable committee is now pleased to reaffirm the sentence of death issued against the heretic and enemy, Adam Stone.” Again the *vote* stance.
 
 Again Chang’s light shone lonely in its isolated protest.
 
@@ -1087,7 +963,7 @@ Martel imagined that he could see a cruel joyful smile on Vomact’s dead face�
 
 Martel tried one last time to come free.
 
-The dead hands held. They were locked like vises until their owners’ eyes unlocked them: how else could they hold the piloting month by month?
+<a id="page27"></a>The dead hands held. They were locked like vises until their owners’ eyes unlocked them: how else could they hold the piloting month by month?
 
 Martel then shouted: “Honorable Scanners, this is judicial murder.”
 
@@ -1099,19 +975,15 @@ Nothing happened.
 
 The echo of his voice sounded from one end of the room to the other. No head turned. No eyes met his.
 
-Martel realized that as they paired for talk, the eyes of the scanners avoided him. He saw that no one desired to watch his speech. He knew that behind the cold faces of his friends there lay compassion or amusement He knew that they knew him to be cranched—absurd, normal, manlike, temporarily no scanner. But he knew that in this matter the wisdom of scanners was nothing. He knew that only a cranched scanner could feel with his very blood the outrage and anger which deliberate murder would provoke among the Others. He knew that the Confraternity endangered itself, and knew that the most ancient prerogative of law was the monopoly of death. Even the ancient nations, in the times of the Wars, before the Beasts, before men went into the up-and-out-even the ancients had known this. How did they say it? Only the state shall kill. The states were gone but the Instrumentality remained, and the Instrumentality could not pardon things which occurred within the Earths but beyond its authority. Death in space was the business, the right of the scanners: how could the Instrumentality enforce its laws in a place where all men who wakened, wakened only to die in the great pain? Wisely did the Instrumentality leave space to the scanners, wisely had the Confraternity not meddled inside the Earths. And now the Confraternity itself was going to step forth as an outlaw band, as a gang of rogues as stupid and reckless as the tribes of the Unforgiven!
+Martel realized that as they paired for talk, the eyes of the scanners avoided him. He saw that no one desired to watch his speech. He knew that behind the cold faces of his friends there lay compassion or amusement. He knew that they knew him to be cranched—absurd, normal, manlike, temporarily no scanner. But he knew that in this matter the wisdom of scanners was nothing. He knew that only a cranched scanner could feel with his very blood the outrage and anger which deliberate murder would provoke among the Others. He knew that the Confraternity endangered itself, and knew that the most ancient prerogative of law was the monopoly of death. Even the ancient nations, in the times of the Wars, before the Beasts, before men went into the up-and-out—even the ancients had known this. How did they say it? *Only the state shall kill.* The states were gone but the Instrumentality remained, and the Instrumentality could not pardon things which occurred within the Earths but beyond its authority. Death in space was the business, the right of the scanners: how could the Instrumentality enforce its laws in a place where all men who wakened, wakened only to die in the great pain? Wisely did the Instrumentality leave space to the scanners, wisely had the Confraternity not meddled inside the Earths. And now the Confraternity itself was going to step forth as an outlaw band, as a gang of rogues as stupid and reckless as the tribes of the Unforgiven!
 
-Martel knew this because he was cranched. Had he
+Martel knew this because he was cranched. Had he been haberman, he would have thought only with his mind, not with his heart and guts and blood. How could the other scanners know?
 
-been haberman, he would have thought only with his ind, not with his heart and guts and blood. How could the other scanners know?
-
-Vomact returned for the last time to the rostrum: The committee has met and its will shall be done. Verbally he added: “Senior among you, I ask your loyalty and your silence.”
+<a id="page28"></a>Vomact returned for the last time to the rostrum: *The committee has met and its will shall be done.* Verbally he added: “Senior among you, I ask your loyalty and your silence.”
 
 At that point, the two scanners let his arms go. Martel rubbed his numb hands, shaking his fingers to get the circulation back into the cold fingertips. With real freedom, he began to think of what he might still do. He scanned himself: the cranching held. He might have a day. Well, he could go on even if haberman, but it would be inconvenient, having to talk with finger and tablet. He looked about for Chang. He saw his friend standing patient and immobile in a quiet comer. Martel moved slowly, so as not to attract any more attention to himself than could be helped. He faced Chang, moved until his face was in the light, and then articulated:
 
-“What are we going to do? You’re not going to let them kill Adam Stone, are you? Don’t you realize what Stone’s work will mean to us, if it succeeds? No more scanners. No more habermans. No more pain in the up-and-out. I tell you, if the others were all cranched, as I am, they would see it in a human way, not with the narrow crazy logic which they used in the meeting. We’ve got to stop them. How can we do it? What are we going to do? What does Parizianski think? Who has been cho-
-
-sen?
+“What are we going to do? You’re not going to let them kill Adam Stone, are you? Don’t you realize what Stone’s work will mean to us, if it succeeds? No more scanners. No more habermans. No more pain in the up-and-out. I tell you, if the others were all cranched, as I am, they would see it in a human way, not with the narrow crazy logic which they used in the meeting. We’ve got to stop them. How can we do it? What are we going to do? What does Parizianski think? Who has been chosen?”
 
 “Which question do you want me to answer?”
 
@@ -1119,101 +991,71 @@ Martel laughed. (It felt good to laugh, even then; it felt like being a man.) �
 
 Chang’s eyes flashed across Martel’s face as Chang answered: “No. No. No.”
 
-“You won’t help7”
+“You won’t help?”
 
 “No.”
 
 “Why not, Chang? Why not?”
 
-“I am a scanner. The vote has been taken. You would do the same if you were not in this unusual condition.” “I’m not in an unusual condition. I’m cranched. That merely means that I see things the way that the Others would. I see the stupidity. The recklessness. The selfishness. It is murder.”
+“I am a scanner. The vote has been taken. You would do the same if you were not in this unusual condition.”
 
-“What is murder? Have you not killed? You are not one of the Others. You are a scanner. You will be sorry
+“I’m not in an unusual condition. I’m cranched. That merely means that I see things the way that the Others would. I see the stupidity. The recklessness. The selfishness. It is murder.”
 
-44
+“What is murder? Have you not killed? You are not one of the Others. You are a scanner. You will be sorry <a id="page29"></a>for what you are about to do, if you do not watch out.”
 
-No.
+“But why did you vote against Vomact then? Didn’t you too see what Adam Stone means to all of us? Scanners will live in vain. Thank God for that! Can’t you see it?”
 
-99
+“No.”
 
-for what you are about to do, if you do not watch out.” “But why did you vote against Vomact then? Didn’t you too see what Adam Stone means to all of us? Scanners will live in vain. Thank God for that! Can’t you see it?”
+“But you talk to me, Chang. You are my friend?”
 
-“But you talk to me, Chang. You are my friend?” “I talk to you. I am your friend. Why not?”
+“I talk to you. I am your friend. Why not?”
 
-<«
+“But what are you going to do?”
 
-But what are you going to do?”
-
-u
-
-Nothing, Martel. Nothing.”
+“Nothing, Martel. Nothing.”
 
 “Will you help me?”
 
 “No.”
 
-“Not even to save Stone?” “No.”
+“Not even to save Stone?”
+
+“No.”
 
 “Then I will go to Parizianski for help.”
 
-“It will do no good.”
+“It will do you no good.”
 
-99
+“Why not? He’s more human than you, right now.”
 
-“Why not? He’s more human than you, right now.
+“He will not help you, because he has the job. Vomact designated him to kill Adam Stone.”
 
-“He will not help you, because he has the job. Vomact designated him to kill Adam Stone.
+Martel stopped speaking in mid-movement. He suddenly took the stance: *I thank you, Brother, and I depart.*
 
-Martel stopped speaking in mid-movement. He suddenly took the stance: I thank you, Brother, and l depart.
-
-At the window he turned and faced the room. He saw that Vomact’s eyes were upon him. He gave the stance, I thank you, Brother, and I depart, and added the flourish of respect which is shown when seniors are present. Vomact caught the sign, and Martel could see the cruel lips move. He thought he saw the words “. . . take good care of yourself . . .” but did not wait to inquire. He stepped backward and dropped out the window.
+At the window he turned and faced the room. He saw that Vomact’s eyes were upon him. He gave the stance, *I thank you, Brother, and I depart,* and added the flourish of respect which is shown when seniors are present. Vomact caught the sign, and Martel could see the cruel lips move. He thought he saw the words “. . . take good care of yourself . . .” but did not wait to inquire. He stepped backward and dropped out the window.
 
 Once below the window and out of sight, he adjusted his aircoat to a maximum speed. He swam lazily in the air, scanning himself thoroughly, and adjusting his adrenal intake down. He then made the movement of release, and felt the cold air rush past his face like running water.
 
-Adam Stone had to be at Chief Downport
+Adam Stone had to be at Chief Downport.
 
 Adam Stone had to be there.
 
-Wouldn’t Adam Stone be surprised in the night? Surprised to meet the strangest of beings, the first renegade among scanners. (Martel suddenly appreciated that it was of himself he was thinking. Martel the Traitor to
+Wouldn’t Adam Stone be surprised in the night? Surprised to meet the strangest of beings, the first renegade among scanners. (Martel suddenly appreciated that it was of himself he was thinking. Martel the Traitor to <a id="page30"></a>Scanners! That sounded strange and bad. But what of Martel, the Loyal to Mankind? Was that not compensation? And if he won, he won Luci. If he lost, he lost nothing—an unconsidered and expendable haberman. It happened to be himself. But in contrast to the immense reward, to mankind, to the Confraternity, to Luci, what did that matter?)
 
-Scanners! That sounded strange and bad. But what of
+Martel thought to himself: “Adam Stone will have two visitors tonight. Two scanners, who are the friends of one another.” He hoped that Parizianski was still his friend.
 
-Martel, the Loyal to Mankind? Was that not compensation? And if he won, he won Luci. If he lost, he lost nothing—an unconsidered and expendable haberman. It happened to be himself. But in contrast to the immense reward, to mankind, to the Confraternity, to Luci, what did that matter?)
+“And the world,” he added, “depends on which of us gets there first.”
 
-Martel thought to himself: two visitors tonight. Two scanners, who are the friends of one another.” He hoped that Parizianski was still his friend.
+Multifaceted in their brightness, the lights of Chief Downport began to shine through the mist ahead. Martel could see the outer towers of the city and glimpsed the phosphorescent periphery which kept back the Wild, whether Beasts, Machines, or the Unforgiven.
 
-“Adam Stone will have
+Once more Martel invoked the lords of his chance: “Help me to pass for an Other!”
 
-u
+Within the Downport, Martel had less trouble than he thought. He draped his aircoat over his shoulder so that it concealed the instruments. He took up his scanning mirror, and made up his face from the inside, by adding tone and animation to his blood and nerves until the muscles of his face glowed and the skin gave out a healthy sweat. That way he looked like an ordinary man who had just completed a long night flight.
 
-And the world,” he added, “depends on which of us
+After straightening out his clothing, and hiding his tablet within his jacket, he faced the problem of what to do about the talking finger. If he kept the nail, it would show him to be a scanner. He would be respected, but he would be identified. He might be stopped by the guards whom the Instrumentality had undoubtedly set around the person of Adam Stone. If he broke the nail—But he couldn’t! No scanner in the history of the Confraternity had ever willingly broken his nail. That would be resignation, and there was no such thing. The only way *out*, was in the up-and-out! Martel put his finger to his mouth and bit off the nail. He looked at the now-queer finger, and sighed to himself.
 
-gets there first”
-
-Multifaceted in their brightness, the lights of Chief
-
-1st ahead. Mar-
-
-Downport began to shine through the tel could see the outer towers of the city and glimpsed the phosphorescent periphery which kept back the Wild, whether Beasts, Machines, or the Unforgiven.
-
-Once more Martel invoked the lords of his chance:
-
-“Help me to pass for an Other!
-
-Within the Down port, Martel had less trouble than he thought. He draped his aircoat over his shoulder so that it concealed the instruments. He took up his scanning lirror, and made up his face from the inside, by adding tone and animation to his blood and nerves until the
-
-uscles of his face glowed and the skin gave out a healthy sweat That way he looked like an ordinary man who had just completed a long night flight
-
-light be stopped by the entality had undoubtedly set
-
-After straightening out his clothing, and hiding his tablet within his jacket, he faced the problem of what to do about the talking finger. If he kept the nail, it would show him to be a scanner. He would be respected, but he would be identified. He
-
-guards whom the Instrui around the person of Adam Stone. If he broke die nail But he couldn’t! No scanner in the history of the Confraternity had ever willingly broken his nail. That would be resignation, and there was no such thing. The only way out, was in the up-and-out! Martel put his finger to his mouth and bit off the nail. He looked at the now-queer finger, and sighed to himself.
-
-He stepped toward the city gate, slipping his hand
-
-ember his old number, not Sunward 4234, 782nd Year of Space. Rank, rising subchief.” That was no lie, but his substantive rank. “Purpose, personal and lawful within the limits of this city. No function of the Instrumentality. Departed Chief Outport 2019 hours.” Everything now depended on whether he was believed, or would be checked against Chief Outport.
-
-into his jacket and running up his muscular strength to four times normal. He started to scan, and then realized that his instruments were masked. Might as well take all the chances at once, he thought.
+He stepped toward the city gate, slipping his hand <a id="page31"></a>into his jacket and running up his muscular strength to four times normal. He started to scan, and then realized that his instruments were masked. *Might as well take all the chances at once,* he thought.
 
 The watcher stopped him with a searching wire. The sphere thumped suddenly against Martel’s chest.
 
@@ -1223,21 +1065,15 @@ The watcher stopped him with a searching wire. The sphere thumped suddenly again
 
 “Name, number, rank, purpose, function, time departed.”
 
-“Martel.” He had to re:
+“Martel.” He had to remember his old number, not Scanner 34. “Sunward 4234, 782nd Year of Space. Rank, rising subchief.” That was no lie, but his substantive rank. “Purpose, personal and lawful within the limits of this city. No function of the Instrumentality. Departed Chief Outport 2019 hours.” Everything now depended on whether he was believed, or would be checked against Chief Outport.
 
-Scanner 34.
-
-a
-
-The voice was flat and routine: “Time desired within the city.
+The voice was flat and routine: “Time desired within the city.”
 
 Martel used the standard phrase: “Your honorable sufferance is requested.”
 
-He stood in the cool night air, waiting. Far above him, through a gap in the mist, he could see the poisonous glittering in the sky of scanners. The stars are my enemies, he thought: / have mastered the stars but they hate me. Ho, that sounds ancient! Like a book. Too much cranching.
+He stood in the cool night air, waiting. Far above him, through a gap in the mist, he could see the poisonous glittering in the sky of scanners. *The stars are my enemies,* he thought: *I have mastered the stars but they hate me. Ho, that sounds ancient! Like a book. Too much cranching.*
 
-The voice returned: “Sunward 4234 dash 782 rising Subchief Martel, enter the lawful gates of the city. Welcome. Do you desire food, raiment, money, or companionship?” The voice had no hospitality in it, just business. This was certainly different from entering a city in a scanner’s role! Then the petty officers came out, and threw their beltlights on their fretful faces, and mouthed
-
-their words with preposterous deference, shouting against the stone deafness of scanner’s ears. So that was the way that a subchief was treated: matter of fact, but not bad. Not bad.
+The voice returned: “Sunward 4234 dash 782 rising Subchief Martel, enter the lawful gates of the city. Welcome. Do you desire food, raiment, money, or companionship?” The voice had no hospitality in it, just business. This was certainly different from entering a city in a scanner’s role! Then the petty officers came out, and threw their beltlights on their fretful faces, and mouthed <a id="page32"></a>their words with preposterous deference, shouting against the stone deafness of scanner’s ears. So that was the way that a subchief was treated: matter of fact, but not bad. Not bad.
 
 Martel replied: “I have that which I need, but beg of the city a favor. My friend Adam Stone is here. I desire to see him, on urgent and personal lawful affairs.”
 
@@ -1255,33 +1091,25 @@ The voice replied: “Did you have an appointment with Adam Stone?”
 
 “No doubt implied. Why do you not know the number? This must go into the record,” added the voice.
 
-“We were friends in childhood. He has crossed the—” Martel started to say “the up-and-out” and remembered that the phrase was current only among scanners. “He has leapt from Earth to Earth, and has just now returned. I knew him well and I seek him out I have word
-
-W
-
-of his kith. May the Instrumentality protect us!
+“We were friends in childhood. He has crossed the—” Martel started to say “the up-and-out” and remembered that the phrase was current only among scanners. “He has leapt from Earth to Earth, and has just now returned. I knew him well and I seek him out. I have word of his kith. May the Instrumentality protect us!”
 
 “Heard and believed. Adam Stone will be searched.”
 
-At a risk, though a slight one, of having the sphere sound an alarm for nonhumart, Martel cut in on his scanner speaker within his jacket. He saw the trembling needle of light await his words and he started to write on it with his blunt finger. That worft work, he thought, and had a moment’s panic until he found his comb, which had a sharp enough tooth to write. He wrote: “Emergency none. Martel Scanner calling Parizianski Scanner.”
+At a risk, though a slight one, of having the sphere sound an alarm for *nonhuman*, Martel cut in on his scanner speaker within his jacket. He saw the trembling needle of light await his words and he started to write on it with his blunt finger. *That won’t work,* he thought, and had a moment’s panic until he found his comb, which had a sharp enough tooth to write. He wrote: “Emergency none. Martel Scanner calling Parizianski Scanner.”
 
-The needle quivered and the reply glowed and faded out: “Parizianski Scanner on duty and D. C. Calls taken by Scanner Relay.
+The needle quivered and the reply glowed and faded out: “Parizianski Scanner on duty and D. C. Calls taken by Scanner Relay.”
 
 Martel cut off his speaker.
 
-Parizianski was somewhere around. Could he have
+Parizianski was somewhere around. Could he have crossed the direct way, right over the city wall, setting off the alert, and invoking official business when the petty officers overtook him in mid-air? Scarcely. That <a id="page33"></a>meant that a number of other scanners must have come in with Parizianski, all of them pretending to be in search of a few of the tenuous pleasures which could be enjoyed by a haberman, such as the sight of the newspictures or the viewing of beautiful women in the Pleasure Gallery. Parizianski was around, but he could not have moved privately, because Scanner Central registered him on duty and recorded his movements city by city.
 
-crossed the direct way, right over the city wall, setting off the alert, and invoking official business when the petty officers overtook him in mid-air? Scarcely. That
-
-meant that a number of other scanners must have come in with Parizianski, all of them pretending to be in search of a few of the tenuous pleasures which could be enjoyed by a haberman, such as the sight of the news-pictures or the viewing of beautiful women in the Pleasure Gallery. Parizianski was around, but he could not have moved privately, because Scanner Central registered him on duty and recorded his movements city by city.
-
-The voice returned. Puzzlement was expressed in it. “Adam Stone is found and awakened. He has asked pardon of the Honorable, and says he knows no MarteL Will you see Adam Stone in the morning? The city will bid you welcome.”
+The voice returned. Puzzlement was expressed in it. “Adam Stone is found and awakened. He has asked pardon of the Honorable, and says he knows no Martel. Will you see Adam Stone in the morning? The city will bid you welcome.”
 
 Martel ran out of resources. It was hard enough mimicking a man without having to tell lies in the guise of one. Martel could only repeat: “Tell him I am Martel. The husband of Luci.”
 
-It will be done.”
+“It will be done.”
 
-Again the silence, and the hostile stars, and the sense that Parizianski was somewhere near and getting nearer; Martel felt his heart beating faster. He stole a glimpse at his chestbox and set his heart down a point. He felt cal-er, even though he had not been able to scan with care.
+Again the silence, and the hostile stars, and the sense that Parizianski was somewhere near and getting nearer; Martel felt his heart beating faster. He stole a glimpse at his chestbox and set his heart down a point. He felt calmer, even though he had not been able to scan with care.
 
 The voice this time was cheerful, as though an annoyance had been settled: “Adam Stone consents to see you. Enter Chief Downport, and welcome.”
 
@@ -1291,169 +1119,122 @@ A tower guard stood in the doorway. “You are awaited, sir. Do you bear weapons
 
 “None,” said Martel, grateful that he was relying on his own strength.
 
-The guard led him past the check-screen. Martel no-
+The guard led him past the check-screen. Martel <a id="page34"></a>noticed the quick flight of a warning across the screen as his instruments registered and identified him as a scanner. But the guard had not noticed it.
 
-ticed the quick flight of a warning across the screen as his instruments registered and identified him as a scanner. But the guard had not noticed it
-
-The guard stopped at a door. “Adam Stone is armed. He is lawfully armed by authority of the Instru-lentality and by the liberty of this city. All those who enter are given warning.”
+The guard stopped at a door. “Adam Stone is armed. He is lawfully armed by authority of the Instrumentality and by the liberty of this city. All those who enter are given warning.”
 
 Martel nodded in understanding at the man and went in.
 
-Adam Stone was a short man, stout and benign. His
-
-gray hair rose sti face was red and
-
-guide fro;
-
-y from a low forehead. His whole erry-looking. He looked like a jolly the Pleasure Gallery, not like a man who
-
-had been at the edge of the up-and-out, fighting the great pain without haberman protection.
+Adam Stone was a short man, stout and benign. His gray hair rose stiffly from a low forehead. His whole face was red and merry-looking. He looked like a jolly guide from the Pleasure Gallery, not like a man who had been at the edge of the up-and-out, fighting the great pain without haberman protection.
 
 He stared at Martel. His look was puzzled, perhaps a little annoyed, but not hostile.
 
-Martel came to the point “You do not know lied. My name is Martel, and I mean you no han I lied. I beg the honorable gift of your hospitality. Re-ain armed. Direct your weapon against Stone smiled: “I am doing so,” and Martel noticed
+Martel came to the point. “You do not know me. I lied. My name is Martel, and I mean you no harm. But I lied. I beg the honorable gift of your hospitality. Remain armed. Direct your weapon against me—”
 
-le. I
+Stone smiled: “I am doing so,” and Martel noticed the small wirepoint in Stone’s capable, plump hand.
 
-But
-
-the
-
-small wirepoint in Stone’s capable, plump hand. Good. Keep on guard against me. It will give you confidence in what I shall say. But do, I beg you, give us a screen of privacy. I want no casual lookers. This is a matter of life and death.”
+“Good. Keep on guard against me. It will give you confidence in what I shall say. But do, I beg you, give us a screen of privacy. I want no casual lookers. This is a matter of life and death.”
 
 “First: whose life and death?” Stone’s face remained calm, his voice even.
 
 “Yours and mine, and the worlds’.”
 
-ll'
-
-You are cryptic but I agree.” Stone called throu the doorway: “Privacy please.” There was a sudden hum, and all the little noises of the night quickly vanished from the air of the roo:
+“You are cryptic but I agree.” Stone called through the doorway: “Privacy please.” There was a sudden hum, and all the little noises of the night quickly vanished from the air of the room.
 
 Said Adam Stone: “Sir, who are you? What brings you here?”
 
 “I am Scanner 34.”
 
-“You a scanner? I don’t believe it”
+“You a scanner? I don’t believe it.”
 
 For answer, Martel pulled his jacket open, showing his chestbox. Stone looked up at him, amazed. Martel explained:
 
 “I am cranched. Have you never seen it before?”
 
-“Not with men. On animals. Amazing! But—what do
-
-you want?
+<a id="page35"></a>“*Not with men.* On animals. Amazing! But—what do you want?”
 
 “The truth. Do you fear me?”
 
-Not with this,” Stone, grasping the wirepoint. shall tell you the truth.”
+“Not with this,” said Stone, grasping the wirepoint. “But I shall tell you the truth.”
 
-Is it true that you have conquered the great pain?”
+“Is it true that you have conquered the great pain?”
 
 Stone hesitated, seeking words for an answer.
 
 “Quick, can you tell me how you have done it, so that I may believe you?”
 
-I have loaded the ships with life.
+“I have loaded the ships with life.”
 
 “Life?”
 
-“Life. I don’t know what the great pain is, but I did find that in the experiments, when I sent out masses of animals or plants, the life in the center of the mass lived longest. I built ships—small ones, of course—and sent them out with rabbits, with monkeys—■
+“Life. I don’t know what the great pain is, but I did find that in the experiments, when I sent out masses of animals or plants, the life in the center of the mass lived longest. I built ships—small ones, of course—and sent them out with rabbits, with monkeys—”
 
 “Those are Beasts?”
 
-“Yes. With small Beasts. And the Beasts came back unhurt. They came back because the walls of the ships were filled with life. I tried many kinds, and finally found a sort of life which lives in the waters. Oysters. Oyster-beds. The outermost oysters died in the great pain. The inner ones lived. The passengers were unhurt.
+“Yes. With small Beasts. And the Beasts came back unhurt. They came back because the walls of the ships were filled with life. I tried many kinds, and finally found a sort of life which lives in the waters. Oysters. Oyster-beds. The outermost oysters died in the great pain. The inner ones lived. The passengers were unhurt.”
 
-“But they were Beasts?
+“But they were Beasts?”
 
 “Not only Beasts. Myself.”
 
 “You!”
 
-“I came through space alone. Through what you call the up-and-out, alone. Awake and sleeping. I am unhurt. If you do not believe me, ask your brother scanners. Come and see my ship in the morning. I will be glad to see you then, along with your brother scanners. I am going to demonstrate before the chiefs of the Instru-entality.”
+“I came through space alone. Through what you call the up-and-out, alone. Awake and sleeping. I am unhurt. If you do not believe me, ask your brother scanners. Come and see my ship in the morning. I will be glad to see you then, along with your brother scanners. I am going to demonstrate before the chiefs of the Instrumentality.”
 
 Martel repeated his question: “You came here alone?”
 
 Adam Stone grew testy: “Yes, alone. Go back and check your scanner’s register if you do not believe me. You never put me in a bottle to cross Space.”
 
-Martel’s face was radiant “I believe you now. It is true. No more scanners. No more habermans. No more cranching.”
+Martel’s face was radiant. “I believe you now. It is true. No more scanners. No more habermans. No more cranching.”
 
 Stone looked significantly toward the door.
 
-«
+<a id="page36"></a>Martel did not take the hint. “I must tell you that—”
 
-44
-
-44
-
-Y»
-
-»»
-
-(4
-
-But I
-
-Martel did not take the hint. ‘1 must tell you that—“Sir, tell me in the morning. Go enjoy your cranch. Isn’t it supposed to be pleasure? Medically I know it well. But not in practice.”
+“Sir, tell me in the morning. Go enjoy your cranch. Isn’t it supposed to be pleasure? Medically I know it well. But not in practice.”
 
 “It is pleasure. It’s normality—for a while. But listen. The scanners have sworn to destroy you, and your work.”
 
-«c
+“What!”
 
-What!
+“They have met and have voted and sworn. You will make scanners unnecessary, they say. You will bring the ancient wars back to the world, if scanning is lost and the scanners live in vain!”
 
-and sworn. You will
+Adam Stone was nervous but kept his wits about him: “You’re a scanner. Are you going to kill me—or try?”
 
-“They have
+“No, you fool. I have betrayed the Confraternity. Call guards the moment I escape. Keep guards around you. I will try to intercept the killer.”
 
-ake scanners unnecessary, they say. You will bring the ancient wars back to the world, if scanning is lost and the scanners live in vain!”
+Martel saw a blur in the window. Before Stone could turn, the wirepoint was whipped out of his hand. The blur solidified and took form as Parizianski.
 
+Martel recognized what Parizianski was doing: *High speed.*
 
+Without thinking of his cranch, he thrust his hand to his chest, set himself up to *High speed* too. Waves of fire, like the great pain, but hotter, flooded over him. He fought to keep his face readable as he stepped in front of Parizianski and gave the sign,
 
-Adam Stone was nervous but kept his wits about him: “You’re a scanner. Are you going to kill try?”
-
-“No, you fool. I have betrayed the Confraternity guards the moment I escape. Keep guards around will try to intercept the killer
-
-Martel saw a blur in the window. Before turn, the wirepoint was whipped out of his hand. The blur solidified and took form as Parizianski.
-
-Martel recognized what Parizianski was doing: High speed.
-
-Without thinking of his cranch, he thrust his hand to his chest, set himself up to High speed too. Waves of fire, like the great pain, but hotter, flooded over him. He fought to keep his face readable as he stepped in front of Parizianski and gave the sign,
-
-Top emergency.
+*Top emergency.*
 
 Parizianski spoke, while the normally moving body of Stone stepped away from them as slowly as a drifting cloud: “Get out of my way. I am on a mission.”
 
-“I know it I stop you here and now. Stop. Stop. Stop. Stone is right”
+“I know it. I stop you here and now. Stop. Stop. Stop. Stone is right.”
 
-Parizianski’s lips were barely readable in the haze of pain which flooded Martel. (He thought: God, God, God of the ancients! Let me hold on! Let me live under Overload just long enough]) Parizianski was say “Get out of my way. By order of the Confraternity, get out of my way!” And Parizianski gave the sign, Help / demand in the name of my duty!
+Parizianski’s lips were barely readable in the haze of pain which flooded Martel. (He thought: *God, God, God of the ancients! Let me hold on! Let me live under* Overload *just long enough!*) Parizianski was saying: “Get out of my way. By order of the Confraternity, get out of my way!” And Parizianski gave the sign, *Help I demand in the name of my duty!*
 
-Martel choked for breath in the syruplike air. He
+Martel choked for breath in the syruplike air. He <a id="page37"></a>tried one last time: “Parizianski, friend, friend, my friend. Stop. Stop.” (No scanner had ever murdered scanner before.)
 
-tried one last time:
+Parizianski made the sign: *You are unfit for duty, and I will take over.*
 
-“Parizianski, friend, friend, my (No scanner had ever murdered
+Martel thought, *For the first time in the world!* as he reached over and twisted Parizianski’s brainbox up to *Overload*. Parizianski’s eyes glittered in terror and understanding. His body began to drift down toward the floor.
 
->»
-
-friend. Stop. Stop, scanner before.)
-
-Parizianski made the sign: You are unfit for duty, and I will take over.
-
-Martel thought, For the first time in the world! as he reached over and twisted Parizianski’s brainbox up to Overload. Parizianski’s eyes glittered in terror and understanding. His body began to drift down toward the floor.
-
-99
-
-Martel had just strength enough to reach his own chestbox. As he faded into haberman or death, he knew not which, he felt his fingers turning on the control of speed, turning down. He tried to speak, to say, “Get a scanner, I need help, get a scanner
+Martel had just strength enough to reach his own chestbox. As he faded into haberman or death, he knew not which, he felt his fingers turning on the control of speed, turning down. He tried to speak, to say, “Get a scanner, I need help, get a scanner . . .”
 
 But the darkness rose about him, and the numb silence clasped him.
 
+.space
 Martel awakened to see the face of Luci near his own.
 
-He opened his eyes wider, and found that he was hearing—hearing the sound of her happy weeping, the sound of her chest as she caught the air back into her throat
+He opened his eyes wider, and found that he was hearing—hearing the sound of her happy weeping, the sound of her chest as she caught the air back into her throat.
 
 He spoke weakly: “Still cranched? Alive?”
 
-Another face swam into the blur beside Luci’s. It was Adam Stcme. His deep voice rang across immensities of space before coming to Martel’s hearing. Martel tried to read Stone’s lips, but could not make them out He went back to listening to the voice:
+Another face swam into the blur beside Luci’s. It was Adam Stone. His deep voice rang across immensities of space before coming to Martel’s hearing. Martel tried to read Stone’s lips, but could not make them out. He went back to listening to the voice:
 
 “. . . not cranched. Do you understand me? Not cranched!”
 
@@ -1461,15 +1242,17 @@ Martel tried to say: “But I can hear! I can feel!” The others got his sense 
 
 Adam Stone spoke again:
 
-“You have gone back through the haberman. I put you back first. I didn’t know how it would work in practice, but I had the theory all worked out. You don’t think the Instrumentality would waste the scanners, do you? You go back to normality. We are letting the ha-bermans die as fast as the ships come in. They don’t need to live any more. But we are restoring the scanners. You are the first. Do you understand? You are the first. Take k easy, now.”
+“You have gone back through the haberman. I put you back first. I didn’t know how it would work in practice, but I had the theory all worked out. You don’t think the Instrumentality would waste the scanners, do you? You go back to normality. We are letting the habermans die as fast as the ships come in. They don’t need to live any more. But we are restoring the scanners. You are the first. Do you understand? You are the first. Take it easy, now.”
 
 Adam Stone smiled. Dimly behind Stone, Martel thought that he saw the face of one of the chiefs of the Instrumentality. That face, too, smiled at him, and then both faces disappeared upward and away.
 
 Martel tried to lift his head, to scan himself. He could not. Luci stared at him, calming herself, but with an expression of loving perplexity. She said,
 
-“My darling husband! You’re back again, to stay!” Still, Martel tried to see his box. Finally he swept his hand across his chest with a clumsy motion. There was nothing there. The instruments were gone. He was back to normality but still alive.
+“My darling husband! You’re back again, to stay!”
 
-In the deep weak peacefulness of his mind, another troubling thought took shape. He tried to write with his finger, the wav that Luci wanted him to, but he had neither pointed fingernail nor scanner’s tablet. He had to use his voice. He summoned up his strength and whispered:
+Still, Martel tried to see his box. Finally he swept his hand across his chest with a clumsy motion. There was nothing there. The instruments were gone. He was back to normality but still alive.
+
+In the deep weak peacefulness of his mind, another troubling thought took shape. He tried to write with his finger, the way that Luci wanted him to, but he had neither pointed fingernail nor scanner’s tablet. He had to use his voice. He summoned up his strength and whispered:
 
 “Scanners?”
 
@@ -1477,19 +1260,21 @@ In the deep weak peacefulness of his mind, another troubling thought took shape.
 
 “Scanners?”
 
-“Scanners. Oh, yes, darling, they’re all right They had to arrest some of them for going into High speed and running away. But the Instrumentality caught them all—all those on the ground—and they’re happy now. Do you know, darling,” she laughed, “some of them didn’t want to be restored to normality. But Stone and the chiefs persuaded the “Vomact?”
+“Scanners. Oh, yes, darling, they’re all right. They had to arrest some of them for going into *High speed* and running away. But the Instrumentality caught them all—all those on the ground—and they’re happy now. Do you know, darling,” she laughed, “some of them didn’t want to be restored to normality. But Stone and the chiefs persuaded them.”
+
+“Vomact?”
 
 “He’s fine, too. He’s staying cranched until he can be restored. Do you know, he has arranged for scanners to take new jobs. You’re all to be deputy chiefs for Space. Isn’t that nice? But he got himself made chief for Space. You’re all going to be pilots, so that your fraternity and guild can go on. And Chang’s getting changed right now. You’ll see him soon.”
 
-Her face turned sad. She looked at him earnestly and said: “I might as well tell you now. You’ll worry otherwise. There has been one accident. Only one. When you and your friend called on Adam Stone, your friend was
+Her face turned sad. She looked at him earnestly and said: “I might as well tell you now. You’ll worry otherwise. There has been one accident. Only one. When you and your friend called on Adam Stone, your friend was so happy that he forgot to scan, and he let himself die of *Overload*.”
 
-so happy that he forgot to scan, and he let himself Overload
+“Called on Stone?”
 
-ber?
+“Yes. Don’t you remember? Your friend.”
 
-on
+He still looked surprised, so she said:
 
-Yes. Don’t you reme le still looked surprised Parizianski.”
+“Parizianski.”
 
 ---
 
@@ -1497,77 +1282,63 @@ the_lady_who_sailed_the_soul
 
 # <a id="page40"></a>The Lady Who Sailed The Soul
 
-This story was written in collaboration with Genevieve Linebarger (the manuscript is even inscribed “by Genevieve Linebarger and P.M.A.”), who has completed one unfinished Smith story since her husband’s death and is currently working on another. “Spieltier” is simply German for “play animal.” By the time of this story, the Wild has been tamed and the Beasts and manshonyaggers are gone. Even luxury has returned—perhaps too much sol
+.intro_block
+This story was written in collaboration with Genevieve Linebarger (the manuscript is even inscribed “by Genevieve Linebarger and P.M.A.”), who has completed one unfinished Smith story since her husband’s death and is currently working on another. “Spieltier” is simply German for “play animal.” By the time of this story, the Wild has been tamed and the Beasts and manshonyaggers are gone. Even luxury has returned—perhaps too much so!
 
-1
+## 1
 
-The story ran—how did the story run? Everyone knew the reference to Helen America and Mr. Grey-no-more, but no one knew exactly how it happened Their names were welded to the glittering timeless jewelry of romance. Sometimes they were compared to He-loise and Abelard, whose story had been found among books in a long-buried library. Other ages were to compare their life with the weird, ugly-lovely story of the Go-Captain Tali an o and the Lady Dolores Oh.
+.fl
+<span class="smallcaps">The story ran</span>—how did the story run? Everyone knew the reference to Helen America and Mr. Grey-no-more, but no one knew exactly how it happened. Their names were welded to the glittering timeless jewelry of romance. Sometimes they were compared to Heloise and Abelard, whose story had been found among books in a long-buried library. Other ages were to compare their life with the weird, ugly-lovely story of the Go-Captain Taliano and the Lady Dolores Oh.
 
 Out of it all, two things stood forth—their love and the image of the great sails, tissue-metal wings with which the bodies of people finally fluttered out among the stars.
 
-Mention him, and others knew her. Mention her, and they knew him. He was the first of the inbound sailors, and she was the lady who sailed The Soul.
+<a id="page41"></a>Mention him, and others knew her. Mention her, and they knew him. He was the first of the inbound sailors, and she was the lady who sailed *The Soul*.
 
-It was lucky that people lost their pictures. The ro-antic hero was a very young-looking man, prematurely old and still quite sick when the romance came. And Helen America, she was a freak, but a nice one: a grim, solemn, sad, little brunette who had been bom amid the laughter of humanity. She was not the tall, confident heroine of the actresses who later played her.
+It was lucky that people lost their pictures. The romantic hero was a very young-looking man, prematurely old and still quite sick when the romance came. And Helen America, she was a freak, but a nice one: a grim, solemn, sad, little brunette who had been bom amid the laughter of humanity. She was not the tall, confident heroine of the actresses who later played her.
 
 She was, however, a wonderful sailor. That much was true. And with her body and mind she loved Mr. Grey-no-more, showing a devotion which the ages can neither surpass nor forget. History may scrape off the patina of their names and appearances, but even history can do no more than brighten the love of Helen America and Mr. Grey-no-more.
 
 Both of them, one must remember, were sailors.
 
+## 2
 
+.space
+*The child was playing with a spieltier. She got tired of letting it be a chicken, so she reversed it into the furbearing position. When she extended the ears to the optimum development, the little animal looked odd indeed. A light breeze blew the animal-toy on its side, but the spieltier good-naturedly righted itself and munched contentedly on the carpet.*
 
-The child was playing with a spieltier. She got tired of letting it be a chicken, so she reversed it into the furbearing position. When she extended the ears to the optimum development, the little animal looked odd indeed. A light breeze blew the animal-toy on its side, but the spieltier good-naturedly righted itself and munched contentedly on the carpet.
+*The little girl suddenly clapped her hands and broke forth with the question,*
 
-The little girl suddenly clapped her hands and broke forth with the question,
+*“Mamma, what’s a sailor?”*
 
-“Mama, what’s a sailor?”
+*“There used to be sailors, darling, a long time ago. They were brave men who took the ships out to the stars, the very first ships that took people away from our sun. And they had big sails. I don’t know how it worked, but somehow, the light pushed them, and it took them a quarter of a life to make a single one-way trip. People only lived a hundred and sixty years at that time, darling, and it was forty years each way, but we don’t need sailors any more.”*
 
-“There used to be sailors, darling, a long time ago. They were brave men who took the ships out to the stars, the very first ships that took people away from our sun. And they had big sails. / don’t know how it worked, but somehow, the light pushed them, and it took them a quarter of a life to make a single one-way trip. People only lived a hundred and sixty years at that time, darling, and it was forty years each way, but we don’t need sailors any more.”
+“Of course not,” said the child, “we can go right <a id="page42"></a>away. You’ve taken me to Mars and you’ve taken me to New Earth as well, haven’t you, Mamma? And we can go anywhere else soon, but that only takes one afternoon.”
 
-“Of course not,” said the child, “we can go right
+“That’s planoforming, honey. But it was a long time before the people knew how to planoform. And they could not travel the way we could, so they made great big sails. They made sails so big that they could not build them on Earth. They had to hang them out, halfway between Earth and Mars. And you know, a funny thing happened . . . Did you ever hear about the time the world froze?”
 
-away. You’ve taken me to Mars and you’ve taken me to New Earth as well, haven’t you, Mamma? And we can go anywhere else soon, but that only takes one afternoon.’’
+“No, Mamma, what was that?”
 
-Thats piano forming, honey. But it was a long time tre the people knew haw to planoform. And they Id not travel the way we could, so they made great sails. They made sails so big that they could not d them on Earth. They had to hang them out, half-1 between Earth and Mars. And you know, a funny
-
-. . . Did you ever hear about the time
-
-44
-
-thing happened . . . Did the world froze?”
-
-44
-
-o, mamma, what was that?”
-
-44
-
-’ell, a long time ago, one of these sails drifted and people tried to save it because it took a lot of work to build it. But the sail was so large that it got between the Earth and the sun. And there was no more sunshine, just night all the time. A nd it got very cold on Earth. A ll the atomic power plants were busy, and all the air began to smell funny. And the people were worried and in a few days they pulled the sail back out of the way. And the sunshine came again.”
+“Well, a long time ago, one of these sails drifted and people tried to save it because it took a lot of work to build it. But the sail was so large that it got between the Earth and the sun. And there was no more sunshine, just night all the time. And it got very cold on Earth. All the atomic power plants were busy, and all the air began to smell funny. And the people were worried and in a few days they pulled the sail back out of the way. And the sunshine came again.”
 
 “Mamma, were there ever any girl sailors?”
 
-A curious expression crossed over the mother’s face. “There was one. You’ll hear about her later on when you are older. Her name was Helen America and she sailed The Soul out to the stars. She was the only woman that ever did it. A nd that is a wonderful story.”
+A curious expression crossed over the mother’s face. “There was one. You’ll hear about her later on when you are older. Her name was Helen America and she sailed The Soul out to the stars. She was the only woman that ever did it. And that is a wonderful story.”
 
-The mother dabbed at her eyes with a handkerchief. The child said: “Mamma, tell me now. What’s the
+The mother dabbed at her eyes with a handkerchief.
 
-story all about?”
+The child said: “Mamma, tell me now. What’s the story all about?”
 
-At this point the mother became very firm and said: “Honey, there are some things that you are not enough to hear yet. But when you are a big girl, I’ll you all about them.”
+At this point the mother became very firm and she said: “Honey, there are some things that you are not old enough to hear yet. But when you are a big girl, I’ll tell you all about them.”
 
-The mother was an honest woman. She reflecte
+The mother was an honest woman. She reflected a moment, and then she added, “. . . unless you read about it yourself first.”
 
-unless vou read about
+## 3
 
-moment, and then she added, it yourself first.”
-
-)
-
-
-
-Helen America was to make her place in the history of mankind, but she started badly. The name itself was a isfortune.
+.space
+Helen America was to make her place in the history of mankind, but she started badly. The name itself was a misfortune.
 
 No one ever knew who her father was. The officials agreed to keep the matter quiet.
 
-Her mother was not in doubt. Her mother was the celebrated she-man Mona Muggeridge, a woman who had campaigned a hundred times for the lost cause of complete identity of the two genders. She had been a feminist beyond all limits, and when Mona Muggeridge, the one and only Miss Muggeridge, announced to the press that she was going to have a baby, that was first-class news.
+Her mother was not in doubt. Her mother was the celebrated she-man Mona Muggeridge, a woman who had campaigned a hundred times for the lost cause of complete identity of the two genders. She had been a feminist beyond all limits, and when Mona Muggeridge, the one and only *Miss* Muggeridge, announced to the press that she was going to have a baby, that was first-class news.
 
 Mona Muggeridge went further. She announced her firm conviction that fathers should not be identified. She proclaimed that no woman should have consecutive children with the same man, that women should be advised to pick different fathers for their children, so as to diversify and beautify the race. She capped it all by announcing that she, Miss Muggeridge, had selected the perfect father and would inevitably produce the only perfect child.
 
@@ -1575,47 +1346,45 @@ Miss Muggeridge, a bony, pompous blonde, stated that she would avoid the nonsens
 
 Thus it happened that little Helen America was bom with the correspondents in the press services waiting outside the delivery room. News-screens flashed the picture of a pretty three-kilogram baby. “It’s a girl.” “The perfect child.” “Who’s the dad?”
 
-That was just the beginning. Mona Muggeridge was belligerent. She insisted, even after the baby had been photographed for the thousandth time, that this was the fiinest child ever bom. She pointed to the child’s perfections. She demonstrated all the foolish fondness of a doting mother, but felt that she, the great crusader, had discovered this fondness for the first time.
+That was just the beginning. Mona Muggeridge was belligerent. She insisted, even after the baby had been photographed for the thousandth time, that this was the finest child ever bom. She pointed to the child’s perfections. She demonstrated all the foolish fondness of a doting mother, but felt that she, the great crusader, had discovered this fondness for the first time.
 
 To say that this background was difficult for the child would be an understatement
 
-Helen America was a wonderful example of raw hu-ian material triumphing over its tormentors. By the time she was four years old, she spoke six languages, and was beginning to decipher some of the old Martian
+<a id="page44"></a>Helen America was a wonderful example of raw human material triumphing over its tormentors. By the time she was four years old, she spoke six languages, and was beginning to decipher some of the old Martian texts. At the age of five she was sent to school. Her fellow schoolchildren immediately developed a rhyme:
 
-texts. At the age of five she was sent to school. Her M low schoolchildren immediately developed a rhyme
+.fl.thin
+*Helen, Helen*
+*Fat and dumb*
+*Doesn’t know where*
+*Her daddy’s from!*
 
-Helen, Helen Fat and dumb Doesn’t know where Her daddys from!
-
+.space
 Helen took all this and perhaps it was an accident of genetics that she grew to become a compact little person—a deadly serious little brunette. Challenged by lessons, haunted by publicity, she became careful and reserved about friendships and desperately lonely in an inner world.
 
-other came to an she an-
-
-When Helen America was sixteen her
-
-a bad end. Mona Muggeridge eloped with a nounced to be the perfect husband for the perfect marriage hitherto overlooked by mankind. The perfect husband was a skilled machine polisher. He already had a wife and four children. He drank beer and his interest in Miss Muggeridge seems to have been a mixture of good-natured comradeship and a sensible awareness of her motherly bankroll. The planetary yacht cm which they eloped broke the regulations with an off-schedule flight The bridegroom’s wife and children had alerted the police. The result was a collision with a robotic barge which left both bodies identifiable.
-
-
+When Helen America was sixteen her mother came to a bad end. Mona Muggeridge eloped with a man she announced to be the perfect husband for the perfect marriage hitherto overlooked by mankind. The perfect husband was a skilled machine polisher. He already had a wife and four children. He drank beer and his interest in Miss Muggeridge seems to have been a mixture of good-natured comradeship and a sensible awareness of her motherly bankroll. The planetary yacht on which they eloped broke the regulations with an off-schedule flight. The bridegroom’s wife and children had alerted the police. The result was a collision with a robotic barge which left both bodies identifiable.
 
 At sixteen Helen was already famous, and at seventeen already forgotten, and very much alone.
 
-This was the age of sailors. The thousands of photo-reconnaissance and measuring missiles had begun to come back with their harvest from the stars. Planet after planet swam into the ken of mankind. The new worlds became known as the interstellar search missiles brought
+## 4
 
-back photographs, samples of atmosphere, measurements of gravity, cloud coverage, chemical make-up and the like. Of the very numerous missiles which returned from their two- or three-hundred-year voyages, three brought back reports of New Earth, an earth so much like Terra itself that it could be settled.
+.space
+This was the age of sailors. The thousands of photo-reconnaissance and measuring missiles had begun to come back with their harvest from the stars. Planet after planet swam into the ken of mankind. The new worlds became known as the interstellar search missiles brought <a id="page45"></a>back photographs, samples of atmosphere, measurements of gravity, cloud coverage, chemical make-up and the like. Of the very numerous missiles which returned from their two- or three-hundred-year voyages, three brought back reports of New Earth, an earth so much like Terra itself that it could be settled.
 
 The first sailors had gone out almost a hundred years before. They had started with small sails not over two-thousand miles square. Gradually the size of the sails increased. The technique of adiabatic packing and the carrying of passengers in individual pods reduced the damage done to the human cargo. It was great news when a sailor returned to Earth, a man bom and reared under the light of another star. He was a man who had spent a month of agony and pain, bringing a few sleep-frozen settlers, guiding the immense light-pushed sailing craft which had managed the trip through the great interstellar deeps in an objective time-period of forty years.
 
 Mankind got to know the look of a sailor. There was a plantigrade walk to the way he put his body on the ground. There was a sharp, stiff, mechanical swing to his neck. The man was neither young nor old. He had been awake and conscious for forty years, thanks to the drug which made possible a kind of limited awareness. By the time the psychologists interrogated him, first for the proper authorities of the Instrumentality and later for the news releases, it was plain enough that he thought the forty years were about a month. He never volunteered to sail back, because he had actually aged forty years. He was a young man, a young man in his hopes and wishes, but a man who had burnt up a quarter of a human lifetime in a single agonizing experience.
 
-At this time Helen America went to Cambridge. Lady Joan’s College was the finest woman’s college in the Atlantic world. Cambridge had reconstructed its protohis-toric traditions and the neo-British had recaptured that fine edge of engineering which reconnected their traditions with the earliest antiquity.
+At this time Helen America went to Cambridge. Lady Joan’s College was the finest woman’s college in the Atlantic world. Cambridge had reconstructed its protohistoric traditions and the neo-British had recaptured that fine edge of engineering which reconnected their traditions with the earliest antiquity.
 
-Naturally enough the language was cosmopolite Earth and not archaic English, but the students were proud to live at a reconstructed university very much like the archaeological evidence showed it to have been before the period of darkness and troubles came upon the Earth. Helen shone a little in this renaissance.
+Naturally enough the language was cosmopolite Earth and not archaic English, but the students were proud to live at a reconstructed university very much like the <a id="page46"></a>archaeological evidence showed it to have been before the period of darkness and troubles came upon the Earth. Helen shone a little in this renaissance.
 
-The news-release services watched Helen in the crue-lest possible fashion. They revived her name and the story of her mother. Then they forgot her again. She had put in for six professions, and her last choice was “sailor.” It happened that she was the first woman to make the application—first because she was the only woman young enough to qualify who had also passed the scientific requirements.
+The news-release services watched Helen in the cruelest possible fashion. They revived her name and the story of her mother. Then they forgot her again. She had put in for six professions, and her last choice was “sailor.” It happened that she was the first woman to make the application—first because she was the only woman young enough to qualify who had also passed the scientific requirements.
 
 Her picture was beside his on the screens before they ever met each other.
 
-Actually, she was not anything like that at all. She had suffered so much in her childhood from Helen, Helen, fat and dumb, that she was competitive only on a coldly professional basis. She hated and loved and missed the tremendous mother whom she had lost, and she resolved so fiercely not to be like her mother that she became an embodied antithesis of Mona.
+Actually, she was not anything like that at all. She had suffered so much in her childhood from *Helen, Helen, fat and dumb,* that she was competitive only on a coldly professional basis. She hated and loved and missed the tremendous mother whom she had lost, and she resolved so fiercely not to be like her mother that she became an embodied antithesis of Mona.
 
-The mother had been horsy, blonde, big—the kind of woman who is a feminist because she is not very feminine. Helen never thought about her own femininity. She just worried about herself. Her face would have been round if it had been plump, but she was not plump. Black-haired, dark-eyed, broad-bodied but thin, she was a genetic demonstration of her unknown father. Her teachers often feared her. She was a pale, quiet girt, and she always knew her subject
+The mother had been horsy, blonde, big—the kind of woman who is a feminist because she is not very feminine. Helen never thought about her own femininity. She just worried about herself. Her face would have been round if it had been plump, but she was not plump. Black-haired, dark-eyed, broad-bodied but thin, she was a genetic demonstration of her unknown father. Her teachers often feared her. She was a pale, quiet girl, and she always knew her subject.
 
 Her fellow students had joked about her for a few weeks and then most of them had banded together against the indecency of the press. When a news-frame came out with something ridiculous about the long-dead Mona, the whisper went through Lady Joan’s:
 
@@ -1623,16 +1392,11 @@ Her fellow students had joked about her for a few weeks and then most of them ha
 
 “Don’t let Helen look at the frames now. She’s the best person we have in the non-collateral sciences and we can’t have her upset just before the tripos . . .”
 
-They protected her, and it was only by chance that she saw her own face in a news-frame. There was the face of a man beside her. He looked like a little old
+They protected her, and it was only by chance that she saw her own face in a news-frame. There was the face of a man beside her. He looked like a little old <a id="page47"></a>monkey, she thought. Then she read, “<span class="smallcaps">perfect girl wants to be sailor. should sailor himself date perfect girl?</span>” Her cheeks burned with helpless, unavoidable embarrassment and rage, but she had grown too expert at being herself to do what she might have done in her teens—hate the man. She knew it wasn’t his fault either. It wasn’t even the fault of the silly pushing men and women from the news services. It was time, it was custom, it was man himself. But she had only to be herself, if she could ever find out what that really meant.
 
-monkey, she thought. Then she read, “perfect girl
+## 5
 
-WANTS TO BE SAILOR. SHOULD SAILOR HIMSELF DATE
-
-perfect girl?” Her cheeks burned with helpless, unavoidable embarrassment and rage, but she had grown too expert at being herself to do what she might have done in her teens—hate the man. She knew it wasn’t his fault either. It wasn’t even the fault of the silly pushing en and women from the news services. It was time, it was custom, it was man himself. But she had only to be herself, if she could ever find out what that really meant.
-
-5
-
+.space
 Their dates, when they came, had the properties of nightmares.
 
 A news service sent a woman to tell her she had been awarded a week’s holiday in New Madrid.
@@ -1641,33 +1405,25 @@ With the sailor from the stars.
 
 Helen refused.
 
-Then he refused too, and he was a little too prompt for her liking. She became curious about him.
+Then *he* refused too, and he was a little too prompt for her liking. She became curious about him.
 
 Two weeks passed, and in the office of the news service a treasurer brought two slips of paper to the director. They were the vouchers for Helen America and Mr. Grey-no-more to obtain the utmost in preferential luxury at New Madrid. The treasurer said, “These have been issued and registered as gifts with the Instrumentality, sir. Should they be cancelled?” The executive had his fill of stories that day, and he felt humane. On an impulse he commanded the treasurer, “Tell you what. Give those tickets to the young people. No publicity. We’ll keep out of it. If they don’t want us, they don’t have to have us. Push it along. That’s all. Go.”
 
-an gave
+The tickets went back out to Helen. She had made the highest record ever reported at the university, and she needed a rest. When the news-service woman gave her the ticket, she said,
 
-The tickets went back out to Helen. She had made the highest record ever reported at the university, and she needed a rest. When the news-service wo:
-
-her the ticket, she said, “Is this a trick?”
+“Is this a trick?”
 
 Assured that it was not, she then asked,
 
-iuch
-
 “Is that man coming?”
 
-She couldn’t say “the sailor”—it sounded too
-
-like the way people had always talked about herself and she honestly didn’t remember his other name at the oment.
+She couldn’t say “*the* sailor”—it sounded too much <a id="page48"></a>like the way people had always talked about herself—and she honestly didn’t remember his other name at the moment.
 
 The woman did not know.
 
 “Do I have to see him?” said Helen.
 
-“Of course not, ditional.
-
-said the woman. The gift was uncon-
+“Of course not,” said the woman. The gift was unconditional.
 
 Helen laughed, almost grimly. “All right, I’ll take it and say thanks. But one picturemaker, mind you, just one, and I walk out. Or I may walk out for no reason at all. Is that all right?”
 
@@ -1685,111 +1441,73 @@ They were alone together on the edge of the dining room. The sailor looked at he
 
 “Who are you? Are you somebody I have already met? Should I remember you? There are too many people here on Earth. What do we do next? What are we supposed to do? Would you like to sit down?”
 
-Helen said one “Yes” to all those questions and never dreamed that the single yes would be articulated by hundreds of great actresses, each one in the actress’s own special way, across the centuries to come.
+Helen said one “Yes” to all those questions and never dreamed that the single *yes* would be articulated by hundreds of great actresses, each one in the actress’s own special way, across the centuries to come.
 
 They did sit down.
 
 How the rest of it happened, neither one was ever quite sure.
 
-She had had to quiet him almost as though he were a hurt person in the House of Recovery. She explained the dishes to him and when he still could not choose, she gave the robot selections for him. She warned him, kindly enough, about manners when he forgot the simple ceremonies of eating which everyone knew, such as standing up to unfold the napkin or putting the scraps
+She had had to quiet him almost as though he were a hurt person in the House of Recovery. She explained the dishes to him and when he still could not choose, she gave the robot selections for him. She warned him, kindly enough, about manners when he forgot the simple ceremonies of eating which everyone knew, such as standing up to unfold the napkin or putting the scraps <a id="page49"></a>into the solvent tray and the silverware into the transfer.
 
-Momentarily forgetting the thousand been asked silly questions herself, she asked him,
+At last he relaxed and did not look so old.
 
-into the solvent tray and the silverware into the transfer. At last he relaxed and did not look so old.
+Momentarily forgetting the thousand times she had been asked silly questions herself, she asked him,
 
-es she had
-
-• III
-
-“Why did you become a sailor?”
+“Why did *you* become a sailor?”
 
 He stared at her in open-eyed inquiry as though she had spoken to him in an unknown language and expected a reply. Finally he mumbled the answer,
 
-you—have done it?”
+“Are you—you, too—saying that—that I shouldn’t have done it?”
 
-Her hand went to her
+Her hand went to her mouth in instinctive apology.
 
-“Are vou—you, too—saying that—that I shouldn’t
+“No, no, no. You see, I myself have put in to be a sailor.”
 
-Louth in instinctive apology, lyself have put in to be a
+He merely looked at her, his young-old eyes open with observativeness. He did not stare, but merely seemed to be trying to understand words, each one of which he could comprehend individually but which in sum amounted to sheer madness. She did not turn away from his look, odd though it was. Once again, she had the chance to note the indescribable peculiarity of this man who had managed enormous sails out in the blind empty black between untwinkling stars. He was young as a boy. The hair which gave him his name was glossy black. His beard must have been removed permanently, because his skin was that of a middle-aged woman—well-kept, pleasant, but showing the unmistakable wrinkles of age and betraying no sign of the normal stubble which the males in her culture preferred to leave on their faces. The skin had age without experience. The muscles had grown older, but they did not show *how* the person had grown.
 
-“No, no, no. You see, I sailor.”
+Helen had learned to be an acute observer of people as her mother took up with one fanatic after another; she knew full well that people carry their secret biographies written in the muscles of their faces, and that a stranger passing on the street tells us (whether he wishes to or not) all his inmost intimacies. If we but look sharply enough, and in the right light, we know whether fear or hope or amusement has tallied the hours of his days, we divine the sources and outcome of his most secret sensuous pleasures, we catch the dim but persistent <a id="page50"></a>reflections of those other people who have left the imprints of their personalities on him in turn.
 
-He merely looked at her, his young-old eyes open with observativeness. He did not stare, but merely seemed to be trying to understand words, each one of which he could comprehend individually but which in sum amounted to sheer madness. She did not turn away from his look, odd though it was. Once again, she had the chance to note the indescribable peculiarity of this man who had managed enormous sails out in the blind empty black between untwinkling stars. He was young as a boy. The hair which gave him his name was glossy black. His beard must have been removed permanently, because his skin was that of a middle-aged woman—well-kept, pleasant, but showing the unmistakable wrinkles of age and betraying no sign of the normal stubble which the males in her culture preferred to leave on their faces. The skin had age without experience. The uscles had grown older, but they did not show how the person had grown.
+All this was absent from Mr. Grey-no-more: he had age but not the stigmata of age; he had growth without the normal markings of growth; he had lived without living, in a time and world in which most people stayed young while living too much.
 
-Helen had learned to be an acute observer of people as her mother took up with one fanatic after another; she knew full well that people carry their secret biographies written in the muscles of their faces, and that a stranger passing on the street tells us (whether he wishes to or not) all his inmost intimacies. If we but look sharply enough, and in the rigjxt light, we know whether fear or hope or amusement has tallied the hours of his days, we divine the sources and outcome of his most secret sensuous pleasures, we catch the dim but persistent
-
-young while living too
-
-reflections of those other people who have left the imprints of their personalities on him in turn.
-
-All this was absent from Mr. Grey-no-more: he had age but not the stigmata of age; he had growth without the normal markings of growth; he had lived without living, in a time and world in which most people stayed
-
-tuch.
-
-other that He-
-
-He was the uttermost opposite of her len had ever seen, and with a pang of undirected apprehension Helen realized that this man meant a great deal to her future life, whether she wished him to or not She saw in him a young bachelor, prematurely old, a man whose love had been given to emptiness and horror, not to the tangible rewards and disappointments of human life. He had had all space for his mistress, and space had used him harshly. Still young, he was old; already old, he was young.
+He was the uttermost opposite of her mother that Helen had ever seen, and with a pang of undirected apprehension Helen realized that this man meant a great deal to her future life, whether she wished him to or not. She saw in him a young bachelor, prematurely old, a man whose love had been given to emptiness and horror, not to the tangible rewards and disappointments of human life. He had had all space for his mistress, and space had used him harshly. Still young, he was old; already old, he was young.
 
 The mixture was one which she knew that she had never seen before, and which she suspected that no one else had ever seen, either. He had in the beginning of life the sorrow, compassion, and wisdom which most people find only at the end.
 
 It was he who broke the silence. “You did say, didn’t you, that you yourself had put in to be a sailor?”
 
-»
+Even to herself, her answer sounded silly and girlish. “I’m the first woman ever to qualify with the necessary scientific subjects while still young enough to pass the physical . . .”
 
-Even to herself, her answer sounded silly and girlish. ‘Tm the first woman ever to qualify with the necessary scientific subjects while still young enough to pass the physical
+“You must be an unusual girl,” said he mildly. Helen realized, with a thrill, a sweet and bitterly real hope that this young-old man from the stars had never heard of the “perfect child” who had been laughed at in the moments of being born, the girl who had all America for a father, who was famous and unusual and alone so terribly much so that she could not even imagine being ordinary, happy, decent, or simple.
 
-“You must be an unusual girl,” said he mildly. Helen realized, with a thrill, a sweet and bitterly real hope that this young-old man from the stars had never heard of the “perfect child” who had been laughed at in the moments of being bom, the girl who had all America for a father, who was famous and unusual and alone so terribly uch so that she could not even imagine being ordinary, happy, decent, or simple.
-
-She thought to herself, It would take a wise freak who sails in from the stars to overlook who I am, but to him she simply said, “It’s no use talking about being “unusual.’ Tm tired of this Earth, and since I don’t have to die to leave it, I think I would like to sail to the stars. I’ve got less to lose than you may think . . .” She start-
-
-about Mona Muggeridge but she stopped
-
-ed to tell hL in time.
+She thought to herself, *It would take a wise freak who sails in from the stars to overlook who I am,* but to him she simply said, “It’s no use talking about being ‘unusual.’ I’m tired of this Earth, and since I don’t have to die to leave it, I think I would like to sail to the stars. I’ve got less to lose than you may think . . .” She <a id="page51"></a>started to tell him about Mona Muggeridge but she stopped in time.
 
 The compassionate gray eyes were upon her, and at this point it was he, not she, who was in control of the situation. She looked at the eyes themselves. They had stayed open for forty years, in the blackness near to pitch-darkness of the tiny cabin. The dim dials had shone like blazing suns upon his tired retinas before he was able to turn his eyes away. From time to time he had looked out at the black nothing to see the silhouettes of his sails, almost-blackness against total blackness, as the miles of their sweep sucked up the push of light itself and accelerated him and his frozen cargo at almost immeasurable speeds across an ocean of unfathomable silence. Yet, what he had done, she had asked to do.
 
 The stare of his gray eyes yielded to a smile of his lips. In the young-old face, masculine in structure and feminine in texture, the smile had a connotation of tremendous kindness. She felt singularly much like weeping when she saw him smile in that particular way at her. Was that what people learned between the stars? To care for other people very much indeed and to spring upon them only to reveal love and not devouring to their prey?
 
-In a measured voice he said, “I believe you. You’re the first one that I have believed. All these people have said that they wanted to be sailors too, even when they looked at me. They could not know what it means, but they said it anyhow, and I hated them for saying it. You,
-
-g
-
-IIWJI
-
-though—you’re different. Perhaps you will sail a the stars, but I hope that you will not.”
+In a measured voice he said, “I believe you. You’re the first one that I have believed. All these people have said that they wanted to be sailors too, even when they looked at me. They could not know what it means, but they said it anyhow, and I hated them for saying it. You, though—you’re different. Perhaps you will sail among the stars, but I hope that you will not.”
 
 As though waking from a dream, he looked around the luxurious room, with the gilt-and-enamel robot-waiters standing aside with negligent elegance. They were designed to be always present and never obtrusive: this was a difficult esthetic effect to achieve, but their designer had achieved it.
 
-The rest of the evening moved with the inevitability of good music. He went with her to the forever-lonely beach which the architects of New Madrid had built beside the hotel. They talked a little, they looked at each
+The rest of the evening moved with the inevitability of good music. He went with her to the forever-lonely beach which the architects of New Madrid had built beside the hotel. They talked a little, they looked at each <a id="page52"></a>other, and they made love with an affirmative certainty which seemed outside themselves. He was very tender, and he did not realize that in a genetically sophisticated society, he was the first lover she had ever wanted or had ever had. (How could the daughter of Mona Mug-geridge want a lover or a mate or a child?)
 
-other, and they made love with an affirmative certainty which seemed outside themselves. He was very tender, and he did not realize that in a genitally sophisticated society, he was the first lover she had ever wanted or had ever had. (How could the daughter of Mona Mug-geridge want a lover or a mate or a child?)
-
-On the next afternoon, she exercised die freedom of her times and asked him to marry her. They had gone back to their private beach, which, through miracles of ultra-fine mini-weather adjustments, brought a Polynesian afternoon to the high chilly plateau of central Spain.
+On the next afternoon, she exercised the freedom of her times and asked him to marry her. They had gone back to their private beach, which, through miracles of ultra-fine mini-weather adjustments, brought a Polynesian afternoon to the high chilly plateau of central Spain.
 
 She asked him, she did, to marry her, and he refused, as tenderly and as kindly as a man of sixty-five can refuse a girl of eighteen. She did not press him; they continued the bittersweet love affair.
 
 They sat on the artificial sand of the artificial beach and dabbled their toes in the man-warmed water of the ocean. Then they lay down against an artificial sand dune which hid New Madrid from view.
 
-‘Tell me,” Helen said, “can I ask again, why did you become a sailor?”
+“Tell me,” Helen said, “can I ask again, why did you become a sailor?”
 
-“Not so easily answered,” he said. “Adventure, maybe. That, at least in part And I wanted to see Earth. Couldn’t afford to come in a pod. Now—well, I’ve enough to keep me the rest of my life. I can go back to New Earth as a passenger in a month instead of forty years—be frozen in no more time than the wink of an eye, put in my adiabatic pod, linked in to the next sail-tg ship, and wake up home again while some other fool does the sailing.”
+“Not so easily answered,” he said. “Adventure, maybe. That, at least in part. And I wanted to see Earth. Couldn’t afford to come in a pod. Now—well, I’ve enough to keep me the rest of my life. I can go back to New Earth as a passenger in a month instead of forty years—be frozen in no more time than the wink of an eye, put in my adiabatic pod, linked in to the next sailing ship, and wake up home again while some other fool does the sailing.”
 
-Helen nodded. She did not bother to tell him that she knew all this. She had been investigating sailing ships
-
-since meeting the sailor.
+Helen nodded. She did not bother to tell him that she knew all this. She had been investigating sailing ships since meeting the sailor.
 
 “Out where you sail among the stars,” she said, “can you tell me—can you possibly tell me anything of what it’s like out there?”
 
 His face looked inward on his soul and afterward his voice came as from an immense distance.
 
-oments—or is it weeks—you can’t real-
-
-is—worthwhile. You
-
-“There are
-
-ly tell in the sail ship—when it see feel . . . your nerve endings reach out until they touch the stars. You feel enormous, somehow.” Gradually he came back to her. “It’s trite to say, of course, but you’re never the same afterward. I don’t mean just the obvious physical thing, but—you find yourself—or maybe you lose yourself. That’s why,” he continued, gesturing toward New Madrid out of sight behind the sand dune, “I can’t stand this. New Earth, well, it’s like Earth must have been in the old days, I guess. There’s something fresh about it. Here . . .”
+“There are moments—or is it weeks—you can’t really tell in the sail ship—when it seems—worthwhile. You feel . . . your nerve endings reach out until they touch the stars. You feel enormous, somehow.” Gradually he came back to her. “It’s trite to say, of course, but you’re never the same afterward. I don’t mean just the obvious physical thing, but—you find yourself—or maybe you lose yourself. That’s why,” he continued, gesturing toward New Madrid out of sight behind the sand dune, “I can’t stand this. New Earth, well, it’s like Earth must have been in the old days, I guess. There’s something fresh about it. Here . . .”
 
 “I know,” said Helen America, and she did. The slightly decadent, slightly corrupt, too comfortable air of Earth must have had a stifling effect on the man from beyond the stars.
 
@@ -1799,9 +1517,7 @@ Helen said nothing for a little while, concentrating on stilling the pain in her
 
 “I . . . I . . .” she began.
 
-te you
-
-“I know,” he said fiercely, almost savagely turning on her. “But I can’t take you. I can’t! You’re too young, you’ve got a life to live and Tve thrown away a quarter of mine. No, that’s not right. I didn’t throw it away. I wouldn’t trade it back because it’s given me something inside I never had before. And it’s given
+“I know,” he said fiercely, almost savagely turning on her. “But I can’t take you. I can’t! You’re too young, you’ve got a life to live and I’ve thrown away a quarter of mine. No, that’s not right. I didn’t throw it away. I wouldn’t trade it back because it’s given me something inside I never had before. And it’s given me you.”
 
 ’ she started again to argue.
 
