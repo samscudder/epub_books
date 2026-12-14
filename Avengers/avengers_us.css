@@ -1,4 +1,4 @@
-body { font-family: Serif; font-size: 1em; }
+body { font-family: Serif; font-size: 1em; widows: 1; orphans: 1; }
 
 body[class^="chap_"] h1 { text-align: left; text-indent: 6rem; font-weight: bold; }
 
