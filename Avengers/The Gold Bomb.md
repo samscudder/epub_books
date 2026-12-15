@@ -45,7 +45,7 @@ Time is running out. **CAN THE AVENGERS FIND THIS MANIAC BEFORE HE OR SHE BLOWS 
 teaser
 
 .fl.thin
-AN UMBRELLA IN NEED. . .
+<a id="page1"></a>AN UMBRELLA IN NEED. . .
 
 .fl.thin
 “I notice all your chaps have knives,” Steed said conversationally. “I seem to have forgotten mine—” With a sudden swift flick of the wrist, he brought the umbrella up and sent the knife spinning from the Gypsy’s hand in a twinkling arc. He switched the brolly to his left hand, and plucked the blade from the air. “—but never mind. I’ll make do with this one.” He took a step toward the youth before him, who backed swiftly. The other two men jumped forward, halted abruptly as Steed included them in his gaze.
@@ -58,7 +58,7 @@ AN UMBRELLA IN NEED. . .
 titlepage
 
 .author
-Keith Laumer
+<a id="page3"></a>Keith Laumer
 
 .big_title
 The  Avengers #7
@@ -77,8 +77,7 @@ BERKLEY PUBLISHING CORPORATION
 
 copyright
 
-COPYRIGHT © 1968 BY ABC TELEVISION LTD.
-
+<a id="page4"></a>COPYRIGHT © 1968 BY ABC TELEVISION LTD.
 
 All rights reserved
 
@@ -137,7 +136,7 @@ contents
 
 chapter_01
 
-# <a id="page5" />1
+# <a id="page5"></a>1
 
 .fl
 “I came as quickly as I could, Major,” Tara King said breathlessly as she ran up the steep steps of the great, grim building. “Do you have any idea what it’s about?”
@@ -158,7 +157,7 @@ chapter_01
 
 “I heard that remark, Steed,” he said. “Do I detect a note of annoyance?”
 
-<a id="page6" />“More than a note, I should say, sir,” Steed replied pleasantly.
+<a id="page6"></a>“More than a note, I should say, sir,” Steed replied pleasantly.
 
 “At that, I’m fortunate to hear anything at all, what with this confounded battering going on all about the place.”
 
@@ -186,7 +185,7 @@ The General looked at him sternly. “Wait till you’ve heard the rest. The gol
 
 “Radioactive gold?” Tara looked puzzled. “I can’t say I’ve ever heard of that, sir.”
 
-“Neither have the unfortunate dupes who’ve been buying it. It’s been going mostly to small gold and silver workers, most of whom have merely locked it in their safes and left it there, fortunately. But a few have fabricated it into jewelry. Some of the jewelry has been sold—and <a id="page7" />worn.” The General looked grim. “Can you imagine the effect of a radioactive ring worn on a finger? Or a radioactive necklace?”
+“Neither have the unfortunate dupes who’ve been buying it. It’s been going mostly to small gold and silver workers, most of whom have merely locked it in their safes and left it there, fortunately. But a few have fabricated it into jewelry. Some of the jewelry has been sold—and <a id="page7"></a>worn.” The General looked grim. “Can you imagine the effect of a radioactive ring worn on a finger? Or a radioactive necklace?”
 
 “A nasty bit of business,” Steed agreed. “But what puts it in our province?”
 
@@ -200,7 +199,7 @@ The General looked at him sternly. “Wait till you’ve heard the rest. The gol
 
 chapter_02
 
-# <a id="page8" />2
+# <a id="page8"></a>2
 
 .fl
 “Where do you suppose we ought to start?” Tara asked as Steed backed the vast ’29 Bentley from the narrow space and steered it out through the gates into Parliament Street. It was a bright spring morning; even Downing Street when they turned into it, and the vast, looming Ministry Buildings, had an almost cheery look.
@@ -213,7 +212,7 @@ They slowed at a traffic pile-up at a lantern-hung barricade blocking half of Wh
 
 “That’s the good life,” Steed said. “That bit of street will keep half a dozen Works Ministry chaps busy—I use the word loosely—for all of a month. They’ll do their carefully metered stint each day under the watchful eye of the trade union, knowing that tomorrow will be the same. No uncertainty for them, no haring off about the city in search of jewelry that glows in the dark.”
 
-“I think it would be a mistake to take a direct approach,” Tara said. “I mean, if we just barge in and ask if <a id="page9" />anyone’s been in flogging the odd slab of solid gold, possibly showing the marks of a hack-saw, they’ll just close up tight.”
+“I think it would be a mistake to take a direct approach,” Tara said. “I mean, if we just barge in and ask if <a id="page9"></a>anyone’s been in flogging the odd slab of solid gold, possibly showing the marks of a hack-saw, they’ll just close up tight.”
 
 “Take this stretch, for example,” Steed said. “They had it blocked off for a month preparatory to digging it up, just to accustom the motorist to the idea, I suppose. Last month, they began laying paving stones aside and turning a few clods. This time next month they’ll have uncovered the leaking drain or whatever the job’s in aid of.”
 
@@ -241,7 +240,7 @@ They slowed at a traffic pile-up at a lantern-hung barricade blocking half of Wh
 
 “I believe it’s customary—”
 
-“We’ll ask to see everything he has in stock. Nothing will be suitable, of course. So then we’ll ask if he can make up a <a id="page10" />special design—in gold. That will give us the opening to make inquiries.”
+“We’ll ask to see everything he has in stock. Nothing will be suitable, of course. So then we’ll ask if he can make up a <a id="page10"></a>special design—in gold. That will give us the opening to make inquiries.”
 
 “Oh, so that’s it. What a disappointment. I confess my fancies were running along less businesslike lines.”
 
@@ -265,7 +264,7 @@ They slowed at a traffic pile-up at a lantern-hung barricade blocking half of Wh
 
 chapter_03
 
-# <a id="page11" />3
+# <a id="page11"></a>3
 
 .fl
 It was late afternoon when Steed and Tara King left the twenty-seventh bijouterie they had visited that day.
@@ -288,7 +287,7 @@ A small, bald, round-shouldered man with unusually large ears emerged from a cur
 
 “We’d like to see something in a gold betrothal band,” Tara said.
 
-“You mean a finger?” the old man came back, and rubbed his hands together with a sound like sandpaper blocks. “Can’t say I blame you, Squire,” he winked at Steed, looking Tara up and down. “Hold him to it, ducks,” <a id="page12" />he added in an undertone to her.
+“You mean a finger?” the old man came back, and rubbed his hands together with a sound like sandpaper blocks. “Can’t say I blame you, Squire,” he winked at Steed, looking Tara up and down. “Hold him to it, ducks,” <a id="page12"></a>he added in an undertone to her.
 
 “Something a bit on the unusual side,” Steed specified. “Massive, you know, but feminine—”
 
@@ -314,7 +313,7 @@ The shopkeeper pursed his lips. “I might be able to lay me hands on a bit—�
 
 “Egg,” Steed corrected. “The dust is very carefully collected. Valuable, you know, not like sawdust.”
 
-“Of course, how silly of me. Steed, wouldn’t it be lovely if we were really shopping for something? Look at all the exquisite things he has in the shelves. That silver tray! And <a id="page13" />the tea set! And just look at those gorgeous candlesticks—”
+“Of course, how silly of me. Steed, wouldn’t it be lovely if we were really shopping for something? Look at all the exquisite things he has in the shelves. That silver tray! And <a id="page13"></a>the tea set! And just look at those gorgeous candlesticks—”
 
 The curtain twitched aside and a large, wide man with a broad, dark, blue-stubbled face and unkempt black hair appeared. An empty sleeve was pinned to his shirt. He looked at Steed and Tara, peered past them, squinting through the dusty window at the pedestrians passing in the twilight.
 
@@ -340,7 +339,7 @@ The big man shook his head slowly, left, right. “We don’t muck about wif non
 
 “It comes on him sudden-like.”
 
-“Suppose we just have a look behind the curtain,” Steed said, and started toward the rear of the shop. The big man <a id="page14" />took a quick step after him, but as his hand reached for Steed’s shoulder Tara made a small, swift movement. The big man’s move turned into a grab at his shin. As he bent over, Steed turned and brought a knee up sharply under the unshaven chin. The victim’s teeth met with a castanetlike *click.* He went over on his face, still clutching the charley horse in his calf engendered by the toe of Tara’s shoe. Steed knelt and thumbed his eyelid back.
+“Suppose we just have a look behind the curtain,” Steed said, and started toward the rear of the shop. The big man <a id="page14"></a>took a quick step after him, but as his hand reached for Steed’s shoulder Tara made a small, swift movement. The big man’s move turned into a grab at his shin. As he bent over, Steed turned and brought a knee up sharply under the unshaven chin. The victim’s teeth met with a castanetlike *click.* He went over on his face, still clutching the charley horse in his calf engendered by the toe of Tara’s shoe. Steed knelt and thumbed his eyelid back.
 
 “He’ll be all right for half an hour or so, I should think. Let’s see what it was he was so anxious to keep private.”
 
@@ -364,7 +363,7 @@ Henry looked Steed over doubtfully. “Some kind o’ copper, are you?” He tou
 
 “Over ’ere,” he said, and led the way to a dark corner where three small, massively reinforced wooden boxes were stacked.
 
-<a id="page15" />“That’s the lot,” he said.
+<a id="page15"></a>“That’s the lot,” he said.
 
 “What’s in them, Henry?”
 
@@ -394,7 +393,7 @@ Steed took the massive block of metal. It was astonishingly heavy. Its surface w
 
 “Curious how vulgar pure gold looks,” he said. “Tell me, Henry, where do you get the gold you use for plating purposes?”
 
-<a id="page16" />“Don’t use metallic gold, guv,” Henry said. “Gold salts, it is, dissolved in a bath of the correct pH, along with a bit o’ this and that to make it plate out smooth and bright.”
+<a id="page16"></a>“Don’t use metallic gold, guv,” Henry said. “Gold salts, it is, dissolved in a bath of the correct pH, along with a bit o’ this and that to make it plate out smooth and bright.”
 
 Steed had wandered over to a black-topped work table with a small vice, an electric crucible, a grinding wheel, a scatter of jewelers’ tools and bits of metal. He switched on the gooseneck lamp there, poked at a curl of metal. Beside him, Henry leaned forward suddenly.
 
@@ -420,7 +419,7 @@ Henry looked sheepish. “I can’t say, guv. I’m not in the sales end, like. 
 
 “What about the lorry?” Tara asked.
 
-<a id="page17" />“Different ones, luv,” Henry said apologetically. “Last time it was a Morris van, prewar I’d guess. Didn’t ’alf sag when the load was aboard.”
+<a id="page17"></a>“Different ones, luv,” Henry said apologetically. “Last time it was a Morris van, prewar I’d guess. Didn’t ’alf sag when the load was aboard.”
 
 “Where was it going?”
 
@@ -446,7 +445,7 @@ Henry looked uncomfortable. “’Ave a heart, Y’er Grace,” he said in a whe
 
 Henry looked at the irregular lump of metal. “That bit o’ gold? Gold’s gold, Squire, if you see wot I mean. . .”
 
-“Henry, do you always buy gold in this condition? Odd-shaped bits that look as though they were sawed out of a <a id="page18" />two-inch slab of the stuff, like someone slicing up fudge?”
+“Henry, do you always buy gold in this condition? Odd-shaped bits that look as though they were sawed out of a <a id="page18"></a>two-inch slab of the stuff, like someone slicing up fudge?”
 
 “Well. . . no, now that yer mention it—”
 
@@ -480,7 +479,7 @@ There was a soft *chuff!* from behind Steed, an *oof!* from Henry. As the old ma
 
 Henry’s mouth was moving; his eyes opened, fixed on the girl’s face.
 
-“The. . .” His words were too faint to make out. Steed <a id="page19" />leaned closer. Tara was making small distressed sounds.
+“The. . .” His words were too faint to make out. Steed <a id="page19"></a>leaned closer. Tara was making small distressed sounds.
 
 “The. . . walker. . .” the old man whispered. “Look for. . . the walker. . .” He slumped back, still looking into Tara’s eyes. A faint smile twitched his toothless mouth.
 
@@ -496,9 +495,7 @@ Steed nodded tautly. “True enough,” he said. “Now it’s up to us to ensur
 
 chapter_04
 
-
-
-# <a id="page20" />4
+# <a id="page20"></a>4
 
 .fl
 “The laboratory report,” the General said solemnly, “confirms that the specimen is gold, .999 fine—and faintly radioactive. As to the unfortunate goldsmith’s dying words, I’ve not been able to turn up anything on a known criminal operating under the alias of The Walker. Are you quite sure that was what he said?”
@@ -519,7 +516,7 @@ Steed nodded. “Fairly sure, sir. Do you agree, Tara?”
 
 “Odd. No signs of a dog when we were there,” Steed commented.
 
-<a id="page21" />“As for your precious Ted, we’ve nothing on a man fitting the description. You’re quite certain he had just the one arm?”
+<a id="page21"></a>“As for your precious Ted, we’ve nothing on a man fitting the description. You’re quite certain he had just the one arm?”
 
 “Either that, or the other was strapped up under his coat like Lon Chaney,” Steed said. “I’ve heard of a chap wearing an artificial arm, but never of anyone pretending to be an amputee.”
 
@@ -543,7 +540,7 @@ Steed nodded. “Fairly sure, sir. Do you agree, Tara?”
 
 She and Steed left the office over a fishmonger’s, temporarily employed by their chief, who had a habit of wearing scruffy tweeds and setting up shop in a different location every fortnight, presumably to confuse the opposition. They drove west across the twilit city, took a narrow private road that emerged near the top of a rise of ground affording a magnificent view between the houses of the suburbs spreading below.
 
-“What do you have in mind, Miss King?” Steed inquired as they parked the big car under an oak shading a hideous <a id="page22" />red-brick-fronted boarding house where an elderly gentleman was watering a bed of geraniums. “Just a casual stroll about, or something more complex and strenuous, such as going over the roofs?”
+“What do you have in mind, Miss King?” Steed inquired as they parked the big car under an oak shading a hideous <a id="page22"></a>red-brick-fronted boarding house where an elderly gentleman was watering a bed of geraniums. “Just a casual stroll about, or something more complex and strenuous, such as going over the roofs?”
 
 “Why don’t we pretend we’re looking for an apartment to let? That way we can poke and pry and ask questions all we like without arousing suspicion.”
 
@@ -561,7 +558,7 @@ The man looked from Tara to Steed.
 
 “I wonder what I did wrong?” Tara said in a dismayed tone, looking back at the crowd which half-filled the street.
 
-“Possibly you were just a trifle *too* subtle,” Steed suggested. “Suppose we refresh ourselves and try again.” He followed the winding street a few hundred yards farther, pulled in before the King’s Head, an antique pub perched <a id="page23" />on the edge of a cliff. Inside, they procured brandies, which they carried through the low-beamed rooms and out into the garden behind. Treetops showed beyond the low wall that edged it.
+“Possibly you were just a trifle *too* subtle,” Steed suggested. “Suppose we refresh ourselves and try again.” He followed the winding street a few hundred yards farther, pulled in before the King’s Head, an antique pub perched <a id="page23"></a>on the edge of a cliff. Inside, they procured brandies, which they carried through the low-beamed rooms and out into the garden behind. Treetops showed beyond the low wall that edged it.
 
 “This isn’t exactly the way I envisioned setting out to look for our man,” Tara said as they seated themselves at a table beside a fragrant bed of roses. “But I must confess it’s rather pleasant.”
 
@@ -589,7 +586,7 @@ The man looked from Tara to Steed.
 
 “Nothing *has* happened,” Tara said, but she lowered her voice to match Steed’s. “Has it?”
 
-<a id="page24" />“Not yet,” Steed said. “But it will, any moment now—”
+<a id="page24"></a>“Not yet,” Steed said. “But it will, any moment now—”
 
 His words were cut off by a tinkle of breaking glass, a scrape of feet, raised voices.
 
@@ -605,9 +602,7 @@ His words were cut off by a tinkle of breaking glass, a scrape of feet, raised v
 
 chapter_05
 
-
-
-# <a id="page25" />5
+# <a id="page25"></a>5
 
 .fl
 A glance back up showed a tall figure leaning over the wall, silhouetted against the luminous evening sky.
@@ -630,7 +625,7 @@ The man above was moving quickly along the wall, staring down into the dense fol
 
 It took them fifteen minutes of cautious work to gain a point directly below a dense overhang of branches. By then the darkness had become complete, relieved only slightly by a mist-shrouded moon.
 
-<a id="page26" />“As good a spot as any,” Steed whispered in Tara’s ear. “Up we go, softly, now.”
+<a id="page26"></a>“As good a spot as any,” Steed whispered in Tara’s ear. “Up we go, softly, now.”
 
 “Steed, are you sure we aren’t just making dreadful noddies of ourselves? The more I think of it, the more it seems that might have just been the landlord back there, peering after us and wondering what possessed a couple of his patrons to suddenly nip over the wall.”
 
@@ -654,7 +649,7 @@ A stick cracked faintly, somewhere ahead. They froze.
 
 “I don’t think so. He’ll want to have a little talk first, find out just how much we know.”
 
-<a id="page27" />“Steed—be careful.”
+<a id="page27"></a>“Steed—be careful.”
 
 “Always, my dear.” He gave her a cheery smile and moved off among the tombstones.
 
@@ -668,7 +663,7 @@ He advanced twenty feet, paused to listen. There was a faint sound resembling a 
 
 “Charming,” Steed agreed, listening for the tread coming up behind him. “Actually, I’m an obituary man myself. Fresher material, you know. By the by, I seem to have lost my way. Can you direct me to the North Harrow Tube station? I was assured it was about here somewhere.”
 
-“Oh, dear me, you’ve come too far,” the old fellow said. “Do you know some of the graves here date back almost <a id="page28" />three hundred years? A vintage period for funerary doggerel. I recall a capital example from Wormwell Abbey: ‘Here our brother lies in peace, burned to death by boiling grease, if he’d stayed nor tapped the tun, then the roast were not so done.’ A moving sentiment indeed.”
+“Oh, dear me, you’ve come too far,” the old fellow said. “Do you know some of the graves here date back almost <a id="page28"></a>three hundred years? A vintage period for funerary doggerel. I recall a capital example from Wormwell Abbey: ‘Here our brother lies in peace, burned to death by boiling grease, if he’d stayed nor tapped the tun, then the roast were not so done.’ A moving sentiment indeed.”
 
 “Deeply so,” Steed murmured. “But now I really must be dashing on. It’s a meeting of the West Acton Chapter of the Empire League for Preservation of the Bengali Sugar-beet Weevil, and I’m to say a few words on pest conservation in general—”
 
@@ -680,20 +675,20 @@ He advanced twenty feet, paused to listen. There was a faint sound resembling a 
 
 “Sorry, sir, the weevils can’t wait,” Steed tipped his bowler and fled.
 
-Fifty yards farther on, he ducked off the path, circled behind a large tree, and listened for sounds of pursuit. The silence was unbroken but for the leisurely crunch of the old collector’s feet. In the darkness, his feeble light flickered over the tombstones. Nothing else moved. Skirting wide of the path, Steed made his way cautiously back up the low hill he had descended. Keeping to the shelter of the un-trimmed trees, he reached the wall at the back, found the spot where he and Tara had climbed over. He called her name softly. There was no response. He started off along the trail he had taken ten minutes earlier. Fifty feet from <a id="page29" />the starting point, he noticed something lying on the ground ahead—a patch of a distinctive magenta color. In the cold light of the moon he recognized it as the scarf Tara had been wearing. As he bent to retrieve it, there was a soft *whuff*! and a bullet clipped leaves from a bush just over his head.
+Fifty yards farther on, he ducked off the path, circled behind a large tree, and listened for sounds of pursuit. The silence was unbroken but for the leisurely crunch of the old collector’s feet. In the darkness, his feeble light flickered over the tombstones. Nothing else moved. Skirting wide of the path, Steed made his way cautiously back up the low hill he had descended. Keeping to the shelter of the un-trimmed trees, he reached the wall at the back, found the spot where he and Tara had climbed over. He called her name softly. There was no response. He started off along the trail he had taken ten minutes earlier. Fifty feet from <a id="page29"></a>the starting point, he noticed something lying on the ground ahead—a patch of a distinctive magenta color. In the cold light of the moon he recognized it as the scarf Tara had been wearing. As he bent to retrieve it, there was a soft *whuff*! and a bullet clipped leaves from a bush just over his head.
 
 ---
 
 chapter_06
 
-# <a id="page30" />6
+# <a id="page30"></a>6
 
 .fl
 Still bent over, Steed dived face-first into the deep shadows ahead. His groping hand found a grapefruit-sized stone. He tossed it away downslope, listened as it thumped and rustled its way down among the thickets. Quick footsteps sounded, hurrying after it. He rose and followed, catching glimpses of a tall figure with hunched shoulders fighting its way through the underbrush ahead. A stray gleam of moonlight showed him that it was Ted, making heavy going of it with his lone arm. At the foot of the slope, the big man halted, looked all about, then with a muttered curse set off for the gate. Steed cut across a stretch of more-or-less tended lawn, with the help of a spreading yew scaled the wall and waited in the shadows beside the street that ran below the old churchyard, a position that afforded him a view of the gate, a hundred feet away. Seconds later, Ted emerged, looked both ways, then, tucking his hand deep in his coat pocket, set off at a brisk shamble along the misty, curving street, away from Steed.
 
 There was a lighted telephone booth in the next block. The one-armed man entered it, dropped coins, dialed. His face shone death-grey in the glow of the sodium vapor lamps as he looked back up the street; but Steed was safe in the shadows of a flowering lavender which overflowed a cottage wall.
 
-Abruptly Ted put down the receiver, fumbled out a pencil, looked about for paper, then scribbled on the wall. He picked up the telephone again, said a final word and hung up. He stared for a moment at what he had written on the wall, then left the booth, striding off down the hill like a <a id="page31" />man with unpleasant business to get over with. Steed waited until he had rounded the curve, then went quickly to the booth. One glance at the wall was enough: penciled numbers, names, Anglo-Saxon expressions crowded every inch of space, relieved only by the occasional rude biological diagram. Steed swiftly dropped his four coppers and dialed.
+Abruptly Ted put down the receiver, fumbled out a pencil, looked about for paper, then scribbled on the wall. He picked up the telephone again, said a final word and hung up. He stared for a moment at what he had written on the wall, then left the booth, striding off down the hill like a <a id="page31"></a>man with unpleasant business to get over with. Steed waited until he had rounded the curve, then went quickly to the booth. One glance at the wall was enough: penciled numbers, names, Anglo-Saxon expressions crowded every inch of space, relieved only by the occasional rude biological diagram. Steed swiftly dropped his four coppers and dialed.
 
 “Steed here,” he said to the girl who answered. “See that someone’s dispatched at once to this telephone—” he gave her the location. “Have them photograph and transcribe every line in the place, then run everything through a fine sieve. Somewhere in this there’s something we want. Meantime, they’ve got Miss King. See that His Nibs gets this at once, there’s a good girl.” He hung up and hurried ahead. When he reached the turn, Ted had disappeared.
 
@@ -701,16 +696,14 @@ Abruptly Ted put down the receiver, fumbled out a pencil, looked about for paper
 
 chapter_07
 
-
-
-# <a id="page32" />7
+# <a id="page32"></a>7
 
 .fl
 Half an hour of seemingly casual strolling in the vicinity, which netted Steed nothing but an increasing thirst, brought him to a parade of shops, closed and shuttered. The sight of them reminded him of Tara’s idea, the one she had been propounding just before they went over the wall. It might be worth a try. . .
 
 The first shop in line featured a dusty window crammed with defunct furnishings in the Liverpool Elegant style, all twisty legs and peeling gilt. A sign posted beside the display read EXPERT FURNITURE REPAIRS. Steed heaved a sigh at this additional evidence of the decline of British craftsmanship and went on past a sweet shop, a cheerier sight with its vast jars of lemon drops, cinnamon twists, and sugared horehounds secure behind a steel grille. There was a fruiterer’s next, dark and shuttered, then a tobacconist’s, a dry-cleaning establishment leaking an odor of scorched synthetics, a florist’s heavily barred, a second sweet shop, a leathery-smelling bootery, and at the end of the line, dark and deserted-looking, a jeweler’s. Steed looked in through the steel grating covering the window at a depressing array of imitation gems set in base metal, flanked by transistor radios, dusty kitchen appliances, a few half-hearted placards unconvincingly announcing breath-taking bargains available on the hire-purchase scheme, a rack of freakishly shaped eyeglasses decorated with sequins. Nothing that even purported to be gold was in sight.
 
-Steed stepped back and scanned the dark windows above. They had the forlorn, deserted look of an abandoned funeral parlor. He went to the corner of the building, <a id="page33" />looked back along the narrow airspace between it and the two-story row house adjoining. The faint glow of light came from the far end, dimly illuminating a litter of rubble and sickly weeds. As he was about to turn away, the light went off.
+Steed stepped back and scanned the dark windows above. They had the forlorn, deserted look of an abandoned funeral parlor. He went to the corner of the building, <a id="page33"></a>looked back along the narrow airspace between it and the two-story row house adjoining. The faint glow of light came from the far end, dimly illuminating a litter of rubble and sickly weeds. As he was about to turn away, the light went off.
 
 Steed stood absolutely still, listening. Was there a tiny rustling from the dark alley-way—or was it his overwrought imagination? A car came along the street, drowning all other sound. As its headlights swept across the paving, he stepped back into the gap between buildings, barely wide enough to admit him. The car slowed, stopped at the kerb less than ten feet from him. Leaving the engine idling, the driver opened the door; his footsteps advanced around the car, rasped on the sidewalk. A soft rap sounded. Faint footsteps thumped inside the closed shop; then the click of the latch sounded.
 
@@ -726,7 +719,7 @@ Steed stood absolutely still, listening. Was there a tiny rustling from the dark
 
 “And wade through your silly trip-wires and blow a leg off? Not likely, thank you.”
 
-Steed eased one eye cautiously past the bricks. At moments like these, he reflected, one envied the crab his extensible oculars. The driver was a small, dapper individual in a dark suit; the other man was the one-armed killer, Ted. The car pulled away without lights, turned right at the next corner. Steed turned and started through the narrow passage, squeezing his way past rusted pipes clamped to the exterior in convenient position for repair after the inevitable freeze-up. He had once pointed out to an acquaintance in the plumbing line that were the pipes to be placed inside the walls as in other, less advanced nations, <a id="page34" />freezing would be much less likely, but the argument had fallen on deaf ears. Winter, he reflected, continued to catch the British by surprise.
+Steed eased one eye cautiously past the bricks. At moments like these, he reflected, one envied the crab his extensible oculars. The driver was a small, dapper individual in a dark suit; the other man was the one-armed killer, Ted. The car pulled away without lights, turned right at the next corner. Steed turned and started through the narrow passage, squeezing his way past rusted pipes clamped to the exterior in convenient position for repair after the inevitable freeze-up. He had once pointed out to an acquaintance in the plumbing line that were the pipes to be placed inside the walls as in other, less advanced nations, <a id="page34"></a>freezing would be much less likely, but the argument had fallen on deaf ears. Winter, he reflected, continued to catch the British by surprise.
 
 The lights of the car flicked on at the far end of the ten-foot-wide mews running behind the row of shops. The vehicle rolled slowly past, halted a few feet beyond his hiding place. Ted’s hulking figure climbed out; he yanked open the back door, reached in and roughly dragged out a long, inert bundle. There was just enough light for Steed to make out the pleasing contours of a pair of badly snagged nylons projecting from beneath a blanket which muffled the rest of a feminine shape. The other man came around the car, gripped the unconscious body below the arms. Together they started toward the rear door of the shop.
 
@@ -736,7 +729,7 @@ The narrow hall and the steep stair above were empty, unless one considered the 
 
 “. . . idea of bringing the bird ’ere’s a piece o’ broody nonsense,” Ted was saying. “Croak ’er and ’ave done wif it, I say.”
 
-<a id="page35" />“I don’t think The Walker would like that, Ted,” the other voice said coldly. “Right now, fetch us a bit o’ cold water and we’ll see what she’s got to say for herself.”
+<a id="page35"></a>“I don’t think The Walker would like that, Ted,” the other voice said coldly. “Right now, fetch us a bit o’ cold water and we’ll see what she’s got to say for herself.”
 
 “Fetch it yourself.”
 
@@ -770,7 +763,7 @@ Steed shook his head ruefully.
 
 “Old man? You mean my fiancé? Why, he’s not old; barely middle-aged, and frightfully well-preserved.”
 
-<a id="page36" />Steed frowned.
+<a id="page36"></a>Steed frowned.
 
 “Fie-ants? Not broody likely. A bit of stuff like you, and that stuffed kipper wif ’is bowler ’at and rolled brolly? Tell me anower!”
 
@@ -802,7 +795,7 @@ Steed shook his head ruefully.
 
 “Yer mean—yer want to let ’er go?” Ted demanded.
 
-<a id="page37" />“Oh dear me, no. Can’t have that. We’ll have to kill her and bury the body under the cellar floor. Would you mind walking down, my dear? Save all the bother of carrying you, er, afterwards.”
+<a id="page37"></a>“Oh dear me, no. Can’t have that. We’ll have to kill her and bury the body under the cellar floor. Would you mind walking down, my dear? Save all the bother of carrying you, er, afterwards.”
 
 “I warn you,” Tara said coolly, “John will be furious. It’s not as though at his age he could easily find another fiancee—”
 
@@ -812,7 +805,7 @@ Tara’s speech ended in mid-word, punctuated by a solid *zokk!* suggesting a kn
 
 “Steed! Good job you’re here,” Tara said indignantly. “Now I can tell you what I think of your using me for bait back in that clammy old churchyard!”
 
-“My dear Tara, would I risk losing my last chance at a <a id="page38" />wife in that careless fashion?” Steed replied with a lifted eyebrow.
+“My dear Tara, would I risk losing my last chance at a <a id="page38"></a>wife in that careless fashion?” Steed replied with a lifted eyebrow.
 
 “You were eavesdropping!” Tara charged. “Anyway, I only said that to confuse the opposition. And don’t try to change the subject! I think the least you could have done was warn me!”
 
@@ -836,9 +829,7 @@ Tara’s speech ended in mid-word, punctuated by a solid *zokk!* suggesting a kn
 
 chapter_08
 
-
-
-# <a id="page39" />8
+# <a id="page39"></a>8
 
 .fl
 Fletcher, the M.I.5 man, looked sourly at Steed and Tara.
@@ -857,7 +848,7 @@ Fletcher frowned. “That’s M.I.5 business,” he said shortly.
 
 “Surely you can tell *us,”* Tara said in a wheedling tone. “After all, we *did* tell you where to dig.”
 
-<a id="page40" />“Well—I suppose it will do no harm to tell you that we found half a dozen bodies buried under the floor, in various stages of decomposition.”
+<a id="page40"></a>“Well—I suppose it will do no harm to tell you that we found half a dozen bodies buried under the floor, in various stages of decomposition.”
 
 “Yes? Do go on, Fletcher. I sense that there’s more.”
 
@@ -887,7 +878,7 @@ Fletcher nodded reluctantly. “A few dog hairs, a broken leash in the dustbin, 
 
 “And you haven’t turned up the car?” Tara asked.
 
-“It would have helped considerably if the number you handed me weren’t registered in the name of the Bishop of <a id="page41" />Chester.” Fletcher said scathingly.
+“It would have helped considerably if the number you handed me weren’t registered in the name of the Bishop of <a id="page41"></a>Chester.” Fletcher said scathingly.
 
 “What about our friend Ted? Still no leads?”
 
@@ -911,7 +902,7 @@ Outside the dingy building where M.I.5 maintained its field office, Steed paused
 
 “Our friends inside seem to have eliminated all our leads, Tara,” he said thoughtfully. “But Fletcher may have given us something in return. . .”
 
-<a id="page42" />“Oh, good,” Tara said brightly. “I was afraid I’d have to go home and to bed now, and it’s only half-past one in the morning.”
+<a id="page42"></a>“Oh, good,” Tara said brightly. “I was afraid I’d have to go home and to bed now, and it’s only half-past one in the morning.”
 
 “You remember what Fletcher said—about our one-armed Gypsy?”
 
@@ -935,9 +926,7 @@ Outside the dingy building where M.I.5 maintained its field office, Steed paused
 
 chapter_09
 
-
-
-# <a id="page43" />9
+# <a id="page43"></a>9
 
 .fl
 In spite of the hour, traffic was heavy on Western Avenue. At the roundabout where the Oxford Road intersected, a police car was parked on the verge, keeping an eye on the unsung Sterling Mosses clashing their gear boxes through racing changes as they jockeyed for position on the rail. Steed drew the Bentley up behind the smaller car and gave it a blast of the klaxon. Both front doors popped open and a pair of large policemen emerged and came back.
@@ -958,7 +947,7 @@ In spite of the hour, traffic was heavy on Western Avenue. At the roundabout whe
 
 “What brings you out in the damp night air, Major, if I may make so bold?” George inquired. He leaned closer. “Not anything to do with the Ban-the-Bomber’s march on South Ruislip scheduled for dawn, I suppose?”
 
-“Oh, are they at it again? No, George, it’s not that. What <a id="page44" />can you tell me about the Gypsies camped up the way?”
+“Oh, are they at it again? No, George, it’s not that. What <a id="page44"></a>can you tell me about the Gypsies camped up the way?”
 
 “A perfectly normal lot,” George said. “Arrived three nights ago. Took down the fence at once to build fires with on the grass. Hung out a collection of odds and ends from the ragbag on the railings; very colorful. Heaped up enough garbage in twenty-four hours to supply an ordinary village for a month. Remarkable, really. They brought in a pair of old auto bodies which they’ve been dismantling all day with the aid of hammers. Can’t say they aren’t industrious.”
 
@@ -980,7 +969,7 @@ George shook his head. “No, nothing like that.”
 
 “Why, the dirty scoundrel!” Charlie exclaimed. “What are we waiting for? Let’s get him!”
 
-<a id="page45" />“That’s the spirit, Charlie—except that we don’t know where he is. I’m hoping they. . .” Steed nodded toward the Gypsy campfires “. . . can tell me.”
+<a id="page45"></a>“That’s the spirit, Charlie—except that we don’t know where he is. I’m hoping they. . .” Steed nodded toward the Gypsy campfires “. . . can tell me.”
 
 George straightened and squared his shoulders. “Maybe me and Charlie had best come along, Major.”
 
@@ -990,9 +979,7 @@ George straightened and squared his shoulders. “Maybe me and Charlie had best 
 
 chapter_10
 
-
-
-# <a id="page46" />10
+# <a id="page46"></a>10
 
 .fl
 Dark eyes followed Steed’s every move as he swung the Bentley grandly into the lay-by, and coasted to a stop just behind a sagging exdelivery van coated with clotted pink and pale green paint and adorned with curtains at the windows. He switched off the lights and smiled across at Tara, ignoring the swiftly and silently gathering crowd.
@@ -1015,7 +1002,7 @@ They smiled graciously at the large, bow-legged man in headscarf and undersized 
 
 “Sir and madam, you got junk to sell, you have come to the right place,” he said, casting a covetous glance at the massive green machine. His accent was something midway between Serbo-Croatian and Basque, Steed decided. “I make you top offer. . .” the Gypsy lowered his voice “. . . and no question asked.” He winked an elaborate wink.
 
-<a id="page47" />“Awfully good of you,” Steed said with a scarcely noticeable lift of the eyebrow, “but actually I don’t think I’d care to sell just at this time—”
+<a id="page47"></a>“Awfully good of you,” Steed said with a scarcely noticeable lift of the eyebrow, “but actually I don’t think I’d care to sell just at this time—”
 
 “Ah, I see you are gentleman who appreciates pleasures of bargaining.” Before Steed could reply, the Gypsy chieftain turned and bellowed; an instant later, three well-patched camp stools were rushed forward by as many small boys with flashing eyes and impudent grins. A shapely young woman with long oil-black tresses flowing down over a colorful shawl glided forth barefooted, carrying a battered silver tray with three mismatched cutglass goblets and a large, unlabeled green bottle.
 
@@ -1033,7 +1020,7 @@ The Gypsy grinned widely, snapped a command at the boy, who departed between the
 
 “OK, we drink to lady’s eyes,” the host stated firmly, and drained his glass. Steed took a sip, nodded, and took a heartier swallow.
 
-<a id="page48" />“Mmmm,” Tara said. “It’s yummy.”
+<a id="page48"></a>“Mmmm,” Tara said. “It’s yummy.”
 
 “It’s not Chateau d’Yquem, 1955?” Steed said.
 
@@ -1063,7 +1050,7 @@ A tall man in a scarlet silk shirt open to expose a hairy chest wandered from th
 
 “Shhh! Holy Moses, look at him go!”
 
-<a id="page49" />“Oohh,” Tara said. “Who is it, the man I’m to marry? Is he handsome? Does he have—”
+<a id="page49"></a>“Oohh,” Tara said. “Who is it, the man I’m to marry? Is he handsome? Does he have—”
 
 “Gold,” the woman said. “And plenty of it!”
 
@@ -1095,7 +1082,7 @@ Total silence fell. Mama Dolores froze, staring into the spirit world. The violi
 
 The violinist tossed his violin aside and came around to stand in Steed’s way, brushing Tara rudely aside.
 
-“Don’t hurry away, gramps,” he said. He made a fast <a id="page50" />motion and a long-bladed knife leaped from his yellow cummerbund into his hand. He turned it to reflect the firelight into Steed’s eyes. “Before you go, there’s a couple of old Romany customs we want to show you.”
+“Don’t hurry away, gramps,” he said. He made a fast <a id="page50"></a>motion and a long-bladed knife leaped from his yellow cummerbund into his hand. He turned it to reflect the firelight into Steed’s eyes. “Before you go, there’s a couple of old Romany customs we want to show you.”
 
 “Cosimo—” the chieftain started. The younger Gypsy whirled on him, jabbed the knife tip against his neckerchief just over the Adam’s apple.
 
@@ -1115,7 +1102,7 @@ The chieftain said something in the Romany tongue which the youth cut off with a
 
 “One’s enough,” the youth snarled. Tara had moved behind Steed. Now she stepped clear, to stand on his left, half a pace behind him, her back to the front wing of the Bentley.
 
-“I notice all your chaps have knives,” Steed said conversationally. “I seem to have forgotten mine—” With a sudden swift flick of the wrist, he brought the umbrella up and sent the knife spinning from the Gypsy’s hand in a twinkling arc. He switched the brolly to his left hand, and plucked the blade from the air. “—but never mind. I’ll <a id="page51" />make do with this one.” He took a step toward the youth before him, who backed swiftly. The other two men jumped forward, halted abruptly as Steed included them in his gaze.
+“I notice all your chaps have knives,” Steed said conversationally. “I seem to have forgotten mine—” With a sudden swift flick of the wrist, he brought the umbrella up and sent the knife spinning from the Gypsy’s hand in a twinkling arc. He switched the brolly to his left hand, and plucked the blade from the air. “—but never mind. I’ll <a id="page51"></a>make do with this one.” He took a step toward the youth before him, who backed swiftly. The other two men jumped forward, halted abruptly as Steed included them in his gaze.
 
 “Rather dull, so far,” he said. “What happens next?”
 
@@ -1129,7 +1116,7 @@ The line of spectators burst apart as the chieftain charged through, a two-foot 
 
 “No harm done,” Steed said. “Except for poor Cosimo, of course. But he seems to be breathing.”
 
-“Take him away!” the chief yelled. “And you—” He pointed a finger at the one whose knife had done the damage, “You pull latrine detail for month!” He turned back to Steed. “Too bad you finish off spivs before I fetch Krasnyik. . .” He hefted the huge knife and tucked it in his sash. “Now, I must erase shame brought on Romany folk <a id="page52" />by young barbarians. You come snooping, OK. I volunteer nothing—but you ask question, I tell you what I know.” He looked at Tara. “You ask about one-armed man, big, black hair? OK, ask me.” He folded his arms and waited.
+“Take him away!” the chief yelled. “And you—” He pointed a finger at the one whose knife had done the damage, “You pull latrine detail for month!” He turned back to Steed. “Too bad you finish off spivs before I fetch Krasnyik. . .” He hefted the huge knife and tucked it in his sash. “Now, I must erase shame brought on Romany folk <a id="page52"></a>by young barbarians. You come snooping, OK. I volunteer nothing—but you ask question, I tell you what I know.” He looked at Tara. “You ask about one-armed man, big, black hair? OK, ask me.” He folded his arms and waited.
 
 “You know a man like that?” Tara asked.
 
@@ -1183,7 +1170,7 @@ The line of spectators burst apart as the chieftain charged through, a two-foot 
 
 The chief nodded across the road, where the lights of the aerodrome gleamed through a light mist. “There. Other places like that.”
 
-<a id="page53" />“They arrive via air?”
+<a id="page53"></a>“They arrive via air?”
 
 “Sure. Gypsies keep up with times.”
 
@@ -1221,7 +1208,7 @@ The Gypsy nodded. “One more shipment delivered; then retire. That’s nineteen
 
 As the Gypsy opened his mouth to answer, there was a soft cough from the shadows. The chief took a short step forward and stood, mouth open, a surprised look on his face. He leaned confidentially toward Steed—
 
-“Oh!” Tara cried. “Steed! He’s—” Her voice broke off as the man toppled against Steed, who lowered the limp body to the ground. By the light of the fire, a black-red <a id="page54" />stain grew in the center of his back.
+“Oh!” Tara cried. “Steed! He’s—” Her voice broke off as the man toppled against Steed, who lowered the limp body to the ground. By the light of the fire, a black-red <a id="page54"></a>stain grew in the center of his back.
 
 “That answers that one,” a deep, growling voice said, and Ted stepped forward, the silenced automatic in his hand pointed between Steed’s eyes. “Too bad. Twenty and out.”
 
@@ -1229,7 +1216,7 @@ As the Gypsy opened his mouth to answer, there was a soft cough from the shadows
 
 chapter_11
 
-# <a id="page55" />11
+# <a id="page55"></a>11
 
 .fl
 “Well, Ted, fancy seeing you here,” Steed said. “How’s your head feeling? Nasty ding it put in the side of poor Crimp’s Minor.”
@@ -1248,7 +1235,7 @@ The men closed in; they searched them, took Tara’s purse, then yanked their ha
 
 Ted barked at Mario and Salazar again. The former, a small, slim lad, reluctantly donned Tara’s jacket, buttoned it, and stuffed a pair of Gypsy bandannas inside. The other man—a heavy-set fellow of middle age—had pulled on Steed’s coat and placed the bowler at a jaunty angle on his untrimmed grey locks.
 
-“Get the ruddy bumbershoot,” Ted ordered roughly, as the costumed pair started toward the Bentley. “Ditch the old wreck in the river at the first likely spot you see. And <a id="page56" />mind the coppers don’t catch you speeding.”
+“Get the ruddy bumbershoot,” Ted ordered roughly, as the costumed pair started toward the Bentley. “Ditch the old wreck in the river at the first likely spot you see. And <a id="page56"></a>mind the coppers don’t catch you speeding.”
 
 “Really,” Steed started, watching with dismay as the impostors climbed into the leather seats. “No need to vent your spite on a helpless piece of machinery—”
 
@@ -1272,7 +1259,7 @@ Steed smiled comfortingly at her in the fudgy gloom. “How else could we have p
 
 chapter_12
 
-# <a id="page57" />12
+# <a id="page57"></a>12
 
 .fl
 “Actually, it’s an ideal arrangement,” Steed said, with his face close to Tara’s ear to be heard over the noise of the speeding van.
@@ -1295,7 +1282,7 @@ From the jouncing and bumping, it was clear they had left the paved road and wer
 
 “I think so—unless that was my spine collapsing. . .” He groped behind him with his bound hands, felt a loose slat dangling from what seemed to be a once-stout cabinet. Pulling it away, he managed to insert his fingers, felt over a clutter of small objects crammed on the shelves inside.
 
-<a id="page58" />“What is it, Steed?” Tara asked breathlessly.
+<a id="page58"></a>“What is it, Steed?” Tara asked breathlessly.
 
 “A locker filled with this and that. Possibly I can find something that will be of use. . .” He poked and prodded, teased forth a worn tennis shoe, a broken flowerpot, a bent spoon.
 
@@ -1323,7 +1310,7 @@ The van slowed suddenly, made a sharp turn to the left; the engine groaned as th
 
 The van had reached the top of its climb and was moving slowly along over bumpy ground. Steed fumbled in the darkness behind him, brought forth a worn shaving brush. “I’m getting warm,” he murmured encouragingly as the caravan lurched to a stop. At that moment, he touched the cold hardness of metal. The object eluded his grasp, sliding away. The engine idled down and stopped. In the sudden silence, the clump of feet was audible outside. Steed thrust hard against the broken door, tickled the elusive prize. Outside, muffled voices sounded. Steed closed two fingertips on the object, scissors-fashion, and drew it toward him. A moment later it was in his hands.
 
-<a id="page59" />“It’s a razor,” he said. “Unfortunately of Mr. Gillette’s patent. I was hoping for the old-fashioned variety.”
+<a id="page59"></a>“It’s a razor,” he said. “Unfortunately of Mr. Gillette’s patent. I was hoping for the old-fashioned variety.”
 
 “Is there a blade in it?” Tara whispered as hands fumbled at the rear door.
 
@@ -1341,7 +1328,7 @@ There was a dull impact and the light went away abruptly. “Don’t ask questio
 
 “Keep them busy,” Steed whispered as the small man reappeared, rubbing his jaw. He reached in, gripped Tara’s ankle, dodged a kick, dragged her toward the door. Steed got a fingernail under the plate capping the blade and levered hard. The fingernail broke.
 
-“Come out o’ that, you!” Ted’s voice growled. Hands like iron clamps closed on Steed’s ankle and yanked him from his feet, knocking the razor from his hands. Ted’s thick features leered at him from the doorway. With a sudden twist, Steed freed his legs, doubled them, and kicked the big man squarely in the mouth. As the kidnaper staggered back with a hoarse yell, Steed groped over the peeling linoleum floor—and came up with the blade, knocked free by the jar of falling. There was just time to tuck it securely under the tightly tied ropes on his wrist before Ted, blood running from his nose, caught his feet <a id="page60" />again, and with a heave and a bellow, pitched him out on the ground. Steed saw the heavy foot swinging toward him, half-twisted away, took the blow on his hip. A second kick drove the wind from his lungs. The third was a remote earthquake, happening to someone else. . ..
+“Come out o’ that, you!” Ted’s voice growled. Hands like iron clamps closed on Steed’s ankle and yanked him from his feet, knocking the razor from his hands. Ted’s thick features leered at him from the doorway. With a sudden twist, Steed freed his legs, doubled them, and kicked the big man squarely in the mouth. As the kidnaper staggered back with a hoarse yell, Steed groped over the peeling linoleum floor—and came up with the blade, knocked free by the jar of falling. There was just time to tuck it securely under the tightly tied ropes on his wrist before Ted, blood running from his nose, caught his feet <a id="page60"></a>again, and with a heave and a bellow, pitched him out on the ground. Steed saw the heavy foot swinging toward him, half-twisted away, took the blow on his hip. A second kick drove the wind from his lungs. The third was a remote earthquake, happening to someone else. . ..
 
 “. . . bring ’em ’ere, if you was going to kick ’im to death!” a shrill voice was shouting somewhere, far away.
 
@@ -1357,7 +1344,7 @@ The place in which he found himself appeared to be an unused barn, lofty, drafty
 
 “I say, Ted, if I were you—” he started; but the toe of Tara’s shoe had already swung in a short, accurate arc to connect with the big man’s shin. He yelled and swung a back-handed blow that would have shattered the girl’s jaw had it landed. But she skipped nimbly back, kicked over a pitchfork that entangled itself with Ted’s legs as he lunged after her. Roaring, he caught up the implement, stabbed out viciously, barely missed as Tara sprang aside.
 
-<a id="page61" />“Clumsy!” she called. “You can’t catch me—” Her taunt was interrupted by the small, wiry man who leaped behind her and seized her by the arms. Ted threw the pitchfork aside and advanced to thrust his face into hers.
+<a id="page61"></a>“Clumsy!” she called. “You can’t catch me—” Her taunt was interrupted by the small, wiry man who leaped behind her and seized her by the arms. Ted threw the pitchfork aside and advanced to thrust his face into hers.
 
 “Just you wait,” he growled, and stepped back hastily as he remembered what had happened last time he got too close.
 
@@ -1375,7 +1362,7 @@ Tara looked at him assessingly. “Oh, I don’t know,” she said. “After all
 
 “Wouldn’t you like to kiss me, Teddie?” Tara smiled co-quettishly. As Ted took an uncertain step toward her, she stepped back. “But first, send that awful little man away,” she whispered.
 
-“Oh, so that’s the scheme, is it?” Ted barked. “Divide <a id="page62" />and conquer, eh? ’Ow dumb you fink I am, eh?”
+“Oh, so that’s the scheme, is it?” Ted barked. “Divide <a id="page62"></a>and conquer, eh? ’Ow dumb you fink I am, eh?”
 
 “You mean you think you can’t deal with me alone—even with my hands tied?” she inquired with a lift of one beautifully arched eyebrow.
 
@@ -1411,7 +1398,7 @@ Ted halted and stared at her with dawning suspicion. “Say,” he demanded. “
 
 “Nobody gives young Ted orders,” Ted stated, pointing to his chest with a black-nailed thumb. “But as it ’appens,” he added in a lower tone, “I’m curious meself, now that you mention it.” He frowned, “’Ow much *do* yer know?”
 
-“Well. . . suppose I begin with the moment I first saw <a id="page63" />you, there in the goldsmith’s shop. You looked so masterful, with your fist clenched and your lip thrust out. And I couldn’t help thinking, ‘I wonder what he’s like when he smiles. . . ?’”
+“Well. . . suppose I begin with the moment I first saw <a id="page63"></a>you, there in the goldsmith’s shop. You looked so masterful, with your fist clenched and your lip thrust out. And I couldn’t help thinking, ‘I wonder what he’s like when he smiles. . . ?’”
 
 “Funny,” Ted said. “You might not believe this, but I ’ad an idea you didn’t much like the look o’ me. Maybe it was the way you sort of leaped backward and screamed.”
 
@@ -1439,7 +1426,7 @@ Ted bared both rows of teeth, squinting his eyes with the effort.
 
 Ted halted abruptly. “’Arf a mo,” he said, holding up his hand, palm outward and making pushing motions. “Next yer’ll be talking about ’oly matrimony. Typical bird! All you lot are alike, want to tie a man down for life, you do!”
 
-<a id="page64" />“But. . . but at least tell me you’re a teentsy bit fond of me!”
+<a id="page64"></a>“But. . . but at least tell me you’re a teentsy bit fond of me!”
 
 “I’m a teentsy bit fond of yer,” Ted said sullenly, and lunged. Tara, backing, collided with a wooden post and rebounded into the Gypsy’s embrace.
 
@@ -1455,7 +1442,7 @@ His words were interrupted by a sound as of a mallet hitting a gourd. He frowned
 
 chapter_13
 
-# <a id="page65" />13
+# <a id="page65"></a>13
 
 .fl
 “Well, Teddie,” Steed said in a friendly tone to the big man who sat slumped against the post to which he was bound. ‘“Since you won’t talk to me, suppose I tell you a few things.”
@@ -1474,7 +1461,7 @@ Ted grunted.
 
 “’Ow’d yer get so smart?” Ted inquired.
 
-“A few months ago, there was a change in the routine,” Steed went on coolly. “You were handed a new kind of package, small, but extremely heavy: then, sometime after the first such delivery, you were called on for a different sort of task—disposal of wastes, I suppose they called it. I imagine you were told to bury the packages deeply, in <a id="page66" />isolated spots along the caravan routes.”
+“A few months ago, there was a change in the routine,” Steed went on coolly. “You were handed a new kind of package, small, but extremely heavy: then, sometime after the first such delivery, you were called on for a different sort of task—disposal of wastes, I suppose they called it. I imagine you were told to bury the packages deeply, in <a id="page66"></a>isolated spots along the caravan routes.”
 
 Ted stiffened, then slumped again. He pretended to yawn. “So what,” he growled. “Any law against it?”
 
@@ -1498,7 +1485,7 @@ Ted stiffened, then slumped again. He pretended to yawn. “So what,” he growl
 
 “Wot’s that supposed ter mean?”
 
-<a id="page67" />“Didn’t it occur to you, Ted, that Henry, being a goldsmith—a man who had worked in precious metals all his life—would recognize real gold when he saw it?”
+<a id="page67"></a>“Didn’t it occur to you, Ted, that Henry, being a goldsmith—a man who had worked in precious metals all his life—would recognize real gold when he saw it?”
 
 “’E might have done—if ’e’d ’ad the chance.”
 
@@ -1526,7 +1513,7 @@ Ted was staring, open mouthed. “’Owd *you* know that?”
 
 “Uranium? Never ’eard of it.”
 
-<a id="page68" />“No, you wouldn’t have known about that part. But I suspect that those heavy parcels you delivered consisted each of small nuggets of U-235, encased in a solid gold shielding.”
+<a id="page68"></a>“No, you wouldn’t have known about that part. But I suspect that those heavy parcels you delivered consisted each of small nuggets of U-235, encased in a solid gold shielding.”
 
 “Steed!” Tara interrupted. “What in the world are you talking about? How did you know how Ted lost his arm? And why in the world would anyone go to the trouble of smuggling U-235?”
 
@@ -1540,7 +1527,7 @@ Ted was staring, open mouthed. “’Owd *you* know that?”
 
 chapter_14
 
-# 14
+# <a id="page69"></a>14
 
 .fl
 “The rotters!” Ted’s voice was a hoarse whisper. “They ’anded me a fing like that and never give me a blooming ’int!”
@@ -1563,7 +1550,7 @@ Ted sat very still. His eyes opened wide, then squinted down to glittering slits
 
 “Wotcher talking about?” he said in a strangled voice. “Yer fink I’d be fool enough to ’ang about after this?”
 
-“If I hadn’t come along and told you about the bomb, <a id="page70" />where would you have spent the next week or two, Ted?”
+“If I hadn’t come along and told you about the bomb, <a id="page70"></a>where would you have spent the next week or two, Ted?”
 
 “Around and about,” Ted muttered.
 
@@ -1589,7 +1576,7 @@ Ted looked long at her. Then he nodded stiffly. “All right,” he sighed. “I
 
 chapter_15
 
-# <a id="page71" />15
+# <a id="page71"></a>15
 
 .fl
 “Now let’s just see if I’ve got this straight,” Steed said. “You were approached about a year ago by someone who wanted your help in bringing small shipments unobtrusively into the country without troubling Her Majesty’s Customs and Excise. You delivered these parcels to various individuals scattered about the South of England, never twice to the same man or the same place, the final one this morning.”
@@ -1610,7 +1597,7 @@ chapter_15
 
 “’Ow do I know?” Ted blurted. “’Oo ever tells me anyfing?”
 
-<a id="page72" />“You must have some idea, Ted. The intermediate staging points are scattered all over Middlesex. Didn’t you ever get a hint as to where your cargoes were destined in the end?”
+<a id="page72"></a>“You must have some idea, Ted. The intermediate staging points are scattered all over Middlesex. Didn’t you ever get a hint as to where your cargoes were destined in the end?”
 
 “’E never said—” Ted started, and broke off.
 
@@ -1638,7 +1625,7 @@ Ted lunged against the ropes. “I don’t know nuffing!” he yelled.
 
 Ted’s face was twisted into a black grimace of fear mingled with rage.
 
-“Anyway, the damage has already been done. You’ve <a id="page73" />already told us too much to suit The Walker. Your only chance now is to help us catch him.”
+“Anyway, the damage has already been done. You’ve <a id="page73"></a>already told us too much to suit The Walker. Your only chance now is to help us catch him.”
 
 “You—you’ll look out for me, after? You won’t let ’im get his ’ands on me?”
 
@@ -1676,7 +1663,7 @@ Ted blinked at the lettering. “Where’d yer get that?” he muttered.
 
 “We have our sources.”
 
-“Well, I don’t know what that cost yer, but you was <a id="page74" />cheated. It means ‘Ideel Dye Works.’ It’s a message to *him* to pick up ’is ruddy dry-cleaning!”
+“Well, I don’t know what that cost yer, but you was <a id="page74"></a>cheated. It means ‘Ideel Dye Works.’ It’s a message to *him* to pick up ’is ruddy dry-cleaning!”
 
 There was a sound from the barn door. Steed whirled quickly to see Ted’s jug-eared accomplice step into sight. He was not alone. Two large policemen grasped his arms.
 
@@ -1692,7 +1679,7 @@ There was a sound from the barn door. Steed whirled quickly to see Ted’s jug-e
 
 chapter_16
 
-# <a id="page75" />16
+# <a id="page75"></a>16
 
 .fl
 “A man-eating dog?” the General frowned darkly from Steed to Tara King. “Gypsies trundling about the countryside transporting nuclear bombs in solid-gold packing cases? Am I to take all this seriously?”
@@ -1707,7 +1694,7 @@ chapter_16
 
 “There’s no time to be lost, sir,” Tara said anxiously. “The Walker may be boarding a plane at this moment, leaving his handiwork ticking behind him!”
 
-“It’ll have to tick on for a few minutes more,” the General said testily. “Can you imagine what a <a id="page76" />laughingstock I’d be in Downing Street if I set all the wheels in motion, then discovered you two had got a touch of the sun?”
+“It’ll have to tick on for a few minutes more,” the General said testily. “Can you imagine what a <a id="page76"></a>laughingstock I’d be in Downing Street if I set all the wheels in motion, then discovered you two had got a touch of the sun?”
 
 There was a tap at the door and a thin, feather-haired man with a bird-bright eyes poked his head in.
 
@@ -1721,7 +1708,7 @@ There was a tap at the door and a thin, feather-haired man with a bird-bright ey
 
 “Don’t look so infernally cheerful about it, man!” the General barked. “It’s we who would be blown to smithereens!”
 
-“Sorry, sir. There *is* one problem that might prove <a id="page77" />awkward,” Fotheringay added. “About fifty pounds of U-235 would be required. In view of the rather elaborate electronic safeguards we maintain, there might be a spot of bother about slipping the nuclear material across the border.”
+“Sorry, sir. There *is* one problem that might prove <a id="page77"></a>awkward,” Fotheringay added. “About fifty pounds of U-235 would be required. In view of the rather elaborate electronic safeguards we maintain, there might be a spot of bother about slipping the nuclear material across the border.”
 
 “There are methods of thwarting the Geiger counter,” the General grunted. “A couple of inches of lead, say—or possibly gold. . .”
 
@@ -1741,7 +1728,7 @@ There was a tap at the door and a thin, feather-haired man with a bird-bright ey
 
 “Most perceptive, Fotheringay,” the General said sourly. “Anything else?”
 
-“Only that if I were this theoretical bomb-builder, I <a id="page78" />shouldn’t hang about long after receiving the last of my U-235. It deteriorates quite rapidly, you know, to the detriment of any organism in the vicinity. I should think we could expect the device to be triggered as soon as possible after the last bit of fissionable material entered the country.”
+“Only that if I were this theoretical bomb-builder, I <a id="page78"></a>shouldn’t hang about long after receiving the last of my U-235. It deteriorates quite rapidly, you know, to the detriment of any organism in the vicinity. I should think we could expect the device to be triggered as soon as possible after the last bit of fissionable material entered the country.”
 
 “And what would be the effect of such a bomb, if it were detonated in the City of London, for example?”
 
@@ -1755,7 +1742,7 @@ The General cleared his throat. “As a matter of fact,” he said, “they may 
 
 Fotheringay swallowed. “Ah, well, sir, it isn’t the first time,” he said with a weak smile.
 
-“No use dwelling on the past,” the General said sharply. “The recent past, that is. The distant past, yes, or even the intermediate past. But the recent past—I’d as soon pretend that none of it had happened. But where were we? Oh, yes. Right, then.” He drew a deep breath, like a man about to dive into icy waters, and with a decisive stab, depressed the <a id="page79" />intercom button.
+“No use dwelling on the past,” the General said sharply. “The recent past, that is. The distant past, yes, or even the intermediate past. But the recent past—I’d as soon pretend that none of it had happened. But where were we? Oh, yes. Right, then.” He drew a deep breath, like a man about to dive into icy waters, and with a decisive stab, depressed the <a id="page79"></a>intercom button.
 
 “Get the Home Secretary on the line,” he said. “In person.” His cold eyes speared Steed and Tara. “You two are relieved on duty for the present. Go home and get some sleep. And if you’re wrong about all this,” he added *sotto voce,* “don’t bother turning in your resignations. Just flee the country.”
 
@@ -1763,7 +1750,7 @@ Fotheringay swallowed. “Ah, well, sir, it isn’t the first time,” he said w
 
 chapter_17
 
-# <a id="page80" />17
+# <a id="page80"></a>17
 
 .fl
 “The idea!” Tara said indignantly as they drove through the early morning streets. “Now that His Nibs has called in the Army, the RAF, the CID, Scotland Yard, M.I.5, Naval Intelligence, and Interpol, it seems we’re not needed! Go home and sleep, indeed! Who could possibly sleep knowing that bomb is ticking away somewhere?”
@@ -1782,7 +1769,7 @@ chapter_17
 
 “Then you feel it’s hopeless; we should begin evacuating the population—”
 
-“Evacuate fifteen million people? Almost one sixth of the British population? Evacuate them where? What would they use for transport, how would they be fed? No, the <a id="page81" />bomb *must* be found!” Her blue eyes shone with earnestness.
+“Evacuate fifteen million people? Almost one sixth of the British population? Evacuate them where? What would they use for transport, how would they be fed? No, the <a id="page81"></a>bomb *must* be found!” Her blue eyes shone with earnestness.
 
 “And how would you go about it—if we hadn’t been ordered off the job, that is?”
 
@@ -1820,7 +1807,7 @@ chapter_17
 
 “Why on Earth didn’t you say so?”
 
-Steed shook his head. “*Could* he have been The Walker? <a id="page82" />He seemed such a harmless old chap. . .”
+Steed shook his head. “*Could* he have been The Walker? <a id="page82"></a>He seemed such a harmless old chap. . .”
 
 “What on earth was he doing there?”
 
@@ -1840,7 +1827,7 @@ Steed shook his head. “*Could* he have been The Walker? <a id="page82" />He se
 
 chapter_18
 
-# <a id="page83" />18
+# <a id="page83"></a>18
 
 .fl
 “All right, we know what he looks like. Now all we need to do is deduce where to find him.” Steed frowned thoughtfully. “So here we have our Mad Bomber prowling about the back roads in a dark van, watching until the coast is clear, then nipping into the hedgerow just long enough to gather in his trophy. Thence to the workshop, a few last-minute adjustments and off to South America, filled with the satisfaction of a job well done.”
@@ -1851,7 +1838,7 @@ Steed shook his head. “The picture doesn’t quite come into focus,” he said
 
 “Steed! We’re a pair of prize idiots! Why are we talking about vans and Minicars? He’s known as The Walker, isn’t he?”
 
-Steed shot her a look as he swung round Trafalgar Square, silent except for the fluttering pigeons, and into Haymarket. “Good thinking, Tara—except that even a moderately well-shielded nugget of U-235—a package the size of a brick, say—will weigh upwards of thirty pounds. <a id="page84" />Not the sort of thing our elderly plotter could tuck under his arm and stroll half across the county with.”
+Steed shot her a look as he swung round Trafalgar Square, silent except for the fluttering pigeons, and into Haymarket. “Good thinking, Tara—except that even a moderately well-shielded nugget of U-235—a package the size of a brick, say—will weigh upwards of thirty pounds. <a id="page84"></a>Not the sort of thing our elderly plotter could tuck under his arm and stroll half across the county with.”
 
 “The dog!” Tara cried. “Of course! I couldn’t quite picture the kind of maniac who’d blow up London, dogs and all, as caring all that much about a pet. But if the dog carried the luggage—”
 
@@ -1873,7 +1860,7 @@ Tara nodded. “As soon as you’d gone, he collected his prize and set off afoo
 
 “The bomb wouldn’t be anywhere nearby the cache,” Steed conjectured. “So he had a stiff hike ahead of him. Several hours’ walk, at least.”
 
-“Steed—I don’t like the timing. It’s all very well for our <a id="page85" />nice old gentleman to be out taking the air before dinner—but at midnight?”
+“Steed—I don’t like the timing. It’s all very well for our <a id="page85"></a>nice old gentleman to be out taking the air before dinner—but at midnight?”
 
 Steed nodded. “He’d have to wait until daylight, at least; that’s about an hour from now. Then give him the better part of the day to get to his destination—”
 
@@ -1897,7 +1884,7 @@ Steed nodded. “I suppose the thing to do now is ring up the General and place 
 
 “Aren’t you forgetting that we’ve been ordered off duty in no uncertain terms?”
 
-Tara pursed her lips, then she smiled disarmingly. “Of course. We mustn’t disobey orders, must we? In fact, what we really need is a complete change of pace. I think <a id="page86" />possibly a day of cycling in the open air would do us a world of good. Surely the General couldn’t object to that.”
+Tara pursed her lips, then she smiled disarmingly. “Of course. We mustn’t disobey orders, must we? In fact, what we really need is a complete change of pace. I think <a id="page86"></a>possibly a day of cycling in the open air would do us a world of good. Surely the General couldn’t object to that.”
 
 “Good girl,” Steed said. “I’m glad to see you’re being sensible about things. Just hand me the Ordnance Survey map from the glove box, will you, and we’ll plan our route.”
 
@@ -1905,7 +1892,7 @@ Tara pursed her lips, then she smiled disarmingly. “Of course. We mustn’t di
 
 chapter_19
 
-# <a id="page87" />19
+# <a id="page87"></a>19
 
 .fl
 “We couldn’t have picked a lovelier day,” Tara said over her shoulder as she stepped down from the Green Line coach and tugged her bike off the platform.
@@ -1920,7 +1907,7 @@ chapter_19
 
 “I’ll be a classical ruin myself if you don’t moderate the pace,” Steed replied. “I’ve almost come off this contraption twice in the last half-minute.”
 
-<a id="page88" />“You’ll be fine,” Tara said, “as soon as you get into your stride.”
+<a id="page88"></a>“You’ll be fine,” Tara said, “as soon as you get into your stride.”
 
 They bowled along for a mile or so, then struck half-right through the trees to the drive coming in from Blacknest Gate. The lake had dwindled away into a mere brook as they entered the wooded estate of Buckhurst Park.
 
@@ -1942,7 +1929,7 @@ Forty-five minutes later, having traversed the length of Queen Anne’s Ride and
 
 “It has its attractive points,” Steed agreed as they approached the Three Tuns, “What would you say to a spot of breakfast?”
 
-<a id="page89" />“No time,” Tara said. “I thought we’d just make do with a sandwich at noon.”
+<a id="page89"></a>“No time,” Tara said. “I thought we’d just make do with a sandwich at noon.”
 
 “What if *he’s* inside somewhere having his morning kipper?”
 
@@ -1964,7 +1951,7 @@ They transferred to a Green Line 711, rode it to Beaconsfield; back on their bic
 
 They carried the bikes over a stile, followed a drive past a gravel pit, crossed another stile, another field, another stile. The sun was high now, in a cloudless blue sky.
 
-“What is this, an obstacle race?” Steed inquired as he <a id="page90" />dragged the lightweight machine over the latest obstruction. “And to think there are those who do it for amusement.”
+“What is this, an obstacle race?” Steed inquired as he <a id="page90"></a>dragged the lightweight machine over the latest obstruction. “And to think there are those who do it for amusement.”
 
 They crossed two more stiles before arriving at Edgerly, where Tara admired the old church and Steed admired the White Horse pub next door.They pressed on through Footpath Wood, then took the Egypt Path to Burnham Beeches.
 
@@ -1984,7 +1971,7 @@ After five more minutes of steady pedaling along a variety of rutted lanes, path
 
 “Lucky thing it’s not crowded,” Tara said. “It will make our man all that much easier to see.”
 
-<a id="page91" />“I’ve been meaning to speak to you, Miss King,” Steed said, “about this annoying habit of yours of looking on the bright side. It can be carried too far.”
+<a id="page91"></a>“I’ve been meaning to speak to you, Miss King,” Steed said, “about this annoying habit of yours of looking on the bright side. It can be carried too far.”
 
 “Tell you what,” Tara said. “If we don’t find the man we’re looking for, I’ll never do it again.”
 
@@ -1994,7 +1981,7 @@ Steed blinked at her. “Yes, there *is* that,” he said. “Shall we pedal a l
 
 chapter_20
 
-# <a id="page92" />20
+# <a id="page92"></a>20
 
 .fl
 It was midday when they stopped at the Milton’s Head at Chalfont St. Giles, where Steed drained at one draught a pint of bitter which he obtained by the judicious use of sign language out of deference to the dryness of his throat. Afterwards he asked the landlord for permission to use the telephone behind the bar. Tara, still chipper and rose-cheeked, her brown hair tousled by the wind, looked up questioningly as he returned to the table.
@@ -2009,7 +1996,7 @@ He managed a weak smile. “Nothing.” He sat down gingerly. “As for us, our 
 
 “I think you’re being quite nasty,” Tara said. “I know our chances aren’t all that good—but at least we’re doing something.”
 
-Steed patted her hand. “Sorry. It’s the confounded <a id="page93" />frustration, of course; knowing the fellow may be within a mile of us at this moment—and we’re helpless to lay our hands on him.”
+Steed patted her hand. “Sorry. It’s the confounded <a id="page93"></a>frustration, of course; knowing the fellow may be within a mile of us at this moment—and we’re helpless to lay our hands on him.”
 
 “Not completely helpless. We’ll keep our eyes open; if he pops up, we’ll be ready.”
 
@@ -2021,7 +2008,7 @@ They finished the meal in a thoughtful silence.
 
 chapter_21
 
-# <a id="page94" />21
+# <a id="page94"></a>21
 
 .fl
 The sun was dropping toward Coombe Hill as Steed and Tara pedaled wearily along the London-Aylesbury Road toward the town visible through the trees ahead. Far away, a dog barked. A cow mooed. From a cottage, an odor of hot soup wafted on the early evening breeze.
@@ -2038,7 +2025,7 @@ Tara halted suddenly, almost causing Steed to run into her.
 
 “It was a hopeless idea from the beginning!” she wailed. “We’ll never find him! No one will! He’s won, Steed! It’s all going to disappear in vast mushroom clouds: the Houses of Parliament, and the Tower of London, and Buckingham Palace and Regent’s Park, and the bridges and the streets and the shops and the places we used to go to dine and to dance, and Petticoat Lane and the coffee shops and the Ealing Jazz Club, and Simpson’s in the Strand and the Albert Hall and Wimbledon and White City and Drury Lane, and, and. . .” she broke off with a sob as Steed put an arm around her shoulders.
 
-“Nonsense, Tara,” he soothed. “You’ve put in a long <a id="page95" />day, and you’re tired, poor girl. Even if we don’t spot our man, the others are sure to. The General’s got the matter in hand, no doubt. I’ll just ring him up when we reach the village and—”
+“Nonsense, Tara,” he soothed. “You’ve put in a long <a id="page95"></a>day, and you’re tired, poor girl. Even if we don’t spot our man, the others are sure to. The General’s got the matter in hand, no doubt. I’ll just ring him up when we reach the village and—”
 
 “It’s no use,” Tara sniffled. “There are too many places for a bomb to be hidden; by now he’s reached it, tucked in the last bit of uranium, set the timer, and is well away—while we wander about the hills like a pair of noddies, utterly helpless to do anything about it!”
 
@@ -2058,7 +2045,7 @@ Tara halted suddenly, almost causing Steed to run into her.
 
 They moved forward, keeping to the shelter of the trees. The man ahead disappeared through a gap in the hedge. They crossed the road, advanced to the point where they had seen him last. Steed eased carefully through the opening in time to see their quarry step behind a tree.
 
-<a id="page96" />“Do you think he saw us?” Tara breathed.
+<a id="page96"></a>“Do you think he saw us?” Tara breathed.
 
 “Don’t know. Come on.” They backed from the hedge, went on along the road to a point opposite that where the van driver had ducked from sight. Cautiously, Steed parted the dense branches of the hedge. Dimly visible in the failing light, the man they followed was creeping forward among the trees, his head swiveling from side to side as he went.
 
@@ -2084,7 +2071,7 @@ She moved away soundlessly, disappeared in the gloom. Steed slipped through the 
 
 “There’s never a policeman about when you want one,” the small man panted, aiming a kick which barely missed Steed’s knee. “Just wait until I get a hand loose, you bruiser. . . !”
 
-<a id="page97" />Steed rose, hauling the man to his feet, dragged him from under the trees into the failing twilight. A round, angry face topped by a shock of unruly red hair stared up at him. Tara reached out and tugged at a lock. It seemed firmly attached to the scalp.
+<a id="page97"></a>Steed rose, hauling the man to his feet, dragged him from under the trees into the failing twilight. A round, angry face topped by a shock of unruly red hair stared up at him. Tara reached out and tugged at a lock. It seemed firmly attached to the scalp.
 
 “If it’s cash you’re after, it’s precious little you’ll get out of me,” the man panted.
 
@@ -2096,7 +2083,7 @@ She moved away soundlessly, disappeared in the gloom. Steed slipped through the 
 
 chapter_22
 
-# <a id="page98" />22
+# <a id="page98"></a>22
 
 .fl
 “We’re terribly sorry, Mr. Crudge,” Tara said with a charming smile as she handed him back the cloth cap which had gone flying during the tussle. “It’s all a case of mistaken identity. We thought you were a, er, friend of ours.”
@@ -2113,7 +2100,7 @@ chapter_22
 
 “We’re frightfully sorry, Crudge,” Steed said. “May I offer a small token of esteem?” He handed the man a five-pound note. “With your zeal, I’m sure you’ll succeed in meeting your quota in record time.”
 
-<a id="page99" />“Well, that’s very handsome of you, sir,” the dogcatcher said grudgingly. They were beside the van now.
+<a id="page99"></a>“Well, that’s very handsome of you, sir,” the dogcatcher said grudgingly. They were beside the van now.
 
 “I wonder,” Steed said, “How it happens your vehicle is unmarked?”
 
@@ -2129,7 +2116,7 @@ As Steed and Tara turned away, there was a soft whine from inside the van. They 
 
 chapter_23
 
-# <a id="page100" />23
+# <a id="page100"></a>23
 
 .fl
 “Oh, Mr. Crudge,” Tara called. “Where did you find this one?”
@@ -2160,7 +2147,7 @@ Tara turned to Crudge, standing morosely by.
 
 “No—but we may know his master.”
 
-Crudge shook his head wearily. “In for a penny, in for a <a id="page101" />pound,” he said. “Come along. I’m heading back that way in any case.”
+Crudge shook his head wearily. “In for a penny, in for a <a id="page101"></a>pound,” he said. “Come along. I’m heading back that way in any case.”
 
 Steed and Tara mounted their bikes, followed the van up the hill and along the narrow, potholed street of the quaint old town. Their guide made two turns, pulled to a stop before the lighted windows of a row of shops housed in an ancient half-timbered house.
 
@@ -2184,7 +2171,7 @@ Crudge stared at him. “Right, sir,” he said. “Sure thing. Whatever you say
 
 chapter_24
 
-# <a id="page102" />24
+# <a id="page102"></a>24
 
 .fl
 Steed and Tara King stood in the center of the street, looking about at the shops that lined it, their steep roofs silhouetted against the twilit sky.
@@ -2201,7 +2188,7 @@ Steed and Tara King stood in the center of the street, looking about at the shop
 
 “Of course! Ideal Dyers. That’s it!”
 
-“Come on.” They went across to the shop, pushed through the glassed door into the choking odors of chemicals and hot iron. They waited while an elderly woman in sensible shoes and a blanketlike skirt lodged a complaint about the manner in which her voluminous furs <a id="page103" />had been done up; when she had departed, burdened under her property, Steed lifted his cap to the round-faced little woman behind the counter.
+“Come on.” They went across to the shop, pushed through the glassed door into the choking odors of chemicals and hot iron. They waited while an elderly woman in sensible shoes and a blanketlike skirt lodged a complaint about the manner in which her voluminous furs <a id="page103"></a>had been done up; when she had departed, burdened under her property, Steed lifted his cap to the round-faced little woman behind the counter.
 
 “We’re closed,” the latter said before he could speak. “Would have been closed half an hour ago, except for the old fussbudget and her bearskin rug. You’d think a body never deserved a moment’s rest, the way some people carry on!”
 
@@ -2221,7 +2208,7 @@ Steed and Tara King stood in the center of the street, looking about at the shop
 
 “And he saw my face,” Steed replied. “Unless we catch him, the game’s up!”
 
-They sped past the bus stop where a little knot of people <a id="page104" />were gaping after the madly pedaling old lady. The crowd swiveled to stare at the two pursuers, now holding their own in the straightaway.
+They sped past the bus stop where a little knot of people <a id="page104"></a>were gaping after the madly pedaling old lady. The crowd swiveled to stare at the two pursuers, now holding their own in the straightaway.
 
 “Two bob on the mother-in-law,” a hearty chap in a checkered suit called after them.
 
@@ -2241,7 +2228,7 @@ Just past the Boer War Monument, the quarry made a sudden sharp turn to the left
 
 “We’re only half a mile from the P.M.’s residence,” Tara gasped, pulled even with Steed. “Pity we can’t let him know what’s going on.”
 
-<a id="page105" />“Perhaps you’d better turn back and give the alarm,” Steed said between breaths.
+<a id="page105"></a>“Perhaps you’d better turn back and give the alarm,” Steed said between breaths.
 
 “I’m staying with you! They’d think I was insane if I said we were chasing an old lady on a bicycle!”
 
@@ -2275,7 +2262,7 @@ They charged forward with renewed effort, blundering through the gorse at breakn
 
 “Let’s go!”
 
-<a id="page106" />Five minutes later, they rolled up the long drive and coasted to a halt before the imposing entrance to the vast old house. There were lights on in the windows, and the wide front doors stood open. Half a dozen girls in school uniform were seated on the steps; the strains of THE WHO SELL OUT emanating from a transistor radio drifted on the evening air. There were no signs of an elderly cyclist, male or female.
+<a id="page106"></a>Five minutes later, they rolled up the long drive and coasted to a halt before the imposing entrance to the vast old house. There were lights on in the windows, and the wide front doors stood open. Half a dozen girls in school uniform were seated on the steps; the strains of THE WHO SELL OUT emanating from a transistor radio drifted on the evening air. There were no signs of an elderly cyclist, male or female.
 
 “Good evening, young ladies,” Steed said, and paused to catch his breath.
 
@@ -2303,7 +2290,7 @@ They charged forward with renewed effort, blundering through the gorse at breakn
 
 “It’s useless,” Tinny said. “I’ll never learn to talk like that. I’m afraid Pop wasted his money.”
 
-“It’s vital we find this, er. old lady,” Tara said, pushing <a id="page107" />her bicycle forward. “He, I mean she, came this way—we’re sure of that.”
+“It’s vital we find this, er. old lady,” Tara said, pushing <a id="page107"></a>her bicycle forward. “He, I mean she, came this way—we’re sure of that.”
 
 “She must have turned off,” Tinny said. “We’ve been sitting here digging the sunset and nothing bigger than a few gnats have gone by.”
 
@@ -2341,7 +2328,7 @@ There was a chorus of “no’s.”
 
 Joanie nodded. “With the funny old man.” she said. “You remember, Tinny.”
 
-“Funny old man?” Steed spoke carefully, as one fearful <a id="page108" />of shattering something delicate. “Could you describe him?”
+“Funny old man?” Steed spoke carefully, as one fearful <a id="page108"></a>of shattering something delicate. “Could you describe him?”
 
 “He had on baggy golf pants,” Tinny said. “And Argyle socks. And those big thick shoes like mountain climbers wear.”
 
@@ -2381,7 +2368,7 @@ Joanie nodded. “With the funny old man.” she said. “You remember, Tinny.�
 
 “It *would* have been rather exciting,” another voice chimed in.
 
-“Girls, listen carefully,” Steed said in a voice tense with urgency. “I want one of you to go to the headmistress at once and tell her that a fugitive from justice has taken <a id="page109" />refuge on the school grounds. I’ll need a telephone to notify the authorities of what you’ve told us—and—” He broke off as a car engine started up somewhere nearby. With a hiss of thrown gravel, a grey Jaguar shot out from the shelter of the building, curved off along the drive, gaining speed. As it passed, Steed caught a glimpse of a feathery white head crouched over the wheel.
+“Girls, listen carefully,” Steed said in a voice tense with urgency. “I want one of you to go to the headmistress at once and tell her that a fugitive from justice has taken <a id="page109"></a>refuge on the school grounds. I’ll need a telephone to notify the authorities of what you’ve told us—and—” He broke off as a car engine started up somewhere nearby. With a hiss of thrown gravel, a grey Jaguar shot out from the shelter of the building, curved off along the drive, gaining speed. As it passed, Steed caught a glimpse of a feathery white head crouched over the wheel.
 
 “It’s him!” Tara cried.
 
@@ -2407,7 +2394,7 @@ With a muttered appeal to a Higher Power, Steed slammed the car in gear and gunn
 
 chapter_25
 
-# <a id="page110" />25
+# <a id="page110"></a>25
 
 .fl
 At breakneck speed, Steed sent the Mercedes hurtling along the narrow, winding Great Missenden Road, flashing through the village to round with a squeal of tires into the highway leading to London. The Jaguar held a solid quarter-mile lead.
@@ -2430,7 +2417,7 @@ At breakneck speed, Steed sent the Mercedes hurtling along the narrow, winding G
 
 “This is one occasion on which I could find it in my heart to regret the superiority of British built motorcars,” Tara said. “We’re losing ground steadily.”
 
-“There’s a village ahead,” Steed said as lights glowed <a id="page111" />through the trees. “I’m going to stop long enough for you to jump out. Find the nearest telephone and alert everyone, up to and including the Girl Guides.”
+“There’s a village ahead,” Steed said as lights glowed <a id="page111"></a>through the trees. “I’m going to stop long enough for you to jump out. Find the nearest telephone and alert everyone, up to and including the Girl Guides.”
 
 “I suppose we haven’t any choice. . .” Tara broke off as the car ahead wobbled suddenly in the road, swinging wildly from side to side. It spun end to end, struck a low stone wall and bounced off, spun again, lost a wheel, shot across the road and plunged through a dense hedge and out of sight. The wheel bounded after the car, hit the trunk of a tree, and rebounded—straight toward the car bearing Steed and Tara. Steed braked hard, yelled “Duck!”; an instant later, with an explosive impact, the heavy wheel smashed through the windshield, lodged there, sending a shower of glass shards through the car. With a squeal of tires, the Mercedes skidded sideways, crashed through an obstruction, snap-rolled onto its back, then its side, and came to rest with a crash, on its wheels. Inside, nobody moved.
 
@@ -2438,7 +2425,7 @@ At breakneck speed, Steed sent the Mercedes hurtling along the narrow, winding G
 
 chapter_26
 
-# <a id="page112" />26
+# <a id="page112"></a>26
 
 .fl
 Steed regained consciousness lying on his back with a light shining in his eyes.
@@ -2463,7 +2450,7 @@ Steed raised himself to all fours. A few yards away, Tara was sitting up, encour
 
 “Constable, listen to me!” Steed tried to rise, fell over on his head.
 
-<a id="page113" />“Drunk as a Lord,” someone said admiringly.
+<a id="page113"></a>“Drunk as a Lord,” someone said admiringly.
 
 “Tara,” Steed called. “Tell this chap what happened!”
 
@@ -2497,7 +2484,7 @@ The constable licked his pencil point. “Now, name, sir?”
 
 “At least send someone to have a look about!” Steed insisted. “It can’t have gone far on three wheels!”
 
-“Very well, Jerry, we’ll humor the gentleman.” The policeman jerked his head at the young man who had helped Tara to her feet. “Now, sir, for the third time, your <a id="page114" />name—and if you don’t give it, I’ll be forced to lodge an additional complaint of obstructing an officer of the law in performance of his duty.”
+“Very well, Jerry, we’ll humor the gentleman.” The policeman jerked his head at the young man who had helped Tara to her feet. “Now, sir, for the third time, your <a id="page114"></a>name—and if you don’t give it, I’ll be forced to lodge an additional complaint of obstructing an officer of the law in performance of his duty.”
 
 “Thingwelter,” Steed said. “Phineas Y. Thingwelter. I travel in ladies’ underwear. I must insist that you take me to a telephone at once—”
 
@@ -2517,7 +2504,7 @@ The constable licked his pencil point. “Now, name, sir?”
 
 chapter_27
 
-# <a id="page115" />27
+# <a id="page115"></a>27
 
 .fl
 “After all, sir, how was I to know?” Constable Huggers inquired in an aggrieved tone. “You must admit your account of matters sounded a bit on the odd side. . .”
@@ -2544,7 +2531,7 @@ Ten minutes later, in the police station, Huggers stared open-mouthed as Steed h
 
 “What does it matter, if we’re going to be blown up anyway?” Tinny demanded.
 
-“Oh, let them come, Steed,” Tara said. “Getting vaporized by a nuclear bomb is mild compared to what <a id="page116" />they’ll get from their Mrs. Howard if they go back now.”
+“Oh, let them come, Steed,” Tara said. “Getting vaporized by a nuclear bomb is mild compared to what <a id="page116"></a>they’ll get from their Mrs. Howard if they go back now.”
 
 “Have it your way.” Five minutes later, a battered Morris Minor pulled up before the door, a plump man in a jacket with leather elbows at the wheel. He beamed as introductions were made and his passengers squeezed inside.
 
@@ -2556,7 +2543,7 @@ Ten minutes later, in the police station, Huggers stared open-mouthed as Steed h
 
 chapter_28
 
-# <a id="page117" />28
+# <a id="page117"></a>28
 
 .fl
 It was a less than cheery ride through the suburbs and into the lights and traffic of the city, in spite of their volunteer chauffeur’s tireless jocularities. Turning into Whitehall, Steed noticed half a dozen uniformed policemen in the street ahead, grouped around the red-lit barricade lining the excavation, which looked no different than it had two days earlier.
@@ -2581,7 +2568,7 @@ It was a less than cheery ride through the suburbs and into the lights and traff
 
 “Inside a gold brick—”
 
-“Exactly. A gold brick covered with paint to resemble <a id="page118" />an ordinary brick. And what better place to hide a brick than among bricks!”
+“Exactly. A gold brick covered with paint to resemble <a id="page118"></a>an ordinary brick. And what better place to hide a brick than among bricks!”
 
 Steed halted abruptly. “Tara, my girl, you may be onto something,” he said softly.
 
@@ -2619,7 +2606,7 @@ Steed halted abruptly. “Tara, my girl, you may be onto something,” he said s
 
 “And the police have been on duty here ever since the disturbance?”
 
-<a id="page119" />“That’s right, sir.”
+<a id="page119"></a>“That’s right, sir.”
 
 “Steed,” Tara said excitedly. “That means he didn’t get it! It’s still here!”
 
@@ -2639,13 +2626,13 @@ Steed halted abruptly. “Tara, my girl, you may be onto something,” he said s
 
 “You go round that side, I’ll try to head him off on the left!”
 
-As Steed started round the end of the excavation at a ran, a thrown brick thumped to the pavement at his feet. A fat girl with a flushed face swung an oversized handbag at him; as he ducked, a skinny lad aimed a wild blow at his head. He dodged aside, and was in the thick of it. Fists pummeled him; hurtling bodies slammed into him. Bricks whistled past his head. Yells, shouts, screams filled the air like confetti. He made a few yards, craned for another glimpse of the old man, but he was lost in the swirling crowd. Tara was nowhere to be seen, nor were the girls, Joanie and Tinny. He stumbled over heaped bricks, scrambled to the top of the heap, only then saw the man known <a id="page120" />as The Walker dancing futilely at the edge of the crowd, vainly seeking an opening through which to pass. Steed plunged again into the thick of the turmoil, forcing his way toward the old man. Several bruising minutes later he reached the spot, to find him nowhere in sight. He saw Tara, standing empty-handed at the far side of the street, scanning the crowd anxiously. Most of the lanterns had been smashed, and in the near total darkness, the struggling figures surged back and forth across the site. Then, through a momentary gap, Steed saw a large, dark shape—a furry shape, moving on all fours—making its way through the press. A way opened before the creature as it showed its gleaming white fangs. Then three men pounced on Steed simultaneously. He landed a solid chop at the base of a neck, delivered an edge-of-hand blow to a solar plexus, just before the scene dissolved into a shower of fireworks that faded into utter blackness filled with the sound of roaring waters.
+As Steed started round the end of the excavation at a ran, a thrown brick thumped to the pavement at his feet. A fat girl with a flushed face swung an oversized handbag at him; as he ducked, a skinny lad aimed a wild blow at his head. He dodged aside, and was in the thick of it. Fists pummeled him; hurtling bodies slammed into him. Bricks whistled past his head. Yells, shouts, screams filled the air like confetti. He made a few yards, craned for another glimpse of the old man, but he was lost in the swirling crowd. Tara was nowhere to be seen, nor were the girls, Joanie and Tinny. He stumbled over heaped bricks, scrambled to the top of the heap, only then saw the man known <a id="page120"></a>as The Walker dancing futilely at the edge of the crowd, vainly seeking an opening through which to pass. Steed plunged again into the thick of the turmoil, forcing his way toward the old man. Several bruising minutes later he reached the spot, to find him nowhere in sight. He saw Tara, standing empty-handed at the far side of the street, scanning the crowd anxiously. Most of the lanterns had been smashed, and in the near total darkness, the struggling figures surged back and forth across the site. Then, through a momentary gap, Steed saw a large, dark shape—a furry shape, moving on all fours—making its way through the press. A way opened before the creature as it showed its gleaming white fangs. Then three men pounced on Steed simultaneously. He landed a solid chop at the base of a neck, delivered an edge-of-hand blow to a solar plexus, just before the scene dissolved into a shower of fireworks that faded into utter blackness filled with the sound of roaring waters.
 
 ---
 
 chapter_29
 
-# <a id="page121" />29
+# <a id="page121"></a>29
 
 .fl
 “Wake up, Steed,” a soft voice was saying urgently. “Please wake up!”
@@ -2668,7 +2655,7 @@ Tara shook her head sadly. “I’m afraid not. The technical people say their i
 
 “We did, too,” a youthful voice spoke up. Steed turned to see Joanie looking anxiously at him. “Are you OK?” she asked.
 
-“Right as rain,” Steed managed a smile. “So I didn’t dream that part. . .” He broke off, frowning. “But the dog <a id="page122" />had been gathered in by our friend Crudge,” he said. “How did he escape?”
+“Right as rain,” Steed managed a smile. “So I didn’t dream that part. . .” He broke off, frowning. “But the dog <a id="page122"></a>had been gathered in by our friend Crudge,” he said. “How did he escape?”
 
 “But he didn’t,” Tara said. “Curiously enough, Crudge brought the dog here, as you instructed him to. I suppose after thinking it over, he thought it best to take no chances. And His Nibs assured me the animal is still here, securely locked in a back room with a rather handsome soupbone.”
 
@@ -2698,7 +2685,7 @@ Tara shook her head sadly. “I’m afraid not. The technical people say their i
 
 “Tell me, girls—was there anything else unusual about this dog?”
 
-<a id="page123" />“Well, he walked kind of funny. But then, he was only using three legs.”
+<a id="page123"></a>“Well, he walked kind of funny. But then, he was only using three legs.”
 
 “Steed—the bearskin rug,” Tara gasped.
 
@@ -2718,7 +2705,7 @@ Tara shook her head sadly. “I’m afraid not. The technical people say their i
 
 chapter_30
 
-# <a id="page124" />30
+# <a id="page124"></a>30
 
 .fl
 “All right,” the General said, glaring stony-eyed across the desk at Steed, Tara, Crudge, the two schoolgirls, and a pair of dazed-looking M.I.5 men. “Let me get this straight: The Walker chap hid some uranium in a heap of bricks. He attempted to recover it earlier today, but was thwarted by a brick which accidentally knocked him unconscious. His timetable apparently called for him to go round and collect another bit of the stuff hidden at the school. He completed this, and returned to London to find his access to the bricks still blocked. He then gathered a mob of ne’er-do-wells and under cover of renewed disorder, dressed himself as a dog, lifted the U-235 from under our noses, allowed Mr. Crudge here to give him transport from the scene, then feigned sickness, and when Crudge came back to see to him, struck him on the head, tossed him out, went on his way, and by now is doubtless setting the timer on his bomb preparatory to fleeing the city!”
@@ -2731,7 +2718,7 @@ chapter_30
 
 “It makes no sense,” the General went on. “Why would the man have hidden the uranium here in Whitehall? There’s no more closely observed spot in the city of London!”
 
-“Well, that’s done it,” one of the M.I.5 men said with <a id="page125" />sudden briskness. “I’ll just be off to give my section chief a piece of my mind before it’s too late—”
+“Well, that’s done it,” one of the M.I.5 men said with <a id="page125"></a>sudden briskness. “I’ll just be off to give my section chief a piece of my mind before it’s too late—”
 
 “Just a minute,” Steed said sharply. “We’re ally sitting, waiting for the ceiling to fall. But let’s think a bit. What you say is true, of course, General—this seems a rather exposed spot to be tucking uranium away—but it makes sense—if the bomb is hidden close by!”
 
@@ -2761,7 +2748,7 @@ chapter_30
 
 “I suppose that remark means something.” His Nibs said ominously.
 
-<a id="page126" />“I mean—suppose The Walker had applied for a job with the contractor, and subsequently passed his security check and was issued a pass. He could come and go as he liked, then, and no one would question him if his lunch pail seemed a trifle heavy. Or if he walked in with a hodload of bricks.”
+<a id="page126"></a>“I mean—suppose The Walker had applied for a job with the contractor, and subsequently passed his security check and was issued a pass. He could come and go as he liked, then, and no one would question him if his lunch pail seemed a trifle heavy. Or if he walked in with a hodload of bricks.”
 
 The General pushed out his lips and blinked.
 
@@ -2775,7 +2762,7 @@ Ten minutes later he selected a photo from the stack he had been offered and tos
 
 chapter_31
 
-# <a id="page127" />31
+# <a id="page127"></a>31
 
 .fl
 “Well, Steed, and you as well, Miss King,” the General was saying expansively, an hour later. “I can’t actually commend you on the professionalism of your work in this case, but I must say that as much as we found the thing in the end, I’m inclined to be lenient. After all, in your rather roundabout way, you did preserve the British nation from destruction.”
@@ -2792,7 +2779,7 @@ Steed and Tara left then. They dined rather dispiritedly at a small restaurant j
 
 But it was barely dawn when his telephone rang.
 
-“There you are, Steed,” the General’s voice blasted cheerfully in his ear. “Just rang you up to tell you that you <a id="page128" />may go back to sleep. The case is closed, all loose ends wound up.”
+“There you are, Steed,” the General’s voice blasted cheerfully in his ear. “Just rang you up to tell you that you <a id="page128"></a>may go back to sleep. The case is closed, all loose ends wound up.”
 
 “You’ve found him?”
 
